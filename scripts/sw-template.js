@@ -1,9 +1,16 @@
 /* Lingo service worker — generated at build time by scripts/sw-plugin.mjs.
    Every URL below is RELATIVE to this file, so the app works from `/` and
-   from a GitHub Pages subpath. Precaches the app shell and all pack files. */
+   from a GitHub Pages subpath. Precaches the app shell and all pack JSON.
+   Pack audio (packs/<id>/audio/...) is NOT precached: it is cached on demand,
+   cache-first, in the separate long-lived AUDIO_CACHE ('lingo-audio-v1'),
+   which survives app updates. */
 const VERSION = '__VERSION__';
 const CACHE = 'lingo-' + VERSION;
 const PRECACHE = __PRECACHE__;
+
+/* ---- audio helpers, inlined from scripts/sw-audio.mjs ---- */
+__AUDIO_HELPERS__
+/* ---- end audio helpers ---- */
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -14,7 +21,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('lingo-') && k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('lingo-') && k !== CACHE && k !== AUDIO_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -28,6 +35,16 @@ self.addEventListener('fetch', (event) => {
     // Hash routing: every navigation is the shell.
     event.respondWith(
       fetch(req).catch(() => caches.match(new URL('index.html', self.registration.scope).href))
+    );
+    return;
+  }
+  // Pack audio: cache-first in the long-lived audio cache, Range-aware (Safari).
+  const scopePath = new URL(self.registration.scope).pathname;
+  if (url.pathname.startsWith(scopePath) && isAudioPath(url.pathname.slice(scopePath.length))) {
+    event.respondWith(
+      caches.open(AUDIO_CACHE)
+        .then((cache) => handleAudioRequest(req, { cache, fetch: (r, init) => fetch(r, init), waitUntil: (p) => event.waitUntil(p) }))
+        .catch(() => Response.error())
     );
     return;
   }

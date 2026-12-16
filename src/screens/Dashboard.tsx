@@ -9,6 +9,8 @@ import {
 import { diffDays } from '../lib/dates';
 import { emptyDayLog } from '../lib/progress';
 import { LevelBadge, TypeBadge } from './Context';
+import { TipCard } from './Tips';
+import { currentTipStep, pickTip } from '../lib/tips';
 
 export function Dashboard() {
   const { pack, progress, settings, today, index, allProgress, currentId } = usePack();
@@ -34,6 +36,10 @@ export function Dashboard() {
   const reqScripts = requiredScripts(pack.scripts);
   const studiedToday = progress.studyDays.includes(today);
 
+  const minutesLogged = Object.values(progress.log).reduce((n, d) => n + (d.minutes || 0), 0);
+  const tipStep = currentTipStep({ scriptsLocked: locked, wordsLearned: learned, minutesLogged });
+  const tip = pickTip(pack.tips, tipStep, today);
+
   const others = (index?.packs ?? []).filter((p) => p.id !== currentId && allProgress[p.id]?.startedOn);
 
   return (
@@ -50,6 +56,8 @@ export function Dashboard() {
           <div className="journey-scale muted"><span>Day 1</span><span>3 months</span><span>12 months</span></div>
         </div>
       </section>
+
+      {tip && <TipCard tip={tip} step={tip.step} />}
 
       {/* Step 1 */}
       <section className="card step">
@@ -86,6 +94,9 @@ export function Dashboard() {
             <p className="ok">✓ All grammar points read. <a href={href('grammar')}>Review them</a></p>
           )}
         </div>
+        {learned > 0 && (
+          <a className="row-link subtle" href={href('words')}><span>Browse your words ({learned})</span><span aria-hidden="true">›</span></a>
+        )}
         {pack.scripts.length > 0 && !locked && (
           <a className="row-link subtle" href={href('scripts')}><span>Writing system lessons</span><span aria-hidden="true">›</span></a>
         )}
@@ -136,6 +147,7 @@ export function Dashboard() {
         </section>
       )}
       <p className="credit muted small">Method: Buster (@busterlanguages) — “repeat these three steps for about 3 to 12 months.”</p>
+      <p className="credit small"><a href={href('credits')}>Credits &amp; licences</a></p>
     </div>
   );
 }

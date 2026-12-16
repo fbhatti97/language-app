@@ -1,14 +1,15 @@
 import { useMemo, useRef, useState } from 'react';
 import { usePack } from '../state';
 import { href } from '../router';
-import { Roman, SpeakButton, StepBadge, TargetText } from '../components/ui';
+import { ListenButton, ReadingLine, Roman, StepBadge, TargetText } from '../components/ui';
 import { unlockedPrompts } from '../lib/stats';
 import { listenOnce, recognitionSupported } from '../lib/speech';
 import { similarity } from '../lib/similarity';
 import { shuffle } from '../lib/quiz';
 import type { SpeakGrade } from '../lib/progress';
+import type { AudioRef } from '../lib/types';
 
-interface Drill { key: string; promptId?: string; prompt: string; hint?: string; target: string; roman?: string }
+interface Drill { key: string; promptId?: string; prompt: string; hint?: string; target: string; roman?: string; reading?: string; audio?: AudioRef }
 
 const GRADE_ORDER: Record<string, number> = { missed: 0, undefined: 1, close: 2, nailed: 3 };
 
@@ -59,7 +60,7 @@ export function Speak() {
   const drills = useMemo<Drill[]>(() => {
     if (mode === 'prompts') {
       const list = shuffle(unlocked).sort((a, b) => GRADE_ORDER[String(progress.speaking[a.id]?.grade)] - GRADE_ORDER[String(progress.speaking[b.id]?.grade)]);
-      return list.map((s) => ({ key: s.id, promptId: s.id, prompt: s.prompt, target: s.target, roman: s.roman }));
+      return list.map((s) => ({ key: s.id, promptId: s.id, prompt: s.prompt, target: s.target, roman: s.roman, reading: s.reading, audio: s.audio }));
     }
     return shuffle(learnedWords).slice(0, 20).map((w) => ({
       key: w.id,
@@ -67,6 +68,8 @@ export function Speak() {
       hint: `uses ${w.word} (${w.gloss})`,
       target: w.example.text,
       roman: w.example.roman,
+      reading: w.example.reading,
+      audio: w.example.audio,
     }));
   }, [mode, round, pack]);
 
@@ -121,7 +124,8 @@ export function Speak() {
           ) : (
             <>
               <div className="answer">
-                <div className="example-line answer-line"><TargetText>{drill.target}</TargetText> <SpeakButton text={drill.target} label="Play model answer" /></div>
+                <div className="example-line answer-line"><TargetText>{drill.target}</TargetText> <ListenButton text={drill.target} audio={drill.audio} label="Listen to the model answer" /></div>
+                <ReadingLine text={drill.target} reading={drill.reading} />
                 <Roman text={drill.roman} />
               </div>
               <div className="grades three" role="group" aria-label="How did it go?">

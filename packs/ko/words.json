@@ -25,6 +25,12 @@
    "text": "도와주셔서 감사합니다.",
    "translation": "Thank you for helping me.",
    "roman": "dowajusyeoseo gamsahamnida."
+  },
+  "audio": {
+   "src": "audio/w/689ed5db29.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B0%90%EC%82%AC%ED%95%98%EB%8B%A4.wav"
   }
  },
  {
@@ -67,6 +73,12 @@
    "text": "저는 밥을 먹어요.",
    "translation": "I eat rice.",
    "roman": "jeoneun babeul meogeoyo."
+  },
+  "audio": {
+   "src": "audio/w/05dfa363e1.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%A8%B9%EB%8B%A4.wav"
   }
  },
  {
@@ -81,6 +93,12 @@
    "text": "저는 영화를 봐요.",
    "translation": "I watch a movie.",
    "roman": "jeoneun yeonghwareul bwayo."
+  },
+  "audio": {
+   "src": "audio/w/0fba67f1f0.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%B3%B4%EB%8B%A4.wav"
   }
  },
  {
@@ -95,6 +113,12 @@
    "text": "이 집은 커요.",
    "translation": "This house is big.",
    "roman": "i jibeun keoyo."
+  },
+  "audio": {
+   "src": "audio/w/d2ab8b0801.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%ED%81%AC%EB%8B%A4.wav"
   }
  },
  {
@@ -109,6 +133,12 @@
    "text": "이름을 써 주세요.",
    "translation": "Please write your name.",
    "roman": "ireumeul sseo juseyo."
+  },
+  "audio": {
+   "src": "audio/w/065eef53cb.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%93%B0%EB%8B%A4.wav"
   }
  },
  {
@@ -207,6 +237,12 @@
    "text": "저는 페이살이에요.",
    "translation": "I'm Faysal.",
    "roman": "jeoneun peisarieyo."
+  },
+  "audio": {
+   "src": "audio/w/10df6fb0f3.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%A0%80.wav"
   }
  },
  {
@@ -221,6 +257,12 @@
    "text": "이 책 주세요.",
    "translation": "This book, please.",
    "roman": "i chaek juseyo."
+  },
+  "audio": {
+   "src": "audio/w/01fe616f92.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9D%B4.wav"
   }
  },
  {
@@ -235,6 +277,12 @@
    "text": "그 가방 예뻐요.",
    "translation": "That bag is pretty.",
    "roman": "geu gabang yeppeoyo."
+  },
+  "audio": {
+   "src": "audio/w/79dedfe2bb.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B7%B8.wav"
   }
  },
  {
@@ -249,6 +297,12 @@
    "text": "저기 버스가 와요.",
    "translation": "The bus is coming over there.",
    "roman": "jeogi beoseuga wayo."
+  },
+  "audio": {
+   "src": "audio/w/1c632b92e1.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%A0%80%EA%B8%B0.wav"
   }
  },
  {
@@ -263,6 +317,12 @@
    "text": "거기 어때요?",
    "translation": "How is it there?",
    "roman": "geogi eottaeyo?"
+  },
+  "audio": {
+   "src": "audio/w/0646c3eb91.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B1%B0%EA%B8%B0.wav"
   }
  },
  {
@@ -291,6 +351,12 @@
    "text": "내일 만나요.",
    "translation": "See you tomorrow.",
    "roman": "naeil mannayo."
+  },
+  "audio": {
+   "src": "audio/w/39ad8a0aea.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EB%82%B4%EC%9D%BC.wav"
   }
  },
  {
@@ -305,6 +371,12 @@
    "text": "어제 뭐 했어요?",
    "translation": "What did you do yesterday?",
    "roman": "eoje mwo haesseoyo?"
+  },
+  "audio": {
+   "src": "audio/w/3196e0c4be.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EC%96%B4%EC%A0%9C.wav"
   }
  },
  {
@@ -347,6 +419,12 @@
    "text": "사과 세 개 주세요.",
    "translation": "Three apples, please.",
    "roman": "sagwa se gae juseyo."
+  },
+  "audio": {
+   "src": "audio/w/a70224e09f.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B0%9C.wav"
   }
  },
  {
@@ -375,6 +453,12 @@
    "text": "한국어를 공부해요.",
    "translation": "I study Korean.",
    "roman": "hangugeoreul gongbuhaeyo."
+  },
+  "audio": {
+   "src": "audio/w/7c52cec992.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%ED%95%9C%EA%B5%AD%EC%96%B4.wav"
   }
  },
  {
@@ -389,6 +473,12 @@
    "text": "네, 맞아요.",
    "translation": "Yes, that's right.",
    "roman": "ne, majayo."
+  },
+  "audio": {
+   "src": "audio/w/c7fbb0e702.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%A7%9E%EB%8B%A4.wav"
   }
  },
  {
@@ -473,6 +563,12 @@
    "text": "지하철을 타요.",
    "translation": "I take the subway.",
    "roman": "jihacheoreul tayo."
+  },
+  "audio": {
+   "src": "audio/w/2986e2d278.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%ED%83%80%EB%8B%A4.wav"
   }
  },
  {
@@ -543,6 +639,12 @@
    "text": "차가 막혀요.",
    "translation": "The traffic is jammed.",
    "roman": "chaga makhyeoyo."
+  },
+  "audio": {
+   "src": "audio/w/1b187951a9.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%B0%A8.wav"
   }
  },
  {
@@ -557,6 +659,12 @@
    "text": "눈이 와요.",
    "translation": "It's snowing.",
    "roman": "nuni wayo."
+  },
+  "audio": {
+   "src": "audio/w/f2ca0858b0.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%88%88.wav"
   }
  },
  {
@@ -571,6 +679,12 @@
    "text": "비가 와요.",
    "translation": "It's raining.",
    "roman": "biga wayo."
+  },
+  "audio": {
+   "src": "audio/w/13763fa91a.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EB%B9%84.wav"
   }
  },
  {
@@ -585,6 +699,12 @@
    "text": "밤에 잠을 못 잤어요.",
    "translation": "I couldn't sleep at night.",
    "roman": "bame jameul mot jasseoyo."
+  },
+  "audio": {
+   "src": "audio/w/0ff6e0ba97.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%B0%A4.wav"
   }
  },
  {
@@ -613,6 +733,12 @@
    "text": "문을 닫아요.",
    "translation": "I close the door.",
    "roman": "muneul dadayo."
+  },
+  "audio": {
+   "src": "audio/w/5835636585.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%8B%AB%EB%8B%A4.wav"
   }
  },
  {
@@ -627,6 +753,12 @@
    "text": "여기 앉아도 돼요?",
    "translation": "May I sit here?",
    "roman": "yeogi anjado dwaeyo?"
+  },
+  "audio": {
+   "src": "audio/w/35c627a61d.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%95%89%EB%8B%A4.wav"
   }
  },
  {
@@ -641,6 +773,12 @@
    "text": "버스가 섰어요.",
    "translation": "The bus stopped.",
    "roman": "beoseuga seosseoyo."
+  },
+  "audio": {
+   "src": "audio/w/d70a94d7a3.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%84%9C%EB%8B%A4.wav"
   }
  },
  {
@@ -655,6 +793,12 @@
    "text": "공원에서 걸어요.",
    "translation": "I walk in the park.",
    "roman": "gongwoneseo georeoyo."
+  },
+  "audio": {
+   "src": "audio/w/b5c8db10fd.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B1%B7%EB%8B%A4.wav"
   }
  },
  {
@@ -683,6 +827,12 @@
    "text": "좀 쉬세요.",
    "translation": "Take a rest.",
    "roman": "jom swiseyo."
+  },
+  "audio": {
+   "src": "audio/w/05f7a4596a.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%89%AC%EB%8B%A4.wav"
   }
  },
  {
@@ -711,6 +861,12 @@
    "text": "이 식당은 맛있어요.",
    "translation": "This restaurant is good.",
    "roman": "i sikdangeun masisseoyo."
+  },
+  "audio": {
+   "src": "audio/w/48dd0148f2.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EC%8B%9D%EB%8B%B9.wav"
   }
  },
  {
@@ -753,6 +909,12 @@
    "text": "공항까지 얼마나 걸려요?",
    "translation": "How long does it take to the airport?",
    "roman": "gonghangkkaji eolmana geolryeoyo?"
+  },
+  "audio": {
+   "src": "audio/w/e31d91183b.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B3%B5%ED%95%AD.wav"
   }
  },
  {
@@ -767,6 +929,12 @@
    "text": "정말 맛있어요!",
    "translation": "It's really delicious!",
    "roman": "jeongmal masisseoyo!"
+  },
+  "audio": {
+   "src": "audio/w/e9a9a43f20.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EC%A0%95%EB%A7%90.wav"
   }
  },
  {
@@ -851,6 +1019,12 @@
    "text": "어떻게 가요?",
    "translation": "How do I get there?",
    "roman": "eotteoke gayo?"
+  },
+  "audio": {
+   "src": "audio/w/e1b024b4b4.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%96%B4%EB%96%BB%EA%B2%8C.wav"
   }
  },
  {
@@ -935,6 +1109,12 @@
    "text": "아침에 빵을 먹어요.",
    "translation": "I eat bread in the morning.",
    "roman": "achime ppangeul meogeoyo."
+  },
+  "audio": {
+   "src": "audio/w/ad6aac3ea9.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%B9%B5.wav"
   }
  },
  {
@@ -949,6 +1129,12 @@
    "text": "우유를 마셔요.",
    "translation": "I drink milk.",
    "roman": "uyureul masyeoyo."
+  },
+  "audio": {
+   "src": "audio/w/1a2f444658.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9A%B0%EC%9C%A0.wav"
   }
  },
  {
@@ -977,6 +1163,12 @@
    "text": "과일을 좋아해요.",
    "translation": "I like fruit.",
    "roman": "gwaireul joahaeyo."
+  },
+  "audio": {
+   "src": "audio/w/c4cd615621.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B3%BC%EC%9D%BC.wav"
   }
  },
  {
@@ -1047,6 +1239,12 @@
    "text": "길을 물어봤어요.",
    "translation": "I asked for directions.",
    "roman": "gireul mureobwasseoyo."
+  },
+  "audio": {
+   "src": "audio/w/bb35a6fcf3.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%AC%BB%EB%8B%A4.wav"
   }
  },
  {
@@ -1075,6 +1273,12 @@
    "text": "저는 숙제를 해요.",
    "translation": "I do homework.",
    "roman": "jeoneun sukjereul haeyo."
+  },
+  "audio": {
+   "src": "audio/w/8b84c63cbb.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%ED%95%98%EB%8B%A4.wav"
   }
  },
  {
@@ -1117,6 +1321,12 @@
    "text": "나는 학생이야.",
    "translation": "I'm a student.",
    "roman": "naneun haksaengiya."
+  },
+  "audio": {
+   "src": "audio/w/91a580764d.mp3",
+   "kind": "native",
+   "credit": "ll-jeebeen-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-Jeebeen_(%ED%98%B8%EB%A1%9C%EC%A1%B0)-%EB%82%98.wav"
   }
  },
  {
@@ -1159,6 +1369,12 @@
    "text": "우리 같이 가요.",
    "translation": "Let's go together.",
    "roman": "uri gachi gayo."
+  },
+  "audio": {
+   "src": "audio/w/658cfdba65.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9A%B0%EB%A6%AC.wav"
   }
  },
  {
@@ -1229,6 +1445,12 @@
    "text": "천천히 말해 주세요.",
    "translation": "Please speak slowly.",
    "roman": "cheoncheonhi malhae juseyo."
+  },
+  "audio": {
+   "src": "audio/w/0ad24dca10.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%A7%90%ED%95%98%EB%8B%A4.wav"
   }
  },
  {
@@ -1243,6 +1465,12 @@
    "text": "저는 그 사람을 알아요.",
    "translation": "I know that person.",
    "roman": "jeoneun geu sarameul arayo."
+  },
+  "audio": {
+   "src": "audio/w/08ebe63e77.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%95%8C%EB%8B%A4.wav"
   }
  },
  {
@@ -1285,6 +1513,12 @@
    "text": "사람이 많아요.",
    "translation": "There are a lot of people.",
    "roman": "sarami manayo."
+  },
+  "audio": {
+   "src": "audio/w/819cffda75.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%A7%8E%EB%8B%A4.wav"
   }
  },
  {
@@ -1411,6 +1645,12 @@
    "text": "저는 멜버른에 살아요.",
    "translation": "I live in Melbourne.",
    "roman": "jeoneun melbeoreune sarayo."
+  },
+  "audio": {
+   "src": "audio/w/214248bda3.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%82%B4%EB%8B%A4.wav"
   }
  },
  {
@@ -1425,6 +1665,12 @@
    "text": "저는 그렇게 생각해요.",
    "translation": "I think so.",
    "roman": "jeoneun geureoke saenggakhaeyo."
+  },
+  "audio": {
+   "src": "audio/w/5567fd08b9.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%83%9D%EA%B0%81%ED%95%98%EB%8B%A4.wav"
   }
  },
  {
@@ -1439,6 +1685,12 @@
    "text": "잘 모르겠어요.",
    "translation": "I'm not sure.",
    "roman": "jal moreugesseoyo."
+  },
+  "audio": {
+   "src": "audio/w/7e4e9026bc.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%AA%A8%EB%A5%B4%EB%8B%A4.wav"
   }
  },
  {
@@ -1453,6 +1705,12 @@
    "text": "엄마가 김치를 만들어요.",
    "translation": "Mum makes kimchi.",
    "roman": "eommaga gimchireul mandeureoyo."
+  },
+  "audio": {
+   "src": "audio/w/c4ae6cd375.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%A7%8C%EB%93%A4%EB%8B%A4.wav"
   }
  },
  {
@@ -1481,6 +1739,12 @@
    "text": "어떤 음식을 좋아해요?",
    "translation": "What kind of food do you like?",
    "roman": "eotteon eumsigeul joahaeyo?"
+  },
+  "audio": {
+   "src": "audio/w/358bdb2fc8.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%96%B4%EB%96%A4.wav"
   }
  },
  {
@@ -1509,6 +1773,12 @@
    "text": "친구가 우리 집에 와요.",
    "translation": "My friend is coming to our house.",
    "roman": "chinguga uri jibe wayo."
+  },
+  "audio": {
+   "src": "audio/w/d9aec32b39.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%98%A4%EB%8B%A4.wav"
   }
  },
  {
@@ -1593,6 +1863,12 @@
    "text": "그 여자는 가수예요.",
    "translation": "That woman is a singer.",
    "roman": "geu yeojaneun gasuyeyo."
+  },
+  "audio": {
+   "src": "audio/w/a75e9be9ef.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%97%AC%EC%9E%90.wav"
   }
  },
  {
@@ -1621,6 +1897,12 @@
    "text": "저는 음악을 들어요.",
    "translation": "I listen to music.",
    "roman": "jeoneun eumageul deureoyo."
+  },
+  "audio": {
+   "src": "audio/w/4bcd87112c.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%93%A3%EB%8B%A4.wav"
   }
  },
  {
@@ -1691,6 +1973,12 @@
    "text": "너 어디 가?",
    "translation": "Where are you going?",
    "roman": "neo eodi ga?"
+  },
+  "audio": {
+   "src": "audio/w/c4e7754ce1.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%84%88.wav"
   }
  },
  {
@@ -1705,6 +1993,12 @@
    "text": "친구에게 책을 줬어요.",
    "translation": "I gave a book to my friend.",
    "roman": "chinguege chaegeul jwosseoyo."
+  },
+  "audio": {
+   "src": "audio/w/fc38b86f19.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%A3%BC%EB%8B%A4.wav"
   }
  },
  {
@@ -1719,6 +2013,12 @@
    "text": "어머니는 요리를 잘하세요.",
    "translation": "My mother cooks well.",
    "roman": "eomeonineun yorireul jalhaseyo."
+  },
+  "audio": {
+   "src": "audio/w/8c4e9352ef.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%96%B4%EB%A8%B8%EB%8B%88.wav"
   }
  },
  {
@@ -1747,6 +2047,12 @@
    "text": "이 사람은 누구예요?",
    "translation": "Who is this person?",
    "roman": "i sarameun nuguyeyo?"
+  },
+  "audio": {
+   "src": "audio/w/922fd74383.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%88%84%EA%B5%AC.wav"
   }
  },
  {
@@ -1789,6 +2095,12 @@
    "text": "수업을 시작해요.",
    "translation": "Class is starting.",
    "roman": "sueobeul sijakhaeyo."
+  },
+  "audio": {
+   "src": "audio/w/deac0b9711.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%8B%9C%EC%9E%91%ED%95%98%EB%8B%A4.wav"
   }
  },
  {
@@ -1831,6 +2143,12 @@
    "text": "이것은 무엇이에요?",
    "translation": "What is this?",
    "roman": "igeoseun mueosieyo?"
+  },
+  "audio": {
+   "src": "audio/w/e3c2c6903e.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%AC%B4%EC%97%87.wav"
   }
  },
  {
@@ -1845,6 +2163,12 @@
    "text": "모든 사람이 웃었어요.",
    "translation": "Everyone laughed.",
    "roman": "modeun sarami useosseoyo."
+  },
+  "audio": {
+   "src": "audio/w/71b9d9111c.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%AA%A8%EB%93%A0.wav"
   }
  },
  {
@@ -1915,6 +2239,12 @@
    "text": "여기 앉으세요.",
    "translation": "Please sit here.",
    "roman": "yeogi anjeuseyo."
+  },
+  "audio": {
+   "src": "audio/w/683ccb3382.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%97%AC%EA%B8%B0.wav"
   }
  },
  {
@@ -1971,6 +2301,12 @@
    "text": "저는 회사에 가요.",
    "translation": "I go to work.",
    "roman": "jeoneun hoesae gayo."
+  },
+  "audio": {
+   "src": "audio/w/0225bc9daf.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B0%80%EB%8B%A4.wav"
   }
  },
  {
@@ -1985,6 +2321,12 @@
    "text": "아버지는 회사원이세요.",
    "translation": "My father is an office worker.",
    "roman": "abeojineun hoesawoniseyo."
+  },
+  "audio": {
+   "src": "audio/w/18b095196b.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%95%84%EB%B2%84%EC%A7%80.wav"
   }
  },
  {
@@ -1999,6 +2341,12 @@
    "text": "그 남자는 키가 커요.",
    "translation": "That man is tall.",
    "roman": "geu namjaneun kiga keoyo."
+  },
+  "audio": {
+   "src": "audio/w/2612cc9f66.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%82%A8%EC%9E%90.wav"
   }
  },
  {
@@ -2041,6 +2389,12 @@
    "text": "방에 들어가요.",
    "translation": "I go into the room.",
    "roman": "bange deureogayo."
+  },
+  "audio": {
+   "src": "audio/w/3132a6d146.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%93%A4%EC%96%B4%EA%B0%80%EB%8B%A4.wav"
   }
  },
  {
@@ -2167,6 +2521,12 @@
    "text": "손을 씻어요.",
    "translation": "I wash my hands.",
    "roman": "soneul ssiseoyo."
+  },
+  "audio": {
+   "src": "audio/w/638170df5f.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%86%90.wav"
   }
  },
  {
@@ -2181,6 +2541,12 @@
    "text": "열쇠를 찾고 있어요.",
    "translation": "I'm looking for my keys.",
    "roman": "yeolsoereul chatgo isseoyo."
+  },
+  "audio": {
+   "src": "audio/w/fa9f287436.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%B0%BE%EB%8B%A4.wav"
   }
  },
  {
@@ -2223,6 +2589,12 @@
    "text": "빵을 샀어요.",
    "translation": "I bought bread.",
    "roman": "ppangeul sasseoyo."
+  },
+  "audio": {
+   "src": "audio/w/0ceba2761b.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%82%AC%EB%8B%A4.wav"
   }
  },
  {
@@ -2279,6 +2651,12 @@
    "text": "저는 책을 읽어요.",
    "translation": "I read books.",
    "roman": "jeoneun chaegeul ilgeoyo."
+  },
+  "audio": {
+   "src": "audio/w/3c587bbcce.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9D%BD%EB%8B%A4.wav"
   }
  },
  {
@@ -2321,6 +2699,12 @@
    "text": "저는 일곱 시에 일어나요.",
    "translation": "I get up at seven.",
    "roman": "jeoneun ilgop sie ireonayo."
+  },
+  "audio": {
+   "src": "audio/w/4d387a33dc.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9D%BC%EC%96%B4%EB%82%98%EB%8B%A4.wav"
   }
  },
  {
@@ -2461,6 +2845,12 @@
    "text": "사과 하나 주세요.",
    "translation": "One apple, please.",
    "roman": "sagwa hana juseyo."
+  },
+  "audio": {
+   "src": "audio/w/d92096ca48.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%ED%95%98%EB%82%98.wav"
   }
  },
  {
@@ -2559,6 +2949,12 @@
    "text": "친구한테 문자를 보냈어요.",
    "translation": "I sent a text to my friend.",
    "roman": "chinguhante munjareul bonaesseoyo."
+  },
+  "audio": {
+   "src": "audio/w/029a030142.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%B3%B4%EB%82%B4%EB%8B%A4.wav"
   }
  },
  {
@@ -2615,6 +3011,12 @@
    "text": "저는 회사에 다녀요.",
    "translation": "I work at a company.",
    "roman": "jeoneun hoesae danyeoyo."
+  },
+  "audio": {
+   "src": "audio/w/84ab11c482.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%8B%A4%EB%8B%88%EB%8B%A4.wav"
   }
  },
  {
@@ -2629,6 +3031,12 @@
    "text": "창문을 열어 주세요.",
    "translation": "Please open the window.",
    "roman": "changmuneul yeoreo juseyo."
+  },
+  "audio": {
+   "src": "audio/w/d32a4dec9c.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%97%B4%EB%8B%A4.wav"
   }
  },
  {
@@ -2643,6 +3051,12 @@
    "text": "머리가 아파요.",
    "translation": "I have a headache.",
    "roman": "meoriga apayo."
+  },
+  "audio": {
+   "src": "audio/w/d13e2fbf12.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%A8%B8%EB%A6%AC.wav"
   }
  },
  {
@@ -2671,6 +3085,12 @@
    "text": "여기서 기다릴게요.",
    "translation": "I'll wait here.",
    "roman": "yeogiseo gidarilgeyo."
+  },
+  "audio": {
+   "src": "audio/w/8132d8ac14.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B8%B0%EB%8B%A4%EB%A6%AC%EB%8B%A4.wav"
   }
  },
  {
@@ -2755,6 +3175,12 @@
    "text": "아기가 웃어요.",
    "translation": "The baby is smiling.",
    "roman": "agiga useoyo."
+  },
+  "audio": {
+   "src": "audio/w/d6eb69f0ad.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9B%83%EB%8B%A4.wav"
   }
  },
  {
@@ -2825,6 +3251,12 @@
    "text": "입을 벌리세요.",
    "translation": "Please open your mouth.",
    "roman": "ibeul beolriseyo."
+  },
+  "audio": {
+   "src": "audio/w/01a07d6156.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9E%85.wav"
   }
  },
  {
@@ -2881,6 +3313,12 @@
    "text": "밥 먹었어요?",
    "translation": "Have you eaten?",
    "roman": "bap meogeosseoyo?"
+  },
+  "audio": {
+   "src": "audio/w/0e608cbeb9.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EB%B0%A5.wav"
   }
  },
  {
@@ -2895,6 +3333,12 @@
    "text": "코트를 입어요.",
    "translation": "I put on a coat.",
    "roman": "koteureul ibeoyo."
+  },
+  "audio": {
+   "src": "audio/w/c951da8b96.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EC%9E%85%EB%8B%A4.wav"
   }
  },
  {
@@ -2909,6 +3353,12 @@
    "text": "하루에 열 단어를 배워요.",
    "translation": "I learn ten words a day.",
    "roman": "harue yeol daneoreul baewoyo."
+  },
+  "audio": {
+   "src": "audio/w/520056cff0.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%ED%95%98%EB%A3%A8.wav"
   }
  },
  {
@@ -2923,6 +3373,12 @@
    "text": "그림을 그려요.",
    "translation": "I draw a picture.",
    "roman": "geurimeul geuryeoyo."
+  },
+  "audio": {
+   "src": "audio/w/baad6fa4e0.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EA%B7%B8%EB%A6%BC.wav"
   }
  },
  {
@@ -2937,6 +3393,12 @@
    "text": "커피를 마셔요.",
    "translation": "I drink coffee.",
    "roman": "keopireul masyeoyo."
+  },
+  "audio": {
+   "src": "audio/w/9dd3591ebf.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%A7%88%EC%8B%9C%EB%8B%A4.wav"
   }
  },
  {
@@ -2951,6 +3413,12 @@
    "text": "혼자 살아요.",
    "translation": "I live alone.",
    "roman": "honja sarayo."
+  },
+  "audio": {
+   "src": "audio/w/f0785a934d.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%ED%98%BC%EC%9E%90.wav"
   }
  },
  {
@@ -2965,6 +3433,12 @@
    "text": "저녁에 나가요.",
    "translation": "I'm going out in the evening.",
    "roman": "jeonyeoge nagayo."
+  },
+  "audio": {
+   "src": "audio/w/06a7932f33.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EB%82%98%EA%B0%80%EB%8B%A4.wav"
   }
  },
  {
@@ -2979,6 +3453,12 @@
    "text": "이제 알겠어요.",
    "translation": "Now I get it.",
    "roman": "ije algesseoyo."
+  },
+  "audio": {
+   "src": "audio/w/7aad3cc9f8.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EC%9D%B4%EC%A0%9C.wav"
   }
  },
  {
@@ -2993,6 +3473,12 @@
    "text": "사랑은 아름다워요.",
    "translation": "Love is beautiful.",
    "roman": "sarangeun areumdawoyo."
+  },
+  "audio": {
+   "src": "audio/w/9c95b6c652.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EC%82%AC%EB%9E%91.wav"
   }
  },
  {
@@ -3007,6 +3493,12 @@
    "text": "전화 주세요.",
    "translation": "Please call me.",
    "roman": "jeonhwa juseyo."
+  },
+  "audio": {
+   "src": "audio/w/22ae1f47e5.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EC%A0%84%ED%99%94.wav"
   }
  },
  {
@@ -3021,6 +3513,12 @@
    "text": "수업이 끝났어요.",
    "translation": "Class is over.",
    "roman": "sueobi kkeunnasseoyo."
+  },
+  "audio": {
+   "src": "audio/w/86708b84c9.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EB%81%9D%EB%82%98%EB%8B%A4.wav"
   }
  },
  {
@@ -3035,6 +3533,12 @@
    "text": "언제 돌아와요?",
    "translation": "When are you coming back?",
    "roman": "eonje dorawayo?"
+  },
+  "audio": {
+   "src": "audio/w/21b2ab8ddf.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EB%8F%8C%EC%95%84%EC%98%A4%EB%8B%A4.wav"
   }
  },
  {
@@ -3049,6 +3553,12 @@
    "text": "아빠가 운전해요.",
    "translation": "Dad is driving.",
    "roman": "appaga unjeonhaeyo."
+  },
+  "audio": {
+   "src": "audio/w/558c9ac480.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EC%95%84%EB%B9%A0.wav"
   }
  },
  {
@@ -3063,6 +3573,12 @@
    "text": "한번 해 보세요.",
    "translation": "Give it a try.",
    "roman": "hanbeon hae boseyo."
+  },
+  "audio": {
+   "src": "audio/w/06e76bcdbe.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%ED%95%9C%EB%B2%88.wav"
   }
  },
  {
@@ -3077,6 +3593,12 @@
    "text": "커피 한 잔 주세요.",
    "translation": "One coffee, please.",
    "roman": "keopi han jan juseyo."
+  },
+  "audio": {
+   "src": "audio/w/b2982dabf7.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EC%BB%A4%ED%94%BC.wav"
   }
  },
  {
@@ -3119,6 +3641,12 @@
    "text": "한국 음식을 좋아해요.",
    "translation": "I like Korean food.",
    "roman": "hanguk eumsigeul joahaeyo."
+  },
+  "audio": {
+   "src": "audio/w/7ab4c1c2c3.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EC%9D%8C%EC%8B%9D.wav"
   }
  },
  {
@@ -3189,6 +3717,12 @@
    "text": "우리 가족은 네 명이에요.",
    "translation": "There are four people in my family.",
    "roman": "uri gajogeun ne myeongieyo."
+  },
+  "audio": {
+   "src": "audio/w/6941fe8d28.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EA%B0%80%EC%A1%B1.wav"
   }
  },
  {
@@ -3203,6 +3737,12 @@
    "text": "책상 위에 놓으세요.",
    "translation": "Please put it on the desk.",
    "roman": "chaeksang wie noeuseyo."
+  },
+  "audio": {
+   "src": "audio/w/f48e098c59.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%86%93%EB%8B%A4.wav"
   }
  },
  {
@@ -3217,6 +3757,12 @@
    "text": "친구랑 놀아요.",
    "translation": "I hang out with friends.",
    "roman": "chingurang norayo."
+  },
+  "audio": {
+   "src": "audio/w/0d961997ba.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%86%80%EB%8B%A4.wav"
   }
  },
  {
@@ -3245,6 +3791,12 @@
    "text": "저는 당신을 믿어요.",
    "translation": "I believe you.",
    "roman": "jeoneun dangsineul mideoyo."
+  },
+  "audio": {
+   "src": "audio/w/f6e19c06d1.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%AF%BF%EB%8B%A4.wav"
   }
  },
  {
@@ -3273,6 +3825,12 @@
    "text": "저는 한국어를 배워요.",
    "translation": "I'm learning Korean.",
    "roman": "jeoneun hangugeoreul baewoyo."
+  },
+  "audio": {
+   "src": "audio/w/d96a500a6b.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%B0%B0%EC%9A%B0%EB%8B%A4.wav"
   }
  },
  {
@@ -3315,6 +3873,12 @@
    "text": "주말에 산에 가요.",
    "translation": "I go to the mountains on weekends.",
    "roman": "jumare sane gayo."
+  },
+  "audio": {
+   "src": "audio/w/de80ac081e.mp3",
+   "kind": "native",
+   "credit": "ll-diahasy-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-Diahasy-%EC%82%B0.wav"
   }
  },
  {
@@ -3343,6 +3907,12 @@
    "text": "문을 닫아 주세요.",
    "translation": "Please close the door.",
    "roman": "muneul dada juseyo."
+  },
+  "audio": {
+   "src": "audio/w/01d8138421.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%AC%B8.wav"
   }
  },
  {
@@ -3357,6 +3927,12 @@
    "text": "꽃이 예뻐요.",
    "translation": "The flowers are pretty.",
    "roman": "kkochi yeppeoyo."
+  },
+  "audio": {
+   "src": "audio/w/665c7c992e.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%BD%83.wav"
   }
  },
  {
@@ -3399,6 +3975,12 @@
    "text": "작은 마을에 살아요.",
    "translation": "I live in a small village.",
    "roman": "jageun maeure sarayo."
+  },
+  "audio": {
+   "src": "audio/w/f824963710.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EB%A7%88%EC%9D%84.wav"
   }
  },
  {
@@ -3427,6 +4009,12 @@
    "text": "노래를 불러요.",
    "translation": "I sing a song.",
    "roman": "noraereul bulreoyo."
+  },
+  "audio": {
+   "src": "audio/w/69c999350a.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EB%85%B8%EB%9E%98.wav"
   }
  },
  {
@@ -3441,6 +4029,12 @@
    "text": "바다에서 수영해요.",
    "translation": "I swim in the sea.",
    "roman": "badaeseo suyeonghaeyo."
+  },
+  "audio": {
+   "src": "audio/w/8ccb98ae60.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%B0%94%EB%8B%A4.wav"
   }
  },
  {
@@ -3581,6 +4175,12 @@
    "text": "새 옷을 샀어요.",
    "translation": "I bought new clothes.",
    "roman": "sae oseul sasseoyo."
+  },
+  "audio": {
+   "src": "audio/w/3fd2c2dfb3.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EC%98%B7.wav"
   }
  },
  {
@@ -3595,6 +4195,12 @@
    "text": "제 꿈은 가수예요.",
    "translation": "My dream is to be a singer.",
    "roman": "je kkumeun gasuyeyo."
+  },
+  "audio": {
+   "src": "audio/w/4a5d2706f8.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EA%BF%88.wav"
   }
  },
  {
@@ -3609,6 +4215,12 @@
    "text": "할머니 댁에 가요.",
    "translation": "I'm going to Grandma's place.",
    "roman": "halmeoni daege gayo."
+  },
+  "audio": {
+   "src": "audio/w/05d901e638.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%ED%95%A0%EB%A8%B8%EB%8B%88.wav"
   }
  },
  {
@@ -3623,6 +4235,12 @@
    "text": "나무 아래에서 쉬어요.",
    "translation": "I rest under the tree.",
    "roman": "namu araeeseo swieoyo."
+  },
+  "audio": {
+   "src": "audio/w/aa1a2eb397.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%82%98%EB%AC%B4.wav"
   }
  },
  {
@@ -3637,6 +4255,12 @@
    "text": "열한 시에 자요.",
    "translation": "I sleep at eleven.",
    "roman": "yeolhan sie jayo."
+  },
+  "audio": {
+   "src": "audio/w/da48caf30e.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9E%90%EB%8B%A4.wav"
   }
  },
  {
@@ -3693,6 +4317,12 @@
    "text": "발이 아파요.",
    "translation": "My feet hurt.",
    "roman": "bari apayo."
+  },
+  "audio": {
+   "src": "audio/w/7d55a92d31.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%B0%9C.wav"
   }
  },
  {
@@ -3721,6 +4351,12 @@
    "text": "커피 둘 주세요.",
    "translation": "Two coffees, please.",
    "roman": "keopi dul juseyo."
+  },
+  "audio": {
+   "src": "audio/w/73f93a0cf7.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%91%98.wav"
   }
  },
  {
@@ -3749,6 +4385,12 @@
    "text": "행복하기를 바라요.",
    "translation": "I hope you're happy.",
    "roman": "haengbokhagireul barayo."
+  },
+  "audio": {
+   "src": "audio/w/ec3726473a.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%B0%94%EB%9D%BC%EB%8B%A4.wav"
   }
  },
  {
@@ -3777,6 +4419,12 @@
    "text": "음악을 좋아해요.",
    "translation": "I like music.",
    "roman": "eumageul joahaeyo."
+  },
+  "audio": {
+   "src": "audio/w/ad3f7c50e0.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EC%9D%8C%EC%95%85.wav"
   }
  },
  {
@@ -3833,6 +4481,12 @@
    "text": "아기가 울어요.",
    "translation": "The baby is crying.",
    "roman": "agiga ureoyo."
+  },
+  "audio": {
+   "src": "audio/w/e19e05f6f4.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9A%B8%EB%8B%A4.wav"
   }
  },
  {
@@ -3847,6 +4501,12 @@
    "text": "은행에 가야 해요.",
    "translation": "I have to go to the bank.",
    "roman": "eunhaenge gaya haeyo."
+  },
+  "audio": {
+   "src": "audio/w/7bb74214fb.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EC%9D%80%ED%96%89.wav"
   }
  },
  {
@@ -3861,6 +4521,12 @@
    "text": "결혼 축하해요!",
    "translation": "Congratulations on your wedding!",
    "roman": "gyeolhon chukhahaeyo!"
+  },
+  "audio": {
+   "src": "audio/w/200a036d50.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B2%B0%ED%98%BC.wav"
   }
  },
  {
@@ -3917,6 +4583,12 @@
    "text": "아기가 자고 있어요.",
    "translation": "The baby is sleeping.",
    "roman": "agiga jago isseoyo."
+  },
+  "audio": {
+   "src": "audio/w/dd233a8db5.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EC%95%84%EA%B8%B0.wav"
   }
  },
  {
@@ -3987,6 +4659,12 @@
    "text": "병원에 갔어요.",
    "translation": "I went to the hospital.",
    "roman": "byeongwone gasseoyo."
+  },
+  "audio": {
+   "src": "audio/w/53ff08c019.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%B3%91%EC%9B%90.wav"
   }
  },
  {
@@ -4001,6 +4679,12 @@
    "text": "저녁 먹었어요?",
    "translation": "Did you have dinner?",
    "roman": "jeonyeok meogeosseoyo?"
+  },
+  "audio": {
+   "src": "audio/w/4f981c12b9.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EC%A0%80%EB%85%81.wav"
   }
  },
  {
@@ -4029,6 +4713,12 @@
    "text": "집이 넓어요.",
    "translation": "The house is spacious.",
    "roman": "jibi neolbeoyo."
+  },
+  "audio": {
+   "src": "audio/w/8344518829.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%84%93%EB%8B%A4.wav"
   }
  },
  {
@@ -4085,6 +4775,12 @@
    "text": "역이 가까워요.",
    "translation": "The station is close.",
    "roman": "yeogi gakkawoyo."
+  },
+  "audio": {
+   "src": "audio/w/289abe9045.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EA%B0%80%EA%B9%9D%EB%8B%A4.wav"
   }
  },
  {
@@ -4141,6 +4837,12 @@
    "text": "이 가게는 빵을 팔아요.",
    "translation": "This shop sells bread.",
    "roman": "i gageneun ppangeul parayo."
+  },
+  "audio": {
+   "src": "audio/w/1beb82de4d.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%ED%8C%94%EB%8B%A4.wav"
   }
  },
  {
@@ -4169,6 +4871,12 @@
    "text": "저는 아홉 시부터 일해요.",
    "translation": "I work from nine.",
    "roman": "jeoneun ahop sibuteo ilhaeyo."
+  },
+  "audio": {
+   "src": "audio/w/a7657b3255.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9D%BC%ED%95%98%EB%8B%A4.wav"
   }
  },
  {
@@ -4197,6 +4905,12 @@
    "text": "몇 개 언어를 해요?",
    "translation": "How many languages do you speak?",
    "roman": "myeot gae eoneoreul haeyo?"
+  },
+  "audio": {
+   "src": "audio/w/d7be8c84fc.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%96%B8%EC%96%B4.wav"
   }
  },
  {
@@ -4253,6 +4967,12 @@
    "text": "할아버지는 건강하세요.",
    "translation": "My grandfather is healthy.",
    "roman": "harabeojineun geonganghaseyo."
+  },
+  "audio": {
+   "src": "audio/w/91f2089ac6.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%ED%95%A0%EC%95%84%EB%B2%84%EC%A7%80.wav"
   }
  },
  {
@@ -4267,6 +4987,12 @@
    "text": "저는 호주에서 태어났어요.",
    "translation": "I was born in Australia.",
    "roman": "jeoneun hojueseo taeeonasseoyo."
+  },
+  "audio": {
+   "src": "audio/w/e583191d33.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%ED%83%9C%EC%96%B4%EB%82%98%EB%8B%A4.wav"
   }
  },
  {
@@ -4295,6 +5021,12 @@
    "text": "여행을 즐겨요.",
    "translation": "I enjoy travelling.",
    "roman": "yeohaengeul jeulgyeoyo."
+  },
+  "audio": {
+   "src": "audio/w/b3fb8732df.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%A6%90%EA%B8%B0%EB%8B%A4.wav"
   }
  },
  {
@@ -4323,6 +5055,12 @@
    "text": "영어를 가르쳐요.",
    "translation": "I teach English.",
    "roman": "yeongeoreul gareuchyeoyo."
+  },
+  "audio": {
+   "src": "audio/w/45088bb64b.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B0%80%EB%A5%B4%EC%B9%98%EB%8B%A4.wav"
   }
  },
  {
@@ -4505,6 +5243,12 @@
    "text": "한국어를 조금 해요.",
    "translation": "I speak a little Korean.",
    "roman": "hangugeoreul jogeum haeyo."
+  },
+  "audio": {
+   "src": "audio/w/8a6581b138.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%A1%B0%EA%B8%88.wav"
   }
  },
  {
@@ -4519,6 +5263,12 @@
    "text": "항상 웃어요.",
    "translation": "She's always smiling.",
    "roman": "hangsang useoyo."
+  },
+  "audio": {
+   "src": "audio/w/adce33f512.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%ED%95%AD%EC%83%81.wav"
   }
  },
  {
@@ -4533,6 +5283,12 @@
    "text": "지갑을 잃었어요.",
    "translation": "I lost my wallet.",
    "roman": "jigabeul ireosseoyo."
+  },
+  "audio": {
+   "src": "audio/w/4b439ac744.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9E%83%EB%8B%A4.wav"
   }
  },
  {
@@ -4561,6 +5317,12 @@
    "text": "사랑해요.",
    "translation": "I love you.",
    "roman": "saranghaeyo."
+  },
+  "audio": {
+   "src": "audio/w/97fb75e56d.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%82%AC%EB%9E%91%ED%95%98%EB%8B%A4.wav"
   }
  },
  {
@@ -4575,6 +5337,12 @@
    "text": "여름에는 더워요.",
    "translation": "It's hot in summer.",
    "roman": "yeoreumeneun deowoyo."
+  },
+  "audio": {
+   "src": "audio/w/011a33cf39.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%97%AC%EB%A6%84.wav"
   }
  },
  {
@@ -4645,6 +5413,12 @@
    "text": "새 자동차를 샀어요.",
    "translation": "I bought a new car.",
    "roman": "sae jadongchareul sasseoyo."
+  },
+  "audio": {
+   "src": "audio/w/cf07a71606.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EC%9E%90%EB%8F%99%EC%B0%A8.wav"
   }
  },
  {
@@ -4673,6 +5447,12 @@
    "text": "어린이는 무료예요.",
    "translation": "Children are free.",
    "roman": "eorinineun muryoyeyo."
+  },
+  "audio": {
+   "src": "audio/w/8efa865afc.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%96%B4%EB%A6%B0%EC%9D%B4.wav"
   }
  },
  {
@@ -4757,6 +5537,12 @@
    "text": "귀가 아파요.",
    "translation": "My ear hurts.",
    "roman": "gwiga apayo."
+  },
+  "audio": {
+   "src": "audio/w/a54b444228.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B7%80.wav"
   }
  },
  {
@@ -4813,6 +5599,12 @@
    "text": "술을 안 마셔요.",
    "translation": "I don't drink alcohol.",
    "roman": "sureul an masyeoyo."
+  },
+  "audio": {
+   "src": "audio/w/6be4ca40b1.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EC%88%A0.wav"
   }
  },
  {
@@ -4827,6 +5619,12 @@
    "text": "머리가 짧아요.",
    "translation": "My hair is short.",
    "roman": "meoriga jjalbayo."
+  },
+  "audio": {
+   "src": "audio/w/d75b9e73e9.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%A7%A7%EB%8B%A4.wav"
   }
  },
  {
@@ -4967,6 +5765,12 @@
    "text": "겨울에는 눈이 와요.",
    "translation": "It snows in winter.",
    "roman": "gyeoureneun nuni wayo."
+  },
+  "audio": {
+   "src": "audio/w/6558a9576c.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B2%A8%EC%9A%B8.wav"
   }
  },
  {
@@ -4995,6 +5799,12 @@
    "text": "이름을 잊었어요.",
    "translation": "I forgot the name.",
    "roman": "ireumeul ijeosseoyo."
+  },
+  "audio": {
+   "src": "audio/w/fcd077db60.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%9E%8A%EB%8B%A4.wav"
   }
  },
  {
@@ -5009,6 +5819,12 @@
    "text": "텔레비전을 봐요.",
    "translation": "I watch TV.",
    "roman": "telrebijeoneul bwayo."
+  },
+  "audio": {
+   "src": "audio/w/4a23e43dc5.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%ED%85%94%EB%A0%88%EB%B9%84%EC%A0%84.wav"
   }
  },
  {
@@ -5023,6 +5839,12 @@
    "text": "손을 씻으세요.",
    "translation": "Please wash your hands.",
    "roman": "soneul ssiseuseyo."
+  },
+  "audio": {
+   "src": "audio/w/acdb8ae97f.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%94%BB%EB%8B%A4.wav"
   }
  },
  {
@@ -5037,6 +5859,12 @@
    "text": "편지를 썼어요.",
    "translation": "I wrote a letter.",
    "roman": "pyeonjireul sseosseoyo."
+  },
+  "audio": {
+   "src": "audio/w/b5060fa122.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%ED%8E%B8%EC%A7%80.wav"
   }
  },
  {
@@ -5051,6 +5879,12 @@
    "text": "봄에 꽃이 펴요.",
    "translation": "Flowers bloom in spring.",
    "roman": "bome kkochi pyeoyo."
+  },
+  "audio": {
+   "src": "audio/w/f8072b07b1.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%B4%84.wav"
   }
  },
  {
@@ -5107,6 +5941,12 @@
    "text": "오빠가 운전해요.",
    "translation": "My older brother is driving.",
    "roman": "oppaga unjeonhaeyo."
+  },
+  "audio": {
+   "src": "audio/w/ebe738c10c.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EC%98%A4%EB%B9%A0.wav"
   }
  },
  {
@@ -5135,6 +5975,12 @@
    "text": "언제 와요?",
    "translation": "When are you coming?",
    "roman": "eonje wayo?"
+  },
+  "audio": {
+   "src": "audio/w/445337965e.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%96%B8%EC%A0%9C.wav"
   }
  },
  {
@@ -5233,6 +6079,12 @@
    "text": "고기를 구워요.",
    "translation": "I grill meat.",
    "roman": "gogireul guwoyo."
+  },
+  "audio": {
+   "src": "audio/w/ea6d261de9.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B3%A0%EA%B8%B0.wav"
   }
  },
  {
@@ -5275,6 +6127,12 @@
    "text": "영어를 할 수 있어요?",
    "translation": "Can you speak English?",
    "roman": "yeongeoreul hal su isseoyo?"
+  },
+  "audio": {
+   "src": "audio/w/f55510ecd2.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EC%98%81%EC%96%B4.wav"
   }
  },
  {
@@ -5303,6 +6161,12 @@
    "text": "제가 도와 드릴게요.",
    "translation": "I'll help you.",
    "roman": "jega dowa deurilgeyo."
+  },
+  "audio": {
+   "src": "audio/w/623e52656d.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%8F%95%EB%8B%A4.wav"
   }
  },
  {
@@ -5373,6 +6237,12 @@
    "text": "누나가 의사예요.",
    "translation": "My older sister is a doctor.",
    "roman": "nunaga uisayeyo."
+  },
+  "audio": {
+   "src": "audio/w/e5328eacc5.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EB%88%84%EB%82%98.wav"
   }
  },
  {
@@ -5415,6 +6285,12 @@
    "text": "비행기를 타요.",
    "translation": "I take a plane.",
    "roman": "bihaenggireul tayo."
+  },
+  "audio": {
+   "src": "audio/w/2c549ea9a7.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%B9%84%ED%96%89%EA%B8%B0.wav"
   }
  },
  {
@@ -5513,6 +6389,12 @@
    "text": "가을 날씨가 좋아요.",
    "translation": "Autumn weather is nice.",
    "roman": "gaeul nalssiga joayo."
+  },
+  "audio": {
+   "src": "audio/w/e47a097012.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EA%B0%80%EC%9D%84.wav"
   }
  },
  {
@@ -5527,6 +6409,12 @@
    "text": "오늘 날씨가 어때요?",
    "translation": "How's the weather today?",
    "roman": "oneul nalssiga eottaeyo?"
+  },
+  "audio": {
+   "src": "audio/w/95ef395bcb.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EB%82%A0%EC%94%A8.wav"
   }
  },
  {
@@ -5541,6 +6429,12 @@
    "text": "동물을 좋아해요.",
    "translation": "I like animals.",
    "roman": "dongmureul joahaeyo."
+  },
+  "audio": {
+   "src": "audio/w/248a93baed.mp3",
+   "kind": "native",
+   "credit": "ll-d84f2e8d31-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-%ED%98%B8%EB%A1%9C%EC%A1%B0-%EB%8F%99%EB%AC%BC.wav"
   }
  },
  {
@@ -5569,6 +6463,12 @@
    "text": "네, 맞아요.",
    "translation": "Yes, that's right.",
    "roman": "ne, majayo."
+  },
+  "audio": {
+   "src": "audio/w/5418f7e6ea.mp3",
+   "kind": "native",
+   "credit": "ll-happymidnight-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-HappyMidnight-%EB%84%A4.wav"
   }
  },
  {
@@ -5625,6 +6525,12 @@
    "text": "축구를 좋아해요.",
    "translation": "I like soccer.",
    "roman": "chukgureul joahaeyo."
+  },
+  "audio": {
+   "src": "audio/w/05b312c0ae.mp3",
+   "kind": "native",
+   "credit": "ll-chk2605-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q9176_(kor)-CHK2605-%EC%B6%95%EA%B5%AC.wav"
   }
  }
 ]

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { usePack } from '../state';
 import { href } from '../router';
-import { Roman, SpeakButton, StepBadge, TargetText } from '../components/ui';
+import { AudioCredit, ListenButton, PitchAccent, ReadingLine, Roman, StepBadge, TargetText, usePlayAudio, WordText } from '../components/ui';
 import { newCard, planSession, previewIntervals, schedule, type Grade } from '../lib/srs';
 import { wordsLocked } from '../lib/stats';
 import { emptyDayLog } from '../lib/progress';
@@ -34,11 +34,16 @@ function isReverse(direction: string, id: string, day: string) {
 function Example({ word }: { word: Word }) {
   return (
     <div className="example">
-      <div className="example-line"><TargetText>{word.example.text}</TargetText> <SpeakButton text={word.example.text} small label="Play example" /></div>
+      <div className="example-line"><TargetText>{word.example.text}</TargetText> <ListenButton text={word.example.text} audio={word.example.audio} small label="Listen to example" /></div>
+      <ReadingLine text={word.example.text} reading={word.example.reading} />
       <Roman text={word.example.roman} />
       <div className="muted">{word.example.translation}</div>
     </div>
   );
+}
+
+function WordHead({ word }: { word: Word }) {
+  return <div className="flash-word"><WordText big text={word.word} reading={word.reading} /> <ListenButton text={word.word} audio={word.audio} /></div>;
 }
 
 export function Study() {
@@ -63,6 +68,18 @@ export function Study() {
   const word = item ? words.get(item.id) : undefined;
   const card = item ? progress.cards[item.id] : undefined;
   const reverse = item ? isReverse(settings.direction, item.id, today) : false;
+
+  // Auto-play: new cards when they appear, reviews on reveal (from the tap).
+  const playItem = usePlayAudio();
+  const autoPlay = useCallback((w: Word | undefined) => {
+    if (w && settings.autoPlayAudio) void playItem({ text: w.word, audio: w.audio, auto: true });
+  }, [settings.autoPlayAudio, playItem]);
+  const reveal = useCallback(() => { setRevealed(true); autoPlay(word); }, [autoPlay, word]);
+  const autoKey = item && item.kind === 'new' ? item.id : null;
+  useEffect(() => {
+    if (autoKey) autoPlay(words.get(autoKey));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoKey]);
 
   const advance = useCallback((requeue?: Item) => {
     setQueue((q) => (q ? [...q.slice(1), ...(requeue ? [requeue] : [])] : q));
@@ -89,13 +106,13 @@ export function Study() {
     const onKey = (e: KeyboardEvent) => {
       if (!item || (e.target as HTMLElement)?.tagName === 'INPUT') return;
       if (item.kind === 'new' && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); learnNew(); return; }
-      if (item.kind === 'review' && !revealed && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); setRevealed(true); return; }
+      if (item.kind === 'review' && !revealed && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); reveal(); return; }
       const gu = GRADE_UI.find((x) => x.key === e.key);
       if (gu && revealed && item.kind === 'review') grade(gu.g);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [item, revealed, learnNew, grade]);
+  }, [item, revealed, learnNew, grade, reveal]);
 
   if (locked) {
     return (
@@ -124,6 +141,7 @@ export function Study() {
           <p className="muted">You've done today's reviews and new words. Come back tomorrow — or move on to steps 2 and 3.</p>
         )}
         <a className="btn primary block" href={href('')}>Back to Today</a>
+        <a className="btn block" href={href('words')}>Browse your words</a>
         <a className="btn block" href={href('context')}>Step 2: Context maxxing</a>
       </div>
     );
@@ -142,13 +160,15 @@ export function Study() {
       {item.kind === 'new' ? (
         <div className="card flash">
           <div className="tag new">New word</div>
-          <div className="flash-word"><TargetText big>{word.word}</TargetText> <SpeakButton text={word.word} /></div>
+          <WordHead word={word} />
           {word.roman && (showRoman || settings.showRoman ? <Roman text={word.roman} force /> : (
             <button type="button" className="link-btn" onClick={() => setShowRoman(true)}>Show romanisation</button>
           ))}
           <div className="gloss">{word.gloss}</div>
+          <PitchAccent pitch={word.pitch} />
           <div className="muted small">{word.pos}{word.freqRank ? ` · frequency rank #${word.freqRank}` : ''}</div>
           <Example word={word} />
+          <AudioCredit audio={word.audio} />
           <button type="button" className="btn primary block" onClick={learnNew}>Got it — next</button>
           <p className="muted small center">You'll be quizzed on it at the end of this session.</p>
         </div>
@@ -159,23 +179,24 @@ export function Study() {
             <div className="gloss big">{word.gloss}</div>
           ) : (
             <>
-              <div className="flash-word"><TargetText big>{word.word}</TargetText> <SpeakButton text={word.word} /></div>
+              <WordHead word={word} />
               {word.roman && !revealed && (showRoman ? <Roman text={word.roman} force /> : (
                 <button type="button" className="link-btn" onClick={() => setShowRoman(true)}>Show romanisation</button>
               ))}
             </>
           )}
           {!revealed ? (
-            <button type="button" className="btn primary block reveal" onClick={() => setRevealed(true)}>Tap to reveal</button>
+            <button type="button" className="btn primary block reveal" onClick={reveal}>Tap to reveal</button>
           ) : (
             <>
               <hr />
               {reverse ? (
-                <div className="flash-word"><TargetText big>{word.word}</TargetText> <SpeakButton text={word.word} /></div>
+                <WordHead word={word} />
               ) : (
                 <div className="gloss">{word.gloss}</div>
               )}
               <Roman text={word.roman} />
+              <PitchAccent pitch={word.pitch} />
               <Example word={word} />
               <div className="grades" role="group" aria-label="How well did you remember?">
                 {GRADE_UI.map(({ g, label }) => (
@@ -185,11 +206,15 @@ export function Study() {
                   </button>
                 ))}
               </div>
+              <AudioCredit audio={word.audio} />
             </>
           )}
         </div>
       )}
-      <a className="muted small center" href={href('')}>End session</a>
+      <div className="row-between small study-links">
+        <a className="muted" href={href('words')}>Browse words</a>
+        <a className="muted" href={href('')}>End session</a>
+      </div>
     </div>
   );
 }

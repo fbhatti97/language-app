@@ -22,7 +22,7 @@ const SYNC_ON = DUMMY || !!(BUILT_CONFIG.supabaseUrl && BUILT_CONFIG.supabaseAno
 const GOOGLE_ON = !DUMMY && SYNC_ON && BUILT_CONFIG.google === true;
 const fakeJwt = (p) => [{ alg: 'HS256', typ: 'JWT' }, p].map((o) => Buffer.from(JSON.stringify(o)).toString('base64url')).join('.') + '.c2ln';
 const DUMMY_CONFIG = JSON.stringify({ supabaseUrl: 'https://example.supabase.co', supabaseAnonKey: fakeJwt({ iss: 'supabase', ref: 'example', role: 'anon' }) });
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' };
+const TYPES = { '.mp3': 'audio/mpeg', '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' };
 
 const server = createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
@@ -195,7 +195,39 @@ try {
   await click('🇪🇸');
   await waitFor(`document.body.innerText.includes('Start session')`);
   check(true, 'Spanish has no script gate');
+  t = await text();
+  check(t.includes('Tip') && t.includes('All tips'), 'dashboard shows a daily tip');
   await snap('dashboard-es');
+  await click('All tips');
+  await waitFor(`document.body.innerText.includes('Spanish tips')`);
+  check((await text()).includes('Step 1 · Frequency maxxing'), 'all tips grouped by step');
+
+  await go('#/words');
+  await waitFor(`document.querySelectorAll('.word-list li').length > 300`);
+  check(await evaluate(`document.querySelectorAll('.word-list button[aria-label="Listen"]').length > 300`), 'word list has a Listen button per word');
+  await snap('words-es');
+
+  await go('#/credits');
+  await waitFor(`document.body.innerText.includes('Native recordings')`);
+  t = await text();
+  check(t.includes('Lingua Libre') && t.includes('Precision27') && t.includes('Japanese') && t.includes('Turkish'), 'credits screen lists every pack with native recordings');
+  await snap('credits');
+
+  // Japanese: kana ruby + pitch accent on the new-word card.
+  await go('#/pick');
+  await click('🇯🇵');
+  await waitFor(`document.body.innerText.includes('Frequency maxxing')`);
+  await evaluate(`window.confirm = () => true`); // the page may have reloaded since the first override
+  await go('#/scripts');
+  await click('Skip');
+  await waitFor(`document.body.innerText.includes('Start session')`);
+  await click('Start session');
+  await waitFor(`document.body.innerText.includes('Got it')`);
+  check(await evaluate(`!!document.querySelector('.flash ruby rt') && !!document.querySelector('.flash .pitch .mora.h')`), 'Japanese card shows kana ruby + pitch accent');
+  await snap('study-ja');
+  await go('#/pick');
+  await click('🇪🇸');
+  await waitFor(`document.body.innerText.includes('Start session')`);
 
   // Deep link reload under subpath.
   await send('Page.navigate', { url: BASE + '#/grammar' });
@@ -207,6 +239,27 @@ try {
 
   // Offline: wait for the SW to be active, go offline, reload, study still works.
   await waitFor(`navigator.serviceWorker.ready.then(r => !!r.active && r.active.state === 'activated')`, 15000);
+  await waitFor(`!!navigator.serviceWorker.controller`, 10000);
+
+  // Audio is not precached; a ranged request goes to the network, the full file is cached in the background,
+  // and the next ranged request is answered with a 206 sliced from the cache.
+  const audioSrc = await evaluate(`fetch('packs/es/words.json').then(r => r.json()).then(w => w.find(x => x.audio).audio.src)`);
+  const audioUrl = `packs/es/${audioSrc}`;
+  check(!(await evaluate(`caches.keys().then(ks => Promise.all(ks.filter(k => k !== 'lingo-audio-v1').map(k => caches.open(k).then(c => c.keys())))).then(l => l.flat().some(r => r.url.includes('/audio/')))`)), 'no audio in the precache');
+  await evaluate(`fetch(${JSON.stringify(audioUrl)}, { headers: { Range: 'bytes=0-' } }).then(r => r.status)`);
+  await waitFor(`caches.open('lingo-audio-v1').then(c => c.match(new URL(${JSON.stringify(audioUrl)}, document.baseURI).href)).then(Boolean)`, 5000);
+  const ranged = await evaluate(`fetch(${JSON.stringify(audioUrl)}, { headers: { Range: 'bytes=0-' } }).then(r => r.status + ' ' + r.headers.get('content-range'))`);
+  check(/^206 bytes 0-\d+\/\d+$/.test(ranged), `cached audio answers Range requests with 206 (${ranged})`);
+
+  // Settings → Offline audio: download all Spanish audio.
+  await go('#/settings');
+  await waitFor(`document.body.innerText.includes('Download audio for offline')`);
+  check(/Download audio for offline \(231 files/.test(await text()), 'offline audio download offered with file count');
+  const esRow = `[...document.querySelectorAll('.offline-row')].find(r => r.innerText.includes('Spanish'))`;
+  await evaluate(`[...${esRow}.querySelectorAll('button')].find(b => b.innerText.includes('Download audio')).click()`);
+  await waitFor(`${esRow}.innerText.includes('231 of 231 cached')`, 20000);
+  check(await evaluate(`${esRow}.innerText.includes('Remove offline audio')`), 'offline audio downloaded (231 of 231 cached)');
+  await snap('settings-offline-audio');
   await send('Network.enable');
   await send('Network.emulateNetworkConditions', { offline: true, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });
   server.close(); server.closeAllConnections?.(); // really gone, not just emulated
@@ -218,6 +271,8 @@ try {
   await go('#/grammar');
   await waitFor(`document.body.innerText.includes('Word order')`, 8000);
   check(true, 'app + both packs work offline from the service worker cache');
+  const offlineAudio = await evaluate(`fetch(${JSON.stringify(audioUrl)}, { headers: { Range: 'bytes=0-' } }).then(r => r.status).catch(e => String(e))`);
+  check(offlineAudio === 206, `downloaded audio plays offline (status ${offlineAudio})`);
   await send('Network.emulateNetworkConditions', { offline: false, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });
 } catch (e) {
   problems.push('fatal: ' + e.message);

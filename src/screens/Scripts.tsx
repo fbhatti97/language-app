@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { usePack } from '../state';
 import { href, navigate } from '../router';
-import { SpeakButton, StepBadge, TargetText } from '../components/ui';
+import { ListenButton, StepBadge, TargetText, usePlayAudio } from '../components/ui';
 import { buildQuiz, type QuizQuestion } from '../lib/quiz';
 import { scriptLessonsRemaining, wordsLocked } from '../lib/stats';
 
@@ -92,7 +92,8 @@ function Quiz({ questions, onFinish }: { questions: QuizQuestion[]; onFinish: (s
 }
 
 export function ScriptLessonView({ lessonId }: { lessonId: string }) {
-  const { pack, progress, update, speak, today } = usePack();
+  const { pack, progress, update, today, settings } = usePack();
+  const playItem = usePlayAudio();
   const found = useMemo(() => {
     for (const s of pack.scripts) {
       const idx = s.lessons.findIndex((l) => l.id === lessonId);
@@ -126,14 +127,15 @@ export function ScriptLessonView({ lessonId }: { lessonId: string }) {
           <div className="symbol-grid">
             {lesson.items.map((it) => (
               <div key={it.symbol} className="card symbol-card">
-                <button type="button" className="symbol-btn" onClick={() => speak(it.symbol)} aria-label={`Hear ${it.symbol} (${it.roman})`}>
+                <button type="button" className="symbol-btn" onClick={() => void playItem({ text: it.symbol, audio: it.audio })} aria-label={`Hear ${it.symbol} (${it.roman})`}>
                   <TargetText>{it.symbol}</TargetText>
                 </button>
-                <div className="symbol-roman">{it.roman} {it.example && <SpeakButton text={it.example.text} small label="Hear the example" />}</div>
+                <div className="symbol-roman">{it.roman} {it.example && <ListenButton text={it.example.text} audio={it.example.audio} small label="Listen to the example" />}</div>
                 {it.hint && <div className="muted small">{it.hint}</div>}
                 {it.example && (
                   <div className="symbol-example">
                     <TargetText>{it.example.text}</TargetText>
+                    {settings.showReadings && it.example.reading && it.example.reading !== it.example.text && <span className="muted"> · <span lang={pack.manifest.speechLang}>{it.example.reading}</span></span>}
                     {it.example.roman && <span className="muted"> · {it.example.roman}</span>}
                     {it.example.gloss && <div className="small">{it.example.gloss}</div>}
                   </div>

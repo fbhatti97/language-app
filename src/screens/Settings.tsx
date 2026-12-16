@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useApp } from '../state';
 import { href } from '../router';
 import { NEW_PER_DAY_MAX, NEW_PER_DAY_MIN } from '../lib/srs';
@@ -8,6 +8,12 @@ import {
 import { makeSyncData } from '../lib/sync';
 import { useSync } from '../sync';
 import { hasVoiceFor, ttsSupported } from '../lib/speech';
+import { Bar } from '../components/ui';
+import { AUDIO_RATES, type AudioRate } from '../lib/progress';
+import {
+  cacheSupported, countCached, downloadAudio, formatMB, packAudioRefs, packAudioUrls, removeAudio, type DownloadProgress,
+} from '../lib/audioCache';
+import type { PackIndexEntry } from '../lib/types';
 
 export function SettingsScreen() {
   const { settings, setSettings, pack, currentId, index, reloadFromStorage, speak } = useApp();
@@ -116,20 +122,48 @@ export function SettingsScreen() {
       </section>
 
       <section className="card stack">
+        <h2 className="h3">Readings</h2>
+        <label className="field check">
+          <input type="checkbox" checked={settings.showReadings} onChange={(e) => setSettings({ showReadings: e.target.checked })} />
+          <span>Show readings (kana) above words and under examples</span>
+        </label>
+        <label className="field check">
+          <input type="checkbox" checked={settings.showPitch} onChange={(e) => setSettings({ showPitch: e.target.checked })} />
+          <span>Show pitch accent on card backs (when the language has it)</span>
+        </label>
+      </section>
+
+      <section className="card stack">
         <h2 className="h3">Audio</h2>
+        <label className="field check">
+          <input type="checkbox" checked={settings.autoPlayAudio} onChange={(e) => setSettings({ autoPlayAudio: e.target.checked })} />
+          <span>Auto-play word audio on new cards and reveals</span>
+        </label>
+        <div className="field">
+          <span id="audio-rate-label">Recorded audio speed</span>
+          <div className="segmented" role="radiogroup" aria-labelledby="audio-rate-label">
+            {AUDIO_RATES.map((r: AudioRate) => (
+              <button key={r} type="button" role="radio" aria-checked={settings.audioRate === r} className={settings.audioRate === r ? 'on' : ''} onClick={() => setSettings({ audioRate: r })}>
+                {r}×
+              </button>
+            ))}
+          </div>
+        </div>
         <label className="field">
-          <span>Speech rate: <b>{settings.speechRate.toFixed(2)}×</b></span>
+          <span>Speech rate (device voice, used when there's no recording): <b>{settings.speechRate.toFixed(2)}×</b></span>
           <input type="range" min={0.5} max={1.5} step={0.05} value={settings.speechRate} onChange={(e) => setSettings({ speechRate: Number(e.target.value) })} />
         </label>
         {!ttsSupported() ? (
-          <p className="muted small">This browser has no speech synthesis, so audio buttons are hidden.</p>
+          <p className="muted small">This browser has no speech synthesis, so only recorded audio can play.</p>
         ) : pack && (
           <>
-            <button type="button" className="btn" onClick={() => speak(pack.words[0]?.word ?? pack.manifest.nativeName)}>🔊 Test voice ({pack.manifest.speechLang})</button>
+            <button type="button" className="btn" onClick={() => speak(pack.words[0]?.word ?? pack.manifest.nativeName)}>🔊 Test device voice ({pack.manifest.speechLang})</button>
             {!voiceOk && <p className="muted small">No {pack.manifest.speechLang} voice found on this device — install one in your OS speech settings for better audio.</p>}
           </>
         )}
       </section>
+
+      <OfflineAudioSection />
 
       <section className="card stack">
         <h2 className="h3">Backup</h2>
@@ -175,7 +209,108 @@ export function SettingsScreen() {
           </>
         ) : null}
         <p className="small muted">{index?.packs.length ?? 0} language packs installed. <a href={href('pick')}>Switch language</a></p>
+        <a className="btn block" href={href('credits')}>Credits &amp; licences</a>
       </section>
+    </div>
+  );
+}
+
+/** Settings → Offline audio: per installed/active language with audio. */
+function OfflineAudioSection() {
+  const { index, allProgress, currentId } = useApp();
+  const packs = (index?.packs ?? []).filter((p) => p.hasAudio && (p.id === currentId || !!allProgress[p.id]?.startedOn));
+  if (!packs.length) return null;
+  return (
+    <section className="card stack" aria-labelledby="offline-audio-h">
+      <h2 className="h3" id="offline-audio-h">Offline audio</h2>
+      {!cacheSupported() ? (
+        <p className="muted small">This browser can't store audio for offline use. Audio still plays when you're online.</p>
+      ) : (
+        <>
+          <p className="muted small">Audio isn't part of the offline app download. Words you've played are kept automatically; download a whole language here to study offline with sound.</p>
+          {packs.map((p) => <OfflineAudioRow key={p.id} entry={p} />)}
+        </>
+      )}
+    </section>
+  );
+}
+
+function OfflineAudioRow({ entry }: { entry: PackIndexEntry }) {
+  const { loadPackById } = useApp();
+  const [urls, setUrls] = useState<string[] | null>(null);
+  const [cached, setCached] = useState<number | null>(null);
+  const [progress, setProgress] = useState<DownloadProgress | null>(null);
+  const [busy, setBusy] = useState<'idle' | 'downloading' | 'removing'>('idle');
+  const [note, setNote] = useState<{ ok: boolean; text: string } | null>(null);
+  const abortRef = useRef<AbortController | null>(null);
+
+  useEffect(() => {
+    let alive = true;
+    loadPackById(entry.id)
+      .then((pack) => {
+        const list = packAudioUrls(entry.id, packAudioRefs(pack), document.baseURI);
+        if (alive) setUrls(list);
+        return countCached(list);
+      })
+      .then((n) => { if (alive) setCached(n); })
+      .catch((e: Error) => { if (alive) setNote({ ok: false, text: e.message }); });
+    return () => { alive = false; abortRef.current?.abort(); };
+  }, [entry.id, loadPackById]);
+
+  const total = urls?.length ?? entry.audio.files;
+  const download = async () => {
+    if (!urls) return;
+    const ctrl = new AbortController();
+    abortRef.current = ctrl;
+    setBusy('downloading');
+    setNote(null);
+    try {
+      const r = await downloadAudio(urls, { signal: ctrl.signal, onProgress: (p) => { setProgress(p); setCached(p.done); } });
+      setNote(r.aborted ? { ok: true, text: 'Download cancelled.' }
+        : r.failed ? { ok: false, text: `${r.failed} file${r.failed === 1 ? '' : 's'} failed (offline?). Try again later.` }
+        : { ok: true, text: 'All audio is available offline.' });
+    } catch (e) {
+      setNote({ ok: false, text: (e as Error).message });
+    } finally {
+      abortRef.current = null;
+      setBusy('idle');
+      setProgress(null);
+      setCached(await countCached(urls).catch(() => null));
+    }
+  };
+  const remove = async () => {
+    if (!urls) return;
+    setBusy('removing');
+    try { await removeAudio(urls); setNote({ ok: true, text: 'Offline audio removed.' }); } catch (e) { setNote({ ok: false, text: (e as Error).message }); }
+    setCached(await countCached(urls).catch(() => null));
+    setBusy('idle');
+  };
+
+  const done = progress?.done ?? cached ?? 0;
+  return (
+    <div className="offline-row stack-sm">
+      <div className="row-between">
+        <b><span className="flag">{entry.flag}</span> {entry.name}</b>
+        <span className="small muted" role="status">{cached === null ? 'Checking…' : `${done} of ${total} cached`}</span>
+      </div>
+      {(busy === 'downloading' || (cached !== null && cached > 0)) && (
+        <Bar value={total ? done / total : 0} label={`${entry.name} offline audio`} />
+      )}
+      {busy === 'downloading' ? (
+        <button type="button" className="btn block" onClick={() => abortRef.current?.abort()}>Cancel download</button>
+      ) : (
+        <>
+          {(cached === null || cached < total) && (
+            <button type="button" className="btn block" disabled={!urls || busy !== 'idle'} onClick={() => void download()}>
+              ⬇ Download audio for offline ({entry.audio.files} files, {formatMB(entry.audio.bytes)})
+            </button>
+          )}
+          {cached !== null && cached > 0 && (
+            <button type="button" className="btn block danger" disabled={busy !== 'idle'} onClick={() => void remove()}>Remove offline audio</button>
+          )}
+        </>
+      )}
+      {note && <p className={`small ${note.ok ? 'ok' : 'bad'}`}>{note.text}</p>}
     </div>
   );
 }

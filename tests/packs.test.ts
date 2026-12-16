@@ -40,7 +40,7 @@ describe('pack loading helpers', () => {
 
   it('loads the generated index and full packs via relative URLs', async () => {
     const idx = await loadIndex(fsFetch, BASE);
-    expect(idx.packs.map((p) => p.id).sort()).toEqual(['es', 'ko']);
+    expect(idx.packs.map((p) => p.id).sort()).toEqual(['es', 'ja', 'ko', 'tr']);
     const ko = await loadPack({ id: 'ko' }, fsFetch, BASE);
     expect(ko.manifest.speechLang).toBe('ko-KR');
     expect(ko.words[0].order).toBe(1);
@@ -48,6 +48,11 @@ describe('pack loading helpers', () => {
     expect(ko.scripts[0].required).toBe(true);
     const es = await loadPack({ id: 'es' }, fsFetch, BASE);
     expect(es.scripts).toEqual([]);
+    expect(es.tips.length).toBeGreaterThan(0);
+    expect(es.credits.some((c) => c.kind === 'native')).toBe(true);
+    const ja = await loadPack({ id: 'ja' }, fsFetch, BASE);
+    expect(ja.manifest.readingName).toBe('Kana reading');
+    expect(ja.words[0].reading).toBeTruthy();
     expect(requested.every((u) => u.startsWith('https://fbhatti97.github.io/lingo/packs/'))).toBe(true);
   });
 

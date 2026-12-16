@@ -1,0 +1,9739 @@
+[
+ {
+  "id": "ja-私",
+  "order": 1,
+  "word": "私",
+  "reading": "わたし",
+  "gloss": "I, me",
+  "pos": "pronoun",
+  "roman": "watashi",
+  "freqRank": 23,
+  "example": {
+   "text": "私は学生です。",
+   "translation": "I'm a student.",
+   "reading": "わたしはがくせいです。",
+   "roman": "watashi wa gakusei desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "わ",
+    "た",
+    "し"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-あなた",
+  "order": 2,
+  "word": "あなた",
+  "reading": "あなた",
+  "gloss": "you",
+  "pos": "pronoun",
+  "roman": "anata",
+  "freqRank": 39,
+  "example": {
+   "text": "あなたは日本人ですか。",
+   "translation": "Are you Japanese?",
+   "reading": "あなたはにほんじんですか。",
+   "roman": "anata wa nihonjin desu ka."
+  }
+ },
+ {
+  "id": "ja-これ",
+  "order": 3,
+  "word": "これ",
+  "reading": "これ",
+  "gloss": "this (thing)",
+  "pos": "pronoun",
+  "roman": "kore",
+  "freqRank": 53,
+  "example": {
+   "text": "これは何ですか。",
+   "translation": "What is this?",
+   "reading": "これはなんですか。",
+   "roman": "kore wa nan desu ka."
+  }
+ },
+ {
+  "id": "ja-それ",
+  "order": 4,
+  "word": "それ",
+  "reading": "それ",
+  "gloss": "that (near you)",
+  "pos": "pronoun",
+  "roman": "sore",
+  "freqRank": 33,
+  "example": {
+   "text": "それは私の本です。",
+   "translation": "That's my book.",
+   "reading": "それはわたしのほんです。",
+   "roman": "sore wa watashi no hon desu."
+  }
+ },
+ {
+  "id": "ja-あれ",
+  "order": 5,
+  "word": "あれ",
+  "reading": "あれ",
+  "gloss": "that (over there)",
+  "pos": "pronoun",
+  "roman": "are",
+  "freqRank": 251,
+  "example": {
+   "text": "あれは富士山です。",
+   "translation": "That over there is Mt Fuji.",
+   "reading": "あれはふじやまです。",
+   "roman": "are wa fuji yama desu."
+  }
+ },
+ {
+  "id": "ja-何",
+  "order": 6,
+  "word": "何",
+  "reading": "なに",
+  "gloss": "what",
+  "pos": "pronoun",
+  "roman": "nani",
+  "freqRank": 26,
+  "example": {
+   "text": "何を食べますか。",
+   "translation": "What will you eat?",
+   "reading": "なにをたべますか。",
+   "roman": "nani o tabemasu ka."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "な",
+    "に"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-はい",
+  "order": 7,
+  "word": "はい",
+  "reading": "はい",
+  "gloss": "yes",
+  "pos": "interjection",
+  "roman": "hai",
+  "freqRank": 343,
+  "example": {
+   "text": "はい、そうです。",
+   "translation": "Yes, that's right.",
+   "reading": "はい、そうです。",
+   "roman": "hai, sou desu."
+  }
+ },
+ {
+  "id": "ja-いいえ",
+  "order": 8,
+  "word": "いいえ",
+  "reading": "いいえ",
+  "gloss": "no",
+  "pos": "interjection",
+  "roman": "iie",
+  "freqRank": 244,
+  "example": {
+   "text": "いいえ、違います。",
+   "translation": "No, that's wrong.",
+   "reading": "いいえ、ちがいます。",
+   "roman": "iie, chigaimasu."
+  }
+ },
+ {
+  "id": "ja-ありがとう",
+  "order": 9,
+  "word": "ありがとう",
+  "reading": "ありがとう",
+  "gloss": "thank you",
+  "pos": "expression",
+  "roman": "arigatou",
+  "freqRank": 123,
+  "example": {
+   "text": "本当にありがとう。",
+   "translation": "Thank you so much.",
+   "reading": "ほんとうにありがとう。",
+   "roman": "hontouni arigatou."
+  }
+ },
+ {
+  "id": "ja-すみません",
+  "order": 10,
+  "word": "すみません",
+  "reading": "すみません",
+  "gloss": "excuse me, sorry",
+  "pos": "expression",
+  "roman": "sumimasen",
+  "freqRank": null,
+  "example": {
+   "text": "すみません、駅はどこですか。",
+   "translation": "Excuse me, where is the station?",
+   "reading": "すみません、えきはどこですか。",
+   "roman": "sumimasen, eki wa doko desu ka."
+  }
+ },
+ {
+  "id": "ja-こんにちは",
+  "order": 11,
+  "word": "こんにちは",
+  "reading": "こんにちは",
+  "gloss": "hello, good afternoon",
+  "pos": "expression",
+  "roman": "konnichiwa",
+  "freqRank": 576,
+  "example": {
+   "text": "こんにちは、田中さん。",
+   "translation": "Hello, Mr Tanaka.",
+   "reading": "こんにちは、たなかさん。",
+   "roman": "konnichiwa, tanakasan."
+  }
+ },
+ {
+  "id": "ja-おはよう",
+  "order": 12,
+  "word": "おはよう",
+  "reading": "おはよう",
+  "gloss": "good morning",
+  "pos": "expression",
+  "roman": "ohayou",
+  "freqRank": 808,
+  "example": {
+   "text": "おはようございます。",
+   "translation": "Good morning.",
+   "reading": "おはようございます。",
+   "roman": "ohayou gozaimasu."
+  }
+ },
+ {
+  "id": "ja-はじめまして",
+  "order": 13,
+  "word": "はじめまして",
+  "reading": "はじめまして",
+  "gloss": "nice to meet you (first time)",
+  "pos": "expression",
+  "roman": "hajimemashite",
+  "freqRank": null,
+  "example": {
+   "text": "はじめまして、フェイサルです。",
+   "translation": "Nice to meet you, I'm Faysal.",
+   "reading": "はじめまして、フェイサルです。",
+   "roman": "hajimemashite, feisaru desu."
+  }
+ },
+ {
+  "id": "ja-よろしく",
+  "order": 14,
+  "word": "よろしく",
+  "reading": "よろしく",
+  "gloss": "please treat me well (greeting)",
+  "pos": "expression",
+  "roman": "yoroshiku",
+  "freqRank": 1181,
+  "example": {
+   "text": "よろしくお願いします。",
+   "translation": "Nice to meet you. / I look forward to working with you.",
+   "reading": "よろしくおねがいします。",
+   "roman": "yoroshiku onegai shimasu."
+  }
+ },
+ {
+  "id": "ja-お願い",
+  "order": 15,
+  "word": "お願い",
+  "reading": "おねがい",
+  "gloss": "request (お願いします = please)",
+  "pos": "noun",
+  "roman": "onegai",
+  "freqRank": null,
+  "example": {
+   "text": "コーヒーをお願いします。",
+   "translation": "Coffee, please.",
+   "reading": "コーヒーをおねがいします。",
+   "roman": "koohii o onegai shimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "お",
+    "ね",
+    "が",
+    "い"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-ください",
+  "order": 16,
+  "word": "ください",
+  "reading": "ください",
+  "gloss": "please give me; please (do)",
+  "pos": "expression",
+  "roman": "kudasai",
+  "freqRank": 41276,
+  "example": {
+   "text": "メニューをください。",
+   "translation": "The menu, please.",
+   "reading": "メニューをください。",
+   "roman": "menyuu o kudasai."
+  }
+ },
+ {
+  "id": "ja-ごめん",
+  "order": 17,
+  "word": "ごめん",
+  "reading": "ごめん",
+  "gloss": "sorry (casual)",
+  "pos": "expression",
+  "roman": "gomen",
+  "freqRank": 241,
+  "example": {
+   "text": "遅れてごめん。",
+   "translation": "Sorry I'm late.",
+   "reading": "おくれてごめん。",
+   "roman": "okurete gomen."
+  }
+ },
+ {
+  "id": "ja-さようなら",
+  "order": 18,
+  "word": "さようなら",
+  "reading": "さようなら",
+  "gloss": "goodbye",
+  "pos": "expression",
+  "roman": "sayounara",
+  "freqRank": 1917,
+  "example": {
+   "text": "さようなら、また会いましょう。",
+   "translation": "Goodbye, let's meet again.",
+   "reading": "さようなら、またあいましょう。",
+   "roman": "sayounara, mata aimashou."
+  }
+ },
+ {
+  "id": "ja-おやすみ",
+  "order": 19,
+  "word": "おやすみ",
+  "reading": "おやすみ",
+  "gloss": "good night",
+  "pos": "expression",
+  "roman": "oyasumi",
+  "freqRank": null,
+  "example": {
+   "text": "おやすみなさい。",
+   "translation": "Good night.",
+   "reading": "おやすみなさい。",
+   "roman": "oyasumi nasai."
+  }
+ },
+ {
+  "id": "ja-いただきます",
+  "order": 20,
+  "word": "いただきます",
+  "reading": "いただきます",
+  "gloss": "said before eating",
+  "pos": "expression",
+  "roman": "itadakimasu",
+  "freqRank": null,
+  "example": {
+   "text": "いただきます！",
+   "translation": "Let's eat! (thanks for the food)",
+   "reading": "いただきます！",
+   "roman": "itadakimasu!"
+  }
+ },
+ {
+  "id": "ja-ごちそうさま",
+  "order": 21,
+  "word": "ごちそうさま",
+  "reading": "ごちそうさま",
+  "gloss": "said after eating",
+  "pos": "expression",
+  "roman": "gochisousama",
+  "freqRank": null,
+  "example": {
+   "text": "ごちそうさまでした。",
+   "translation": "Thank you for the meal.",
+   "reading": "ごちそうさまでした。",
+   "roman": "gochisousama deshita."
+  }
+ },
+ {
+  "id": "ja-人",
+  "order": 22,
+  "word": "人",
+  "reading": "ひと",
+  "gloss": "person",
+  "pos": "noun",
+  "roman": "hito",
+  "freqRank": 57,
+  "example": {
+   "text": "あの人は先生です。",
+   "translation": "That person is a teacher.",
+   "reading": "あのひとはせんせいです。",
+   "roman": "ano hito wa sensei desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ひ",
+    "と"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-日本",
+  "order": 23,
+  "word": "日本",
+  "reading": "にほん",
+  "gloss": "Japan",
+  "pos": "noun",
+  "roman": "nihon",
+  "freqRank": 983,
+  "example": {
+   "text": "日本に行きたいです。",
+   "translation": "I want to go to Japan.",
+   "reading": "にほんにいきたいです。",
+   "roman": "nihon ni ikitai desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "に",
+    "ほ",
+    "ん"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-日本語",
+  "order": 24,
+  "word": "日本語",
+  "reading": "にほんご",
+  "gloss": "Japanese (language)",
+  "pos": "noun",
+  "roman": "nihongo",
+  "freqRank": null,
+  "example": {
+   "text": "日本語を勉強しています。",
+   "translation": "I'm studying Japanese.",
+   "reading": "にほんごをべんきょうしています。",
+   "roman": "nihongo o benkyou shite imasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "に",
+    "ほ",
+    "ん",
+    "ご"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-する",
+  "order": 25,
+  "word": "する",
+  "reading": "する",
+  "gloss": "to do",
+  "pos": "verb",
+  "roman": "suru",
+  "freqRank": 32,
+  "example": {
+   "text": "毎日運動をします。",
+   "translation": "I exercise every day.",
+   "reading": "まいにちうんどうをします。",
+   "roman": "mainichi undou o shimasu."
+  }
+ },
+ {
+  "id": "ja-ある",
+  "order": 26,
+  "word": "ある",
+  "reading": "ある",
+  "gloss": "to exist (things), to have",
+  "pos": "verb",
+  "roman": "aru",
+  "freqRank": 457,
+  "example": {
+   "text": "時間があります。",
+   "translation": "I have time.",
+   "reading": "じかんがあります。",
+   "roman": "jikan ga arimasu."
+  }
+ },
+ {
+  "id": "ja-いる",
+  "order": 27,
+  "word": "いる",
+  "reading": "いる",
+  "gloss": "to exist (people/animals), to be",
+  "pos": "verb",
+  "roman": "iru",
+  "freqRank": null,
+  "example": {
+   "text": "猫が二匹います。",
+   "translation": "There are two cats.",
+   "reading": "ねこがにひきいます。",
+   "roman": "neko ga nihiki imasu."
+  }
+ },
+ {
+  "id": "ja-なる",
+  "order": 28,
+  "word": "なる",
+  "reading": "なる",
+  "gloss": "to become",
+  "pos": "verb",
+  "roman": "naru",
+  "freqRank": 12688,
+  "example": {
+   "text": "医者になりたいです。",
+   "translation": "I want to become a doctor.",
+   "reading": "いしゃになりたいです。",
+   "roman": "isha ni naritai desu."
+  }
+ },
+ {
+  "id": "ja-言う",
+  "order": 29,
+  "word": "言う",
+  "reading": "いう",
+  "gloss": "to say",
+  "pos": "verb",
+  "roman": "iu",
+  "freqRank": null,
+  "example": {
+   "text": "もう一度言ってください。",
+   "translation": "Please say it once more.",
+   "reading": "もういちどいってください。",
+   "roman": "mou ichi do itte kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "い",
+    "う"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-行く",
+  "order": 30,
+  "word": "行く",
+  "reading": "いく",
+  "gloss": "to go",
+  "pos": "verb",
+  "roman": "iku",
+  "freqRank": 12866,
+  "example": {
+   "text": "明日、東京に行きます。",
+   "translation": "I'm going to Tokyo tomorrow.",
+   "reading": "あした、とうきょうにいきます。",
+   "roman": "ashita, toukyou ni ikimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "い",
+    "く"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-来る",
+  "order": 31,
+  "word": "来る",
+  "reading": "くる",
+  "gloss": "to come",
+  "pos": "verb",
+  "roman": "kuru",
+  "freqRank": 204,
+  "example": {
+   "text": "友達が家に来ます。",
+   "translation": "A friend is coming to my house.",
+   "reading": "ともだちがいえにきます。",
+   "roman": "tomodachi ga ie ni kimasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "く",
+    "る"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-見る",
+  "order": 32,
+  "word": "見る",
+  "reading": "みる",
+  "gloss": "to see, to watch",
+  "pos": "verb",
+  "roman": "miru",
+  "freqRank": null,
+  "example": {
+   "text": "映画を見ました。",
+   "translation": "I watched a movie.",
+   "reading": "えいがをみました。",
+   "roman": "eiga o mimashita."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "み",
+    "る"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-思う",
+  "order": 33,
+  "word": "思う",
+  "reading": "おもう",
+  "gloss": "to think",
+  "pos": "verb",
+  "roman": "omou",
+  "freqRank": null,
+  "example": {
+   "text": "そう思います。",
+   "translation": "I think so.",
+   "reading": "そうおもいます。",
+   "roman": "sou omoimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "お",
+    "も",
+    "う"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-知る",
+  "order": 34,
+  "word": "知る",
+  "reading": "しる",
+  "gloss": "to know (知っています)",
+  "pos": "verb",
+  "roman": "shiru",
+  "freqRank": 12766,
+  "example": {
+   "text": "その人を知っていますか。",
+   "translation": "Do you know that person?",
+   "reading": "そのひとをしっていますか。",
+   "roman": "sono hito o shitte imasu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "し",
+    "る"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-分かる",
+  "order": 35,
+  "word": "分かる",
+  "reading": "わかる",
+  "gloss": "to understand",
+  "pos": "verb",
+  "roman": "wakaru",
+  "freqRank": null,
+  "example": {
+   "text": "よく分かりません。",
+   "translation": "I don't really understand.",
+   "reading": "よくわかりません。",
+   "roman": "yoku wakarimasen."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "わ",
+    "か",
+    "る"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-食べる",
+  "order": 36,
+  "word": "食べる",
+  "reading": "たべる",
+  "gloss": "to eat",
+  "pos": "verb",
+  "roman": "taberu",
+  "freqRank": null,
+  "example": {
+   "text": "朝ご飯を食べました。",
+   "translation": "I ate breakfast.",
+   "reading": "あさごはんをたべました。",
+   "roman": "asagohan o tabemashita."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "た",
+    "べ",
+    "る"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-飲む",
+  "order": 37,
+  "word": "飲む",
+  "reading": "のむ",
+  "gloss": "to drink",
+  "pos": "verb",
+  "roman": "nomu",
+  "freqRank": null,
+  "example": {
+   "text": "水を飲みます。",
+   "translation": "I drink water.",
+   "reading": "みずをのみます。",
+   "roman": "mizu o nomimasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "の",
+    "む"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-話す",
+  "order": 38,
+  "word": "話す",
+  "reading": "はなす",
+  "gloss": "to speak",
+  "pos": "verb",
+  "roman": "hanasu",
+  "freqRank": null,
+  "example": {
+   "text": "英語を話せますか。",
+   "translation": "Can you speak English?",
+   "reading": "えいごをはなせますか。",
+   "roman": "eigo o hanasemasu ka."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "は",
+    "な",
+    "す"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-聞く",
+  "order": 39,
+  "word": "聞く",
+  "reading": "きく",
+  "gloss": "to listen, to ask",
+  "pos": "verb",
+  "roman": "kiku",
+  "freqRank": null,
+  "example": {
+   "text": "音楽を聞きます。",
+   "translation": "I listen to music.",
+   "reading": "おんがくをききます。",
+   "roman": "ongaku o kikimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "き",
+    "く"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-待つ",
+  "order": 40,
+  "word": "待つ",
+  "reading": "まつ",
+  "gloss": "to wait",
+  "pos": "verb",
+  "roman": "matsu",
+  "freqRank": null,
+  "example": {
+   "text": "ちょっと待ってください。",
+   "translation": "Please wait a moment.",
+   "reading": "ちょっとまってください。",
+   "roman": "chotto matte kudasai."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ま",
+    "つ"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-今",
+  "order": 41,
+  "word": "今",
+  "reading": "いま",
+  "gloss": "now",
+  "pos": "noun",
+  "roman": "ima",
+  "freqRank": 82,
+  "example": {
+   "text": "今、何時ですか。",
+   "translation": "What time is it now?",
+   "reading": "いま、なんじですか。",
+   "roman": "ima, nanji desu ka."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "い",
+    "ま"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-今日",
+  "order": 42,
+  "word": "今日",
+  "reading": "きょう",
+  "gloss": "today",
+  "pos": "noun",
+  "roman": "kyou",
+  "freqRank": 229,
+  "example": {
+   "text": "今日は暑いです。",
+   "translation": "It's hot today.",
+   "reading": "きょうはあついです。",
+   "roman": "kyou wa atsui desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "きょ",
+    "う"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-明日",
+  "order": 43,
+  "word": "明日",
+  "reading": "あした",
+  "gloss": "tomorrow",
+  "pos": "noun",
+  "roman": "ashita",
+  "freqRank": 374,
+  "example": {
+   "text": "明日また会いましょう。",
+   "translation": "Let's meet again tomorrow.",
+   "reading": "あしたまたあいましょう。",
+   "roman": "ashita mata aimashou."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "あ",
+    "し",
+    "た"
+   ],
+   "pattern": "LHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-昨日",
+  "order": 44,
+  "word": "昨日",
+  "reading": "きのう",
+  "gloss": "yesterday",
+  "pos": "noun",
+  "roman": "kinou",
+  "freqRank": 695,
+  "example": {
+   "text": "昨日は雨でした。",
+   "translation": "It rained yesterday.",
+   "reading": "きのうはあめでした。",
+   "roman": "kinou wa ame deshita."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "き",
+    "の",
+    "う"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-時間",
+  "order": 45,
+  "word": "時間",
+  "reading": "じかん",
+  "gloss": "time, hour",
+  "pos": "noun",
+  "roman": "jikan",
+  "freqRank": 113,
+  "example": {
+   "text": "時間がありません。",
+   "translation": "I don't have time.",
+   "reading": "じかんがありません。",
+   "roman": "jikan ga arimasen."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "じ",
+    "か",
+    "ん"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-時",
+  "order": 46,
+  "word": "時",
+  "reading": "とき",
+  "gloss": "time, when",
+  "pos": "noun",
+  "roman": "toki",
+  "freqRank": 93,
+  "example": {
+   "text": "子供の時、大阪に住んでいました。",
+   "translation": "When I was a child, I lived in Osaka.",
+   "reading": "こどものとき、おおさかにすんでいました。",
+   "roman": "kodomo no toki, oosaka ni sunde imashita."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "と",
+    "き"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-いい",
+  "order": 47,
+  "word": "いい",
+  "reading": "いい",
+  "gloss": "good",
+  "pos": "i-adjective",
+  "roman": "ii",
+  "freqRank": 17211,
+  "example": {
+   "text": "いい天気ですね。",
+   "translation": "Nice weather, isn't it?",
+   "reading": "いいてんきですね。",
+   "roman": "ii tenki desu ne."
+  }
+ },
+ {
+  "id": "ja-悪い",
+  "order": 48,
+  "word": "悪い",
+  "reading": "わるい",
+  "gloss": "bad",
+  "pos": "i-adjective",
+  "roman": "warui",
+  "freqRank": null,
+  "example": {
+   "text": "天気が悪いです。",
+   "translation": "The weather is bad.",
+   "reading": "てんきがわるいです。",
+   "roman": "tenki ga warui desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "わ",
+    "る",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-大丈夫",
+  "order": 49,
+  "word": "大丈夫",
+  "reading": "だいじょうぶ",
+  "gloss": "okay, all right",
+  "pos": "na-adjective",
+  "roman": "daijoubu",
+  "freqRank": 109,
+  "example": {
+   "text": "大丈夫ですか。",
+   "translation": "Are you okay?",
+   "reading": "だいじょうぶですか。",
+   "roman": "daijoubu desu ka."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "だ",
+    "い",
+    "じょ",
+    "う",
+    "ぶ"
+   ],
+   "pattern": "LHHLLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-好き",
+  "order": 50,
+  "word": "好き",
+  "reading": "すき",
+  "gloss": "liked (好きです = I like)",
+  "pos": "na-adjective",
+  "roman": "suki",
+  "freqRank": 189,
+  "example": {
+   "text": "猫が好きです。",
+   "translation": "I like cats.",
+   "reading": "ねこがすきです。",
+   "roman": "neko ga suki desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "す",
+    "き"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-本当",
+  "order": 51,
+  "word": "本当",
+  "reading": "ほんとう",
+  "gloss": "truth, really",
+  "pos": "noun",
+  "roman": "hontou",
+  "freqRank": 117,
+  "example": {
+   "text": "本当ですか。",
+   "translation": "Really?",
+   "reading": "ほんとうですか。",
+   "roman": "hontou desu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ほ",
+    "ん",
+    "と",
+    "う"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-ここ",
+  "order": 52,
+  "word": "ここ",
+  "reading": "ここ",
+  "gloss": "here",
+  "pos": "pronoun",
+  "roman": "koko",
+  "freqRank": 56,
+  "example": {
+   "text": "ここに座ってください。",
+   "translation": "Please sit here.",
+   "reading": "ここにすわってください。",
+   "roman": "koko ni suwatte kudasai."
+  }
+ },
+ {
+  "id": "ja-そこ",
+  "order": 53,
+  "word": "そこ",
+  "reading": "そこ",
+  "gloss": "there (near you)",
+  "pos": "pronoun",
+  "roman": "soko",
+  "freqRank": 142,
+  "example": {
+   "text": "そこに置いてください。",
+   "translation": "Please put it there.",
+   "reading": "そこにおいてください。",
+   "roman": "soko ni oite kudasai."
+  }
+ },
+ {
+  "id": "ja-あそこ",
+  "order": 54,
+  "word": "あそこ",
+  "reading": "あそこ",
+  "gloss": "over there",
+  "pos": "pronoun",
+  "roman": "asoko",
+  "freqRank": 533,
+  "example": {
+   "text": "あそこにコンビニがあります。",
+   "translation": "There's a convenience store over there.",
+   "reading": "あそこにコンビニがあります。",
+   "roman": "asoko ni konbini ga arimasu."
+  }
+ },
+ {
+  "id": "ja-どこ",
+  "order": 55,
+  "word": "どこ",
+  "reading": "どこ",
+  "gloss": "where",
+  "pos": "pronoun",
+  "roman": "doko",
+  "freqRank": 89,
+  "example": {
+   "text": "トイレはどこですか。",
+   "translation": "Where is the toilet?",
+   "reading": "トイレはどこですか。",
+   "roman": "toire wa doko desu ka."
+  }
+ },
+ {
+  "id": "ja-誰",
+  "order": 56,
+  "word": "誰",
+  "reading": "だれ",
+  "gloss": "who",
+  "pos": "pronoun",
+  "roman": "dare",
+  "freqRank": 62,
+  "example": {
+   "text": "あの人は誰ですか。",
+   "translation": "Who is that person?",
+   "reading": "あのひとはだれですか。",
+   "roman": "ano hito wa dare desu ka."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "だ",
+    "れ"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-どう",
+  "order": 57,
+  "word": "どう",
+  "reading": "どう",
+  "gloss": "how",
+  "pos": "adverb",
+  "roman": "dou",
+  "freqRank": 41,
+  "example": {
+   "text": "日本はどうですか。",
+   "translation": "How is Japan?",
+   "reading": "にほんはどうですか。",
+   "roman": "nihon wa dou desu ka."
+  }
+ },
+ {
+  "id": "ja-なぜ",
+  "order": 58,
+  "word": "なぜ",
+  "reading": "なぜ",
+  "gloss": "why",
+  "pos": "adverb",
+  "roman": "naze",
+  "freqRank": 115,
+  "example": {
+   "text": "なぜ遅れましたか。",
+   "translation": "Why were you late?",
+   "reading": "なぜおくれましたか。",
+   "roman": "naze okuremashita ka."
+  }
+ },
+ {
+  "id": "ja-いつ",
+  "order": 59,
+  "word": "いつ",
+  "reading": "いつ",
+  "gloss": "when",
+  "pos": "pronoun",
+  "roman": "itsu",
+  "freqRank": 137,
+  "example": {
+   "text": "誕生日はいつですか。",
+   "translation": "When is your birthday?",
+   "reading": "たんじょうびはいつですか。",
+   "roman": "tanjoubi wa itsu desu ka."
+  }
+ },
+ {
+  "id": "ja-もう",
+  "order": 60,
+  "word": "もう",
+  "reading": "もう",
+  "gloss": "already; anymore",
+  "pos": "adverb",
+  "roman": "mou",
+  "freqRank": 73,
+  "example": {
+   "text": "もう食べました。",
+   "translation": "I've already eaten.",
+   "reading": "もうたべました。",
+   "roman": "mou tabemashita."
+  }
+ },
+ {
+  "id": "ja-まだ",
+  "order": 61,
+  "word": "まだ",
+  "reading": "まだ",
+  "gloss": "still, not yet",
+  "pos": "adverb",
+  "roman": "mada",
+  "freqRank": 118,
+  "example": {
+   "text": "まだ分かりません。",
+   "translation": "I still don't know.",
+   "reading": "まだわかりません。",
+   "roman": "mada wakarimasen."
+  }
+ },
+ {
+  "id": "ja-ちょっと",
+  "order": 62,
+  "word": "ちょっと",
+  "reading": "ちょっと",
+  "gloss": "a little; a moment",
+  "pos": "adverb",
+  "roman": "chotto",
+  "freqRank": 135,
+  "example": {
+   "text": "ちょっと待って。",
+   "translation": "Wait a moment.",
+   "reading": "ちょっとまって。",
+   "roman": "chotto matte."
+  }
+ },
+ {
+  "id": "ja-とても",
+  "order": 63,
+  "word": "とても",
+  "reading": "とても",
+  "gloss": "very",
+  "pos": "adverb",
+  "roman": "totemo",
+  "freqRank": 283,
+  "example": {
+   "text": "とてもおいしいです。",
+   "translation": "It's very tasty.",
+   "reading": "とてもおいしいです。",
+   "roman": "totemo oishii desu."
+  }
+ },
+ {
+  "id": "ja-少し",
+  "order": 64,
+  "word": "少し",
+  "reading": "すこし",
+  "gloss": "a little",
+  "pos": "adverb",
+  "roman": "sukoshi",
+  "freqRank": 192,
+  "example": {
+   "text": "日本語を少し話します。",
+   "translation": "I speak a little Japanese.",
+   "reading": "にほんごをすこしはなします。",
+   "roman": "nihongo o sukoshi hanashimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "す",
+    "こ",
+    "し"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-一緒",
+  "order": 65,
+  "word": "一緒",
+  "reading": "いっしょ",
+  "gloss": "together (一緒に)",
+  "pos": "noun",
+  "roman": "issho",
+  "freqRank": 143,
+  "example": {
+   "text": "一緒に行きましょう。",
+   "translation": "Let's go together.",
+   "reading": "いっしょにいきましょう。",
+   "roman": "issho ni ikimashou."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "い",
+    "っ",
+    "しょ"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-家",
+  "order": 66,
+  "word": "家",
+  "reading": "いえ",
+  "gloss": "house, home",
+  "pos": "noun",
+  "roman": "ie",
+  "freqRank": 116,
+  "example": {
+   "text": "家に帰ります。",
+   "translation": "I'm going home.",
+   "reading": "いえにかえります。",
+   "roman": "ie ni kaerimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "い",
+    "え"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-友達",
+  "order": 67,
+  "word": "友達",
+  "reading": "ともだち",
+  "gloss": "friend",
+  "pos": "noun",
+  "roman": "tomodachi",
+  "freqRank": 325,
+  "example": {
+   "text": "友達と映画を見ました。",
+   "translation": "I watched a movie with a friend.",
+   "reading": "ともだちとえいがをみました。",
+   "roman": "tomodachi to eiga o mimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "と",
+    "も",
+    "だ",
+    "ち"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-先生",
+  "order": 68,
+  "word": "先生",
+  "reading": "せんせい",
+  "gloss": "teacher",
+  "pos": "noun",
+  "roman": "sensei",
+  "freqRank": 459,
+  "example": {
+   "text": "先生、質問があります。",
+   "translation": "Teacher, I have a question.",
+   "reading": "せんせい、しつもんがあります。",
+   "roman": "sensei, shitsumon ga arimasu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "せ",
+    "ん",
+    "せ",
+    "い"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-学生",
+  "order": 69,
+  "word": "学生",
+  "reading": "がくせい",
+  "gloss": "student",
+  "pos": "noun",
+  "roman": "gakusei",
+  "freqRank": 1911,
+  "example": {
+   "text": "私は大学生です。",
+   "translation": "I'm a university student.",
+   "reading": "わたしはだいがくせいです。",
+   "roman": "watashi wa daigakusei desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "が",
+    "く",
+    "せ",
+    "い"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-名前",
+  "order": 70,
+  "word": "名前",
+  "reading": "なまえ",
+  "gloss": "name",
+  "pos": "noun",
+  "roman": "namae",
+  "freqRank": 180,
+  "example": {
+   "text": "お名前は何ですか。",
+   "translation": "What's your name?",
+   "reading": "おなまえはなんですか。",
+   "roman": "onamae wa nan desu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "な",
+    "ま",
+    "え"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-仕事",
+  "order": 71,
+  "word": "仕事",
+  "reading": "しごと",
+  "gloss": "work, job",
+  "pos": "noun",
+  "roman": "shigoto",
+  "freqRank": 132,
+  "example": {
+   "text": "仕事は何ですか。",
+   "translation": "What's your job?",
+   "reading": "しごとはなんですか。",
+   "roman": "shigoto wa nan desu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "し",
+    "ご",
+    "と"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-会社",
+  "order": 72,
+  "word": "会社",
+  "reading": "かいしゃ",
+  "gloss": "company",
+  "pos": "noun",
+  "roman": "kaisha",
+  "freqRank": 464,
+  "example": {
+   "text": "会社に行きます。",
+   "translation": "I'm going to the office.",
+   "reading": "かいしゃにいきます。",
+   "roman": "kaisha ni ikimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "か",
+    "い",
+    "しゃ"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-電話",
+  "order": 73,
+  "word": "電話",
+  "reading": "でんわ",
+  "gloss": "telephone, phone call",
+  "pos": "noun",
+  "roman": "denwa",
+  "freqRank": 144,
+  "example": {
+   "text": "あとで電話します。",
+   "translation": "I'll call you later.",
+   "reading": "あとででんわします。",
+   "roman": "ato de denwa shimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "で",
+    "ん",
+    "わ"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-車",
+  "order": 74,
+  "word": "車",
+  "reading": "くるま",
+  "gloss": "car",
+  "pos": "noun",
+  "roman": "kuruma",
+  "freqRank": 155,
+  "example": {
+   "text": "車で行きます。",
+   "translation": "I'll go by car.",
+   "reading": "くるまでいきます。",
+   "roman": "kuruma de ikimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "く",
+    "る",
+    "ま"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-水",
+  "order": 75,
+  "word": "水",
+  "reading": "みず",
+  "gloss": "water",
+  "pos": "noun",
+  "roman": "mizu",
+  "freqRank": 485,
+  "example": {
+   "text": "水をください。",
+   "translation": "Water, please.",
+   "reading": "みずをください。",
+   "roman": "mizu o kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "み",
+    "ず"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-お金",
+  "order": 76,
+  "word": "お金",
+  "reading": "おかね",
+  "gloss": "money",
+  "pos": "noun",
+  "roman": "okane",
+  "freqRank": null,
+  "example": {
+   "text": "お金がありません。",
+   "translation": "I don't have money.",
+   "reading": "おかねがありません。",
+   "roman": "okane ga arimasen."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "お",
+    "か",
+    "ね"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-子供",
+  "order": 77,
+  "word": "子供",
+  "reading": "こども",
+  "gloss": "child",
+  "pos": "noun",
+  "roman": "kodomo",
+  "freqRank": 178,
+  "example": {
+   "text": "子供が二人います。",
+   "translation": "I have two children.",
+   "reading": "こどもがふたりいます。",
+   "roman": "kodomo ga futari imasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "こ",
+    "ど",
+    "も"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-男",
+  "order": 78,
+  "word": "男",
+  "reading": "おとこ",
+  "gloss": "man, male",
+  "pos": "noun",
+  "roman": "otoko",
+  "freqRank": 125,
+  "example": {
+   "text": "男の人が来ました。",
+   "translation": "A man came.",
+   "reading": "おとこのひとがきました。",
+   "roman": "otoko no hito ga kimashita."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "お",
+    "と",
+    "こ"
+   ],
+   "pattern": "LHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-女",
+  "order": 79,
+  "word": "女",
+  "reading": "おんな",
+  "gloss": "woman, female",
+  "pos": "noun",
+  "roman": "onna",
+  "freqRank": 221,
+  "example": {
+   "text": "女の子が歌っています。",
+   "translation": "A girl is singing.",
+   "reading": "おんなのこがうたっています。",
+   "roman": "onnanoko ga utatte imasu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "お",
+    "ん",
+    "な"
+   ],
+   "pattern": "LHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-父",
+  "order": 80,
+  "word": "父",
+  "reading": "ちち",
+  "gloss": "(my) father",
+  "pos": "noun",
+  "roman": "chichi",
+  "freqRank": 167,
+  "example": {
+   "text": "父は会社員です。",
+   "translation": "My father is an office worker.",
+   "reading": "ちちはかいしゃいんです。",
+   "roman": "chichi wa kaishain desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ち",
+    "ち"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-母",
+  "order": 81,
+  "word": "母",
+  "reading": "はは",
+  "gloss": "(my) mother",
+  "pos": "noun",
+  "roman": "haha",
+  "freqRank": 242,
+  "example": {
+   "text": "母は料理が上手です。",
+   "translation": "My mother is a good cook.",
+   "reading": "はははりょうりがじょうずです。",
+   "roman": "haha wa ryouri ga jouzu desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "は",
+    "は"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-家族",
+  "order": 82,
+  "word": "家族",
+  "reading": "かぞく",
+  "gloss": "family",
+  "pos": "noun",
+  "roman": "kazoku",
+  "freqRank": 237,
+  "example": {
+   "text": "家族は四人です。",
+   "translation": "There are four people in my family.",
+   "reading": "かぞくはよんにんです。",
+   "roman": "kazoku wa yonnin desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "か",
+    "ぞ",
+    "く"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-手",
+  "order": 83,
+  "word": "手",
+  "reading": "て",
+  "gloss": "hand",
+  "pos": "noun",
+  "roman": "te",
+  "freqRank": 133,
+  "example": {
+   "text": "手を洗ってください。",
+   "translation": "Please wash your hands.",
+   "reading": "てをあらってください。",
+   "roman": "te o aratte kudasai."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "て"
+   ],
+   "pattern": "HL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-目",
+  "order": 84,
+  "word": "目",
+  "reading": "め",
+  "gloss": "eye",
+  "pos": "noun",
+  "roman": "me",
+  "freqRank": 152,
+  "example": {
+   "text": "目が痛いです。",
+   "translation": "My eyes hurt.",
+   "reading": "めがいたいです。",
+   "roman": "me ga itai desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "め"
+   ],
+   "pattern": "HL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-頭",
+  "order": 85,
+  "word": "頭",
+  "reading": "あたま",
+  "gloss": "head",
+  "pos": "noun",
+  "roman": "atama",
+  "freqRank": 273,
+  "example": {
+   "text": "頭が痛いです。",
+   "translation": "I have a headache.",
+   "reading": "あたまがいたいです。",
+   "roman": "atama ga itai desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "あ",
+    "た",
+    "ま"
+   ],
+   "pattern": "LHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-気",
+  "order": 86,
+  "word": "気",
+  "reading": "き",
+  "gloss": "spirit, mood (気をつけて = take care)",
+  "pos": "noun",
+  "roman": "ki",
+  "freqRank": 106,
+  "example": {
+   "text": "気をつけてください。",
+   "translation": "Please be careful.",
+   "reading": "きをつけてください。",
+   "roman": "ki o tsukete kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "き"
+   ],
+   "pattern": "LH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-問題",
+  "order": 87,
+  "word": "問題",
+  "reading": "もんだい",
+  "gloss": "problem, question",
+  "pos": "noun",
+  "roman": "mondai",
+  "freqRank": 174,
+  "example": {
+   "text": "問題ありません。",
+   "translation": "No problem.",
+   "reading": "もんだいありません。",
+   "roman": "mondai arimasen."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "も",
+    "ん",
+    "だ",
+    "い"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-場所",
+  "order": 88,
+  "word": "場所",
+  "reading": "ばしょ",
+  "gloss": "place",
+  "pos": "noun",
+  "roman": "basho",
+  "freqRank": 165,
+  "example": {
+   "text": "いい場所ですね。",
+   "translation": "It's a nice place.",
+   "reading": "いいばしょですね。",
+   "roman": "ii basho desu ne."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ば",
+    "しょ"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-上",
+  "order": 89,
+  "word": "上",
+  "reading": "うえ",
+  "gloss": "above, on top",
+  "pos": "noun",
+  "roman": "ue",
+  "freqRank": 212,
+  "example": {
+   "text": "机の上に本があります。",
+   "translation": "There's a book on the desk.",
+   "reading": "つくえのうえにほんがあります。",
+   "roman": "tsukue no ue ni hon ga arimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "う",
+    "え"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-下",
+  "order": 90,
+  "word": "下",
+  "reading": "した",
+  "gloss": "below, under",
+  "pos": "noun",
+  "roman": "shita",
+  "freqRank": 320,
+  "example": {
+   "text": "椅子の下に猫がいます。",
+   "translation": "There's a cat under the chair.",
+   "reading": "いすのしたにねこがいます。",
+   "roman": "isu no shita ni neko ga imasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "し",
+    "た"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-中",
+  "order": 91,
+  "word": "中",
+  "reading": "なか",
+  "gloss": "inside, middle",
+  "pos": "noun",
+  "roman": "naka",
+  "freqRank": 98,
+  "example": {
+   "text": "かばんの中に何がありますか。",
+   "translation": "What's in the bag?",
+   "reading": "かばんのなかになにがありますか。",
+   "roman": "kaban no naka ni nani ga arimasu ka."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "な",
+    "か"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-外",
+  "order": 92,
+  "word": "外",
+  "reading": "そと",
+  "gloss": "outside",
+  "pos": "noun",
+  "roman": "soto",
+  "freqRank": 240,
+  "example": {
+   "text": "外は寒いです。",
+   "translation": "It's cold outside.",
+   "reading": "そとはさむいです。",
+   "roman": "soto wa samui desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "そ",
+    "と"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-前",
+  "order": 93,
+  "word": "前",
+  "reading": "まえ",
+  "gloss": "front, before",
+  "pos": "noun",
+  "roman": "mae",
+  "freqRank": 97,
+  "example": {
+   "text": "駅の前で会いましょう。",
+   "translation": "Let's meet in front of the station.",
+   "reading": "えきのまえであいましょう。",
+   "roman": "eki no mae de aimashou."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ま",
+    "え"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-後",
+  "order": 94,
+  "word": "後",
+  "reading": "あと",
+  "gloss": "after, later",
+  "pos": "noun",
+  "roman": "ato",
+  "freqRank": 140,
+  "example": {
+   "text": "仕事の後で飲みましょう。",
+   "translation": "Let's have a drink after work.",
+   "reading": "しごとのあとでのみましょう。",
+   "roman": "shigoto no ato de nomimashou."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "あ",
+    "と"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-次",
+  "order": 95,
+  "word": "次",
+  "reading": "つぎ",
+  "gloss": "next",
+  "pos": "noun",
+  "roman": "tsugi",
+  "freqRank": 260,
+  "example": {
+   "text": "次の駅で降ります。",
+   "translation": "I'll get off at the next station.",
+   "reading": "つぎのえきでおります。",
+   "roman": "tsugi no eki de orimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "つ",
+    "ぎ"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-大きい",
+  "order": 96,
+  "word": "大きい",
+  "reading": "おおきい",
+  "gloss": "big",
+  "pos": "i-adjective",
+  "roman": "ookii",
+  "freqRank": null,
+  "example": {
+   "text": "この家は大きいです。",
+   "translation": "This house is big.",
+   "reading": "このいえはおおきいです。",
+   "roman": "kono ie wa ookii desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "お",
+    "お",
+    "き",
+    "い"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-小さい",
+  "order": 97,
+  "word": "小さい",
+  "reading": "ちいさい",
+  "gloss": "small",
+  "pos": "i-adjective",
+  "roman": "chiisai",
+  "freqRank": null,
+  "example": {
+   "text": "小さい犬が好きです。",
+   "translation": "I like small dogs.",
+   "reading": "ちいさいいぬがすきです。",
+   "roman": "chiisai inu ga suki desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "ち",
+    "い",
+    "さ",
+    "い"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-新しい",
+  "order": 98,
+  "word": "新しい",
+  "reading": "あたらしい",
+  "gloss": "new",
+  "pos": "i-adjective",
+  "roman": "atarashii",
+  "freqRank": null,
+  "example": {
+   "text": "新しい靴を買いました。",
+   "translation": "I bought new shoes.",
+   "reading": "あたらしいくつをかいました。",
+   "roman": "atarashii kutsu o kaimashita."
+  },
+  "pitch": {
+   "downstep": 4,
+   "moras": [
+    "あ",
+    "た",
+    "ら",
+    "し",
+    "い"
+   ],
+   "pattern": "LHHHLL",
+   "label": "Nakadaka: drops after mora 4"
+  }
+ },
+ {
+  "id": "ja-古い",
+  "order": 99,
+  "word": "古い",
+  "reading": "ふるい",
+  "gloss": "old (things)",
+  "pos": "i-adjective",
+  "roman": "furui",
+  "freqRank": null,
+  "example": {
+   "text": "この町は古いです。",
+   "translation": "This town is old.",
+   "reading": "このまちはふるいです。",
+   "roman": "kono machi wa furui desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ふ",
+    "る",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-高い",
+  "order": 100,
+  "word": "高い",
+  "reading": "たかい",
+  "gloss": "expensive; tall, high",
+  "pos": "i-adjective",
+  "roman": "takai",
+  "freqRank": null,
+  "example": {
+   "text": "このかばんは高いです。",
+   "translation": "This bag is expensive.",
+   "reading": "このかばんはたかいです。",
+   "roman": "kono kaban wa takai desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "た",
+    "か",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-安い",
+  "order": 101,
+  "word": "安い",
+  "reading": "やすい",
+  "gloss": "cheap",
+  "pos": "i-adjective",
+  "roman": "yasui",
+  "freqRank": null,
+  "example": {
+   "text": "この店は安いです。",
+   "translation": "This shop is cheap.",
+   "reading": "このみせはやすいです。",
+   "roman": "kono mise wa yasui desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "や",
+    "す",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-多い",
+  "order": 102,
+  "word": "多い",
+  "reading": "おおい",
+  "gloss": "many, a lot",
+  "pos": "i-adjective",
+  "roman": "ooi",
+  "freqRank": null,
+  "example": {
+   "text": "東京は人が多いです。",
+   "translation": "Tokyo has a lot of people.",
+   "reading": "とうきょうはひとがおおいです。",
+   "roman": "toukyou wa hito ga ooi desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "お",
+    "お",
+    "い"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-少ない",
+  "order": 103,
+  "word": "少ない",
+  "reading": "すくない",
+  "gloss": "few",
+  "pos": "i-adjective",
+  "roman": "sukunai",
+  "freqRank": null,
+  "example": {
+   "text": "時間が少ないです。",
+   "translation": "There's little time.",
+   "reading": "じかんがすくないです。",
+   "roman": "jikan ga sukunai desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "す",
+    "く",
+    "な",
+    "い"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-早い",
+  "order": 104,
+  "word": "早い",
+  "reading": "はやい",
+  "gloss": "early; fast",
+  "pos": "i-adjective",
+  "roman": "hayai",
+  "freqRank": null,
+  "example": {
+   "text": "朝が早いです。",
+   "translation": "I get up early.",
+   "reading": "あさがはやいです。",
+   "roman": "asa ga hayai desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "は",
+    "や",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-おいしい",
+  "order": 105,
+  "word": "おいしい",
+  "reading": "おいしい",
+  "gloss": "delicious",
+  "pos": "i-adjective",
+  "roman": "oishii",
+  "freqRank": null,
+  "example": {
+   "text": "このラーメンはおいしいです。",
+   "translation": "This ramen is delicious.",
+   "reading": "このラーメンはおいしいです。",
+   "roman": "kono raamen wa oishii desu."
+  }
+ },
+ {
+  "id": "ja-楽しい",
+  "order": 106,
+  "word": "楽しい",
+  "reading": "たのしい",
+  "gloss": "fun",
+  "pos": "i-adjective",
+  "roman": "tanoshii",
+  "freqRank": null,
+  "example": {
+   "text": "旅行は楽しかったです。",
+   "translation": "The trip was fun.",
+   "reading": "りょこうはたのしかったです。",
+   "roman": "ryokou ha tanoshikatta desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "た",
+    "の",
+    "し",
+    "い"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-難しい",
+  "order": 107,
+  "word": "難しい",
+  "reading": "むずかしい",
+  "gloss": "difficult",
+  "pos": "i-adjective",
+  "roman": "muzukashii",
+  "freqRank": null,
+  "example": {
+   "text": "漢字は難しいです。",
+   "translation": "Kanji is difficult.",
+   "reading": "かんじはむずかしいです。",
+   "roman": "kanji wa muzukashii desu."
+  },
+  "pitch": {
+   "downstep": 4,
+   "moras": [
+    "む",
+    "ず",
+    "か",
+    "し",
+    "い"
+   ],
+   "pattern": "LHHHLL",
+   "label": "Nakadaka: drops after mora 4"
+  }
+ },
+ {
+  "id": "ja-簡単",
+  "order": 108,
+  "word": "簡単",
+  "reading": "かんたん",
+  "gloss": "easy, simple",
+  "pos": "na-adjective",
+  "roman": "kantan",
+  "freqRank": 498,
+  "example": {
+   "text": "このテストは簡単です。",
+   "translation": "This test is easy.",
+   "reading": "このテストはかんたんです。",
+   "roman": "kono tesuto wa kantan desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "か",
+    "ん",
+    "た",
+    "ん"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-元気",
+  "order": 109,
+  "word": "元気",
+  "reading": "げんき",
+  "gloss": "healthy, energetic",
+  "pos": "na-adjective",
+  "roman": "genki",
+  "freqRank": 479,
+  "example": {
+   "text": "お元気ですか。",
+   "translation": "How are you?",
+   "reading": "おげんきですか。",
+   "roman": "ogenki desu ka."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "げ",
+    "ん",
+    "き"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-暑い",
+  "order": 110,
+  "word": "暑い",
+  "reading": "あつい",
+  "gloss": "hot (weather)",
+  "pos": "i-adjective",
+  "roman": "atsui",
+  "freqRank": null,
+  "example": {
+   "text": "今日はとても暑いです。",
+   "translation": "It's very hot today.",
+   "reading": "きょうはとてもあついです。",
+   "roman": "kyou wa totemo atsui desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "あ",
+    "つ",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-寒い",
+  "order": 111,
+  "word": "寒い",
+  "reading": "さむい",
+  "gloss": "cold (weather)",
+  "pos": "i-adjective",
+  "roman": "samui",
+  "freqRank": null,
+  "example": {
+   "text": "冬は寒いです。",
+   "translation": "Winter is cold.",
+   "reading": "ふゆはさむいです。",
+   "roman": "fuyu wa samui desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "さ",
+    "む",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-忙しい",
+  "order": 112,
+  "word": "忙しい",
+  "reading": "いそがしい",
+  "gloss": "busy",
+  "pos": "i-adjective",
+  "roman": "isogashii",
+  "freqRank": null,
+  "example": {
+   "text": "今週は忙しいです。",
+   "translation": "I'm busy this week.",
+   "reading": "こんしゅうはいそがしいです。",
+   "roman": "konshuu wa isogashii desu."
+  },
+  "pitch": {
+   "downstep": 4,
+   "moras": [
+    "い",
+    "そ",
+    "が",
+    "し",
+    "い"
+   ],
+   "pattern": "LHHHLL",
+   "label": "Nakadaka: drops after mora 4"
+  }
+ },
+ {
+  "id": "ja-欲しい",
+  "order": 113,
+  "word": "欲しい",
+  "reading": "ほしい",
+  "gloss": "wanted (欲しいです = I want)",
+  "pos": "i-adjective",
+  "roman": "hoshii",
+  "freqRank": null,
+  "example": {
+   "text": "新しいパソコンが欲しいです。",
+   "translation": "I want a new computer.",
+   "reading": "あたらしいパソコンがほしいです。",
+   "roman": "atarashii pasokon ga hoshii desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ほ",
+    "し",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-帰る",
+  "order": 114,
+  "word": "帰る",
+  "reading": "かえる",
+  "gloss": "to return home",
+  "pos": "verb",
+  "roman": "kaeru",
+  "freqRank": 32957,
+  "example": {
+   "text": "何時に帰りますか。",
+   "translation": "What time will you go home?",
+   "reading": "なんじにかえりますか。",
+   "roman": "nanji ni kaerimasu ka."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "か",
+    "え",
+    "る"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-入る",
+  "order": 115,
+  "word": "入る",
+  "reading": "はいる",
+  "gloss": "to enter",
+  "pos": "verb",
+  "roman": "hairu",
+  "freqRank": null,
+  "example": {
+   "text": "部屋に入ってください。",
+   "translation": "Please come into the room.",
+   "reading": "へやにはいってください。",
+   "roman": "heya ni haitte kudasai."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "は",
+    "い",
+    "る"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-出る",
+  "order": 116,
+  "word": "出る",
+  "reading": "でる",
+  "gloss": "to leave, to go out",
+  "pos": "verb",
+  "roman": "deru",
+  "freqRank": null,
+  "example": {
+   "text": "七時に家を出ます。",
+   "translation": "I leave home at seven.",
+   "reading": "ななじにいえをでます。",
+   "roman": "nana ji ni ie o demasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "で",
+    "る"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-会う",
+  "order": 117,
+  "word": "会う",
+  "reading": "あう",
+  "gloss": "to meet",
+  "pos": "verb",
+  "roman": "au",
+  "freqRank": null,
+  "example": {
+   "text": "駅で友達に会います。",
+   "translation": "I'm meeting a friend at the station.",
+   "reading": "えきでともだちにあいます。",
+   "roman": "eki de tomodachi ni aimasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "あ",
+    "う"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-使う",
+  "order": 118,
+  "word": "使う",
+  "reading": "つかう",
+  "gloss": "to use",
+  "pos": "verb",
+  "roman": "tsukau",
+  "freqRank": null,
+  "example": {
+   "text": "このペンを使ってもいいですか。",
+   "translation": "May I use this pen?",
+   "reading": "このペンをつかってもいいですか。",
+   "roman": "kono pen o tsukatte mo ii desu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "つ",
+    "か",
+    "う"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-買う",
+  "order": 119,
+  "word": "買う",
+  "reading": "かう",
+  "gloss": "to buy",
+  "pos": "verb",
+  "roman": "kau",
+  "freqRank": null,
+  "example": {
+   "text": "パンを買いました。",
+   "translation": "I bought bread.",
+   "reading": "パンをかいました。",
+   "roman": "pan o kaimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "か",
+    "う"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-作る",
+  "order": 120,
+  "word": "作る",
+  "reading": "つくる",
+  "gloss": "to make",
+  "pos": "verb",
+  "roman": "tsukuru",
+  "freqRank": null,
+  "example": {
+   "text": "母が晩ご飯を作ります。",
+   "translation": "Mum makes dinner.",
+   "reading": "ははがばんごはんをつくります。",
+   "roman": "haha ga bangohan o tsukurimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "つ",
+    "く",
+    "る"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-書く",
+  "order": 121,
+  "word": "書く",
+  "reading": "かく",
+  "gloss": "to write",
+  "pos": "verb",
+  "roman": "kaku",
+  "freqRank": null,
+  "example": {
+   "text": "名前を書いてください。",
+   "translation": "Please write your name.",
+   "reading": "なまえをかいてください。",
+   "roman": "namae o kaite kudasai."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "か",
+    "く"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-読む",
+  "order": 122,
+  "word": "読む",
+  "reading": "よむ",
+  "gloss": "to read",
+  "pos": "verb",
+  "roman": "yomu",
+  "freqRank": null,
+  "example": {
+   "text": "毎晩本を読みます。",
+   "translation": "I read a book every night.",
+   "reading": "まいばんほんをよみます。",
+   "roman": "maiban hon o yomimasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "よ",
+    "む"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-寝る",
+  "order": 123,
+  "word": "寝る",
+  "reading": "ねる",
+  "gloss": "to sleep, to go to bed",
+  "pos": "verb",
+  "roman": "neru",
+  "freqRank": null,
+  "example": {
+   "text": "十一時に寝ます。",
+   "translation": "I go to bed at eleven.",
+   "reading": "じゅういちじにねます。",
+   "roman": "juu ichi ji ni nemasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ね",
+    "る"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-起きる",
+  "order": 124,
+  "word": "起きる",
+  "reading": "おきる",
+  "gloss": "to wake up, to get up",
+  "pos": "verb",
+  "roman": "okiru",
+  "freqRank": null,
+  "example": {
+   "text": "毎朝六時に起きます。",
+   "translation": "I get up at six every morning.",
+   "reading": "まいあさろくじにおきます。",
+   "roman": "maiasa roku ji ni okimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "お",
+    "き",
+    "る"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-働く",
+  "order": 125,
+  "word": "働く",
+  "reading": "はたらく",
+  "gloss": "to work",
+  "pos": "verb",
+  "roman": "hataraku",
+  "freqRank": null,
+  "example": {
+   "text": "銀行で働いています。",
+   "translation": "I work at a bank.",
+   "reading": "ぎんこうではたらいています。",
+   "roman": "ginkou de hataraite imasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "は",
+    "た",
+    "ら",
+    "く"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-住む",
+  "order": 126,
+  "word": "住む",
+  "reading": "すむ",
+  "gloss": "to live (住んでいます)",
+  "pos": "verb",
+  "roman": "sumu",
+  "freqRank": null,
+  "example": {
+   "text": "メルボルンに住んでいます。",
+   "translation": "I live in Melbourne.",
+   "reading": "メルボルンにすんでいます。",
+   "roman": "meruborun ni sunde imasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "す",
+    "む"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-持つ",
+  "order": 127,
+  "word": "持つ",
+  "reading": "もつ",
+  "gloss": "to hold, to have",
+  "pos": "verb",
+  "roman": "motsu",
+  "freqRank": null,
+  "example": {
+   "text": "傘を持っていますか。",
+   "translation": "Do you have an umbrella?",
+   "reading": "かさをもっていますか。",
+   "roman": "kasa o motte imasu ka."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "も",
+    "つ"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-教える",
+  "order": 128,
+  "word": "教える",
+  "reading": "おしえる",
+  "gloss": "to teach, to tell",
+  "pos": "verb",
+  "roman": "oshieru",
+  "freqRank": null,
+  "example": {
+   "text": "道を教えてください。",
+   "translation": "Please tell me the way.",
+   "reading": "みちをおしえてください。",
+   "roman": "michi o oshiete kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "お",
+    "し",
+    "え",
+    "る"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-勉強",
+  "order": 129,
+  "word": "勉強",
+  "reading": "べんきょう",
+  "gloss": "study (勉強する = to study)",
+  "pos": "noun",
+  "roman": "benkyou",
+  "freqRank": 1754,
+  "example": {
+   "text": "毎日日本語を勉強します。",
+   "translation": "I study Japanese every day.",
+   "reading": "まいにちにほんごをべんきょうします。",
+   "roman": "mainichi nihongo o benkyou shimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "べ",
+    "ん",
+    "きょ",
+    "う"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-始める",
+  "order": 130,
+  "word": "始める",
+  "reading": "はじめる",
+  "gloss": "to begin (something)",
+  "pos": "verb",
+  "roman": "hajimeru",
+  "freqRank": null,
+  "example": {
+   "text": "仕事を始めましょう。",
+   "translation": "Let's start work.",
+   "reading": "しごとをはじめましょう。",
+   "roman": "shigoto o hajimemashou."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "は",
+    "じ",
+    "め",
+    "る"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-終わる",
+  "order": 131,
+  "word": "終わる",
+  "reading": "おわる",
+  "gloss": "to end",
+  "pos": "verb",
+  "roman": "owaru",
+  "freqRank": null,
+  "example": {
+   "text": "授業は三時に終わります。",
+   "translation": "Class ends at three.",
+   "reading": "じゅぎょうはさんじにおわります。",
+   "roman": "jugyou wa san ji ni owarimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "お",
+    "わ",
+    "る"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-死ぬ",
+  "order": 132,
+  "word": "死ぬ",
+  "reading": "しぬ",
+  "gloss": "to die",
+  "pos": "verb",
+  "roman": "shinu",
+  "freqRank": null,
+  "example": {
+   "text": "その花は死んでしまいました。",
+   "translation": "That flower died.",
+   "reading": "そのはなはしんでしまいました。",
+   "roman": "sono hana wa shinde shimaimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "し",
+    "ぬ"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-探す",
+  "order": 133,
+  "word": "探す",
+  "reading": "さがす",
+  "gloss": "to look for",
+  "pos": "verb",
+  "roman": "sagasu",
+  "freqRank": null,
+  "example": {
+   "text": "鍵を探しています。",
+   "translation": "I'm looking for my keys.",
+   "reading": "かぎをさがしています。",
+   "roman": "kagi o sagashite imasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "さ",
+    "が",
+    "す"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-見つける",
+  "order": 134,
+  "word": "見つける",
+  "reading": "みつける",
+  "gloss": "to find",
+  "pos": "verb",
+  "roman": "mitsukeru",
+  "freqRank": null,
+  "example": {
+   "text": "いいレストランを見つけました。",
+   "translation": "I found a good restaurant.",
+   "reading": "いいレストランをみつけました。",
+   "roman": "ii resutoran o mitsukemashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "み",
+    "つ",
+    "け",
+    "る"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-考える",
+  "order": 135,
+  "word": "考える",
+  "reading": "かんがえる",
+  "gloss": "to think about, to consider",
+  "pos": "verb",
+  "roman": "kangaeru",
+  "freqRank": null,
+  "example": {
+   "text": "ちょっと考えます。",
+   "translation": "I'll think about it a bit.",
+   "reading": "ちょっとかんがえます。",
+   "roman": "chotto kangaemasu."
+  },
+  "pitch": {
+   "downstep": 4,
+   "moras": [
+    "か",
+    "ん",
+    "が",
+    "え",
+    "る"
+   ],
+   "pattern": "LHHHLL",
+   "label": "Nakadaka: drops after mora 4"
+  }
+ },
+ {
+  "id": "ja-忘れる",
+  "order": 136,
+  "word": "忘れる",
+  "reading": "わすれる",
+  "gloss": "to forget",
+  "pos": "verb",
+  "roman": "wasureru",
+  "freqRank": null,
+  "example": {
+   "text": "宿題を忘れました。",
+   "translation": "I forgot my homework.",
+   "reading": "しゅくだいをわすれました。",
+   "roman": "shukudai o wasuremashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "わ",
+    "す",
+    "れ",
+    "る"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-覚える",
+  "order": 137,
+  "word": "覚える",
+  "reading": "おぼえる",
+  "gloss": "to memorise, to remember",
+  "pos": "verb",
+  "roman": "oboeru",
+  "freqRank": null,
+  "example": {
+   "text": "新しい言葉を覚えます。",
+   "translation": "I memorise new words.",
+   "reading": "あたらしいことばをおぼえます。",
+   "roman": "atarashii kotoba o oboemasu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "お",
+    "ぼ",
+    "え",
+    "る"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-休む",
+  "order": 138,
+  "word": "休む",
+  "reading": "やすむ",
+  "gloss": "to rest, to take a day off",
+  "pos": "verb",
+  "roman": "yasumu",
+  "freqRank": null,
+  "example": {
+   "text": "今日は休みます。",
+   "translation": "I'm taking today off.",
+   "reading": "きょうはやすみます。",
+   "roman": "kyou wa yasumimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "や",
+    "す",
+    "む"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-遊ぶ",
+  "order": 139,
+  "word": "遊ぶ",
+  "reading": "あそぶ",
+  "gloss": "to play, to hang out",
+  "pos": "verb",
+  "roman": "asobu",
+  "freqRank": null,
+  "example": {
+   "text": "週末に友達と遊びます。",
+   "translation": "I hang out with friends on weekends.",
+   "reading": "しゅうまつにともだちとあそびます。",
+   "roman": "shuumatsu ni tomodachi to asobimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "あ",
+    "そ",
+    "ぶ"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-歩く",
+  "order": 140,
+  "word": "歩く",
+  "reading": "あるく",
+  "gloss": "to walk",
+  "pos": "verb",
+  "roman": "aruku",
+  "freqRank": null,
+  "example": {
+   "text": "駅まで歩きます。",
+   "translation": "I walk to the station.",
+   "reading": "えきまであるきます。",
+   "roman": "eki made arukimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "あ",
+    "る",
+    "く"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-乗る",
+  "order": 141,
+  "word": "乗る",
+  "reading": "のる",
+  "gloss": "to ride, to get on",
+  "pos": "verb",
+  "roman": "noru",
+  "freqRank": null,
+  "example": {
+   "text": "電車に乗ります。",
+   "translation": "I take the train.",
+   "reading": "でんしゃにのります。",
+   "roman": "densha ni norimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "の",
+    "る"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-降りる",
+  "order": 142,
+  "word": "降りる",
+  "reading": "おりる",
+  "gloss": "to get off",
+  "pos": "verb",
+  "roman": "oriru",
+  "freqRank": null,
+  "example": {
+   "text": "次の駅で降ります。",
+   "translation": "I get off at the next station.",
+   "reading": "つぎのえきでおります。",
+   "roman": "tsugi no eki de orimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "お",
+    "り",
+    "る"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-着る",
+  "order": 143,
+  "word": "着る",
+  "reading": "きる",
+  "gloss": "to wear (upper body)",
+  "pos": "verb",
+  "roman": "kiru",
+  "freqRank": null,
+  "example": {
+   "text": "コートを着てください。",
+   "translation": "Please put on a coat.",
+   "reading": "コートをきてください。",
+   "roman": "kooto o kite kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "き",
+    "る"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-開ける",
+  "order": 144,
+  "word": "開ける",
+  "reading": "あける",
+  "gloss": "to open",
+  "pos": "verb",
+  "roman": "akeru",
+  "freqRank": null,
+  "example": {
+   "text": "窓を開けてもいいですか。",
+   "translation": "May I open the window?",
+   "reading": "まどをあけてもいいですか。",
+   "roman": "mado o akete mo ii desu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "あ",
+    "け",
+    "る"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-閉める",
+  "order": 145,
+  "word": "閉める",
+  "reading": "しめる",
+  "gloss": "to close",
+  "pos": "verb",
+  "roman": "shimeru",
+  "freqRank": null,
+  "example": {
+   "text": "ドアを閉めてください。",
+   "translation": "Please close the door.",
+   "reading": "ドアをしめてください。",
+   "roman": "doa o shimete kudasai."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "し",
+    "め",
+    "る"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-呼ぶ",
+  "order": 146,
+  "word": "呼ぶ",
+  "reading": "よぶ",
+  "gloss": "to call",
+  "pos": "verb",
+  "roman": "yobu",
+  "freqRank": null,
+  "example": {
+   "text": "タクシーを呼びます。",
+   "translation": "I'll call a taxi.",
+   "reading": "タクシーをよびます。",
+   "roman": "takushii o yobimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "よ",
+    "ぶ"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-助ける",
+  "order": 147,
+  "word": "助ける",
+  "reading": "たすける",
+  "gloss": "to help, to save",
+  "pos": "verb",
+  "roman": "tasukeru",
+  "freqRank": null,
+  "example": {
+   "text": "助けてください。",
+   "translation": "Please help me.",
+   "reading": "たすけてください。",
+   "roman": "tasukete kudasai."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "た",
+    "す",
+    "け",
+    "る"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-手伝う",
+  "order": 148,
+  "word": "手伝う",
+  "reading": "てつだう",
+  "gloss": "to help (with a task)",
+  "pos": "verb",
+  "roman": "tetsudau",
+  "freqRank": null,
+  "example": {
+   "text": "手伝いましょうか。",
+   "translation": "Shall I help?",
+   "reading": "てつだいましょうか。",
+   "roman": "tetsudaimashou ka."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "て",
+    "つ",
+    "だ",
+    "う"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-頑張る",
+  "order": 149,
+  "word": "頑張る",
+  "reading": "がんばる",
+  "gloss": "to do one's best",
+  "pos": "verb",
+  "roman": "ganbaru",
+  "freqRank": null,
+  "example": {
+   "text": "明日のテスト、頑張ってね。",
+   "translation": "Good luck on tomorrow's test.",
+   "reading": "あしたのテスト、がんばってね。",
+   "roman": "ashita no tesuto, ganbatte ne."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "が",
+    "ん",
+    "ば",
+    "る"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-嫌い",
+  "order": 150,
+  "word": "嫌い",
+  "reading": "きらい",
+  "gloss": "disliked",
+  "pos": "na-adjective",
+  "roman": "kirai",
+  "freqRank": 738,
+  "example": {
+   "text": "虫が嫌いです。",
+   "translation": "I don't like bugs.",
+   "reading": "むしがきらいです。",
+   "roman": "mushi ga kirai desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "き",
+    "ら",
+    "い"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-上手",
+  "order": 151,
+  "word": "上手",
+  "reading": "じょうず",
+  "gloss": "skilful, good at",
+  "pos": "na-adjective",
+  "roman": "jouzu",
+  "freqRank": 603,
+  "example": {
+   "text": "日本語が上手ですね。",
+   "translation": "Your Japanese is good.",
+   "reading": "にほんごがじょうずですね。",
+   "roman": "nihongo ga jouzu desu ne."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "じょ",
+    "う",
+    "ず"
+   ],
+   "pattern": "LHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-下手",
+  "order": 152,
+  "word": "下手",
+  "reading": "へた",
+  "gloss": "unskilful, bad at",
+  "pos": "na-adjective",
+  "roman": "heta",
+  "freqRank": 3685,
+  "example": {
+   "text": "歌が下手です。",
+   "translation": "I'm bad at singing.",
+   "reading": "うたがへたです。",
+   "roman": "uta ga heta desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "へ",
+    "た"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-静か",
+  "order": 153,
+  "word": "静か",
+  "reading": "しずか",
+  "gloss": "quiet",
+  "pos": "na-adjective",
+  "roman": "shizuka",
+  "freqRank": 656,
+  "example": {
+   "text": "この公園は静かです。",
+   "translation": "This park is quiet.",
+   "reading": "このこうえんはしずかです。",
+   "roman": "kono kouen wa shizuka desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "し",
+    "ず",
+    "か"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-きれい",
+  "order": 154,
+  "word": "きれい",
+  "reading": "きれい",
+  "gloss": "pretty; clean",
+  "pos": "na-adjective",
+  "roman": "kirei",
+  "freqRank": 1171,
+  "example": {
+   "text": "桜がきれいです。",
+   "translation": "The cherry blossoms are beautiful.",
+   "reading": "さくらがきれいです。",
+   "roman": "sakura ga kirei desu."
+  }
+ },
+ {
+  "id": "ja-有名",
+  "order": 155,
+  "word": "有名",
+  "reading": "ゆうめい",
+  "gloss": "famous",
+  "pos": "na-adjective",
+  "roman": "yuumei",
+  "freqRank": 1433,
+  "example": {
+   "text": "この店は有名です。",
+   "translation": "This shop is famous.",
+   "reading": "このみせはゆうめいです。",
+   "roman": "kono mise wa yuumei desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ゆ",
+    "う",
+    "め",
+    "い"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-便利",
+  "order": 156,
+  "word": "便利",
+  "reading": "べんり",
+  "gloss": "convenient",
+  "pos": "na-adjective",
+  "roman": "benri",
+  "freqRank": 5592,
+  "example": {
+   "text": "電車は便利です。",
+   "translation": "Trains are convenient.",
+   "reading": "でんしゃはべんりです。",
+   "roman": "densha wa benri desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "べ",
+    "ん",
+    "り"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-大切",
+  "order": 157,
+  "word": "大切",
+  "reading": "たいせつ",
+  "gloss": "important, precious",
+  "pos": "na-adjective",
+  "roman": "taisetsu",
+  "freqRank": 972,
+  "example": {
+   "text": "家族は大切です。",
+   "translation": "Family is important.",
+   "reading": "かぞくはたいせつです。",
+   "roman": "kazoku wa taisetsu desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "た",
+    "い",
+    "せ",
+    "つ"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-必要",
+  "order": 158,
+  "word": "必要",
+  "reading": "ひつよう",
+  "gloss": "necessary",
+  "pos": "na-adjective",
+  "roman": "hitsuyou",
+  "freqRank": 99,
+  "example": {
+   "text": "パスポートが必要です。",
+   "translation": "You need a passport.",
+   "reading": "パスポートがひつようです。",
+   "roman": "pasupooto ga hitsuyou desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ひ",
+    "つ",
+    "よ",
+    "う"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-同じ",
+  "order": 159,
+  "word": "同じ",
+  "reading": "おなじ",
+  "gloss": "same",
+  "pos": "adjective",
+  "roman": "onaji",
+  "freqRank": 171,
+  "example": {
+   "text": "同じものをください。",
+   "translation": "The same, please.",
+   "reading": "おなじものをください。",
+   "roman": "onaji mono o kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "お",
+    "な",
+    "じ"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-全部",
+  "order": 160,
+  "word": "全部",
+  "reading": "ぜんぶ",
+  "gloss": "all, everything",
+  "pos": "noun",
+  "roman": "zenbu",
+  "freqRank": 269,
+  "example": {
+   "text": "全部でいくらですか。",
+   "translation": "How much is it altogether?",
+   "reading": "ぜんぶでいくらですか。",
+   "roman": "zenbu de ikura desu ka."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ぜ",
+    "ん",
+    "ぶ"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-みんな",
+  "order": 161,
+  "word": "みんな",
+  "reading": "みんな",
+  "gloss": "everyone",
+  "pos": "pronoun",
+  "roman": "minna",
+  "freqRank": 166,
+  "example": {
+   "text": "みんなで食べましょう。",
+   "translation": "Let's all eat together.",
+   "reading": "みんなでたべましょう。",
+   "roman": "minna de tabemashou."
+  }
+ },
+ {
+  "id": "ja-自分",
+  "order": 162,
+  "word": "自分",
+  "reading": "じぶん",
+  "gloss": "oneself",
+  "pos": "pronoun",
+  "roman": "jibun",
+  "freqRank": 111,
+  "example": {
+   "text": "自分でやります。",
+   "translation": "I'll do it myself.",
+   "reading": "じぶんでやります。",
+   "roman": "jibun de yarimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "じ",
+    "ぶ",
+    "ん"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-世界",
+  "order": 163,
+  "word": "世界",
+  "reading": "せかい",
+  "gloss": "world",
+  "pos": "noun",
+  "roman": "sekai",
+  "freqRank": 211,
+  "example": {
+   "text": "世界を旅行したいです。",
+   "translation": "I want to travel the world.",
+   "reading": "せかいをりょこうしたいです。",
+   "roman": "sekai o ryokou shitai desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "せ",
+    "か",
+    "い"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-言葉",
+  "order": 164,
+  "word": "言葉",
+  "reading": "ことば",
+  "gloss": "word, language",
+  "pos": "noun",
+  "roman": "kotoba",
+  "freqRank": 430,
+  "example": {
+   "text": "この言葉の意味は何ですか。",
+   "translation": "What does this word mean?",
+   "reading": "このことばのいみはなんですか。",
+   "roman": "kono kotoba no imi wa nan desu ka."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "こ",
+    "と",
+    "ば"
+   ],
+   "pattern": "LHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-意味",
+  "order": 165,
+  "word": "意味",
+  "reading": "いみ",
+  "gloss": "meaning",
+  "pos": "noun",
+  "roman": "imi",
+  "freqRank": 253,
+  "example": {
+   "text": "意味が分かりません。",
+   "translation": "I don't understand the meaning.",
+   "reading": "いみがわかりません。",
+   "roman": "imi ga wakarimasen."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "い",
+    "み"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-話",
+  "order": 166,
+  "word": "話",
+  "reading": "はなし",
+  "gloss": "talk, story",
+  "pos": "noun",
+  "roman": "hanashi",
+  "freqRank": 68,
+  "example": {
+   "text": "面白い話ですね。",
+   "translation": "That's an interesting story.",
+   "reading": "おもしろいはなしですね。",
+   "roman": "omoshiroi hanashi desu ne."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "は",
+    "な",
+    "し"
+   ],
+   "pattern": "LHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-事",
+  "order": 167,
+  "word": "事",
+  "reading": "こと",
+  "gloss": "thing, matter (abstract)",
+  "pos": "noun",
+  "roman": "koto",
+  "freqRank": 55,
+  "example": {
+   "text": "大切な事を忘れました。",
+   "translation": "I forgot something important.",
+   "reading": "たいせつなことをわすれました。",
+   "roman": "taisetsuna koto o wasuremashita."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "こ",
+    "と"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-物",
+  "order": 168,
+  "word": "物",
+  "reading": "もの",
+  "gloss": "thing (physical)",
+  "pos": "noun",
+  "roman": "mono",
+  "freqRank": 207,
+  "example": {
+   "text": "欲しい物はありますか。",
+   "translation": "Is there anything you want?",
+   "reading": "ほしいものはありますか。",
+   "roman": "hoshii mono wa arimasu ka."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "も",
+    "の"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-所",
+  "order": 169,
+  "word": "所",
+  "reading": "ところ",
+  "gloss": "place",
+  "pos": "noun",
+  "roman": "tokoro",
+  "freqRank": 153,
+  "example": {
+   "text": "静かな所が好きです。",
+   "translation": "I like quiet places.",
+   "reading": "しずかなところがすきです。",
+   "roman": "shizukana tokoro ga suki desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "と",
+    "こ",
+    "ろ"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-方",
+  "order": 170,
+  "word": "方",
+  "reading": "ほう",
+  "gloss": "direction; person (polite)",
+  "pos": "noun",
+  "roman": "hou",
+  "freqRank": 130,
+  "example": {
+   "text": "こちらの方が安いです。",
+   "translation": "This one is cheaper.",
+   "reading": "こちらのほうがやすいです。",
+   "roman": "kochira no hou ga yasui desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ほ",
+    "う"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-年",
+  "order": 171,
+  "word": "年",
+  "reading": "とし",
+  "gloss": "year; age",
+  "pos": "noun",
+  "roman": "toshi",
+  "freqRank": 128,
+  "example": {
+   "text": "今年は日本に行きます。",
+   "translation": "I'm going to Japan this year.",
+   "reading": "ことしはにほんにいきます。",
+   "roman": "kotoshi wa nihon ni ikimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "と",
+    "し"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-日",
+  "order": 172,
+  "word": "日",
+  "reading": "ひ",
+  "gloss": "day; sun",
+  "pos": "noun",
+  "roman": "hi",
+  "freqRank": 129,
+  "example": {
+   "text": "いい日でした。",
+   "translation": "It was a good day.",
+   "reading": "いいひでした。",
+   "roman": "ii hi deshita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ひ"
+   ],
+   "pattern": "LH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-朝",
+  "order": 173,
+  "word": "朝",
+  "reading": "あさ",
+  "gloss": "morning",
+  "pos": "noun",
+  "roman": "asa",
+  "freqRank": 662,
+  "example": {
+   "text": "朝はコーヒーを飲みます。",
+   "translation": "I drink coffee in the morning.",
+   "reading": "あさはコーヒーをのみます。",
+   "roman": "asa wa koohii o nomimasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "あ",
+    "さ"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-夜",
+  "order": 174,
+  "word": "夜",
+  "reading": "よる",
+  "gloss": "night, evening",
+  "pos": "noun",
+  "roman": "yoru",
+  "freqRank": 339,
+  "example": {
+   "text": "夜は家にいます。",
+   "translation": "I'm at home at night.",
+   "reading": "よるはいえにいます。",
+   "roman": "yoru wa ie ni imasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "よ",
+    "る"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-毎日",
+  "order": 175,
+  "word": "毎日",
+  "reading": "まいにち",
+  "gloss": "every day",
+  "pos": "noun",
+  "roman": "mainichi",
+  "freqRank": 919,
+  "example": {
+   "text": "毎日歩きます。",
+   "translation": "I walk every day.",
+   "reading": "まいにちあるきます。",
+   "roman": "mainichi arukimasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ま",
+    "い",
+    "に",
+    "ち"
+   ],
+   "pattern": "HLLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-週末",
+  "order": 176,
+  "word": "週末",
+  "reading": "しゅうまつ",
+  "gloss": "weekend",
+  "pos": "noun",
+  "roman": "shuumatsu",
+  "freqRank": 2029,
+  "example": {
+   "text": "週末は何をしますか。",
+   "translation": "What do you do on weekends?",
+   "reading": "しゅうまつはなにをしますか。",
+   "roman": "shuumatsu wa nani o shimasu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "しゅ",
+    "う",
+    "ま",
+    "つ"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-ご飯",
+  "order": 177,
+  "word": "ご飯",
+  "reading": "ごはん",
+  "gloss": "rice, meal",
+  "pos": "noun",
+  "roman": "gohan",
+  "freqRank": 7240,
+  "example": {
+   "text": "ご飯を食べましょう。",
+   "translation": "Let's eat.",
+   "reading": "ごはんをたべましょう。",
+   "roman": "gohan o tabemashou."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ご",
+    "は",
+    "ん"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-食べ物",
+  "order": 178,
+  "word": "食べ物",
+  "reading": "たべもの",
+  "gloss": "food",
+  "pos": "noun",
+  "roman": "tabemono",
+  "freqRank": 1878,
+  "example": {
+   "text": "日本の食べ物が好きです。",
+   "translation": "I like Japanese food.",
+   "reading": "にほんのたべものがすきです。",
+   "roman": "nihon no tabemono ga suki desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "た",
+    "べ",
+    "も",
+    "の"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-お茶",
+  "order": 179,
+  "word": "お茶",
+  "reading": "おちゃ",
+  "gloss": "tea, green tea",
+  "pos": "noun",
+  "roman": "ocha",
+  "freqRank": null,
+  "example": {
+   "text": "お茶をどうぞ。",
+   "translation": "Here's some tea.",
+   "reading": "おちゃをどうぞ。",
+   "roman": "ocha o douzo."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "お",
+    "ちゃ"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-コーヒー",
+  "order": 180,
+  "word": "コーヒー",
+  "reading": "コーヒー",
+  "gloss": "coffee",
+  "pos": "noun",
+  "roman": "koohii",
+  "freqRank": 903,
+  "example": {
+   "text": "コーヒーを一つください。",
+   "translation": "One coffee, please.",
+   "reading": "コーヒーをひとつください。",
+   "roman": "koohii o hitotsu kudasai."
+  }
+ },
+ {
+  "id": "ja-店",
+  "order": 181,
+  "word": "店",
+  "reading": "みせ",
+  "gloss": "shop",
+  "pos": "noun",
+  "roman": "mise",
+  "freqRank": 540,
+  "example": {
+   "text": "この店は何時までですか。",
+   "translation": "Until what time is this shop open?",
+   "reading": "このみせはなんじまでですか。",
+   "roman": "kono mise wa nanji ma de desu ka."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "み",
+    "せ"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-駅",
+  "order": 182,
+  "word": "駅",
+  "reading": "えき",
+  "gloss": "station",
+  "pos": "noun",
+  "roman": "eki",
+  "freqRank": 1953,
+  "example": {
+   "text": "駅はどこですか。",
+   "translation": "Where is the station?",
+   "reading": "えきはどこですか。",
+   "roman": "eki wa doko desu ka."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "え",
+    "き"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-電車",
+  "order": 183,
+  "word": "電車",
+  "reading": "でんしゃ",
+  "gloss": "train",
+  "pos": "noun",
+  "roman": "densha",
+  "freqRank": 3614,
+  "example": {
+   "text": "電車で会社に行きます。",
+   "translation": "I go to work by train.",
+   "reading": "でんしゃでかいしゃにいきます。",
+   "roman": "densha de kaisha ni ikimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "で",
+    "ん",
+    "しゃ"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-道",
+  "order": 184,
+  "word": "道",
+  "reading": "みち",
+  "gloss": "road, way",
+  "pos": "noun",
+  "roman": "michi",
+  "freqRank": 426,
+  "example": {
+   "text": "道に迷いました。",
+   "translation": "I got lost.",
+   "reading": "みちにまよいました。",
+   "roman": "michi ni mayoimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "み",
+    "ち"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-部屋",
+  "order": 185,
+  "word": "部屋",
+  "reading": "へや",
+  "gloss": "room",
+  "pos": "noun",
+  "roman": "heya",
+  "freqRank": 295,
+  "example": {
+   "text": "部屋はきれいです。",
+   "translation": "The room is clean.",
+   "reading": "へやはきれいです。",
+   "roman": "heya wa kirei desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "へ",
+    "や"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-学校",
+  "order": 186,
+  "word": "学校",
+  "reading": "がっこう",
+  "gloss": "school",
+  "pos": "noun",
+  "roman": "gakkou",
+  "freqRank": 522,
+  "example": {
+   "text": "学校は八時からです。",
+   "translation": "School starts at eight.",
+   "reading": "がっこうははちじからです。",
+   "roman": "gakkou wa hachi ji kara desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "が",
+    "っ",
+    "こ",
+    "う"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-本",
+  "order": 187,
+  "word": "本",
+  "reading": "ほん",
+  "gloss": "book",
+  "pos": "noun",
+  "roman": "hon",
+  "freqRank": 415,
+  "example": {
+   "text": "この本は面白いです。",
+   "translation": "This book is interesting.",
+   "reading": "このほんはおもしろいです。",
+   "roman": "kono hon wa omoshiroi desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ほ",
+    "ん"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-映画",
+  "order": 188,
+  "word": "映画",
+  "reading": "えいが",
+  "gloss": "movie",
+  "pos": "noun",
+  "roman": "eiga",
+  "freqRank": 663,
+  "example": {
+   "text": "映画を見に行きましょう。",
+   "translation": "Let's go see a movie.",
+   "reading": "えいがをみにいきましょう。",
+   "roman": "eiga o mi ni ikimashou."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "え",
+    "い",
+    "が"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-音楽",
+  "order": 189,
+  "word": "音楽",
+  "reading": "おんがく",
+  "gloss": "music",
+  "pos": "noun",
+  "roman": "ongaku",
+  "freqRank": 1051,
+  "example": {
+   "text": "音楽を聞くのが好きです。",
+   "translation": "I like listening to music.",
+   "reading": "おんがくをきくのがすきです。",
+   "roman": "ongaku o kiku no ga suki desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "お",
+    "ん",
+    "が",
+    "く"
+   ],
+   "pattern": "HLLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-天気",
+  "order": 190,
+  "word": "天気",
+  "reading": "てんき",
+  "gloss": "weather",
+  "pos": "noun",
+  "roman": "tenki",
+  "freqRank": 3779,
+  "example": {
+   "text": "明日の天気はどうですか。",
+   "translation": "How's the weather tomorrow?",
+   "reading": "あしたのてんきはどうですか。",
+   "roman": "ashita no tenki wa dou desu ka."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "て",
+    "ん",
+    "き"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-雨",
+  "order": 191,
+  "word": "雨",
+  "reading": "あめ",
+  "gloss": "rain",
+  "pos": "noun",
+  "roman": "ame",
+  "freqRank": 1515,
+  "example": {
+   "text": "雨が降っています。",
+   "translation": "It's raining.",
+   "reading": "あめがふっています。",
+   "roman": "ame ga futte imasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "あ",
+    "め"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-犬",
+  "order": 192,
+  "word": "犬",
+  "reading": "いぬ",
+  "gloss": "dog",
+  "pos": "noun",
+  "roman": "inu",
+  "freqRank": 562,
+  "example": {
+   "text": "犬を飼っています。",
+   "translation": "I have a dog.",
+   "reading": "いぬをかっています。",
+   "roman": "inu o katte imasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "い",
+    "ぬ"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-猫",
+  "order": 193,
+  "word": "猫",
+  "reading": "ねこ",
+  "gloss": "cat",
+  "pos": "noun",
+  "roman": "neko",
+  "freqRank": 1547,
+  "example": {
+   "text": "猫が寝ています。",
+   "translation": "The cat is sleeping.",
+   "reading": "ねこがねています。",
+   "roman": "neko ga nete imasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ね",
+    "こ"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-一",
+  "order": 194,
+  "word": "一",
+  "reading": "いち",
+  "gloss": "one",
+  "pos": "number",
+  "roman": "ichi",
+  "freqRank": 114,
+  "example": {
+   "text": "一つください。",
+   "translation": "One, please.",
+   "reading": "ひとつください。",
+   "roman": "hitotsu kudasai."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "い",
+    "ち"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-二",
+  "order": 195,
+  "word": "二",
+  "reading": "に",
+  "gloss": "two",
+  "pos": "number",
+  "roman": "ni",
+  "freqRank": 323,
+  "example": {
+   "text": "二人で行きます。",
+   "translation": "Two of us are going.",
+   "reading": "ふたりでいきます。",
+   "roman": "futari de ikimasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "に"
+   ],
+   "pattern": "HL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-三",
+  "order": 196,
+  "word": "三",
+  "reading": "さん",
+  "gloss": "three",
+  "pos": "number",
+  "roman": "san",
+  "freqRank": 753,
+  "example": {
+   "text": "三時に会いましょう。",
+   "translation": "Let's meet at three.",
+   "reading": "さんじにあいましょう。",
+   "roman": "san ji ni aimashou."
+  }
+ },
+ {
+  "id": "ja-四",
+  "order": 197,
+  "word": "四",
+  "reading": "よん",
+  "gloss": "four",
+  "pos": "number",
+  "roman": "yon",
+  "freqRank": 2754,
+  "example": {
+   "text": "四月に日本に行きます。",
+   "translation": "I'm going to Japan in April.",
+   "reading": "よんがつににほんにいきます。",
+   "roman": "yon gatsu ni nihon ni ikimasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "よ",
+    "ん"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-五",
+  "order": 198,
+  "word": "五",
+  "reading": "ご",
+  "gloss": "five",
+  "pos": "number",
+  "roman": "go",
+  "freqRank": 2952,
+  "example": {
+   "text": "五分待ってください。",
+   "translation": "Please wait five minutes.",
+   "reading": "ごふんまってください。",
+   "roman": "go fun matte kudasai."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ご"
+   ],
+   "pattern": "HL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-十",
+  "order": 199,
+  "word": "十",
+  "reading": "じゅう",
+  "gloss": "ten",
+  "pos": "number",
+  "roman": "juu",
+  "freqRank": 3165,
+  "example": {
+   "text": "十時に寝ます。",
+   "translation": "I go to bed at ten.",
+   "reading": "じゅうじにねます。",
+   "roman": "juu ji ni nemasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "じゅ",
+    "う"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-百",
+  "order": 200,
+  "word": "百",
+  "reading": "ひゃく",
+  "gloss": "hundred",
+  "pos": "number",
+  "roman": "hyaku",
+  "freqRank": 2035,
+  "example": {
+   "text": "百円です。",
+   "translation": "It's 100 yen.",
+   "reading": "ひゃくえんです。",
+   "roman": "hyaku en desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ひゃ",
+    "く"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-千",
+  "order": 201,
+  "word": "千",
+  "reading": "せん",
+  "gloss": "thousand",
+  "pos": "number",
+  "roman": "sen",
+  "freqRank": 2460,
+  "example": {
+   "text": "千円しかありません。",
+   "translation": "I only have 1,000 yen.",
+   "reading": "せんえんしかありません。",
+   "roman": "sen en shika arimasen."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "せ",
+    "ん"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-円",
+  "order": 202,
+  "word": "円",
+  "reading": "えん",
+  "gloss": "yen",
+  "pos": "noun",
+  "roman": "en",
+  "freqRank": 2948,
+  "example": {
+   "text": "これは五百円です。",
+   "translation": "This is 500 yen.",
+   "reading": "これはごひゃくえんです。",
+   "roman": "kore wa gohyaku en desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "え",
+    "ん"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-一つ",
+  "order": 203,
+  "word": "一つ",
+  "reading": "ひとつ",
+  "gloss": "one (thing)",
+  "pos": "number",
+  "roman": "hitotsu",
+  "freqRank": 23016,
+  "example": {
+   "text": "りんごを一つください。",
+   "translation": "One apple, please.",
+   "reading": "りんごをひとつください。",
+   "roman": "ringo o hitotsu kudasai."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ひ",
+    "と",
+    "つ"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-二つ",
+  "order": 204,
+  "word": "二つ",
+  "reading": "ふたつ",
+  "gloss": "two (things)",
+  "pos": "number",
+  "roman": "futatsu",
+  "freqRank": null,
+  "example": {
+   "text": "コーヒーを二つください。",
+   "translation": "Two coffees, please.",
+   "reading": "コーヒーをふたつください。",
+   "roman": "koohii o futatsu kudasai."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "ふ",
+    "た",
+    "つ"
+   ],
+   "pattern": "LHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-一人",
+  "order": 205,
+  "word": "一人",
+  "reading": "ひとり",
+  "gloss": "one person, alone",
+  "pos": "noun",
+  "roman": "hitori",
+  "freqRank": 290,
+  "example": {
+   "text": "一人で住んでいます。",
+   "translation": "I live alone.",
+   "reading": "ひとりですんでいます。",
+   "roman": "hitori de sunde imasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ひ",
+    "と",
+    "り"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-何時",
+  "order": 206,
+  "word": "何時",
+  "reading": "なんじ",
+  "gloss": "what time",
+  "pos": "noun",
+  "roman": "nanji",
+  "freqRank": 2790,
+  "example": {
+   "text": "今何時ですか。",
+   "translation": "What time is it now?",
+   "reading": "いまなんじですか。",
+   "roman": "ima nanji desu ka."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "な",
+    "ん",
+    "じ"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-いくら",
+  "order": 207,
+  "word": "いくら",
+  "reading": "いくら",
+  "gloss": "how much",
+  "pos": "noun",
+  "roman": "ikura",
+  "freqRank": 1039,
+  "example": {
+   "text": "これはいくらですか。",
+   "translation": "How much is this?",
+   "reading": "これはいくらですか。",
+   "roman": "kore wa ikura desu ka."
+  }
+ },
+ {
+  "id": "ja-どれ",
+  "order": 208,
+  "word": "どれ",
+  "reading": "どれ",
+  "gloss": "which one",
+  "pos": "pronoun",
+  "roman": "dore",
+  "freqRank": 449,
+  "example": {
+   "text": "どれがいいですか。",
+   "translation": "Which one is good?",
+   "reading": "どれがいいですか。",
+   "roman": "dore ga ii desu ka."
+  }
+ },
+ {
+  "id": "ja-どの",
+  "order": 209,
+  "word": "どの",
+  "reading": "どの",
+  "gloss": "which (+ noun)",
+  "pos": "determiner",
+  "roman": "dono",
+  "freqRank": 389,
+  "example": {
+   "text": "どの電車に乗りますか。",
+   "translation": "Which train do you take?",
+   "reading": "どのでんしゃにのりますか。",
+   "roman": "dono densha ni norimasu ka."
+  }
+ },
+ {
+  "id": "ja-この",
+  "order": 210,
+  "word": "この",
+  "reading": "この",
+  "gloss": "this (+ noun)",
+  "pos": "determiner",
+  "roman": "kono",
+  "freqRank": 54,
+  "example": {
+   "text": "この本をください。",
+   "translation": "This book, please.",
+   "reading": "このほんをください。",
+   "roman": "kono hon o kudasai."
+  }
+ },
+ {
+  "id": "ja-その",
+  "order": 211,
+  "word": "その",
+  "reading": "その",
+  "gloss": "that (+ noun)",
+  "pos": "determiner",
+  "roman": "sono",
+  "freqRank": 61,
+  "example": {
+   "text": "その店は有名です。",
+   "translation": "That shop is famous.",
+   "reading": "そのみせはゆうめいです。",
+   "roman": "sono mise wa yuumei desu."
+  }
+ },
+ {
+  "id": "ja-あの",
+  "order": 212,
+  "word": "あの",
+  "reading": "あの",
+  "gloss": "that over there (+ noun)",
+  "pos": "determiner",
+  "roman": "ano",
+  "freqRank": 103,
+  "example": {
+   "text": "あの建物は何ですか。",
+   "translation": "What is that building?",
+   "reading": "あのたてものはなんですか。",
+   "roman": "ano tatemono wa nan desu ka."
+  }
+ },
+ {
+  "id": "ja-こちら",
+  "order": 213,
+  "word": "こちら",
+  "reading": "こちら",
+  "gloss": "this way; this (polite)",
+  "pos": "pronoun",
+  "roman": "kochira",
+  "freqRank": 336,
+  "example": {
+   "text": "こちらへどうぞ。",
+   "translation": "This way, please.",
+   "reading": "こちらへどうぞ。",
+   "roman": "kochira e douzo."
+  }
+ },
+ {
+  "id": "ja-私たち",
+  "order": 214,
+  "word": "私たち",
+  "reading": "わたしたち",
+  "gloss": "we",
+  "pos": "pronoun",
+  "roman": "watashitachi",
+  "freqRank": null,
+  "example": {
+   "text": "私たちは友達です。",
+   "translation": "We are friends.",
+   "reading": "わたしたちはともだちです。",
+   "roman": "watashitachi wa tomodachi desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "わ",
+    "た",
+    "し",
+    "た",
+    "ち"
+   ],
+   "pattern": "LHHLLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-彼",
+  "order": 215,
+  "word": "彼",
+  "reading": "かれ",
+  "gloss": "he, boyfriend",
+  "pos": "pronoun",
+  "roman": "kare",
+  "freqRank": 34,
+  "example": {
+   "text": "彼は医者です。",
+   "translation": "He is a doctor.",
+   "reading": "かれはいしゃです。",
+   "roman": "kare wa isha desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "か",
+    "れ"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-彼女",
+  "order": 216,
+  "word": "彼女",
+  "reading": "かのじょ",
+  "gloss": "she, girlfriend",
+  "pos": "pronoun",
+  "roman": "kanojo",
+  "freqRank": 63,
+  "example": {
+   "text": "彼女は東京に住んでいます。",
+   "translation": "She lives in Tokyo.",
+   "reading": "かのじょはとうきょうにすんでいます。",
+   "roman": "kanojo wa toukyou ni sunde imasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "か",
+    "の",
+    "じょ"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-さん",
+  "order": 217,
+  "word": "さん",
+  "reading": "さん",
+  "gloss": "Mr/Ms (name suffix)",
+  "pos": "suffix",
+  "roman": "san",
+  "freqRank": 72,
+  "example": {
+   "text": "田中さんはいますか。",
+   "translation": "Is Mr Tanaka here?",
+   "reading": "たなかさんはいますか。",
+   "roman": "tanakasan wa imasu ka."
+  }
+ },
+ {
+  "id": "ja-そう",
+  "order": 218,
+  "word": "そう",
+  "reading": "そう",
+  "gloss": "so, like that",
+  "pos": "adverb",
+  "roman": "sou",
+  "freqRank": 38,
+  "example": {
+   "text": "そうですね。",
+   "translation": "That's right. / Let me see.",
+   "reading": "そうですね。",
+   "roman": "sou desu ne."
+  }
+ },
+ {
+  "id": "ja-ええ",
+  "order": 219,
+  "word": "ええ",
+  "reading": "ええ",
+  "gloss": "yes (soft)",
+  "pos": "interjection",
+  "roman": "ee",
+  "freqRank": 150,
+  "example": {
+   "text": "ええ、いいですよ。",
+   "translation": "Yes, sure.",
+   "reading": "ええ、いいですよ。",
+   "roman": "ee, ii desu yo."
+  }
+ },
+ {
+  "id": "ja-うん",
+  "order": 220,
+  "word": "うん",
+  "reading": "うん",
+  "gloss": "yeah (casual)",
+  "pos": "interjection",
+  "roman": "un",
+  "freqRank": 284,
+  "example": {
+   "text": "うん、分かった。",
+   "translation": "Yeah, got it.",
+   "reading": "うん、わかった。",
+   "roman": "un, wakatta."
+  }
+ },
+ {
+  "id": "ja-じゃあ",
+  "order": 221,
+  "word": "じゃあ",
+  "reading": "じゃあ",
+  "gloss": "well then",
+  "pos": "conjunction",
+  "roman": "jaa",
+  "freqRank": 249,
+  "example": {
+   "text": "じゃあ、また明日。",
+   "translation": "Well then, see you tomorrow.",
+   "reading": "じゃあ、またあした。",
+   "roman": "jaa, mata ashita."
+  }
+ },
+ {
+  "id": "ja-でも",
+  "order": 222,
+  "word": "でも",
+  "reading": "でも",
+  "gloss": "but",
+  "pos": "conjunction",
+  "roman": "demo",
+  "freqRank": 3266,
+  "example": {
+   "text": "高いです。でも、おいしいです。",
+   "translation": "It's expensive. But it's tasty.",
+   "reading": "たかいです。でも、おいしいです。",
+   "roman": "takai desu. de mo, oishii desu."
+  }
+ },
+ {
+  "id": "ja-そして",
+  "order": 223,
+  "word": "そして",
+  "reading": "そして",
+  "gloss": "and then",
+  "pos": "conjunction",
+  "roman": "soshite",
+  "freqRank": 131,
+  "example": {
+   "text": "朝ご飯を食べました。そして、出かけました。",
+   "translation": "I ate breakfast. And then I went out.",
+   "reading": "あさごはんをたべました。そして、でかけました。",
+   "roman": "asagohan o tabemashita. soshite, dekakemashita."
+  }
+ },
+ {
+  "id": "ja-だから",
+  "order": 224,
+  "word": "だから",
+  "reading": "だから",
+  "gloss": "so, therefore",
+  "pos": "conjunction",
+  "roman": "dakara",
+  "freqRank": 16377,
+  "example": {
+   "text": "雨です。だから、家にいます。",
+   "translation": "It's raining. So I'm staying home.",
+   "reading": "あめです。だから、いえにいます。",
+   "roman": "ame desu. da kara, ie ni imasu."
+  }
+ },
+ {
+  "id": "ja-から",
+  "order": 225,
+  "word": "から",
+  "reading": "から",
+  "gloss": "because; from",
+  "pos": "particle",
+  "roman": "kara",
+  "freqRank": 28,
+  "example": {
+   "text": "疲れたから、寝ます。",
+   "translation": "I'm tired, so I'll sleep.",
+   "reading": "つかれたから、ねます。",
+   "roman": "tsukareta kara, nemasu."
+  }
+ },
+ {
+  "id": "ja-まで",
+  "order": 226,
+  "word": "まで",
+  "reading": "まで",
+  "gloss": "until, to",
+  "pos": "particle",
+  "roman": "made",
+  "freqRank": 87,
+  "example": {
+   "text": "五時まで働きます。",
+   "translation": "I work until five.",
+   "reading": "ごじまではたらきます。",
+   "roman": "go ji made hatarakimasu."
+  }
+ },
+ {
+  "id": "ja-だけ",
+  "order": 227,
+  "word": "だけ",
+  "reading": "だけ",
+  "gloss": "only, just",
+  "pos": "particle",
+  "roman": "dake",
+  "freqRank": 78,
+  "example": {
+   "text": "水だけください。",
+   "translation": "Just water, please.",
+   "reading": "みずだけください。",
+   "roman": "mizu dake kudasai."
+  }
+ },
+ {
+  "id": "ja-よく",
+  "order": 228,
+  "word": "よく",
+  "reading": "よく",
+  "gloss": "well; often",
+  "pos": "adverb",
+  "roman": "yoku",
+  "freqRank": 202,
+  "example": {
+   "text": "よく映画を見ます。",
+   "translation": "I often watch movies.",
+   "reading": "よくえいがをみます。",
+   "roman": "yoku eiga o mimasu."
+  }
+ },
+ {
+  "id": "ja-いつも",
+  "order": 229,
+  "word": "いつも",
+  "reading": "いつも",
+  "gloss": "always",
+  "pos": "adverb",
+  "roman": "itsumo",
+  "freqRank": 32939,
+  "example": {
+   "text": "いつもありがとう。",
+   "translation": "Thanks as always.",
+   "reading": "いつもありがとう。",
+   "roman": "itsu mo arigatou."
+  }
+ },
+ {
+  "id": "ja-時々",
+  "order": 230,
+  "word": "時々",
+  "reading": "ときどき",
+  "gloss": "sometimes",
+  "pos": "adverb",
+  "roman": "tokidoki",
+  "freqRank": 1293,
+  "example": {
+   "text": "時々料理をします。",
+   "translation": "I sometimes cook.",
+   "reading": "ときどきりょうりをします。",
+   "roman": "tokidoki ryouri o shimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "と",
+    "き",
+    "ど",
+    "き"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-全然",
+  "order": 231,
+  "word": "全然",
+  "reading": "ぜんぜん",
+  "gloss": "(not) at all",
+  "pos": "adverb",
+  "roman": "zenzen",
+  "freqRank": 1007,
+  "example": {
+   "text": "全然分かりません。",
+   "translation": "I don't understand at all.",
+   "reading": "ぜんぜんわかりません。",
+   "roman": "zenzen wakarimasen."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ぜ",
+    "ん",
+    "ぜ",
+    "ん"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-たくさん",
+  "order": 232,
+  "word": "たくさん",
+  "reading": "たくさん",
+  "gloss": "a lot, many",
+  "pos": "adverb",
+  "roman": "takusan",
+  "freqRank": 687,
+  "example": {
+   "text": "たくさん食べました。",
+   "translation": "I ate a lot.",
+   "reading": "たくさんたべました。",
+   "roman": "takusan tabemashita."
+  }
+ },
+ {
+  "id": "ja-もっと",
+  "order": 233,
+  "word": "もっと",
+  "reading": "もっと",
+  "gloss": "more",
+  "pos": "adverb",
+  "roman": "motto",
+  "freqRank": 214,
+  "example": {
+   "text": "もっとゆっくり話してください。",
+   "translation": "Please speak more slowly.",
+   "reading": "もっとゆっくりはなしてください。",
+   "roman": "motto yukkuri hanashite kudasai."
+  }
+ },
+ {
+  "id": "ja-ゆっくり",
+  "order": 234,
+  "word": "ゆっくり",
+  "reading": "ゆっくり",
+  "gloss": "slowly; take it easy",
+  "pos": "adverb",
+  "roman": "yukkuri",
+  "freqRank": 939,
+  "example": {
+   "text": "ゆっくり休んでください。",
+   "translation": "Please get some good rest.",
+   "reading": "ゆっくりやすんでください。",
+   "roman": "yukkuri yasunde kudasai."
+  }
+ },
+ {
+  "id": "ja-すぐ",
+  "order": 235,
+  "word": "すぐ",
+  "reading": "すぐ",
+  "gloss": "immediately, soon",
+  "pos": "adverb",
+  "roman": "sugu",
+  "freqRank": 145,
+  "example": {
+   "text": "すぐ行きます。",
+   "translation": "I'll go right away.",
+   "reading": "すぐいきます。",
+   "roman": "sugu ikimasu."
+  }
+ },
+ {
+  "id": "ja-また",
+  "order": 236,
+  "word": "また",
+  "reading": "また",
+  "gloss": "again",
+  "pos": "adverb",
+  "roman": "mata",
+  "freqRank": 164,
+  "example": {
+   "text": "また来てください。",
+   "translation": "Please come again.",
+   "reading": "またきてください。",
+   "roman": "mata kite kudasai."
+  }
+ },
+ {
+  "id": "ja-一番",
+  "order": 237,
+  "word": "一番",
+  "reading": "いちばん",
+  "gloss": "the most, number one",
+  "pos": "adverb",
+  "roman": "ichiban",
+  "freqRank": 480,
+  "example": {
+   "text": "一番好きな食べ物は何ですか。",
+   "translation": "What's your favourite food?",
+   "reading": "いちばんすきなたべものはなんですか。",
+   "roman": "ichiban sukina tabemono wa nan desu ka."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "い",
+    "ち",
+    "ば",
+    "ん"
+   ],
+   "pattern": "LHLLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-たぶん",
+  "order": 238,
+  "word": "たぶん",
+  "reading": "たぶん",
+  "gloss": "probably",
+  "pos": "adverb",
+  "roman": "tabun",
+  "freqRank": 440,
+  "example": {
+   "text": "たぶん大丈夫です。",
+   "translation": "It's probably fine.",
+   "reading": "たぶんだいじょうぶです。",
+   "roman": "tabun daijoubu desu."
+  }
+ },
+ {
+  "id": "ja-きっと",
+  "order": 239,
+  "word": "きっと",
+  "reading": "きっと",
+  "gloss": "surely",
+  "pos": "adverb",
+  "roman": "kitto",
+  "freqRank": 453,
+  "example": {
+   "text": "きっと楽しいですよ。",
+   "translation": "It'll surely be fun.",
+   "reading": "きっとたのしいですよ。",
+   "roman": "kitto tanoshii desu yo."
+  }
+ },
+ {
+  "id": "ja-本当に",
+  "order": 240,
+  "word": "本当に",
+  "reading": "ほんとうに",
+  "gloss": "really, truly",
+  "pos": "adverb",
+  "roman": "hontouni",
+  "freqRank": null,
+  "example": {
+   "text": "本当においしいです。",
+   "translation": "It's really delicious.",
+   "reading": "ほんとうにおいしいです。",
+   "roman": "hontouni oishii desu."
+  },
+  "pitch": {
+   "downstep": 5,
+   "moras": [
+    "ほ",
+    "ん",
+    "と",
+    "う",
+    "に"
+   ],
+   "pattern": "LHHHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-ちょうど",
+  "order": 241,
+  "word": "ちょうど",
+  "reading": "ちょうど",
+  "gloss": "exactly, just",
+  "pos": "adverb",
+  "roman": "choudo",
+  "freqRank": 842,
+  "example": {
+   "text": "ちょうど三時です。",
+   "translation": "It's exactly three o'clock.",
+   "reading": "ちょうどさんじです。",
+   "roman": "choudo san ji desu."
+  }
+ },
+ {
+  "id": "ja-先",
+  "order": 242,
+  "word": "先",
+  "reading": "さき",
+  "gloss": "ahead, earlier",
+  "pos": "noun",
+  "roman": "saki",
+  "freqRank": 348,
+  "example": {
+   "text": "お先に失礼します。",
+   "translation": "Excuse me for leaving first.",
+   "reading": "おさきにしつれいします。",
+   "roman": "osaki ni shitsurei shimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "さ",
+    "き"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-こんばんは",
+  "order": 243,
+  "word": "こんばんは",
+  "reading": "こんばんは",
+  "gloss": "good evening",
+  "pos": "expression",
+  "roman": "konbanwa",
+  "freqRank": 2587,
+  "example": {
+   "text": "こんばんは、お元気ですか。",
+   "translation": "Good evening, how are you?",
+   "reading": "こんばんは、おげんきですか。",
+   "roman": "konbanwa, ogenki desu ka."
+  }
+ },
+ {
+  "id": "ja-大学",
+  "order": 244,
+  "word": "大学",
+  "reading": "だいがく",
+  "gloss": "university",
+  "pos": "noun",
+  "roman": "daigaku",
+  "freqRank": 770,
+  "example": {
+   "text": "大学で日本語を勉強しました。",
+   "translation": "I studied Japanese at university.",
+   "reading": "だいがくでにほんごをべんきょうしました。",
+   "roman": "daigaku de nihongo o benkyou shimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "だ",
+    "い",
+    "が",
+    "く"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-会社員",
+  "order": 245,
+  "word": "会社員",
+  "reading": "かいしゃいん",
+  "gloss": "office worker",
+  "pos": "noun",
+  "roman": "kaishain",
+  "freqRank": null,
+  "example": {
+   "text": "兄は会社員です。",
+   "translation": "My older brother is an office worker.",
+   "reading": "あにはかいしゃいんです。",
+   "roman": "ani wa kaishain desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "か",
+    "い",
+    "しゃ",
+    "い",
+    "ん"
+   ],
+   "pattern": "LHHLLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-医者",
+  "order": 246,
+  "word": "医者",
+  "reading": "いしゃ",
+  "gloss": "doctor",
+  "pos": "noun",
+  "roman": "isha",
+  "freqRank": 642,
+  "example": {
+   "text": "医者に行きました。",
+   "translation": "I went to the doctor.",
+   "reading": "いしゃにいきました。",
+   "roman": "isha ni ikimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "い",
+    "しゃ"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-病院",
+  "order": 247,
+  "word": "病院",
+  "reading": "びょういん",
+  "gloss": "hospital",
+  "pos": "noun",
+  "roman": "byouin",
+  "freqRank": 538,
+  "example": {
+   "text": "病院はどこですか。",
+   "translation": "Where is the hospital?",
+   "reading": "びょういんはどこですか。",
+   "roman": "byouin wa doko desu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "びょ",
+    "う",
+    "い",
+    "ん"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-銀行",
+  "order": 248,
+  "word": "銀行",
+  "reading": "ぎんこう",
+  "gloss": "bank",
+  "pos": "noun",
+  "roman": "ginkou",
+  "freqRank": 685,
+  "example": {
+   "text": "銀行は三時までです。",
+   "translation": "The bank is open until three.",
+   "reading": "ぎんこうはさんじまでです。",
+   "roman": "ginkou wa san ji made desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ぎ",
+    "ん",
+    "こ",
+    "う"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-病気",
+  "order": 249,
+  "word": "病気",
+  "reading": "びょうき",
+  "gloss": "illness, sick",
+  "pos": "noun",
+  "roman": "byouki",
+  "freqRank": 778,
+  "example": {
+   "text": "母が病気です。",
+   "translation": "My mother is sick.",
+   "reading": "ははがびょうきです。",
+   "roman": "haha ga byouki desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "びょ",
+    "う",
+    "き"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-体",
+  "order": 250,
+  "word": "体",
+  "reading": "からだ",
+  "gloss": "body",
+  "pos": "noun",
+  "roman": "karada",
+  "freqRank": 547,
+  "example": {
+   "text": "体に気をつけてください。",
+   "translation": "Take care of yourself.",
+   "reading": "からだにきをつけてください。",
+   "roman": "karada ni ki o tsukete kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "か",
+    "ら",
+    "だ"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-足",
+  "order": 251,
+  "word": "足",
+  "reading": "あし",
+  "gloss": "foot, leg",
+  "pos": "noun",
+  "roman": "ashi",
+  "freqRank": 581,
+  "example": {
+   "text": "足が痛いです。",
+   "translation": "My leg hurts.",
+   "reading": "あしがいたいです。",
+   "roman": "ashi ga itai desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "あ",
+    "し"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-口",
+  "order": 252,
+  "word": "口",
+  "reading": "くち",
+  "gloss": "mouth",
+  "pos": "noun",
+  "roman": "kuchi",
+  "freqRank": 530,
+  "example": {
+   "text": "口を開けてください。",
+   "translation": "Please open your mouth.",
+   "reading": "くちをあけてください。",
+   "roman": "kuchi o akete kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "く",
+    "ち"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-耳",
+  "order": 253,
+  "word": "耳",
+  "reading": "みみ",
+  "gloss": "ear",
+  "pos": "noun",
+  "roman": "mimi",
+  "freqRank": 964,
+  "example": {
+   "text": "耳が痛いです。",
+   "translation": "My ear hurts.",
+   "reading": "みみがいたいです。",
+   "roman": "mimi ga itai desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "み",
+    "み"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-顔",
+  "order": 254,
+  "word": "顔",
+  "reading": "かお",
+  "gloss": "face",
+  "pos": "noun",
+  "roman": "kao",
+  "freqRank": 333,
+  "example": {
+   "text": "顔を洗います。",
+   "translation": "I wash my face.",
+   "reading": "かおをあらいます。",
+   "roman": "kao o araimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "か",
+    "お"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-心",
+  "order": 255,
+  "word": "心",
+  "reading": "こころ",
+  "gloss": "heart, mind",
+  "pos": "noun",
+  "roman": "kokoro",
+  "freqRank": 289,
+  "example": {
+   "text": "心が温かい人です。",
+   "translation": "She's a warm-hearted person.",
+   "reading": "こころがあたたかいひとです。",
+   "roman": "kokoro ga atatakai hito desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "こ",
+    "こ",
+    "ろ"
+   ],
+   "pattern": "LHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-愛",
+  "order": 256,
+  "word": "愛",
+  "reading": "あい",
+  "gloss": "love",
+  "pos": "noun",
+  "roman": "ai",
+  "freqRank": 179,
+  "example": {
+   "text": "愛は大切です。",
+   "translation": "Love is important.",
+   "reading": "あいはたいせつです。",
+   "roman": "ai wa taisetsu desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "あ",
+    "い"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-兄",
+  "order": 257,
+  "word": "兄",
+  "reading": "あに",
+  "gloss": "(my) older brother",
+  "pos": "noun",
+  "roman": "ani",
+  "freqRank": 575,
+  "example": {
+   "text": "兄は大阪にいます。",
+   "translation": "My older brother is in Osaka.",
+   "reading": "あにはおおさかにいます。",
+   "roman": "ani wa oosaka ni imasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "あ",
+    "に"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-姉",
+  "order": 258,
+  "word": "姉",
+  "reading": "あね",
+  "gloss": "(my) older sister",
+  "pos": "noun",
+  "roman": "ane",
+  "freqRank": 944,
+  "example": {
+   "text": "姉は先生です。",
+   "translation": "My older sister is a teacher.",
+   "reading": "あねはせんせいです。",
+   "roman": "ane wa sensei desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "あ",
+    "ね"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-弟",
+  "order": 259,
+  "word": "弟",
+  "reading": "おとうと",
+  "gloss": "younger brother",
+  "pos": "noun",
+  "roman": "otouto",
+  "freqRank": 673,
+  "example": {
+   "text": "弟は高校生です。",
+   "translation": "My younger brother is a high school student.",
+   "reading": "おとうとはこうこうせいです。",
+   "roman": "otouto wa koukousei desu."
+  },
+  "pitch": {
+   "downstep": 4,
+   "moras": [
+    "お",
+    "と",
+    "う",
+    "と"
+   ],
+   "pattern": "LHHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-妹",
+  "order": 260,
+  "word": "妹",
+  "reading": "いもうと",
+  "gloss": "younger sister",
+  "pos": "noun",
+  "roman": "imouto",
+  "freqRank": 760,
+  "example": {
+   "text": "妹が一人います。",
+   "translation": "I have one younger sister.",
+   "reading": "いもうとがひとりいます。",
+   "roman": "imouto ga hitori imasu."
+  },
+  "pitch": {
+   "downstep": 4,
+   "moras": [
+    "い",
+    "も",
+    "う",
+    "と"
+   ],
+   "pattern": "LHHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-お父さん",
+  "order": 261,
+  "word": "お父さん",
+  "reading": "おとうさん",
+  "gloss": "father (someone's / addressing)",
+  "pos": "noun",
+  "roman": "otousan",
+  "freqRank": null,
+  "example": {
+   "text": "お父さんはお元気ですか。",
+   "translation": "How is your father?",
+   "reading": "おとうさんはおげんきですか。",
+   "roman": "otousan wa ogenki desu ka."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "お",
+    "と",
+    "う",
+    "さ",
+    "ん"
+   ],
+   "pattern": "LHLLLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-お母さん",
+  "order": 262,
+  "word": "お母さん",
+  "reading": "おかあさん",
+  "gloss": "mother (someone's / addressing)",
+  "pos": "noun",
+  "roman": "okaasan",
+  "freqRank": null,
+  "example": {
+   "text": "お母さん、ただいま。",
+   "translation": "Mum, I'm home.",
+   "reading": "おかあさん、ただいま。",
+   "roman": "okaasan, tadaima."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "お",
+    "か",
+    "あ",
+    "さ",
+    "ん"
+   ],
+   "pattern": "LHLLLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-夫",
+  "order": 263,
+  "word": "夫",
+  "reading": "おっと",
+  "gloss": "(my) husband",
+  "pos": "noun",
+  "roman": "otto",
+  "freqRank": 619,
+  "example": {
+   "text": "夫は料理が好きです。",
+   "translation": "My husband likes cooking.",
+   "reading": "おっとはりょうりがすきです。",
+   "roman": "otto wa ryouri ga suki desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "お",
+    "っ",
+    "と"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-妻",
+  "order": 264,
+  "word": "妻",
+  "reading": "つま",
+  "gloss": "(my) wife",
+  "pos": "noun",
+  "roman": "tsuma",
+  "freqRank": 410,
+  "example": {
+   "text": "妻と旅行しました。",
+   "translation": "I travelled with my wife.",
+   "reading": "つまとりょこうしました。",
+   "roman": "tsuma to ryokou shimashita."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "つ",
+    "ま"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-男の子",
+  "order": 265,
+  "word": "男の子",
+  "reading": "おとこのこ",
+  "gloss": "boy",
+  "pos": "noun",
+  "roman": "otokonoko",
+  "freqRank": 1821,
+  "example": {
+   "text": "男の子が走っています。",
+   "translation": "A boy is running.",
+   "reading": "おとこのこがはしっています。",
+   "roman": "otokonoko ga hashitte imasu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "お",
+    "と",
+    "こ",
+    "の",
+    "こ"
+   ],
+   "pattern": "LHHLLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-女の子",
+  "order": 266,
+  "word": "女の子",
+  "reading": "おんなのこ",
+  "gloss": "girl",
+  "pos": "noun",
+  "roman": "onnanoko",
+  "freqRank": 736,
+  "example": {
+   "text": "女の子が本を読んでいます。",
+   "translation": "A girl is reading a book.",
+   "reading": "おんなのこがほんをよんでいます。",
+   "roman": "onnanoko ga hon o yonde imasu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "お",
+    "ん",
+    "な",
+    "の",
+    "こ"
+   ],
+   "pattern": "LHHLLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-赤ちゃん",
+  "order": 267,
+  "word": "赤ちゃん",
+  "reading": "あかちゃん",
+  "gloss": "baby",
+  "pos": "noun",
+  "roman": "akachan",
+  "freqRank": 1003,
+  "example": {
+   "text": "赤ちゃんが寝ています。",
+   "translation": "The baby is sleeping.",
+   "reading": "あかちゃんがねています。",
+   "roman": "akachan ga nete imasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "あ",
+    "か",
+    "ちゃ",
+    "ん"
+   ],
+   "pattern": "HLLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-国",
+  "order": 268,
+  "word": "国",
+  "reading": "くに",
+  "gloss": "country",
+  "pos": "noun",
+  "roman": "kuni",
+  "freqRank": 446,
+  "example": {
+   "text": "どこの国から来ましたか。",
+   "translation": "Which country are you from?",
+   "reading": "どこのくにからきましたか。",
+   "roman": "doko no kuni kara kimashita ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "く",
+    "に"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-町",
+  "order": 269,
+  "word": "町",
+  "reading": "まち",
+  "gloss": "town",
+  "pos": "noun",
+  "roman": "machi",
+  "freqRank": 702,
+  "example": {
+   "text": "この町は静かです。",
+   "translation": "This town is quiet.",
+   "reading": "このまちはしずかです。",
+   "roman": "kono machi wa shizuka desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ま",
+    "ち"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-東京",
+  "order": 270,
+  "word": "東京",
+  "reading": "とうきょう",
+  "gloss": "Tokyo",
+  "pos": "noun",
+  "roman": "toukyou",
+  "freqRank": 2908,
+  "example": {
+   "text": "東京は大きいです。",
+   "translation": "Tokyo is big.",
+   "reading": "とうきょうはおおきいです。",
+   "roman": "toukyou wa ookii desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "と",
+    "う",
+    "きょ",
+    "う"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-英語",
+  "order": 271,
+  "word": "英語",
+  "reading": "えいご",
+  "gloss": "English (language)",
+  "pos": "noun",
+  "roman": "eigo",
+  "freqRank": 1919,
+  "example": {
+   "text": "英語が話せますか。",
+   "translation": "Can you speak English?",
+   "reading": "えいごがはなせますか。",
+   "roman": "eigo ga hanasemasu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "え",
+    "い",
+    "ご"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-漢字",
+  "order": 272,
+  "word": "漢字",
+  "reading": "かんじ",
+  "gloss": "kanji (Chinese characters)",
+  "pos": "noun",
+  "roman": "kanji",
+  "freqRank": 29138,
+  "example": {
+   "text": "漢字を毎日少し覚えます。",
+   "translation": "I learn a few kanji every day.",
+   "reading": "かんじをまいにちすこしおぼえます。",
+   "roman": "kanji o mainichi sukoshi oboemasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "か",
+    "ん",
+    "じ"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-質問",
+  "order": 273,
+  "word": "質問",
+  "reading": "しつもん",
+  "gloss": "question",
+  "pos": "noun",
+  "roman": "shitsumon",
+  "freqRank": 381,
+  "example": {
+   "text": "質問してもいいですか。",
+   "translation": "May I ask a question?",
+   "reading": "しつもんしてもいいですか。",
+   "roman": "shitsumon shite mo ii desu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "し",
+    "つ",
+    "も",
+    "ん"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-答え",
+  "order": 274,
+  "word": "答え",
+  "reading": "こたえ",
+  "gloss": "answer",
+  "pos": "noun",
+  "roman": "kotae",
+  "freqRank": 390,
+  "example": {
+   "text": "答えは何ですか。",
+   "translation": "What's the answer?",
+   "reading": "こたえはなんですか。",
+   "roman": "kotae wa nan desu ka."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "こ",
+    "た",
+    "え"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-宿題",
+  "order": 275,
+  "word": "宿題",
+  "reading": "しゅくだい",
+  "gloss": "homework",
+  "pos": "noun",
+  "roman": "shukudai",
+  "freqRank": 3871,
+  "example": {
+   "text": "宿題が多いです。",
+   "translation": "There's a lot of homework.",
+   "reading": "しゅくだいがおおいです。",
+   "roman": "shukudai ga ooi desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "しゅ",
+    "く",
+    "だ",
+    "い"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-試験",
+  "order": 276,
+  "word": "試験",
+  "reading": "しけん",
+  "gloss": "exam",
+  "pos": "noun",
+  "roman": "shiken",
+  "freqRank": 2244,
+  "example": {
+   "text": "明日試験があります。",
+   "translation": "I have an exam tomorrow.",
+   "reading": "あしたしけんがあります。",
+   "roman": "ashita shiken ga arimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "し",
+    "け",
+    "ん"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-旅行",
+  "order": 277,
+  "word": "旅行",
+  "reading": "りょこう",
+  "gloss": "trip, travel",
+  "pos": "noun",
+  "roman": "ryokou",
+  "freqRank": 1319,
+  "example": {
+   "text": "日本に旅行したいです。",
+   "translation": "I want to travel to Japan.",
+   "reading": "にほんにりょこうしたいです。",
+   "roman": "nihon ni ryokou shitai desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "りょ",
+    "こ",
+    "う"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-写真",
+  "order": 278,
+  "word": "写真",
+  "reading": "しゃしん",
+  "gloss": "photo",
+  "pos": "noun",
+  "roman": "shashin",
+  "freqRank": 411,
+  "example": {
+   "text": "写真を撮ってもいいですか。",
+   "translation": "May I take a photo?",
+   "reading": "しゃしんをとってもいいですか。",
+   "roman": "shashin o totte mo ii desu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "しゃ",
+    "し",
+    "ん"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-誕生日",
+  "order": 279,
+  "word": "誕生日",
+  "reading": "たんじょうび",
+  "gloss": "birthday",
+  "pos": "noun",
+  "roman": "tanjoubi",
+  "freqRank": null,
+  "example": {
+   "text": "誕生日おめでとう！",
+   "translation": "Happy birthday!",
+   "reading": "たんじょうびおめでとう！",
+   "roman": "tanjoubi omedetou!"
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "た",
+    "ん",
+    "じょ",
+    "う",
+    "び"
+   ],
+   "pattern": "LHHLLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-休み",
+  "order": 280,
+  "word": "休み",
+  "reading": "やすみ",
+  "gloss": "holiday, day off",
+  "pos": "noun",
+  "roman": "yasumi",
+  "freqRank": 2202,
+  "example": {
+   "text": "明日は休みです。",
+   "translation": "Tomorrow is my day off.",
+   "reading": "あしたはやすみです。",
+   "roman": "ashita wa yasumi desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "や",
+    "す",
+    "み"
+   ],
+   "pattern": "LHHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-約束",
+  "order": 281,
+  "word": "約束",
+  "reading": "やくそく",
+  "gloss": "promise, appointment",
+  "pos": "noun",
+  "roman": "yakusoku",
+  "freqRank": 315,
+  "example": {
+   "text": "今日は約束があります。",
+   "translation": "I have plans today.",
+   "reading": "きょうはやくそくがあります。",
+   "roman": "kyou wa yakusoku ga arimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "や",
+    "く",
+    "そ",
+    "く"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-準備",
+  "order": 282,
+  "word": "準備",
+  "reading": "じゅんび",
+  "gloss": "preparation",
+  "pos": "noun",
+  "roman": "junbi",
+  "freqRank": 282,
+  "example": {
+   "text": "準備ができました。",
+   "translation": "I'm ready.",
+   "reading": "じゅんびができました。",
+   "roman": "junbi ga dekimashita."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "じゅ",
+    "ん",
+    "び"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-料理",
+  "order": 283,
+  "word": "料理",
+  "reading": "りょうり",
+  "gloss": "cooking, dish",
+  "pos": "noun",
+  "roman": "ryouri",
+  "freqRank": 1126,
+  "example": {
+   "text": "日本料理が好きです。",
+   "translation": "I like Japanese food.",
+   "reading": "にほんりょうりがすきです。",
+   "roman": "nihonryouri ga suki desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "りょ",
+    "う",
+    "り"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-肉",
+  "order": 284,
+  "word": "肉",
+  "reading": "にく",
+  "gloss": "meat",
+  "pos": "noun",
+  "roman": "niku",
+  "freqRank": 1803,
+  "example": {
+   "text": "肉を食べません。",
+   "translation": "I don't eat meat.",
+   "reading": "にくをたべません。",
+   "roman": "niku o tabemasen."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "に",
+    "く"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-魚",
+  "order": 285,
+  "word": "魚",
+  "reading": "さかな",
+  "gloss": "fish",
+  "pos": "noun",
+  "roman": "sakana",
+  "freqRank": 1996,
+  "example": {
+   "text": "魚が好きです。",
+   "translation": "I like fish.",
+   "reading": "さかながすきです。",
+   "roman": "sakana ga suki desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "さ",
+    "か",
+    "な"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-野菜",
+  "order": 286,
+  "word": "野菜",
+  "reading": "やさい",
+  "gloss": "vegetables",
+  "pos": "noun",
+  "roman": "yasai",
+  "freqRank": 5360,
+  "example": {
+   "text": "野菜を食べてください。",
+   "translation": "Please eat your vegetables.",
+   "reading": "やさいをたべてください。",
+   "roman": "yasai o tabete kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "や",
+    "さ",
+    "い"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-パン",
+  "order": 287,
+  "word": "パン",
+  "reading": "パン",
+  "gloss": "bread",
+  "pos": "noun",
+  "roman": "pan",
+  "freqRank": 1981,
+  "example": {
+   "text": "朝はパンを食べます。",
+   "translation": "I eat bread in the morning.",
+   "reading": "あさはパンをたべます。",
+   "roman": "asa wa pan o tabemasu."
+  }
+ },
+ {
+  "id": "ja-卵",
+  "order": 288,
+  "word": "卵",
+  "reading": "たまご",
+  "gloss": "egg",
+  "pos": "noun",
+  "roman": "tamago",
+  "freqRank": 1998,
+  "example": {
+   "text": "卵を二つ買いました。",
+   "translation": "I bought two eggs.",
+   "reading": "たまごをふたつかいました。",
+   "roman": "tamago o futatsu kaimashita."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "た",
+    "ま",
+    "ご"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-お酒",
+  "order": 289,
+  "word": "お酒",
+  "reading": "おさけ",
+  "gloss": "alcohol, sake",
+  "pos": "noun",
+  "roman": "osake",
+  "freqRank": null,
+  "example": {
+   "text": "お酒は飲みません。",
+   "translation": "I don't drink alcohol.",
+   "reading": "おさけはのみません。",
+   "roman": "osake wa nomimasen."
+  }
+ },
+ {
+  "id": "ja-ビール",
+  "order": 290,
+  "word": "ビール",
+  "reading": "ビール",
+  "gloss": "beer",
+  "pos": "noun",
+  "roman": "biiru",
+  "freqRank": 1311,
+  "example": {
+   "text": "ビールを一つください。",
+   "translation": "One beer, please.",
+   "reading": "ビールをひとつください。",
+   "roman": "biiru o hitotsu kudasai."
+  }
+ },
+ {
+  "id": "ja-朝ご飯",
+  "order": 291,
+  "word": "朝ご飯",
+  "reading": "あさごはん",
+  "gloss": "breakfast",
+  "pos": "noun",
+  "roman": "asagohan",
+  "freqRank": null,
+  "example": {
+   "text": "朝ご飯を食べましたか。",
+   "translation": "Did you eat breakfast?",
+   "reading": "あさごはんをたべましたか。",
+   "roman": "asagohan o tabemashita ka."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "あ",
+    "さ",
+    "ご",
+    "は",
+    "ん"
+   ],
+   "pattern": "LHHLLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-晩ご飯",
+  "order": 292,
+  "word": "晩ご飯",
+  "reading": "ばんごはん",
+  "gloss": "dinner",
+  "pos": "noun",
+  "roman": "bangohan",
+  "freqRank": 17700,
+  "example": {
+   "text": "晩ご飯は何ですか。",
+   "translation": "What's for dinner?",
+   "reading": "ばんごはんはなんですか。",
+   "roman": "bangohan wa nan desu ka."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "ば",
+    "ん",
+    "ご",
+    "は",
+    "ん"
+   ],
+   "pattern": "LHHLLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-レストラン",
+  "order": 293,
+  "word": "レストラン",
+  "reading": "レストラン",
+  "gloss": "restaurant",
+  "pos": "noun",
+  "roman": "resutoran",
+  "freqRank": 2134,
+  "example": {
+   "text": "いいレストランを知っています。",
+   "translation": "I know a good restaurant.",
+   "reading": "いいレストランをしっています。",
+   "roman": "ii resutoran o shitte imasu."
+  }
+ },
+ {
+  "id": "ja-コンビニ",
+  "order": 294,
+  "word": "コンビニ",
+  "reading": "コンビニ",
+  "gloss": "convenience store",
+  "pos": "noun",
+  "roman": "konbini",
+  "freqRank": 10389,
+  "example": {
+   "text": "コンビニでお弁当を買いました。",
+   "translation": "I bought a bento at the convenience store.",
+   "reading": "コンビニでおべんとうをかいました。",
+   "roman": "konbini de obentou o kaimashita."
+  }
+ },
+ {
+  "id": "ja-トイレ",
+  "order": 295,
+  "word": "トイレ",
+  "reading": "トイレ",
+  "gloss": "toilet",
+  "pos": "noun",
+  "roman": "toire",
+  "freqRank": 1359,
+  "example": {
+   "text": "トイレはどこですか。",
+   "translation": "Where is the toilet?",
+   "reading": "トイレはどこですか。",
+   "roman": "toire wa doko desu ka."
+  }
+ },
+ {
+  "id": "ja-ホテル",
+  "order": 296,
+  "word": "ホテル",
+  "reading": "ホテル",
+  "gloss": "hotel",
+  "pos": "noun",
+  "roman": "hoteru",
+  "freqRank": 767,
+  "example": {
+   "text": "ホテルに泊まります。",
+   "translation": "I'm staying at a hotel.",
+   "reading": "ホテルにとまります。",
+   "roman": "hoteru ni tomarimasu."
+  }
+ },
+ {
+  "id": "ja-テレビ",
+  "order": 297,
+  "word": "テレビ",
+  "reading": "テレビ",
+  "gloss": "television",
+  "pos": "noun",
+  "roman": "terebi",
+  "freqRank": 1136,
+  "example": {
+   "text": "テレビを見ます。",
+   "translation": "I watch TV.",
+   "reading": "テレビをみます。",
+   "roman": "terebi o mimasu."
+  }
+ },
+ {
+  "id": "ja-パソコン",
+  "order": 298,
+  "word": "パソコン",
+  "reading": "パソコン",
+  "gloss": "computer (PC)",
+  "pos": "noun",
+  "roman": "pasokon",
+  "freqRank": 2459,
+  "example": {
+   "text": "パソコンで仕事をします。",
+   "translation": "I work on a computer.",
+   "reading": "パソコンでしごとをします。",
+   "roman": "pasokon de shigoto o shimasu."
+  }
+ },
+ {
+  "id": "ja-スマホ",
+  "order": 299,
+  "word": "スマホ",
+  "reading": "スマホ",
+  "gloss": "smartphone",
+  "pos": "noun",
+  "roman": "sumaho",
+  "freqRank": 25505,
+  "example": {
+   "text": "スマホを忘れました。",
+   "translation": "I forgot my phone.",
+   "reading": "スマホをわすれました。",
+   "roman": "sumaho o wasuremashita."
+  }
+ },
+ {
+  "id": "ja-ゲーム",
+  "order": 300,
+  "word": "ゲーム",
+  "reading": "ゲーム",
+  "gloss": "game",
+  "pos": "noun",
+  "roman": "geemu",
+  "freqRank": 617,
+  "example": {
+   "text": "ゲームをするのが好きです。",
+   "translation": "I like playing games.",
+   "reading": "ゲームをするのがすきです。",
+   "roman": "geemu o suru no ga suki desu."
+  }
+ },
+ {
+  "id": "ja-バス",
+  "order": 301,
+  "word": "バス",
+  "reading": "バス",
+  "gloss": "bus",
+  "pos": "noun",
+  "roman": "basu",
+  "freqRank": 1212,
+  "example": {
+   "text": "バスで行きます。",
+   "translation": "I'll go by bus.",
+   "reading": "バスでいきます。",
+   "roman": "basu de ikimasu."
+  }
+ },
+ {
+  "id": "ja-タクシー",
+  "order": 302,
+  "word": "タクシー",
+  "reading": "タクシー",
+  "gloss": "taxi",
+  "pos": "noun",
+  "roman": "takushii",
+  "freqRank": 1728,
+  "example": {
+   "text": "タクシーを呼んでください。",
+   "translation": "Please call a taxi.",
+   "reading": "タクシーをよんでください。",
+   "roman": "takushii o yonde kudasai."
+  }
+ },
+ {
+  "id": "ja-アニメ",
+  "order": 303,
+  "word": "アニメ",
+  "reading": "アニメ",
+  "gloss": "anime",
+  "pos": "noun",
+  "roman": "anime",
+  "freqRank": 14826,
+  "example": {
+   "text": "日本のアニメを見ます。",
+   "translation": "I watch Japanese anime.",
+   "reading": "にほんのアニメをみます。",
+   "roman": "nihon no anime o mimasu."
+  }
+ },
+ {
+  "id": "ja-空",
+  "order": 304,
+  "word": "空",
+  "reading": "そら",
+  "gloss": "sky",
+  "pos": "noun",
+  "roman": "sora",
+  "freqRank": 796,
+  "example": {
+   "text": "空が青いです。",
+   "translation": "The sky is blue.",
+   "reading": "そらがあおいです。",
+   "roman": "sora ga aoi desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "そ",
+    "ら"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-山",
+  "order": 305,
+  "word": "山",
+  "reading": "やま",
+  "gloss": "mountain",
+  "pos": "noun",
+  "roman": "yama",
+  "freqRank": 1035,
+  "example": {
+   "text": "山に登りました。",
+   "translation": "I climbed a mountain.",
+   "reading": "やまにのぼりました。",
+   "roman": "yama ni noborimashita."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "や",
+    "ま"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-川",
+  "order": 306,
+  "word": "川",
+  "reading": "かわ",
+  "gloss": "river",
+  "pos": "noun",
+  "roman": "kawa",
+  "freqRank": 1357,
+  "example": {
+   "text": "川で泳ぎます。",
+   "translation": "I swim in the river.",
+   "reading": "かわでおよぎます。",
+   "roman": "kawa de oyogimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "か",
+    "わ"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-海",
+  "order": 307,
+  "word": "海",
+  "reading": "うみ",
+  "gloss": "sea",
+  "pos": "noun",
+  "roman": "umi",
+  "freqRank": 1000,
+  "example": {
+   "text": "海に行きたいです。",
+   "translation": "I want to go to the sea.",
+   "reading": "うみにいきたいです。",
+   "roman": "umi ni ikitai desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "う",
+    "み"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-花",
+  "order": 308,
+  "word": "花",
+  "reading": "はな",
+  "gloss": "flower",
+  "pos": "noun",
+  "roman": "hana",
+  "freqRank": 1399,
+  "example": {
+   "text": "花がきれいです。",
+   "translation": "The flowers are pretty.",
+   "reading": "はながきれいです。",
+   "roman": "hana ga kirei desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "は",
+    "な"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-木",
+  "order": 309,
+  "word": "木",
+  "reading": "き",
+  "gloss": "tree, wood",
+  "pos": "noun",
+  "roman": "ki",
+  "freqRank": 1065,
+  "example": {
+   "text": "大きい木がありますね。",
+   "translation": "There's a big tree.",
+   "reading": "おおきいきがありますね。",
+   "roman": "ookii ki ga arimasu ne."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "き"
+   ],
+   "pattern": "HL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-雪",
+  "order": 310,
+  "word": "雪",
+  "reading": "ゆき",
+  "gloss": "snow",
+  "pos": "noun",
+  "roman": "yuki",
+  "freqRank": 2881,
+  "example": {
+   "text": "雪が降っています。",
+   "translation": "It's snowing.",
+   "reading": "ゆきがふっています。",
+   "roman": "yuki ga futte imasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ゆ",
+    "き"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-春",
+  "order": 311,
+  "word": "春",
+  "reading": "はる",
+  "gloss": "spring",
+  "pos": "noun",
+  "roman": "haru",
+  "freqRank": 4260,
+  "example": {
+   "text": "春は暖かいです。",
+   "translation": "Spring is warm.",
+   "reading": "はるはあたたかいです。",
+   "roman": "haru wa atatakai desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "は",
+    "る"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-夏",
+  "order": 312,
+  "word": "夏",
+  "reading": "なつ",
+  "gloss": "summer",
+  "pos": "noun",
+  "roman": "natsu",
+  "freqRank": 2293,
+  "example": {
+   "text": "夏は暑いです。",
+   "translation": "Summer is hot.",
+   "reading": "なつはあついです。",
+   "roman": "natsu wa atsui desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "な",
+    "つ"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-秋",
+  "order": 313,
+  "word": "秋",
+  "reading": "あき",
+  "gloss": "autumn",
+  "pos": "noun",
+  "roman": "aki",
+  "freqRank": 6510,
+  "example": {
+   "text": "秋が一番好きです。",
+   "translation": "I like autumn best.",
+   "reading": "あきがいちばんすきです。",
+   "roman": "aki ga ichiban suki desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "あ",
+    "き"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-冬",
+  "order": 314,
+  "word": "冬",
+  "reading": "ふゆ",
+  "gloss": "winter",
+  "pos": "noun",
+  "roman": "fuyu",
+  "freqRank": 2892,
+  "example": {
+   "text": "冬に日本へ行きます。",
+   "translation": "I'm going to Japan in winter.",
+   "reading": "ふゆににほんへいきます。",
+   "roman": "fuyu ni nihon e ikimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ふ",
+    "ゆ"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-週",
+  "order": 315,
+  "word": "週",
+  "reading": "しゅう",
+  "gloss": "week",
+  "pos": "noun",
+  "roman": "shuu",
+  "freqRank": 2323,
+  "example": {
+   "text": "来週は忙しいです。",
+   "translation": "Next week I'm busy.",
+   "reading": "らいしゅうはいそがしいです。",
+   "roman": "raishuu wa isogashii desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "しゅ",
+    "う"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-来週",
+  "order": 316,
+  "word": "来週",
+  "reading": "らいしゅう",
+  "gloss": "next week",
+  "pos": "noun",
+  "roman": "raishuu",
+  "freqRank": 2904,
+  "example": {
+   "text": "来週、会いましょう。",
+   "translation": "Let's meet next week.",
+   "reading": "らいしゅう、あいましょう。",
+   "roman": "raishuu, aimashou."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ら",
+    "い",
+    "しゅ",
+    "う"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-先週",
+  "order": 317,
+  "word": "先週",
+  "reading": "せんしゅう",
+  "gloss": "last week",
+  "pos": "noun",
+  "roman": "senshuu",
+  "freqRank": 2077,
+  "example": {
+   "text": "先週、映画を見ました。",
+   "translation": "I saw a movie last week.",
+   "reading": "せんしゅう、えいがをみました。",
+   "roman": "senshuu, eiga o mimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "せ",
+    "ん",
+    "しゅ",
+    "う"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-今年",
+  "order": 318,
+  "word": "今年",
+  "reading": "ことし",
+  "gloss": "this year",
+  "pos": "noun",
+  "roman": "kotoshi",
+  "freqRank": 2605,
+  "example": {
+   "text": "今年は日本語を頑張ります。",
+   "translation": "This year I'll work hard at Japanese.",
+   "reading": "ことしはにほんごをがんばります。",
+   "roman": "kotoshi wa nihongo o ganbarimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "こ",
+    "と",
+    "し"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-去年",
+  "order": 319,
+  "word": "去年",
+  "reading": "きょねん",
+  "gloss": "last year",
+  "pos": "noun",
+  "roman": "kyonen",
+  "freqRank": 2756,
+  "example": {
+   "text": "去年、京都に行きました。",
+   "translation": "I went to Kyoto last year.",
+   "reading": "きょねん、きょうとにいきました。",
+   "roman": "kyonen, kyouto ni ikimashita."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "きょ",
+    "ね",
+    "ん"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-午前",
+  "order": 320,
+  "word": "午前",
+  "reading": "ごぜん",
+  "gloss": "a.m., morning",
+  "pos": "noun",
+  "roman": "gozen",
+  "freqRank": 2235,
+  "example": {
+   "text": "午前十時に来てください。",
+   "translation": "Please come at 10 a.m.",
+   "reading": "ごぜんじゅうじにきてください。",
+   "roman": "gozen juu ji ni kite kudasai."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ご",
+    "ぜ",
+    "ん"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-午後",
+  "order": 321,
+  "word": "午後",
+  "reading": "ごご",
+  "gloss": "p.m., afternoon",
+  "pos": "noun",
+  "roman": "gogo",
+  "freqRank": 1698,
+  "example": {
+   "text": "午後は暇です。",
+   "translation": "I'm free in the afternoon.",
+   "reading": "ごごはひまです。",
+   "roman": "gogo wa hima desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ご",
+    "ご"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-暇",
+  "order": 322,
+  "word": "暇",
+  "reading": "ひま",
+  "gloss": "free (time)",
+  "pos": "na-adjective",
+  "roman": "hima",
+  "freqRank": 2630,
+  "example": {
+   "text": "今日は暇ですか。",
+   "translation": "Are you free today?",
+   "reading": "きょうはひまですか。",
+   "roman": "kyou wa hima desu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ひ",
+    "ま"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-面白い",
+  "order": 323,
+  "word": "面白い",
+  "reading": "おもしろい",
+  "gloss": "interesting, funny",
+  "pos": "i-adjective",
+  "roman": "omoshiroi",
+  "freqRank": null,
+  "example": {
+   "text": "この映画は面白いです。",
+   "translation": "This movie is interesting.",
+   "reading": "このえいがはおもしろいです。",
+   "roman": "kono eiga wa omoshiroi desu."
+  },
+  "pitch": {
+   "downstep": 4,
+   "moras": [
+    "お",
+    "も",
+    "し",
+    "ろ",
+    "い"
+   ],
+   "pattern": "LHHHLL",
+   "label": "Nakadaka: drops after mora 4"
+  }
+ },
+ {
+  "id": "ja-かわいい",
+  "order": 324,
+  "word": "かわいい",
+  "reading": "かわいい",
+  "gloss": "cute",
+  "pos": "i-adjective",
+  "roman": "kawaii",
+  "freqRank": null,
+  "example": {
+   "text": "この猫はかわいいです。",
+   "translation": "This cat is cute.",
+   "reading": "このねこはかわいいです。",
+   "roman": "kono neko wa kawaii desu."
+  }
+ },
+ {
+  "id": "ja-すごい",
+  "order": 325,
+  "word": "すごい",
+  "reading": "すごい",
+  "gloss": "amazing",
+  "pos": "i-adjective",
+  "roman": "sugoi",
+  "freqRank": null,
+  "example": {
+   "text": "すごいですね！",
+   "translation": "That's amazing!",
+   "reading": "すごいですね！",
+   "roman": "sugoi desu ne!"
+  }
+ },
+ {
+  "id": "ja-近い",
+  "order": 326,
+  "word": "近い",
+  "reading": "ちかい",
+  "gloss": "near",
+  "pos": "i-adjective",
+  "roman": "chikai",
+  "freqRank": null,
+  "example": {
+   "text": "駅は近いです。",
+   "translation": "The station is close.",
+   "reading": "えきはちかいです。",
+   "roman": "eki wa chikai desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ち",
+    "か",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-遠い",
+  "order": 327,
+  "word": "遠い",
+  "reading": "とおい",
+  "gloss": "far",
+  "pos": "i-adjective",
+  "roman": "tooi",
+  "freqRank": null,
+  "example": {
+   "text": "学校は遠いです。",
+   "translation": "School is far away.",
+   "reading": "がっこうはとおいです。",
+   "roman": "gakkou wa tooi desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "と",
+    "お",
+    "い"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-長い",
+  "order": 328,
+  "word": "長い",
+  "reading": "ながい",
+  "gloss": "long",
+  "pos": "i-adjective",
+  "roman": "nagai",
+  "freqRank": null,
+  "example": {
+   "text": "髪が長いです。",
+   "translation": "Her hair is long.",
+   "reading": "かみがながいです。",
+   "roman": "kami ga nagai desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "な",
+    "が",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-短い",
+  "order": 329,
+  "word": "短い",
+  "reading": "みじかい",
+  "gloss": "short",
+  "pos": "i-adjective",
+  "roman": "mijikai",
+  "freqRank": null,
+  "example": {
+   "text": "夏休みは短いです。",
+   "translation": "Summer holidays are short.",
+   "reading": "なつやすみはみじかいです。",
+   "roman": "natsu yasumi wa mijikai desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "み",
+    "じ",
+    "か",
+    "い"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-広い",
+  "order": 330,
+  "word": "広い",
+  "reading": "ひろい",
+  "gloss": "spacious, wide",
+  "pos": "i-adjective",
+  "roman": "hiroi",
+  "freqRank": null,
+  "example": {
+   "text": "部屋が広いです。",
+   "translation": "The room is spacious.",
+   "reading": "へやがひろいです。",
+   "roman": "heya ga hiroi desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ひ",
+    "ろ",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-狭い",
+  "order": 331,
+  "word": "狭い",
+  "reading": "せまい",
+  "gloss": "narrow, cramped",
+  "pos": "i-adjective",
+  "roman": "semai",
+  "freqRank": null,
+  "example": {
+   "text": "私の部屋は狭いです。",
+   "translation": "My room is small.",
+   "reading": "わたしのへやはせまいです。",
+   "roman": "watashi no heya wa semai desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "せ",
+    "ま",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-重い",
+  "order": 332,
+  "word": "重い",
+  "reading": "おもい",
+  "gloss": "heavy",
+  "pos": "i-adjective",
+  "roman": "omoi",
+  "freqRank": null,
+  "example": {
+   "text": "このかばんは重いです。",
+   "translation": "This bag is heavy.",
+   "reading": "このかばんはおもいです。",
+   "roman": "kono kaban wa omoi desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "お",
+    "も",
+    "い"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-軽い",
+  "order": 333,
+  "word": "軽い",
+  "reading": "かるい",
+  "gloss": "light (weight)",
+  "pos": "i-adjective",
+  "roman": "karui",
+  "freqRank": null,
+  "example": {
+   "text": "このパソコンは軽いです。",
+   "translation": "This laptop is light.",
+   "reading": "このパソコンはかるいです。",
+   "roman": "kono pasokon wa karui desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "か",
+    "る",
+    "い"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-白い",
+  "order": 334,
+  "word": "白い",
+  "reading": "しろい",
+  "gloss": "white",
+  "pos": "i-adjective",
+  "roman": "shiroi",
+  "freqRank": null,
+  "example": {
+   "text": "白いシャツを着ています。",
+   "translation": "I'm wearing a white shirt.",
+   "reading": "しろいシャツをきています。",
+   "roman": "shiroi shatsu o kite imasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "し",
+    "ろ",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-黒い",
+  "order": 335,
+  "word": "黒い",
+  "reading": "くろい",
+  "gloss": "black",
+  "pos": "i-adjective",
+  "roman": "kuroi",
+  "freqRank": null,
+  "example": {
+   "text": "黒い猫がいます。",
+   "translation": "There's a black cat.",
+   "reading": "くろいねこがいます。",
+   "roman": "kuroi neko ga imasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "く",
+    "ろ",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-赤い",
+  "order": 336,
+  "word": "赤い",
+  "reading": "あかい",
+  "gloss": "red",
+  "pos": "i-adjective",
+  "roman": "akai",
+  "freqRank": null,
+  "example": {
+   "text": "赤いりんごを買いました。",
+   "translation": "I bought red apples.",
+   "reading": "あかいりんごをかいました。",
+   "roman": "akai ringo o kaimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "あ",
+    "か",
+    "い"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-青い",
+  "order": 337,
+  "word": "青い",
+  "reading": "あおい",
+  "gloss": "blue",
+  "pos": "i-adjective",
+  "roman": "aoi",
+  "freqRank": null,
+  "example": {
+   "text": "海が青いです。",
+   "translation": "The sea is blue.",
+   "reading": "うみがあおいです。",
+   "roman": "umi ga aoi desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "あ",
+    "お",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-若い",
+  "order": 338,
+  "word": "若い",
+  "reading": "わかい",
+  "gloss": "young",
+  "pos": "i-adjective",
+  "roman": "wakai",
+  "freqRank": null,
+  "example": {
+   "text": "先生は若いです。",
+   "translation": "The teacher is young.",
+   "reading": "せんせいはわかいです。",
+   "roman": "sensei wa wakai desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "わ",
+    "か",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-優しい",
+  "order": 339,
+  "word": "優しい",
+  "reading": "やさしい",
+  "gloss": "kind, gentle",
+  "pos": "i-adjective",
+  "roman": "yasashii",
+  "freqRank": null,
+  "example": {
+   "text": "彼はとても優しいです。",
+   "translation": "He's very kind.",
+   "reading": "かれはとてもやさしいです。",
+   "roman": "kare wa totemo yasashii desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "や",
+    "さ",
+    "し",
+    "い"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-怖い",
+  "order": 340,
+  "word": "怖い",
+  "reading": "こわい",
+  "gloss": "scary",
+  "pos": "i-adjective",
+  "roman": "kowai",
+  "freqRank": null,
+  "example": {
+   "text": "この映画は怖いです。",
+   "translation": "This movie is scary.",
+   "reading": "このえいがはこわいです。",
+   "roman": "kono eiga wa kowai desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "こ",
+    "わ",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-痛い",
+  "order": 341,
+  "word": "痛い",
+  "reading": "いたい",
+  "gloss": "painful",
+  "pos": "i-adjective",
+  "roman": "itai",
+  "freqRank": null,
+  "example": {
+   "text": "お腹が痛いです。",
+   "translation": "My stomach hurts.",
+   "reading": "おなかがいたいです。",
+   "roman": "onaka ga itai desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "い",
+    "た",
+    "い"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-眠い",
+  "order": 342,
+  "word": "眠い",
+  "reading": "ねむい",
+  "gloss": "sleepy",
+  "pos": "i-adjective",
+  "roman": "nemui",
+  "freqRank": null,
+  "example": {
+   "text": "今日は眠いです。",
+   "translation": "I'm sleepy today.",
+   "reading": "きょうはねむいです。",
+   "roman": "kyou wa nemui desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ね",
+    "む",
+    "い"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-嬉しい",
+  "order": 343,
+  "word": "嬉しい",
+  "reading": "うれしい",
+  "gloss": "happy, glad",
+  "pos": "i-adjective",
+  "roman": "ureshii",
+  "freqRank": null,
+  "example": {
+   "text": "会えて嬉しいです。",
+   "translation": "I'm glad to see you.",
+   "reading": "あえてうれしいです。",
+   "roman": "aete ureshii desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "う",
+    "れ",
+    "し",
+    "い"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-寂しい",
+  "order": 344,
+  "word": "寂しい",
+  "reading": "さびしい",
+  "gloss": "lonely",
+  "pos": "i-adjective",
+  "roman": "sabishii",
+  "freqRank": null,
+  "example": {
+   "text": "一人で寂しいです。",
+   "translation": "I'm lonely on my own.",
+   "reading": "ひとりでさびしいです。",
+   "roman": "hitori de sabishii desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "さ",
+    "び",
+    "し",
+    "い"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-危ない",
+  "order": 345,
+  "word": "危ない",
+  "reading": "あぶない",
+  "gloss": "dangerous",
+  "pos": "i-adjective",
+  "roman": "abunai",
+  "freqRank": null,
+  "example": {
+   "text": "危ない！",
+   "translation": "Look out!",
+   "reading": "あぶない！",
+   "roman": "abunai!"
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "あ",
+    "ぶ",
+    "な",
+    "い"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-疲れる",
+  "order": 346,
+  "word": "疲れる",
+  "reading": "つかれる",
+  "gloss": "to get tired (疲れました = I'm tired)",
+  "pos": "verb",
+  "roman": "tsukareru",
+  "freqRank": null,
+  "example": {
+   "text": "今日は疲れました。",
+   "translation": "I'm tired today.",
+   "reading": "きょうはつかれました。",
+   "roman": "kyou wa tsukaremashita."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "つ",
+    "か",
+    "れ",
+    "る"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-分ける",
+  "order": 347,
+  "word": "分ける",
+  "reading": "わける",
+  "gloss": "to divide, to share",
+  "pos": "verb",
+  "roman": "wakeru",
+  "freqRank": null,
+  "example": {
+   "text": "ケーキを分けましょう。",
+   "translation": "Let's share the cake.",
+   "reading": "ケーキをわけましょう。",
+   "roman": "keeki o wakemashou."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "わ",
+    "け",
+    "る"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-送る",
+  "order": 348,
+  "word": "送る",
+  "reading": "おくる",
+  "gloss": "to send",
+  "pos": "verb",
+  "roman": "okuru",
+  "freqRank": null,
+  "example": {
+   "text": "メールを送りました。",
+   "translation": "I sent an email.",
+   "reading": "メールをおくりました。",
+   "roman": "meeru o okurimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "お",
+    "く",
+    "る"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-貸す",
+  "order": 349,
+  "word": "貸す",
+  "reading": "かす",
+  "gloss": "to lend",
+  "pos": "verb",
+  "roman": "kasu",
+  "freqRank": null,
+  "example": {
+   "text": "ペンを貸してください。",
+   "translation": "Please lend me a pen.",
+   "reading": "ペンをかしてください。",
+   "roman": "pen o kashite kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "か",
+    "す"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-借りる",
+  "order": 350,
+  "word": "借りる",
+  "reading": "かりる",
+  "gloss": "to borrow",
+  "pos": "verb",
+  "roman": "kariru",
+  "freqRank": null,
+  "example": {
+   "text": "本を借りてもいいですか。",
+   "translation": "May I borrow the book?",
+   "reading": "ほんをかりてもいいですか。",
+   "roman": "hon o karite mo ii desu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "か",
+    "り",
+    "る"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-払う",
+  "order": 351,
+  "word": "払う",
+  "reading": "はらう",
+  "gloss": "to pay",
+  "pos": "verb",
+  "roman": "harau",
+  "freqRank": null,
+  "example": {
+   "text": "カードで払えますか。",
+   "translation": "Can I pay by card?",
+   "reading": "カードではらえますか。",
+   "roman": "kaado de haraemasu ka."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "は",
+    "ら",
+    "う"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-売る",
+  "order": 352,
+  "word": "売る",
+  "reading": "うる",
+  "gloss": "to sell",
+  "pos": "verb",
+  "roman": "uru",
+  "freqRank": null,
+  "example": {
+   "text": "この店は何を売っていますか。",
+   "translation": "What does this shop sell?",
+   "reading": "このみせはなにをうっていますか。",
+   "roman": "kono mise wa nani o utte imasu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "う",
+    "る"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-泳ぐ",
+  "order": 353,
+  "word": "泳ぐ",
+  "reading": "およぐ",
+  "gloss": "to swim",
+  "pos": "verb",
+  "roman": "oyogu",
+  "freqRank": null,
+  "example": {
+   "text": "海で泳ぎました。",
+   "translation": "I swam in the sea.",
+   "reading": "うみでおよぎました。",
+   "roman": "umi de oyogimashita."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "お",
+    "よ",
+    "ぐ"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-走る",
+  "order": 354,
+  "word": "走る",
+  "reading": "はしる",
+  "gloss": "to run",
+  "pos": "verb",
+  "roman": "hashiru",
+  "freqRank": null,
+  "example": {
+   "text": "毎朝走ります。",
+   "translation": "I run every morning.",
+   "reading": "まいあさはしります。",
+   "roman": "maiasa hashirimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "は",
+    "し",
+    "る"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-歌う",
+  "order": 355,
+  "word": "歌う",
+  "reading": "うたう",
+  "gloss": "to sing",
+  "pos": "verb",
+  "roman": "utau",
+  "freqRank": null,
+  "example": {
+   "text": "カラオケで歌いましょう。",
+   "translation": "Let's sing at karaoke.",
+   "reading": "カラオケでうたいましょう。",
+   "roman": "karaoke de utaimashou."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "う",
+    "た",
+    "う"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-笑う",
+  "order": 356,
+  "word": "笑う",
+  "reading": "わらう",
+  "gloss": "to laugh, to smile",
+  "pos": "verb",
+  "roman": "warau",
+  "freqRank": null,
+  "example": {
+   "text": "みんな笑いました。",
+   "translation": "Everyone laughed.",
+   "reading": "みんなわらいました。",
+   "roman": "minna waraimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "わ",
+    "ら",
+    "う"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-泣く",
+  "order": 357,
+  "word": "泣く",
+  "reading": "なく",
+  "gloss": "to cry",
+  "pos": "verb",
+  "roman": "naku",
+  "freqRank": null,
+  "example": {
+   "text": "赤ちゃんが泣いています。",
+   "translation": "The baby is crying.",
+   "reading": "あかちゃんがないています。",
+   "roman": "akachan ga naite imasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "な",
+    "く"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-立つ",
+  "order": 358,
+  "word": "立つ",
+  "reading": "たつ",
+  "gloss": "to stand",
+  "pos": "verb",
+  "roman": "tatsu",
+  "freqRank": null,
+  "example": {
+   "text": "立ってください。",
+   "translation": "Please stand up.",
+   "reading": "たってください。",
+   "roman": "tatte kudasai."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "た",
+    "つ"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-座る",
+  "order": 359,
+  "word": "座る",
+  "reading": "すわる",
+  "gloss": "to sit",
+  "pos": "verb",
+  "roman": "suwaru",
+  "freqRank": null,
+  "example": {
+   "text": "ここに座ってもいいですか。",
+   "translation": "May I sit here?",
+   "reading": "ここにすわってもいいですか。",
+   "roman": "koko ni suwatte mo ii desu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "す",
+    "わ",
+    "る"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-置く",
+  "order": 360,
+  "word": "置く",
+  "reading": "おく",
+  "gloss": "to put, to place",
+  "pos": "verb",
+  "roman": "oku",
+  "freqRank": null,
+  "example": {
+   "text": "ここに置いてください。",
+   "translation": "Please put it here.",
+   "reading": "ここにおいてください。",
+   "roman": "koko ni oite kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "お",
+    "く"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-取る",
+  "order": 361,
+  "word": "取る",
+  "reading": "とる",
+  "gloss": "to take",
+  "pos": "verb",
+  "roman": "toru",
+  "freqRank": null,
+  "example": {
+   "text": "塩を取ってください。",
+   "translation": "Please pass the salt.",
+   "reading": "しおをとってください。",
+   "roman": "shio o totte kudasai."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "と",
+    "る"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-撮る",
+  "order": 362,
+  "word": "撮る",
+  "reading": "とる",
+  "gloss": "to take (a photo)",
+  "pos": "verb",
+  "roman": "toru",
+  "freqRank": null,
+  "example": {
+   "text": "写真を撮りましょう。",
+   "translation": "Let's take a photo.",
+   "reading": "しゃしんをとりましょう。",
+   "roman": "shashin o torimashou."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "と",
+    "る"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-洗う",
+  "order": 363,
+  "word": "洗う",
+  "reading": "あらう",
+  "gloss": "to wash",
+  "pos": "verb",
+  "roman": "arau",
+  "freqRank": null,
+  "example": {
+   "text": "皿を洗います。",
+   "translation": "I wash the dishes.",
+   "reading": "さらをあらいます。",
+   "roman": "sara o araimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "あ",
+    "ら",
+    "う"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-掃除",
+  "order": 364,
+  "word": "掃除",
+  "reading": "そうじ",
+  "gloss": "cleaning (掃除する = to clean)",
+  "pos": "noun",
+  "roman": "souji",
+  "freqRank": 1553,
+  "example": {
+   "text": "週末に部屋を掃除します。",
+   "translation": "I clean my room on weekends.",
+   "reading": "しゅうまつにへやをそうじします。",
+   "roman": "shuumatsu ni heya o souji shimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "そ",
+    "う",
+    "じ"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-練習",
+  "order": 365,
+  "word": "練習",
+  "reading": "れんしゅう",
+  "gloss": "practice (練習する = to practise)",
+  "pos": "noun",
+  "roman": "renshuu",
+  "freqRank": 1645,
+  "example": {
+   "text": "毎日話す練習をします。",
+   "translation": "I practise speaking every day.",
+   "reading": "まいにちはなすれんしゅうをします。",
+   "roman": "mainichi hanasu renshuu o shimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "れ",
+    "ん",
+    "しゅ",
+    "う"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-運動",
+  "order": 366,
+  "word": "運動",
+  "reading": "うんどう",
+  "gloss": "exercise",
+  "pos": "noun",
+  "roman": "undou",
+  "freqRank": 2501,
+  "example": {
+   "text": "運動は体にいいです。",
+   "translation": "Exercise is good for the body.",
+   "reading": "うんどうはからだにいいです。",
+   "roman": "undou wa karada ni ii desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "う",
+    "ん",
+    "ど",
+    "う"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-散歩",
+  "order": 367,
+  "word": "散歩",
+  "reading": "さんぽ",
+  "gloss": "walk, stroll",
+  "pos": "noun",
+  "roman": "sanpo",
+  "freqRank": 2334,
+  "example": {
+   "text": "公園を散歩します。",
+   "translation": "I take a walk in the park.",
+   "reading": "こうえんをさんぽします。",
+   "roman": "kouen o sanpo shimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "さ",
+    "ん",
+    "ぽ"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-買い物",
+  "order": 368,
+  "word": "買い物",
+  "reading": "かいもの",
+  "gloss": "shopping",
+  "pos": "noun",
+  "roman": "kaimono",
+  "freqRank": 3449,
+  "example": {
+   "text": "週末に買い物に行きます。",
+   "translation": "I go shopping on weekends.",
+   "reading": "しゅうまつにかいものにいきます。",
+   "roman": "shuumatsu ni kaimono ni ikimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "か",
+    "い",
+    "も",
+    "の"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-出かける",
+  "order": 369,
+  "word": "出かける",
+  "reading": "でかける",
+  "gloss": "to go out",
+  "pos": "verb",
+  "roman": "dekakeru",
+  "freqRank": null,
+  "example": {
+   "text": "今から出かけます。",
+   "translation": "I'm going out now.",
+   "reading": "いまからでかけます。",
+   "roman": "ima kara dekakemasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "で",
+    "か",
+    "け",
+    "る"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-着く",
+  "order": 370,
+  "word": "着く",
+  "reading": "つく",
+  "gloss": "to arrive",
+  "pos": "verb",
+  "roman": "tsuku",
+  "freqRank": null,
+  "example": {
+   "text": "空港に着きました。",
+   "translation": "I've arrived at the airport.",
+   "reading": "くうこうにつきました。",
+   "roman": "kuukou ni tsukimashita."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "つ",
+    "く"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-戻る",
+  "order": 371,
+  "word": "戻る",
+  "reading": "もどる",
+  "gloss": "to return, to come back",
+  "pos": "verb",
+  "roman": "modoru",
+  "freqRank": null,
+  "example": {
+   "text": "すぐ戻ります。",
+   "translation": "I'll be right back.",
+   "reading": "すぐもどります。",
+   "roman": "sugu modorimasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "も",
+    "ど",
+    "る"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-止まる",
+  "order": 372,
+  "word": "止まる",
+  "reading": "とまる",
+  "gloss": "to stop",
+  "pos": "verb",
+  "roman": "tomaru",
+  "freqRank": null,
+  "example": {
+   "text": "電車が止まりました。",
+   "translation": "The train stopped.",
+   "reading": "でんしゃがとまりました。",
+   "roman": "densha ga tomarimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "と",
+    "ま",
+    "る"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-変わる",
+  "order": 373,
+  "word": "変わる",
+  "reading": "かわる",
+  "gloss": "to change",
+  "pos": "verb",
+  "roman": "kawaru",
+  "freqRank": null,
+  "example": {
+   "text": "町がとても変わりました。",
+   "translation": "The town has changed a lot.",
+   "reading": "まちがとてもかわりました。",
+   "roman": "machi ga totemo kawarimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "か",
+    "わ",
+    "る"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-決める",
+  "order": 374,
+  "word": "決める",
+  "reading": "きめる",
+  "gloss": "to decide",
+  "pos": "verb",
+  "roman": "kimeru",
+  "freqRank": null,
+  "example": {
+   "text": "何を食べるか決めましたか。",
+   "translation": "Have you decided what to eat?",
+   "reading": "なにをたべるかきめましたか。",
+   "roman": "nani o taberu ka kimemashita ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "き",
+    "め",
+    "る"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-選ぶ",
+  "order": 375,
+  "word": "選ぶ",
+  "reading": "えらぶ",
+  "gloss": "to choose",
+  "pos": "verb",
+  "roman": "erabu",
+  "freqRank": null,
+  "example": {
+   "text": "好きなものを選んでください。",
+   "translation": "Please choose what you like.",
+   "reading": "すきなものをえらんでください。",
+   "roman": "sukina mono o erande kudasai."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "え",
+    "ら",
+    "ぶ"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-信じる",
+  "order": 376,
+  "word": "信じる",
+  "reading": "しんじる",
+  "gloss": "to believe",
+  "pos": "verb",
+  "roman": "shinjiru",
+  "freqRank": null,
+  "example": {
+   "text": "あなたを信じています。",
+   "translation": "I believe in you.",
+   "reading": "あなたをしんじています。",
+   "roman": "anata o shinjite imasu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "し",
+    "ん",
+    "じ",
+    "る"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-答える",
+  "order": 377,
+  "word": "答える",
+  "reading": "こたえる",
+  "gloss": "to answer",
+  "pos": "verb",
+  "roman": "kotaeru",
+  "freqRank": null,
+  "example": {
+   "text": "質問に答えてください。",
+   "translation": "Please answer the question.",
+   "reading": "しつもんにこたえてください。",
+   "roman": "shitsumon ni kotae te kudasai."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "こ",
+    "た",
+    "え",
+    "る"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-できる",
+  "order": 378,
+  "word": "できる",
+  "reading": "できる",
+  "gloss": "to be able to, can",
+  "pos": "verb",
+  "roman": "dekiru",
+  "freqRank": null,
+  "example": {
+   "text": "日本語ができます。",
+   "translation": "I can speak Japanese.",
+   "reading": "にほんごができます。",
+   "roman": "nihongo ga dekimasu."
+  }
+ },
+ {
+  "id": "ja-お腹",
+  "order": 379,
+  "word": "お腹",
+  "reading": "おなか",
+  "gloss": "stomach, belly",
+  "pos": "noun",
+  "roman": "onaka",
+  "freqRank": 1960,
+  "example": {
+   "text": "お腹が空きました。",
+   "translation": "I'm hungry.",
+   "reading": "おなかがすきました。",
+   "roman": "onaka ga sukimashita."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "お",
+    "な",
+    "か"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-空く",
+  "order": 380,
+  "word": "空く",
+  "reading": "すく",
+  "gloss": "to become empty (お腹が空く = get hungry)",
+  "pos": "verb",
+  "roman": "suku",
+  "freqRank": null,
+  "example": {
+   "text": "お腹が空いていますか。",
+   "translation": "Are you hungry?",
+   "reading": "おなかがすいていますか。",
+   "roman": "onaka ga suite imasu ka."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "す",
+    "く"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-喉",
+  "order": 381,
+  "word": "喉",
+  "reading": "のど",
+  "gloss": "throat",
+  "pos": "noun",
+  "roman": "nodo",
+  "freqRank": 2097,
+  "example": {
+   "text": "喉が渇きました。",
+   "translation": "I'm thirsty.",
+   "reading": "のどがかわきました。",
+   "roman": "nodo ga kawakimashita."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "の",
+    "ど"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-薬",
+  "order": 382,
+  "word": "薬",
+  "reading": "くすり",
+  "gloss": "medicine",
+  "pos": "noun",
+  "roman": "kusuri",
+  "freqRank": 593,
+  "example": {
+   "text": "薬を飲んでください。",
+   "translation": "Please take your medicine.",
+   "reading": "くすりをのんでください。",
+   "roman": "kusuri o nonde kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "く",
+    "す",
+    "り"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-鍵",
+  "order": 383,
+  "word": "鍵",
+  "reading": "かぎ",
+  "gloss": "key",
+  "pos": "noun",
+  "roman": "kagi",
+  "freqRank": 729,
+  "example": {
+   "text": "鍵をなくしました。",
+   "translation": "I lost my key.",
+   "reading": "かぎをなくしました。",
+   "roman": "kagi o nakushimashita."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "か",
+    "ぎ"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-傘",
+  "order": 384,
+  "word": "傘",
+  "reading": "かさ",
+  "gloss": "umbrella",
+  "pos": "noun",
+  "roman": "kasa",
+  "freqRank": 7365,
+  "example": {
+   "text": "傘を持って行きます。",
+   "translation": "I'll take an umbrella.",
+   "reading": "かさをもっていきます。",
+   "roman": "kasa o motte ikimasu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "か",
+    "さ"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-服",
+  "order": 385,
+  "word": "服",
+  "reading": "ふく",
+  "gloss": "clothes",
+  "pos": "noun",
+  "roman": "fuku",
+  "freqRank": 743,
+  "example": {
+   "text": "新しい服を買いました。",
+   "translation": "I bought new clothes.",
+   "reading": "あたらしいふくをかいました。",
+   "roman": "atarashii fuku o kaimashita."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ふ",
+    "く"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-靴",
+  "order": 386,
+  "word": "靴",
+  "reading": "くつ",
+  "gloss": "shoes",
+  "pos": "noun",
+  "roman": "kutsu",
+  "freqRank": 1234,
+  "example": {
+   "text": "靴を脱いでください。",
+   "translation": "Please take off your shoes.",
+   "reading": "くつをぬいでください。",
+   "roman": "kutsu o nuide kudasai."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "く",
+    "つ"
+   ],
+   "pattern": "LHL",
+   "label": "Odaka: drops after the last mora (on the next particle)"
+  }
+ },
+ {
+  "id": "ja-机",
+  "order": 387,
+  "word": "机",
+  "reading": "つくえ",
+  "gloss": "desk",
+  "pos": "noun",
+  "roman": "tsukue",
+  "freqRank": 2485,
+  "example": {
+   "text": "机の上にあります。",
+   "translation": "It's on the desk.",
+   "reading": "つくえのうえにあります。",
+   "roman": "tsukue no ue ni arimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "つ",
+    "く",
+    "え"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-椅子",
+  "order": 388,
+  "word": "椅子",
+  "reading": "いす",
+  "gloss": "chair",
+  "pos": "noun",
+  "roman": "isu",
+  "freqRank": 2058,
+  "example": {
+   "text": "椅子に座ってください。",
+   "translation": "Please sit on the chair.",
+   "reading": "いすにすわってください。",
+   "roman": "isu ni suwatte kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "い",
+    "す"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-窓",
+  "order": 389,
+  "word": "窓",
+  "reading": "まど",
+  "gloss": "window",
+  "pos": "noun",
+  "roman": "mado",
+  "freqRank": 1023,
+  "example": {
+   "text": "窓を開けてください。",
+   "translation": "Please open the window.",
+   "reading": "まどをあけてください。",
+   "roman": "mado o akete kudasai."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "ま",
+    "ど"
+   ],
+   "pattern": "HLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-左",
+  "order": 390,
+  "word": "左",
+  "reading": "ひだり",
+  "gloss": "left",
+  "pos": "noun",
+  "roman": "hidari",
+  "freqRank": 1098,
+  "example": {
+   "text": "左に曲がってください。",
+   "translation": "Please turn left.",
+   "reading": "ひだりにまがってください。",
+   "roman": "hidari ni magatte kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ひ",
+    "だ",
+    "り"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-右",
+  "order": 391,
+  "word": "右",
+  "reading": "みぎ",
+  "gloss": "right",
+  "pos": "noun",
+  "roman": "migi",
+  "freqRank": 996,
+  "example": {
+   "text": "右にあります。",
+   "translation": "It's on the right.",
+   "reading": "みぎにあります。",
+   "roman": "migi ni arimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "み",
+    "ぎ"
+   ],
+   "pattern": "LHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-近く",
+  "order": 392,
+  "word": "近く",
+  "reading": "ちかく",
+  "gloss": "nearby",
+  "pos": "noun",
+  "roman": "chikaku",
+  "freqRank": 618,
+  "example": {
+   "text": "近くにコンビニがありますか。",
+   "translation": "Is there a convenience store nearby?",
+   "reading": "ちかくにコンビニがありますか。",
+   "roman": "chikaku ni konbini ga arimasu ka."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "ち",
+    "か",
+    "く"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-隣",
+  "order": 393,
+  "word": "隣",
+  "reading": "となり",
+  "gloss": "next to",
+  "pos": "noun",
+  "roman": "tonari",
+  "freqRank": 1365,
+  "example": {
+   "text": "銀行の隣にあります。",
+   "translation": "It's next to the bank.",
+   "reading": "ぎんこうのとなりにあります。",
+   "roman": "ginkou no tonari ni arimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "と",
+    "な",
+    "り"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-曲がる",
+  "order": 394,
+  "word": "曲がる",
+  "reading": "まがる",
+  "gloss": "to turn",
+  "pos": "verb",
+  "roman": "magaru",
+  "freqRank": null,
+  "example": {
+   "text": "次の角を右に曲がります。",
+   "translation": "Turn right at the next corner.",
+   "reading": "つぎのかどをみぎにまがります。",
+   "roman": "tsugi no kado o migi ni magarimasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "ま",
+    "が",
+    "る"
+   ],
+   "pattern": "LHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-もらう",
+  "order": 395,
+  "word": "もらう",
+  "reading": "もらう",
+  "gloss": "to receive",
+  "pos": "verb",
+  "roman": "morau",
+  "freqRank": null,
+  "example": {
+   "text": "友達にプレゼントをもらいました。",
+   "translation": "I got a present from a friend.",
+   "reading": "ともだちにプレゼントをもらいました。",
+   "roman": "tomodachi ni purezento o moraimashita."
+  }
+ },
+ {
+  "id": "ja-あげる",
+  "order": 396,
+  "word": "あげる",
+  "reading": "あげる",
+  "gloss": "to give",
+  "pos": "verb",
+  "roman": "ageru",
+  "freqRank": null,
+  "example": {
+   "text": "母に花をあげました。",
+   "translation": "I gave my mother flowers.",
+   "reading": "ははにはなをあげました。",
+   "roman": "haha ni hana o agemashita."
+  }
+ },
+ {
+  "id": "ja-くれる",
+  "order": 397,
+  "word": "くれる",
+  "reading": "くれる",
+  "gloss": "to give (to me)",
+  "pos": "verb",
+  "roman": "kureru",
+  "freqRank": null,
+  "example": {
+   "text": "友達がお菓子をくれました。",
+   "translation": "My friend gave me sweets.",
+   "reading": "ともだちがおかしをくれました。",
+   "roman": "tomodachi ga okashi o kuremashita."
+  }
+ },
+ {
+  "id": "ja-かける",
+  "order": 398,
+  "word": "かける",
+  "reading": "かける",
+  "gloss": "to make (a call), to put on (glasses)",
+  "pos": "verb",
+  "roman": "kakeru",
+  "freqRank": null,
+  "example": {
+   "text": "母に電話をかけます。",
+   "translation": "I'll call my mother.",
+   "reading": "ははにでんわをかけます。",
+   "roman": "haha ni denwa o kakemasu."
+  }
+ },
+ {
+  "id": "ja-知らせる",
+  "order": 399,
+  "word": "知らせる",
+  "reading": "しらせる",
+  "gloss": "to inform",
+  "pos": "verb",
+  "roman": "shiraseru",
+  "freqRank": null,
+  "example": {
+   "text": "あとで知らせます。",
+   "translation": "I'll let you know later.",
+   "reading": "あとでしらせます。",
+   "roman": "ato de shirasemasu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "し",
+    "ら",
+    "せ",
+    "る"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-困る",
+  "order": 400,
+  "word": "困る",
+  "reading": "こまる",
+  "gloss": "to be in trouble",
+  "pos": "verb",
+  "roman": "komaru",
+  "freqRank": null,
+  "example": {
+   "text": "困っています。",
+   "translation": "I'm in trouble.",
+   "reading": "こまっています。",
+   "roman": "komatte imasu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "こ",
+    "ま",
+    "る"
+   ],
+   "pattern": "LHLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-心配",
+  "order": 401,
+  "word": "心配",
+  "reading": "しんぱい",
+  "gloss": "worry (心配する = to worry)",
+  "pos": "noun",
+  "roman": "shinpai",
+  "freqRank": 225,
+  "example": {
+   "text": "心配しないでください。",
+   "translation": "Please don't worry.",
+   "reading": "しんぱいしないでください。",
+   "roman": "shinpai shinaide kudasai."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "し",
+    "ん",
+    "ぱ",
+    "い"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-残念",
+  "order": 402,
+  "word": "残念",
+  "reading": "ざんねん",
+  "gloss": "disappointing, a pity",
+  "pos": "na-adjective",
+  "roman": "zannen",
+  "freqRank": 491,
+  "example": {
+   "text": "残念ですね。",
+   "translation": "That's a shame.",
+   "reading": "ざんねんですね。",
+   "roman": "zannen desu ne."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "ざ",
+    "ん",
+    "ね",
+    "ん"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-楽しみ",
+  "order": 403,
+  "word": "楽しみ",
+  "reading": "たのしみ",
+  "gloss": "looking forward to",
+  "pos": "noun",
+  "roman": "tanoshimi",
+  "freqRank": 1211,
+  "example": {
+   "text": "旅行が楽しみです。",
+   "translation": "I'm looking forward to the trip.",
+   "reading": "りょこうがたのしみです。",
+   "roman": "ryokou ga tanoshimi desu."
+  },
+  "pitch": {
+   "downstep": 3,
+   "moras": [
+    "た",
+    "の",
+    "し",
+    "み"
+   ],
+   "pattern": "LHHLL",
+   "label": "Nakadaka: drops after mora 3"
+  }
+ },
+ {
+  "id": "ja-大変",
+  "order": 404,
+  "word": "大変",
+  "reading": "たいへん",
+  "gloss": "tough; very",
+  "pos": "na-adjective",
+  "roman": "taihen",
+  "freqRank": 529,
+  "example": {
+   "text": "仕事は大変です。",
+   "translation": "Work is tough.",
+   "reading": "しごとはたいへんです。",
+   "roman": "shigoto wa taihen desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "た",
+    "い",
+    "へ",
+    "ん"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-特に",
+  "order": 405,
+  "word": "特に",
+  "reading": "とくに",
+  "gloss": "especially",
+  "pos": "adverb",
+  "roman": "tokuni",
+  "freqRank": 1004,
+  "example": {
+   "text": "特に問題はありません。",
+   "translation": "There's no particular problem.",
+   "reading": "とくにもんだいはありません。",
+   "roman": "tokuni mondai wa arimasen."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "と",
+    "く",
+    "に"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-もちろん",
+  "order": 406,
+  "word": "もちろん",
+  "reading": "もちろん",
+  "gloss": "of course",
+  "pos": "adverb",
+  "roman": "mochiron",
+  "freqRank": 278,
+  "example": {
+   "text": "もちろんいいですよ。",
+   "translation": "Of course, sure.",
+   "reading": "もちろんいいですよ。",
+   "roman": "mochiron ii desu yo."
+  }
+ },
+ {
+  "id": "ja-例えば",
+  "order": 407,
+  "word": "例えば",
+  "reading": "たとえば",
+  "gloss": "for example",
+  "pos": "adverb",
+  "roman": "tatoeba",
+  "freqRank": 1852,
+  "example": {
+   "text": "例えば、寿司が好きです。",
+   "translation": "For example, I like sushi.",
+   "reading": "たとえば、すしがすきです。",
+   "roman": "tatoeba, sushi ga suki desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "た",
+    "と",
+    "え",
+    "ば"
+   ],
+   "pattern": "LHLLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ },
+ {
+  "id": "ja-最近",
+  "order": 408,
+  "word": "最近",
+  "reading": "さいきん",
+  "gloss": "recently",
+  "pos": "noun",
+  "roman": "saikin",
+  "freqRank": 690,
+  "example": {
+   "text": "最近忙しいです。",
+   "translation": "I've been busy lately.",
+   "reading": "さいきんいそがしいです。",
+   "roman": "saikin isogashii desu."
+  },
+  "pitch": {
+   "downstep": 0,
+   "moras": [
+    "さ",
+    "い",
+    "き",
+    "ん"
+   ],
+   "pattern": "LHHHH",
+   "label": "Heiban (flat): no drop"
+  }
+ },
+ {
+  "id": "ja-最後",
+  "order": 409,
+  "word": "最後",
+  "reading": "さいご",
+  "gloss": "last, final",
+  "pos": "noun",
+  "roman": "saigo",
+  "freqRank": 255,
+  "example": {
+   "text": "これが最後です。",
+   "translation": "This is the last one.",
+   "reading": "これがさいごです。",
+   "roman": "kore ga saigo desu."
+  },
+  "pitch": {
+   "downstep": 1,
+   "moras": [
+    "さ",
+    "い",
+    "ご"
+   ],
+   "pattern": "HLLL",
+   "label": "Atamadaka: drops after the 1st mora"
+  }
+ },
+ {
+  "id": "ja-初めて",
+  "order": 410,
+  "word": "初めて",
+  "reading": "はじめて",
+  "gloss": "for the first time",
+  "pos": "adverb",
+  "roman": "hajimete",
+  "freqRank": 548,
+  "example": {
+   "text": "日本は初めてです。",
+   "translation": "It's my first time in Japan.",
+   "reading": "にほんははじめてです。",
+   "roman": "nihon wa hajimete desu."
+  },
+  "pitch": {
+   "downstep": 2,
+   "moras": [
+    "は",
+    "じ",
+    "め",
+    "て"
+   ],
+   "pattern": "LHLLL",
+   "label": "Nakadaka: drops after mora 2"
+  }
+ }
+]

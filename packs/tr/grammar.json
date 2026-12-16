@@ -1,0 +1,398 @@
+[
+ {
+  "id": "tr-g01",
+  "title": "Vowel harmony: the rule behind every suffix",
+  "summary": "Suffixes change their vowel to match the last vowel of the word.",
+  "explanation": "Turkish has 8 vowels: back a ı o u, front e i ö ü. 2-way suffixes use e/a: after e i ö ü → e, after a ı o u → a (ev-ler, kitap-lar). 4-way suffixes use i/ı/ü/u: after e,i → i; a,ı → ı; ö,ü → ü; o,u → u (ev-im, kitab-ım, göz-üm, okul-um). Learn this once and every ending clicks.",
+  "pattern": "2-way: -ler/-lar · 4-way: -im/-ım/-üm/-um",
+  "examples": [
+   {
+    "text": "evler, kitaplar",
+    "translation": "houses, books"
+   },
+   {
+    "text": "gözüm, okulum",
+    "translation": "my eye, my school"
+   },
+   {
+    "text": "Türkçe biliyor musun?",
+    "translation": "Do you know Turkish?"
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "tr-g02",
+  "title": "Plural: -ler / -lar",
+  "summary": "Add -ler or -lar (2-way harmony). Not used after numbers.",
+  "explanation": "ev → evler, kedi → kediler, kitap → kitaplar. After a number the noun stays singular: iki kitap (two books), çok insan (many people).",
+  "pattern": "[noun] + ler/lar",
+  "examples": [
+   {
+    "text": "Kediler uyuyor.",
+    "translation": "The cats are sleeping."
+   },
+   {
+    "text": "İki çay, lütfen.",
+    "translation": "Two teas, please."
+   },
+   {
+    "text": "Çocuklar parkta.",
+    "translation": "The children are in the park."
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "tr-g03",
+  "title": "'To be': personal endings",
+  "summary": "'I am a student' is one word: öğrenci-yim. No separate verb.",
+  "explanation": "Endings (4-way harmony; add y after a vowel): -(y)im I am, -sin you are, — (or -dir) he/she is, -(y)iz we are, -siniz you (pl/polite) are, -ler they are. Negative: değil + ending: öğrenci değilim.",
+  "pattern": "[noun/adj] + (y)im / sin / – / (y)iz / siniz / ler",
+  "examples": [
+   {
+    "text": "Ben öğrenciyim.",
+    "translation": "I'm a student."
+   },
+   {
+    "text": "Yorgun musun?",
+    "translation": "Are you tired?"
+   },
+   {
+    "text": "Biz Türk değiliz.",
+    "translation": "We aren't Turkish."
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "tr-g04",
+  "title": "var / yok: there is, to have",
+  "summary": "var = there is / exists; yok = there isn't.",
+  "explanation": "Burada bir kafe var. To say 'I have', use a possessive + var: Arabam var (my-car exists = I have a car). Kardeşin var mı? Do you have a sibling?",
+  "pattern": "[noun(+possessive)] var / yok",
+  "examples": [
+   {
+    "text": "Bir sorum var.",
+    "translation": "I have a question."
+   },
+   {
+    "text": "Param yok.",
+    "translation": "I don't have money."
+   },
+   {
+    "text": "Yakında eczane var mı?",
+    "translation": "Is there a pharmacy nearby?"
+   }
+  ],
+  "order": 4
+ },
+ {
+  "id": "tr-g05",
+  "title": "Yes/no questions with mi",
+  "summary": "mi/mı/mü/mu (4-way) is written as a separate word right after what you're asking about.",
+  "explanation": "Türk müsün? Are you Turkish? Personal endings attach to mi: Hazır mısın? Move mi to change the focus: Sen mi geldin? Was it YOU who came?",
+  "pattern": "[word] mi + (ending)?",
+  "examples": [
+   {
+    "text": "Çay ister misin?",
+    "translation": "Would you like tea?"
+   },
+   {
+    "text": "Bu doğru mu?",
+    "translation": "Is this true?"
+   },
+   {
+    "text": "Hazır mısınız?",
+    "translation": "Are you ready?"
+   }
+  ],
+  "order": 5
+ },
+ {
+  "id": "tr-g06",
+  "title": "Consonant changes at suffix boundaries",
+  "summary": "p ç t k at the end of a word often soften before a vowel; suffix d/c/g turns hard after a voiceless consonant.",
+  "explanation": "kitap → kitabı, ağaç → ağacı, köpek → köpeği (ğ). Suffixes starting with d become t after p ç t k f h s ş: ev-de but kitap-ta; git-ti (went). The voiceless consonants are in the phrase 'FıSTıKÇı ŞaHaP'.",
+  "pattern": "k→ğ, p→b, ç→c, t→d before vowels · -de→-te after f s t k ç ş h p",
+  "examples": [
+   {
+    "text": "Köpeğin adı ne?",
+    "translation": "What's the dog's name?"
+   },
+   {
+    "text": "Kitapta yazıyor.",
+    "translation": "It's written in the book."
+   },
+   {
+    "text": "Dün markete gittim.",
+    "translation": "I went to the shop yesterday."
+   }
+  ],
+  "order": 6
+ },
+ {
+  "id": "tr-g07",
+  "title": "Present continuous: -iyor",
+  "summary": "The everyday present tense: 'I am doing / I do'.",
+  "explanation": "Stem + iyor (4-way i ı ü u; the 'o' never changes) + ending: geliyorum, yapıyorsun, okuyor, gidiyoruz. Stems ending in a vowel drop it: ara-mak → arıyor. Negative: -m- before iyor: gelmiyorum. Question: geliyor musun?",
+  "pattern": "[stem] + iyor + um / sun / – / uz / sunuz / lar",
+  "examples": [
+   {
+    "text": "Ne yapıyorsun?",
+    "translation": "What are you doing?"
+   },
+   {
+    "text": "Türkçe öğreniyorum.",
+    "translation": "I'm learning Turkish."
+   },
+   {
+    "text": "Anlamıyorum.",
+    "translation": "I don't understand."
+   }
+  ],
+  "order": 7
+ },
+ {
+  "id": "tr-g08",
+  "title": "Possessive suffixes: my, your, his…",
+  "summary": "Ownership is a suffix on the noun: ev-im = my house.",
+  "explanation": "After consonant / vowel: -im/-m (my), -in/-n (your), -i/-si (his/her), -imiz/-miz (our), -iniz/-niz (your pl.), -leri (their). All 4-way harmony. Benim evim, senin adın (the pronoun is optional, for emphasis).",
+  "pattern": "[noun] + (i)m / (i)n / (s)i / (i)miz / (i)niz / leri",
+  "examples": [
+   {
+    "text": "Adın ne?",
+    "translation": "What's your name?"
+   },
+   {
+    "text": "Benim adım Faysal.",
+    "translation": "My name is Faysal."
+   },
+   {
+    "text": "Annem öğretmen.",
+    "translation": "My mother is a teacher."
+   }
+  ],
+  "order": 8
+ },
+ {
+  "id": "tr-g09",
+  "title": "Locative -de / -da: in, at, on",
+  "summary": "Where something is.",
+  "explanation": "ev-de (at home), okul-da (at school), İstanbul'da (proper nouns take an apostrophe). Becomes -te/-ta after voiceless consonants: sokakta. Combine with 'to be': Evdeyim = I'm at home.",
+  "pattern": "[noun] + de/da/te/ta",
+  "examples": [
+   {
+    "text": "Ben evdeyim.",
+    "translation": "I'm at home."
+   },
+   {
+    "text": "Annem mutfakta.",
+    "translation": "Mum is in the kitchen."
+   },
+   {
+    "text": "İstanbul'da yaşıyorum.",
+    "translation": "I live in Istanbul."
+   }
+  ],
+  "order": 9
+ },
+ {
+  "id": "tr-g10",
+  "title": "Dative -e / -a: to, towards",
+  "summary": "Where something is going; also 'to whom'.",
+  "explanation": "ev-e (to home), okul-a (to school), add y after a vowel: Ankara'ya. Possessive + dative: evime (to my house). Verbs like binmek (get on), bakmak (look at) take the dative.",
+  "pattern": "[noun] + (y)e / (y)a",
+  "examples": [
+   {
+    "text": "Eve gidiyorum.",
+    "translation": "I'm going home."
+   },
+   {
+    "text": "Otobüse biniyoruz.",
+    "translation": "We're getting on the bus."
+   },
+   {
+    "text": "Bana bak.",
+    "translation": "Look at me."
+   }
+  ],
+  "order": 10
+ },
+ {
+  "id": "tr-g11",
+  "title": "Ablative -den / -dan: from",
+  "summary": "Where something comes from; also 'than' and 'because of'.",
+  "explanation": "ev-den, okul-dan, İstanbul'dan; -ten/-tan after voiceless consonants. Nereden geliyorsun? Where are you coming from? Köpeklerden korkuyorum: I'm afraid of dogs.",
+  "pattern": "[noun] + den/dan/ten/tan",
+  "examples": [
+   {
+    "text": "Avustralya'dan geliyorum.",
+    "translation": "I'm coming from Australia."
+   },
+   {
+    "text": "İşten sonra görüşelim.",
+    "translation": "Let's meet after work."
+   },
+   {
+    "text": "Köpeklerden korkuyorum.",
+    "translation": "I'm afraid of dogs."
+   }
+  ],
+  "order": 11
+ },
+ {
+  "id": "tr-g12",
+  "title": "Accusative -i: 'the' object",
+  "summary": "A definite (specific) direct object takes -(y)i (4-way).",
+  "explanation": "Kitap okuyorum (I read a book / books) vs Kitabı okuyorum (I'm reading the book). Pronouns: beni, seni, onu. Names: Ali'yi tanıyor musun?",
+  "pattern": "[definite object] + (y)i / ı / ü / u",
+  "examples": [
+   {
+    "text": "Kapıyı açar mısın?",
+    "translation": "Could you open the door?"
+   },
+   {
+    "text": "Seni seviyorum.",
+    "translation": "I love you."
+   },
+   {
+    "text": "Onu tanıyor musun?",
+    "translation": "Do you know him?"
+   }
+  ],
+  "order": 12
+ },
+ {
+  "id": "tr-g13",
+  "title": "Genitive -in + possessive: 'X's Y'",
+  "summary": "The owner takes -(n)in, the owned thing takes the possessive.",
+  "explanation": "Ali'nin arabası (Ali's car), evin kapısı (the house's door), benim adım. This 'izafet' pattern also builds compound nouns: Türk kahvesi (Turkish coffee), doğum günü (birthday).",
+  "pattern": "[owner]+(n)in [owned]+(s)i",
+  "examples": [
+   {
+    "text": "Köpeğin adı ne?",
+    "translation": "What's the dog's name?"
+   },
+   {
+    "text": "Bankanın yanında.",
+    "translation": "Next to the bank."
+   },
+   {
+    "text": "Türk kahvesi çok güzel.",
+    "translation": "Turkish coffee is very nice."
+   }
+  ],
+  "order": 13
+ },
+ {
+  "id": "tr-g14",
+  "title": "Past tense: -di",
+  "summary": "Completed actions: 'I did'.",
+  "explanation": "Stem + di (4-way, and ti/tı/tü/tu after voiceless consonants) + short endings: geldim, geldin, geldi, geldik, geldiniz, geldiler. Negative: gelmedim. Question: geldin mi?",
+  "pattern": "[stem] + di + m / n / – / k / niz / ler",
+  "examples": [
+   {
+    "text": "Dün sinemaya gittim.",
+    "translation": "I went to the cinema yesterday."
+   },
+   {
+    "text": "Anlamadım.",
+    "translation": "I didn't understand."
+   },
+   {
+    "text": "Yemek yedin mi?",
+    "translation": "Did you eat?"
+   }
+  ],
+  "order": 14
+ },
+ {
+  "id": "tr-g15",
+  "title": "Future: -ecek / -acak",
+  "summary": "'I will do'.",
+  "explanation": "Stem + ecek/acak + ending: geleceğim, yapacaksın, gidecek. k softens to ğ before a vowel ending. Negative: gelmeyeceğim. Add y after a vowel stem: arayacağım.",
+  "pattern": "[stem] + (y)ecek/acak + ending",
+  "examples": [
+   {
+    "text": "Yarın seni arayacağım.",
+    "translation": "I'll call you tomorrow."
+   },
+   {
+    "text": "Bu yaz Türkiye'ye gideceğiz.",
+    "translation": "We'll go to Turkey this summer."
+   },
+   {
+    "text": "Gelecek misin?",
+    "translation": "Will you come?"
+   }
+  ],
+  "order": 15
+ },
+ {
+  "id": "tr-g16",
+  "title": "Wanting and needing: -mek istemek, lazım, gerek",
+  "summary": "Infinitive + istiyorum = I want to…",
+  "explanation": "Gitmek istiyorum (I want to go). Polite requests use the aorist: ister misin? (would you like?), -ebilir misiniz? (could you?). Lazım/gerek = needed: Para lazım.",
+  "pattern": "[verb]-mek/-mak istiyorum",
+  "examples": [
+   {
+    "text": "Türkçe öğrenmek istiyorum.",
+    "translation": "I want to learn Turkish."
+   },
+   {
+    "text": "Yardım edebilir misiniz?",
+    "translation": "Could you help?"
+   },
+   {
+    "text": "Biraz zaman lazım.",
+    "translation": "Some time is needed."
+   }
+  ],
+  "order": 16
+ },
+ {
+  "id": "tr-g17",
+  "title": "The aorist: habits and polite offers",
+  "summary": "'I (generally) do'; also offers and promises.",
+  "explanation": "Stem + r / ar / er / ir: gelir, yapar, içer, gider. Common in requests: Çay içer misin? (Will you have tea?) and habits: Her gün koşarım. Negative is special: gelmem, gelmezsin, gelmez.",
+  "pattern": "[stem] + (a/e/i)r + ending",
+  "examples": [
+   {
+    "text": "Çay içer misin?",
+    "translation": "Would you like some tea?"
+   },
+   {
+    "text": "Genelde erken kalkarım.",
+    "translation": "I usually get up early."
+   },
+   {
+    "text": "Et yemem.",
+    "translation": "I don't eat meat."
+   }
+  ],
+  "order": 17
+ },
+ {
+  "id": "tr-g18",
+  "title": "ile / -le: with, by",
+  "summary": "'With' a person or 'by' a means of transport.",
+  "explanation": "Arkadaşımla (with my friend), otobüsle (by bus), trenle. -yle/-yla after vowels: annemle, arabayla. ile as a separate word also means 'and': çay ile kahve.",
+  "pattern": "[noun] + (y)le / (y)la",
+  "examples": [
+   {
+    "text": "Arkadaşımla sinemaya gittim.",
+    "translation": "I went to the cinema with my friend."
+   },
+   {
+    "text": "Otobüsle geliyorum.",
+    "translation": "I'm coming by bus."
+   },
+   {
+    "text": "Kartla ödeyebilir miyim?",
+    "translation": "Can I pay by card?"
+   }
+  ],
+  "order": 18
+ }
+]

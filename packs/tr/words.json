@@ -1,0 +1,4862 @@
+[
+ {
+  "id": "tr-merhaba",
+  "order": 1,
+  "word": "merhaba",
+  "gloss": "hello",
+  "pos": "interjection",
+  "freqRank": 108,
+  "example": {
+   "text": "Merhaba, nasılsın?",
+   "translation": "Hello, how are you?"
+  }
+ },
+ {
+  "id": "tr-evet",
+  "order": 2,
+  "word": "evet",
+  "gloss": "yes",
+  "pos": "interjection",
+  "freqRank": 12,
+  "example": {
+   "text": "Evet, doğru.",
+   "translation": "Yes, that's right."
+  }
+ },
+ {
+  "id": "tr-hayır",
+  "order": 3,
+  "word": "hayır",
+  "gloss": "no",
+  "pos": "interjection",
+  "freqRank": 18,
+  "example": {
+   "text": "Hayır, teşekkürler.",
+   "translation": "No, thank you."
+  }
+ },
+ {
+  "id": "tr-teşekkürler",
+  "order": 4,
+  "word": "teşekkürler",
+  "gloss": "thanks",
+  "pos": "interjection",
+  "freqRank": 99,
+  "example": {
+   "text": "Çok teşekkürler!",
+   "translation": "Thanks a lot!"
+  }
+ },
+ {
+  "id": "tr-teşekkür_ederim",
+  "order": 5,
+  "word": "teşekkür ederim",
+  "gloss": "thank you",
+  "pos": "expression",
+  "freqRank": null,
+  "example": {
+   "text": "Yardımın için teşekkür ederim.",
+   "translation": "Thank you for your help."
+  }
+ },
+ {
+  "id": "tr-lütfen",
+  "order": 6,
+  "word": "lütfen",
+  "gloss": "please",
+  "pos": "adverb",
+  "freqRank": 61,
+  "example": {
+   "text": "Bir çay, lütfen.",
+   "translation": "A tea, please."
+  }
+ },
+ {
+  "id": "tr-tamam",
+  "order": 7,
+  "word": "tamam",
+  "gloss": "okay",
+  "pos": "interjection",
+  "freqRank": 28,
+  "example": {
+   "text": "Tamam, anladım.",
+   "translation": "Okay, I understand."
+  }
+ },
+ {
+  "id": "tr-günaydın",
+  "order": 8,
+  "word": "günaydın",
+  "gloss": "good morning",
+  "pos": "expression",
+  "freqRank": 590,
+  "example": {
+   "text": "Günaydın, nasılsın?",
+   "translation": "Good morning, how are you?"
+  }
+ },
+ {
+  "id": "tr-hoş_geldiniz",
+  "order": 9,
+  "word": "hoş geldiniz",
+  "gloss": "welcome",
+  "pos": "expression",
+  "freqRank": null,
+  "example": {
+   "text": "Hoş geldiniz! Buyurun.",
+   "translation": "Welcome! Come in."
+  }
+ },
+ {
+  "id": "tr-hoş_bulduk",
+  "order": 10,
+  "word": "hoş bulduk",
+  "gloss": "reply to \"welcome\"",
+  "pos": "expression",
+  "freqRank": null,
+  "example": {
+   "text": "Hoş bulduk, teşekkürler.",
+   "translation": "Glad to be here, thanks."
+  }
+ },
+ {
+  "id": "tr-görüşürüz",
+  "order": 11,
+  "word": "görüşürüz",
+  "gloss": "see you",
+  "pos": "expression",
+  "freqRank": 328,
+  "example": {
+   "text": "Yarın görüşürüz!",
+   "translation": "See you tomorrow!"
+  }
+ },
+ {
+  "id": "tr-hoşça_kal",
+  "order": 12,
+  "word": "hoşça kal",
+  "gloss": "goodbye (said by the one leaving)",
+  "pos": "expression",
+  "freqRank": null,
+  "example": {
+   "text": "Hoşça kal, iyi yolculuklar.",
+   "translation": "Goodbye, have a good trip."
+  }
+ },
+ {
+  "id": "tr-güle_güle",
+  "order": 13,
+  "word": "güle güle",
+  "gloss": "goodbye (said to the one leaving)",
+  "pos": "expression",
+  "freqRank": null,
+  "example": {
+   "text": "Güle güle, yine gel.",
+   "translation": "Bye, come again."
+  }
+ },
+ {
+  "id": "tr-özür_dilerim",
+  "order": 14,
+  "word": "özür dilerim",
+  "gloss": "I'm sorry",
+  "pos": "expression",
+  "freqRank": null,
+  "example": {
+   "text": "Geç kaldığım için özür dilerim.",
+   "translation": "I'm sorry I'm late."
+  }
+ },
+ {
+  "id": "tr-pardon",
+  "order": 15,
+  "word": "pardon",
+  "gloss": "excuse me, sorry",
+  "pos": "interjection",
+  "freqRank": 687,
+  "example": {
+   "text": "Pardon, metro nerede?",
+   "translation": "Excuse me, where's the metro?"
+  }
+ },
+ {
+  "id": "tr-ad",
+  "order": 16,
+  "word": "ad",
+  "gloss": "name",
+  "pos": "noun",
+  "freqRank": 9844,
+  "example": {
+   "text": "Benim adım Faysal.",
+   "translation": "My name is Faysal."
+  }
+ },
+ {
+  "id": "tr-bir",
+  "order": 17,
+  "word": "bir",
+  "gloss": "one; a, an",
+  "pos": "number",
+  "freqRank": 1,
+  "example": {
+   "text": "Bir kahve istiyorum.",
+   "translation": "I want a coffee."
+  }
+ },
+ {
+  "id": "tr-bu",
+  "order": 18,
+  "word": "bu",
+  "gloss": "this",
+  "pos": "pronoun",
+  "freqRank": 2,
+  "example": {
+   "text": "Bu ne?",
+   "translation": "What is this?"
+  }
+ },
+ {
+  "id": "tr-şu",
+  "order": 19,
+  "word": "şu",
+  "gloss": "that (nearby)",
+  "pos": "pronoun",
+  "freqRank": 49,
+  "example": {
+   "text": "Şu kitap benim.",
+   "translation": "That book is mine."
+  }
+ },
+ {
+  "id": "tr-o",
+  "order": 20,
+  "word": "o",
+  "gloss": "he, she, it; that",
+  "pos": "pronoun",
+  "freqRank": 8,
+  "example": {
+   "text": "O benim arkadaşım.",
+   "translation": "He is my friend."
+  }
+ },
+ {
+  "id": "tr-ben",
+  "order": 21,
+  "word": "ben",
+  "gloss": "I",
+  "pos": "pronoun",
+  "freqRank": 9,
+  "example": {
+   "text": "Ben öğrenciyim.",
+   "translation": "I'm a student."
+  }
+ },
+ {
+  "id": "tr-sen",
+  "order": 22,
+  "word": "sen",
+  "gloss": "you (informal)",
+  "pos": "pronoun",
+  "freqRank": 20,
+  "example": {
+   "text": "Sen nerelisin?",
+   "translation": "Where are you from?"
+  }
+ },
+ {
+  "id": "tr-biz",
+  "order": 23,
+  "word": "biz",
+  "gloss": "we",
+  "pos": "pronoun",
+  "freqRank": 90,
+  "example": {
+   "text": "Biz Türkiye'ye gidiyoruz.",
+   "translation": "We're going to Turkey."
+  }
+ },
+ {
+  "id": "tr-siz",
+  "order": 24,
+  "word": "siz",
+  "gloss": "you (plural / polite)",
+  "pos": "pronoun",
+  "freqRank": 126,
+  "example": {
+   "text": "Siz nasılsınız?",
+   "translation": "How are you? (polite)"
+  }
+ },
+ {
+  "id": "tr-onlar",
+  "order": 25,
+  "word": "onlar",
+  "gloss": "they",
+  "pos": "pronoun",
+  "freqRank": 202,
+  "example": {
+   "text": "Onlar evde.",
+   "translation": "They are at home."
+  }
+ },
+ {
+  "id": "tr-ne",
+  "order": 26,
+  "word": "ne",
+  "gloss": "what",
+  "pos": "pronoun",
+  "freqRank": 3,
+  "example": {
+   "text": "Adın ne?",
+   "translation": "What's your name?"
+  }
+ },
+ {
+  "id": "tr-ve",
+  "order": 27,
+  "word": "ve",
+  "gloss": "and",
+  "pos": "conjunction",
+  "freqRank": 4,
+  "example": {
+   "text": "Çay ve simit istiyorum.",
+   "translation": "I want tea and a simit."
+  }
+ },
+ {
+  "id": "tr-için",
+  "order": 28,
+  "word": "için",
+  "gloss": "for",
+  "pos": "postposition",
+  "freqRank": 5,
+  "example": {
+   "text": "Bu hediye senin için.",
+   "translation": "This present is for you."
+  }
+ },
+ {
+  "id": "tr-mi",
+  "order": 29,
+  "word": "mi",
+  "gloss": "question particle",
+  "pos": "particle",
+  "freqRank": 6,
+  "example": {
+   "text": "Türk müsün?",
+   "translation": "Are you Turkish?"
+  }
+ },
+ {
+  "id": "tr-de",
+  "order": 30,
+  "word": "de",
+  "gloss": "also, too; and",
+  "pos": "conjunction",
+  "freqRank": 7,
+  "example": {
+   "text": "Ben de geliyorum.",
+   "translation": "I'm coming too."
+  }
+ },
+ {
+  "id": "tr-çok",
+  "order": 31,
+  "word": "çok",
+  "gloss": "very; a lot",
+  "pos": "adverb",
+  "freqRank": 10,
+  "example": {
+   "text": "Çok güzel!",
+   "translation": "Very nice!"
+  }
+ },
+ {
+  "id": "tr-ama",
+  "order": 32,
+  "word": "ama",
+  "gloss": "but",
+  "pos": "conjunction",
+  "freqRank": 11,
+  "example": {
+   "text": "Pahalı ama güzel.",
+   "translation": "It's expensive but nice."
+  }
+ },
+ {
+  "id": "tr-var",
+  "order": 33,
+  "word": "var",
+  "gloss": "there is; exists",
+  "pos": "adjective",
+  "freqRank": 13,
+  "example": {
+   "text": "Burada bir kafe var.",
+   "translation": "There's a café here."
+  }
+ },
+ {
+  "id": "tr-yok",
+  "order": 34,
+  "word": "yok",
+  "gloss": "there isn't; doesn't exist",
+  "pos": "adjective",
+  "freqRank": 24,
+  "example": {
+   "text": "Param yok.",
+   "translation": "I don't have money."
+  }
+ },
+ {
+  "id": "tr-değil",
+  "order": 35,
+  "word": "değil",
+  "gloss": "not (for nouns/adjectives)",
+  "pos": "adverb",
+  "freqRank": 16,
+  "example": {
+   "text": "Bu benim değil.",
+   "translation": "This isn't mine."
+  }
+ },
+ {
+  "id": "tr-şey",
+  "order": 36,
+  "word": "şey",
+  "gloss": "thing",
+  "pos": "noun",
+  "freqRank": 17,
+  "example": {
+   "text": "Bir şey sorabilir miyim?",
+   "translation": "May I ask something?"
+  }
+ },
+ {
+  "id": "tr-daha",
+  "order": 37,
+  "word": "daha",
+  "gloss": "more; yet",
+  "pos": "adverb",
+  "freqRank": 19,
+  "example": {
+   "text": "Biraz daha çay ister misin?",
+   "translation": "Would you like a bit more tea?"
+  }
+ },
+ {
+  "id": "tr-kadar",
+  "order": 38,
+  "word": "kadar",
+  "gloss": "as ... as; until",
+  "pos": "postposition",
+  "freqRank": 21,
+  "example": {
+   "text": "Akşama kadar çalışıyorum.",
+   "translation": "I work until the evening."
+  }
+ },
+ {
+  "id": "tr-gibi",
+  "order": 39,
+  "word": "gibi",
+  "gloss": "like, as",
+  "pos": "postposition",
+  "freqRank": 23,
+  "example": {
+   "text": "Kuş gibi uçuyor.",
+   "translation": "It flies like a bird."
+  }
+ },
+ {
+  "id": "tr-iyi",
+  "order": 40,
+  "word": "iyi",
+  "gloss": "good, well",
+  "pos": "adjective",
+  "freqRank": 27,
+  "example": {
+   "text": "İyi günler!",
+   "translation": "Have a nice day!"
+  }
+ },
+ {
+  "id": "tr-her",
+  "order": 41,
+  "word": "her",
+  "gloss": "every",
+  "pos": "determiner",
+  "freqRank": 31,
+  "example": {
+   "text": "Her gün Türkçe çalışıyorum.",
+   "translation": "I study Turkish every day."
+  }
+ },
+ {
+  "id": "tr-neden",
+  "order": 42,
+  "word": "neden",
+  "gloss": "why",
+  "pos": "adverb",
+  "freqRank": 36,
+  "example": {
+   "text": "Neden geç kaldın?",
+   "translation": "Why were you late?"
+  }
+ },
+ {
+  "id": "tr-zaman",
+  "order": 43,
+  "word": "zaman",
+  "gloss": "time",
+  "pos": "noun",
+  "freqRank": 37,
+  "example": {
+   "text": "Hiç zamanım yok.",
+   "translation": "I have no time at all."
+  }
+ },
+ {
+  "id": "tr-sadece",
+  "order": 44,
+  "word": "sadece",
+  "gloss": "only",
+  "pos": "adverb",
+  "freqRank": 38,
+  "example": {
+   "text": "Sadece su istiyorum.",
+   "translation": "I only want water."
+  }
+ },
+ {
+  "id": "tr-burada",
+  "order": 45,
+  "word": "burada",
+  "gloss": "here",
+  "pos": "adverb",
+  "freqRank": 40,
+  "example": {
+   "text": "Ben buradayım.",
+   "translation": "I'm here."
+  }
+ },
+ {
+  "id": "tr-nasıl",
+  "order": 46,
+  "word": "nasıl",
+  "gloss": "how",
+  "pos": "adverb",
+  "freqRank": 42,
+  "example": {
+   "text": "Nasılsın?",
+   "translation": "How are you?"
+  }
+ },
+ {
+  "id": "tr-hiç",
+  "order": 47,
+  "word": "hiç",
+  "gloss": "never; not at all; any",
+  "pos": "adverb",
+  "freqRank": 43,
+  "example": {
+   "text": "Hiç Türkiye'ye gittin mi?",
+   "translation": "Have you ever been to Turkey?"
+  }
+ },
+ {
+  "id": "tr-sonra",
+  "order": 48,
+  "word": "sonra",
+  "gloss": "after, later",
+  "pos": "adverb",
+  "freqRank": 44,
+  "example": {
+   "text": "Sonra görüşürüz.",
+   "translation": "See you later."
+  }
+ },
+ {
+  "id": "tr-şimdi",
+  "order": 49,
+  "word": "şimdi",
+  "gloss": "now",
+  "pos": "adverb",
+  "freqRank": 45,
+  "example": {
+   "text": "Şimdi gidiyorum.",
+   "translation": "I'm going now."
+  }
+ },
+ {
+  "id": "tr-önce",
+  "order": 50,
+  "word": "önce",
+  "gloss": "before; first",
+  "pos": "adverb",
+  "freqRank": 51,
+  "example": {
+   "text": "Önce yemek yiyelim.",
+   "translation": "Let's eat first."
+  }
+ },
+ {
+  "id": "tr-biraz",
+  "order": 51,
+  "word": "biraz",
+  "gloss": "a little",
+  "pos": "adverb",
+  "freqRank": 52,
+  "example": {
+   "text": "Biraz Türkçe konuşuyorum.",
+   "translation": "I speak a little Turkish."
+  }
+ },
+ {
+  "id": "tr-hadi",
+  "order": 52,
+  "word": "hadi",
+  "gloss": "come on, let's",
+  "pos": "interjection",
+  "freqRank": 53,
+  "example": {
+   "text": "Hadi gidelim!",
+   "translation": "Come on, let's go!"
+  }
+ },
+ {
+  "id": "tr-güzel",
+  "order": 53,
+  "word": "güzel",
+  "gloss": "beautiful, nice",
+  "pos": "adjective",
+  "freqRank": 54,
+  "example": {
+   "text": "Hava çok güzel.",
+   "translation": "The weather is very nice."
+  }
+ },
+ {
+  "id": "tr-böyle",
+  "order": 54,
+  "word": "böyle",
+  "gloss": "like this",
+  "pos": "adverb",
+  "freqRank": 58,
+  "example": {
+   "text": "Böyle yap.",
+   "translation": "Do it like this."
+  }
+ },
+ {
+  "id": "tr-çünkü",
+  "order": 55,
+  "word": "çünkü",
+  "gloss": "because",
+  "pos": "conjunction",
+  "freqRank": 65,
+  "example": {
+   "text": "Gelemem çünkü hastayım.",
+   "translation": "I can't come because I'm ill."
+  }
+ },
+ {
+  "id": "tr-eğer",
+  "order": 56,
+  "word": "eğer",
+  "gloss": "if",
+  "pos": "conjunction",
+  "freqRank": 67,
+  "example": {
+   "text": "Eğer yağmur yağarsa, evde kalırım.",
+   "translation": "If it rains, I'll stay home."
+  }
+ },
+ {
+  "id": "tr-artık",
+  "order": 57,
+  "word": "artık",
+  "gloss": "now, any more",
+  "pos": "adverb",
+  "freqRank": 68,
+  "example": {
+   "text": "Artık sigara içmiyorum.",
+   "translation": "I don't smoke any more."
+  }
+ },
+ {
+  "id": "tr-gerçekten",
+  "order": 58,
+  "word": "gerçekten",
+  "gloss": "really",
+  "pos": "adverb",
+  "freqRank": 69,
+  "example": {
+   "text": "Gerçekten mi?",
+   "translation": "Really?"
+  }
+ },
+ {
+  "id": "tr-geri",
+  "order": 59,
+  "word": "geri",
+  "gloss": "back",
+  "pos": "adverb",
+  "freqRank": 70,
+  "example": {
+   "text": "Hemen geri geliyorum.",
+   "translation": "I'll be right back."
+  }
+ },
+ {
+  "id": "tr-bilmek",
+  "order": 60,
+  "word": "bilmek",
+  "gloss": "to know",
+  "pos": "verb",
+  "freqRank": 628,
+  "example": {
+   "text": "Bilmiyorum.",
+   "translation": "I don't know."
+  }
+ },
+ {
+  "id": "tr-istemek",
+  "order": 61,
+  "word": "istemek",
+  "gloss": "to want",
+  "pos": "verb",
+  "freqRank": 5359,
+  "example": {
+   "text": "Su istiyorum.",
+   "translation": "I want water."
+  }
+ },
+ {
+  "id": "tr-kim",
+  "order": 62,
+  "word": "kim",
+  "gloss": "who",
+  "pos": "pronoun",
+  "freqRank": 73,
+  "example": {
+   "text": "Bu kim?",
+   "translation": "Who is this?"
+  }
+ },
+ {
+  "id": "tr-başka",
+  "order": 63,
+  "word": "başka",
+  "gloss": "other, else",
+  "pos": "adjective",
+  "freqRank": 75,
+  "example": {
+   "text": "Başka bir şey ister misiniz?",
+   "translation": "Would you like anything else?"
+  }
+ },
+ {
+  "id": "tr-belki",
+  "order": 64,
+  "word": "belki",
+  "gloss": "maybe",
+  "pos": "adverb",
+  "freqRank": 76,
+  "example": {
+   "text": "Belki yarın.",
+   "translation": "Maybe tomorrow."
+  }
+ },
+ {
+  "id": "tr-doğru",
+  "order": 65,
+  "word": "doğru",
+  "gloss": "true, correct; towards",
+  "pos": "adjective",
+  "freqRank": 78,
+  "example": {
+   "text": "Bu doğru.",
+   "translation": "This is true."
+  }
+ },
+ {
+  "id": "tr-büyük",
+  "order": 66,
+  "word": "büyük",
+  "gloss": "big",
+  "pos": "adjective",
+  "freqRank": 79,
+  "example": {
+   "text": "İstanbul büyük bir şehir.",
+   "translation": "Istanbul is a big city."
+  }
+ },
+ {
+  "id": "tr-adam",
+  "order": 67,
+  "word": "adam",
+  "gloss": "man",
+  "pos": "noun",
+  "freqRank": 87,
+  "example": {
+   "text": "O adam kim?",
+   "translation": "Who is that man?"
+  }
+ },
+ {
+  "id": "tr-ile",
+  "order": 68,
+  "word": "ile",
+  "gloss": "with, by",
+  "pos": "postposition",
+  "freqRank": 88,
+  "example": {
+   "text": "Arkadaşımla sinemaya gittim.",
+   "translation": "I went to the cinema with my friend."
+  }
+ },
+ {
+  "id": "tr-yardım",
+  "order": 69,
+  "word": "yardım",
+  "gloss": "help",
+  "pos": "noun",
+  "freqRank": 91,
+  "example": {
+   "text": "Yardım eder misiniz?",
+   "translation": "Could you help me?"
+  }
+ },
+ {
+  "id": "tr-yeni",
+  "order": 70,
+  "word": "yeni",
+  "gloss": "new",
+  "pos": "adjective",
+  "freqRank": 101,
+  "example": {
+   "text": "Yeni bir telefon aldım.",
+   "translation": "I bought a new phone."
+  }
+ },
+ {
+  "id": "tr-gün",
+  "order": 71,
+  "word": "gün",
+  "gloss": "day",
+  "pos": "noun",
+  "freqRank": 102,
+  "example": {
+   "text": "Bugün güzel bir gün.",
+   "translation": "Today is a nice day."
+  }
+ },
+ {
+  "id": "tr-nerede",
+  "order": 72,
+  "word": "nerede",
+  "gloss": "where",
+  "pos": "adverb",
+  "freqRank": 104,
+  "example": {
+   "text": "Tuvalet nerede?",
+   "translation": "Where is the toilet?"
+  }
+ },
+ {
+  "id": "tr-akşam",
+  "order": 73,
+  "word": "akşam",
+  "gloss": "evening",
+  "pos": "noun",
+  "freqRank": 339,
+  "example": {
+   "text": "İyi akşamlar!",
+   "translation": "Good evening!"
+  }
+ },
+ {
+  "id": "tr-gece",
+  "order": 74,
+  "word": "gece",
+  "gloss": "night",
+  "pos": "noun",
+  "freqRank": 114,
+  "example": {
+   "text": "İyi geceler.",
+   "translation": "Good night."
+  }
+ },
+ {
+  "id": "tr-kötü",
+  "order": 75,
+  "word": "kötü",
+  "gloss": "bad",
+  "pos": "adjective",
+  "freqRank": 112,
+  "example": {
+   "text": "Hava kötü.",
+   "translation": "The weather is bad."
+  }
+ },
+ {
+  "id": "tr-sorun",
+  "order": 76,
+  "word": "sorun",
+  "gloss": "problem",
+  "pos": "noun",
+  "freqRank": 116,
+  "example": {
+   "text": "Sorun değil.",
+   "translation": "No problem."
+  }
+ },
+ {
+  "id": "tr-iki",
+  "order": 77,
+  "word": "iki",
+  "gloss": "two",
+  "pos": "number",
+  "freqRank": 117,
+  "example": {
+   "text": "İki çay, lütfen.",
+   "translation": "Two teas, please."
+  }
+ },
+ {
+  "id": "tr-gerek",
+  "order": 78,
+  "word": "gerek",
+  "gloss": "necessary, need",
+  "pos": "noun",
+  "freqRank": 119,
+  "example": {
+   "text": "Acele etmene gerek yok.",
+   "translation": "There's no need to hurry."
+  }
+ },
+ {
+  "id": "tr-hemen",
+  "order": 79,
+  "word": "hemen",
+  "gloss": "right away",
+  "pos": "adverb",
+  "freqRank": 125,
+  "example": {
+   "text": "Hemen geliyorum.",
+   "translation": "I'm coming right away."
+  }
+ },
+ {
+  "id": "tr-küçük",
+  "order": 80,
+  "word": "küçük",
+  "gloss": "small",
+  "pos": "adjective",
+  "freqRank": 132,
+  "example": {
+   "text": "Küçük bir ev.",
+   "translation": "A small house."
+  }
+ },
+ {
+  "id": "tr-aynı",
+  "order": 81,
+  "word": "aynı",
+  "gloss": "same",
+  "pos": "adjective",
+  "freqRank": 136,
+  "example": {
+   "text": "Aynı şeyi istiyorum.",
+   "translation": "I want the same thing."
+  }
+ },
+ {
+  "id": "tr-hakkında",
+  "order": 82,
+  "word": "hakkında",
+  "gloss": "about",
+  "pos": "postposition",
+  "freqRank": 138,
+  "example": {
+   "text": "Bu kitap Türkiye hakkında.",
+   "translation": "This book is about Turkey."
+  }
+ },
+ {
+  "id": "tr-kız",
+  "order": 83,
+  "word": "kız",
+  "gloss": "girl; daughter",
+  "pos": "noun",
+  "freqRank": 143,
+  "example": {
+   "text": "Kızım beş yaşında.",
+   "translation": "My daughter is five."
+  }
+ },
+ {
+  "id": "tr-devam_etmek",
+  "order": 84,
+  "word": "devam etmek",
+  "gloss": "to continue",
+  "pos": "verb",
+  "freqRank": null,
+  "example": {
+   "text": "Lütfen devam et.",
+   "translation": "Please go on."
+  }
+ },
+ {
+  "id": "tr-iş",
+  "order": 85,
+  "word": "iş",
+  "gloss": "work, job",
+  "pos": "noun",
+  "freqRank": 151,
+  "example": {
+   "text": "İşe gidiyorum.",
+   "translation": "I'm going to work."
+  }
+ },
+ {
+  "id": "tr-anne",
+  "order": 86,
+  "word": "anne",
+  "gloss": "mother",
+  "pos": "noun",
+  "freqRank": 154,
+  "example": {
+   "text": "Annem öğretmen.",
+   "translation": "My mother is a teacher."
+  }
+ },
+ {
+  "id": "tr-baba",
+  "order": 87,
+  "word": "baba",
+  "gloss": "father",
+  "pos": "noun",
+  "freqRank": 166,
+  "example": {
+   "text": "Babam doktor.",
+   "translation": "My father is a doctor."
+  }
+ },
+ {
+  "id": "tr-gelmek",
+  "order": 88,
+  "word": "gelmek",
+  "gloss": "to come",
+  "pos": "verb",
+  "freqRank": 992,
+  "example": {
+   "text": "Yarın geliyor musun?",
+   "translation": "Are you coming tomorrow?"
+  }
+ },
+ {
+  "id": "tr-vermek",
+  "order": 89,
+  "word": "vermek",
+  "gloss": "to give",
+  "pos": "verb",
+  "freqRank": 641,
+  "example": {
+   "text": "Bana su verir misin?",
+   "translation": "Could you give me some water?"
+  }
+ },
+ {
+  "id": "tr-beklemek",
+  "order": 90,
+  "word": "beklemek",
+  "gloss": "to wait",
+  "pos": "verb",
+  "freqRank": 2933,
+  "example": {
+   "text": "Biraz bekle.",
+   "translation": "Wait a bit."
+  }
+ },
+ {
+  "id": "tr-gitmek",
+  "order": 91,
+  "word": "gitmek",
+  "gloss": "to go",
+  "pos": "verb",
+  "freqRank": 422,
+  "example": {
+   "text": "Okula gidiyorum.",
+   "translation": "I'm going to school."
+  }
+ },
+ {
+  "id": "tr-yapmak",
+  "order": 92,
+  "word": "yapmak",
+  "gloss": "to do, to make",
+  "pos": "verb",
+  "freqRank": 255,
+  "example": {
+   "text": "Ne yapıyorsun?",
+   "translation": "What are you doing?"
+  }
+ },
+ {
+  "id": "tr-olmak",
+  "order": 93,
+  "word": "olmak",
+  "gloss": "to be, to become",
+  "pos": "verb",
+  "freqRank": 184,
+  "example": {
+   "text": "Doktor olmak istiyorum.",
+   "translation": "I want to become a doctor."
+  }
+ },
+ {
+  "id": "tr-söylemek",
+  "order": 94,
+  "word": "söylemek",
+  "gloss": "to say, to tell",
+  "pos": "verb",
+  "freqRank": 451,
+  "example": {
+   "text": "Bana doğruyu söyle.",
+   "translation": "Tell me the truth."
+  }
+ },
+ {
+  "id": "tr-görmek",
+  "order": 95,
+  "word": "görmek",
+  "gloss": "to see",
+  "pos": "verb",
+  "freqRank": 268,
+  "example": {
+   "text": "Seni görmek güzel.",
+   "translation": "It's nice to see you."
+  }
+ },
+ {
+  "id": "tr-almak",
+  "order": 96,
+  "word": "almak",
+  "gloss": "to take, to buy",
+  "pos": "verb",
+  "freqRank": 434,
+  "example": {
+   "text": "Ekmek aldım.",
+   "translation": "I bought bread."
+  }
+ },
+ {
+  "id": "tr-etmek",
+  "order": 97,
+  "word": "etmek",
+  "gloss": "to do (with nouns)",
+  "pos": "verb",
+  "freqRank": 232,
+  "example": {
+   "text": "Yardım ettiğin için teşekkürler.",
+   "translation": "Thanks for helping."
+  }
+ },
+ {
+  "id": "tr-bakmak",
+  "order": 98,
+  "word": "bakmak",
+  "gloss": "to look",
+  "pos": "verb",
+  "freqRank": 1625,
+  "example": {
+   "text": "Şuna bak!",
+   "translation": "Look at that!"
+  }
+ },
+ {
+  "id": "tr-anlamak",
+  "order": 99,
+  "word": "anlamak",
+  "gloss": "to understand",
+  "pos": "verb",
+  "freqRank": 2882,
+  "example": {
+   "text": "Anlamadım.",
+   "translation": "I didn't understand."
+  }
+ },
+ {
+  "id": "tr-konuşmak",
+  "order": 100,
+  "word": "konuşmak",
+  "gloss": "to speak, to talk",
+  "pos": "verb",
+  "freqRank": 420,
+  "example": {
+   "text": "Türkçe konuşuyor musun?",
+   "translation": "Do you speak Turkish?"
+  }
+ },
+ {
+  "id": "tr-sevmek",
+  "order": 101,
+  "word": "sevmek",
+  "gloss": "to love, to like",
+  "pos": "verb",
+  "freqRank": 7590,
+  "example": {
+   "text": "Seni seviyorum.",
+   "translation": "I love you."
+  }
+ },
+ {
+  "id": "tr-yemek",
+  "order": 102,
+  "word": "yemek",
+  "gloss": "food; to eat",
+  "pos": "noun",
+  "freqRank": 294,
+  "example": {
+   "text": "Yemek çok lezzetli.",
+   "translation": "The food is very tasty."
+  }
+ },
+ {
+  "id": "tr-içmek",
+  "order": 103,
+  "word": "içmek",
+  "gloss": "to drink",
+  "pos": "verb",
+  "freqRank": 2412,
+  "example": {
+   "text": "Çay içer misin?",
+   "translation": "Would you like to drink tea?"
+  }
+ },
+ {
+  "id": "tr-okumak",
+  "order": 104,
+  "word": "okumak",
+  "gloss": "to read; to study",
+  "pos": "verb",
+  "freqRank": 4160,
+  "example": {
+   "text": "Kitap okuyorum.",
+   "translation": "I'm reading a book."
+  }
+ },
+ {
+  "id": "tr-yazmak",
+  "order": 105,
+  "word": "yazmak",
+  "gloss": "to write",
+  "pos": "verb",
+  "freqRank": 4680,
+  "example": {
+   "text": "Adını buraya yaz.",
+   "translation": "Write your name here."
+  }
+ },
+ {
+  "id": "tr-çalışmak",
+  "order": 106,
+  "word": "çalışmak",
+  "gloss": "to work; to study",
+  "pos": "verb",
+  "freqRank": 1400,
+  "example": {
+   "text": "Bir bankada çalışıyorum.",
+   "translation": "I work at a bank."
+  }
+ },
+ {
+  "id": "tr-öğrenmek",
+  "order": 107,
+  "word": "öğrenmek",
+  "gloss": "to learn",
+  "pos": "verb",
+  "freqRank": 1028,
+  "example": {
+   "text": "Türkçe öğreniyorum.",
+   "translation": "I'm learning Turkish."
+  }
+ },
+ {
+  "id": "tr-oturmak",
+  "order": 108,
+  "word": "oturmak",
+  "gloss": "to sit; to live",
+  "pos": "verb",
+  "freqRank": 4960,
+  "example": {
+   "text": "Lütfen oturun.",
+   "translation": "Please sit down."
+  }
+ },
+ {
+  "id": "tr-yaşamak",
+  "order": 109,
+  "word": "yaşamak",
+  "gloss": "to live",
+  "pos": "verb",
+  "freqRank": 1156,
+  "example": {
+   "text": "Melbourne'da yaşıyorum.",
+   "translation": "I live in Melbourne."
+  }
+ },
+ {
+  "id": "tr-dinlemek",
+  "order": 110,
+  "word": "dinlemek",
+  "gloss": "to listen",
+  "pos": "verb",
+  "freqRank": 2587,
+  "example": {
+   "text": "Müzik dinliyorum.",
+   "translation": "I'm listening to music."
+  }
+ },
+ {
+  "id": "tr-sormak",
+  "order": 111,
+  "word": "sormak",
+  "gloss": "to ask",
+  "pos": "verb",
+  "freqRank": 1791,
+  "example": {
+   "text": "Bir soru sorabilir miyim?",
+   "translation": "May I ask a question?"
+  }
+ },
+ {
+  "id": "tr-düşünmek",
+  "order": 112,
+  "word": "düşünmek",
+  "gloss": "to think",
+  "pos": "verb",
+  "freqRank": 2160,
+  "example": {
+   "text": "Ne düşünüyorsun?",
+   "translation": "What do you think?"
+  }
+ },
+ {
+  "id": "tr-bulmak",
+  "order": 113,
+  "word": "bulmak",
+  "gloss": "to find",
+  "pos": "verb",
+  "freqRank": 786,
+  "example": {
+   "text": "Anahtarımı bulamıyorum.",
+   "translation": "I can't find my key."
+  }
+ },
+ {
+  "id": "tr-kalmak",
+  "order": 114,
+  "word": "kalmak",
+  "gloss": "to stay",
+  "pos": "verb",
+  "freqRank": 985,
+  "example": {
+   "text": "Evde kalıyorum.",
+   "translation": "I'm staying at home."
+  }
+ },
+ {
+  "id": "tr-dönmek",
+  "order": 115,
+  "word": "dönmek",
+  "gloss": "to return; to turn",
+  "pos": "verb",
+  "freqRank": 1576,
+  "example": {
+   "text": "Sağa dönün.",
+   "translation": "Turn right."
+  }
+ },
+ {
+  "id": "tr-açmak",
+  "order": 116,
+  "word": "açmak",
+  "gloss": "to open",
+  "pos": "verb",
+  "freqRank": 3315,
+  "example": {
+   "text": "Pencereyi açar mısın?",
+   "translation": "Could you open the window?"
+  }
+ },
+ {
+  "id": "tr-kapatmak",
+  "order": 117,
+  "word": "kapatmak",
+  "gloss": "to close, to turn off",
+  "pos": "verb",
+  "freqRank": 6264,
+  "example": {
+   "text": "Kapıyı kapat lütfen.",
+   "translation": "Close the door, please."
+  }
+ },
+ {
+  "id": "tr-başlamak",
+  "order": 118,
+  "word": "başlamak",
+  "gloss": "to start",
+  "pos": "verb",
+  "freqRank": 2693,
+  "example": {
+   "text": "Ders saat dokuzda başlıyor.",
+   "translation": "The lesson starts at nine."
+  }
+ },
+ {
+  "id": "tr-bitmek",
+  "order": 119,
+  "word": "bitmek",
+  "gloss": "to end, to finish",
+  "pos": "verb",
+  "freqRank": 6276,
+  "example": {
+   "text": "Film bitti.",
+   "translation": "The film is over."
+  }
+ },
+ {
+  "id": "tr-uyumak",
+  "order": 120,
+  "word": "uyumak",
+  "gloss": "to sleep",
+  "pos": "verb",
+  "freqRank": 4914,
+  "example": {
+   "text": "Saat on birde uyuyorum.",
+   "translation": "I sleep at eleven."
+  }
+ },
+ {
+  "id": "tr-kalkmak",
+  "order": 121,
+  "word": "kalkmak",
+  "gloss": "to get up",
+  "pos": "verb",
+  "freqRank": 14981,
+  "example": {
+   "text": "Sabah yedide kalkıyorum.",
+   "translation": "I get up at seven in the morning."
+  }
+ },
+ {
+  "id": "tr-koşmak",
+  "order": 122,
+  "word": "koşmak",
+  "gloss": "to run",
+  "pos": "verb",
+  "freqRank": 11561,
+  "example": {
+   "text": "Her sabah koşuyorum.",
+   "translation": "I run every morning."
+  }
+ },
+ {
+  "id": "tr-yürümek",
+  "order": 123,
+  "word": "yürümek",
+  "gloss": "to walk",
+  "pos": "verb",
+  "freqRank": 6511,
+  "example": {
+   "text": "Okula yürüyorum.",
+   "translation": "I walk to school."
+  }
+ },
+ {
+  "id": "tr-binmek",
+  "order": 124,
+  "word": "binmek",
+  "gloss": "to get on, to ride",
+  "pos": "verb",
+  "freqRank": 8322,
+  "example": {
+   "text": "Otobüse biniyoruz.",
+   "translation": "We're getting on the bus."
+  }
+ },
+ {
+  "id": "tr-inmek",
+  "order": 125,
+  "word": "inmek",
+  "gloss": "to get off, to go down",
+  "pos": "verb",
+  "freqRank": 11421,
+  "example": {
+   "text": "Bir sonraki durakta iniyorum.",
+   "translation": "I'm getting off at the next stop."
+  }
+ },
+ {
+  "id": "tr-satmak",
+  "order": 126,
+  "word": "satmak",
+  "gloss": "to sell",
+  "pos": "verb",
+  "freqRank": 4341,
+  "example": {
+   "text": "Bu dükkan ekmek satıyor.",
+   "translation": "This shop sells bread."
+  }
+ },
+ {
+  "id": "tr-ödemek",
+  "order": 127,
+  "word": "ödemek",
+  "gloss": "to pay",
+  "pos": "verb",
+  "freqRank": 4326,
+  "example": {
+   "text": "Kartla ödeyebilir miyim?",
+   "translation": "Can I pay by card?"
+  }
+ },
+ {
+  "id": "tr-sevgi",
+  "order": 128,
+  "word": "sevgi",
+  "gloss": "love",
+  "pos": "noun",
+  "freqRank": 2212,
+  "example": {
+   "text": "Sevgi her şeydir.",
+   "translation": "Love is everything."
+  }
+ },
+ {
+  "id": "tr-para",
+  "order": 129,
+  "word": "para",
+  "gloss": "money",
+  "pos": "noun",
+  "freqRank": 194,
+  "example": {
+   "text": "Ne kadar para lazım?",
+   "translation": "How much money is needed?"
+  }
+ },
+ {
+  "id": "tr-ev",
+  "order": 130,
+  "word": "ev",
+  "gloss": "house, home",
+  "pos": "noun",
+  "freqRank": 464,
+  "example": {
+   "text": "Eve gidiyorum.",
+   "translation": "I'm going home."
+  }
+ },
+ {
+  "id": "tr-yer",
+  "order": 131,
+  "word": "yer",
+  "gloss": "place; floor",
+  "pos": "noun",
+  "freqRank": 220,
+  "example": {
+   "text": "Burası güzel bir yer.",
+   "translation": "This is a nice place."
+  }
+ },
+ {
+  "id": "tr-yıl",
+  "order": 132,
+  "word": "yıl",
+  "gloss": "year",
+  "pos": "noun",
+  "freqRank": 217,
+  "example": {
+   "text": "Bu yıl Türkiye'ye gideceğim.",
+   "translation": "I'm going to Turkey this year."
+  }
+ },
+ {
+  "id": "tr-saat",
+  "order": 133,
+  "word": "saat",
+  "gloss": "hour; clock; o'clock",
+  "pos": "noun",
+  "freqRank": 214,
+  "example": {
+   "text": "Saat kaç?",
+   "translation": "What time is it?"
+  }
+ },
+ {
+  "id": "tr-dakika",
+  "order": 134,
+  "word": "dakika",
+  "gloss": "minute",
+  "pos": "noun",
+  "freqRank": 208,
+  "example": {
+   "text": "Beş dakika bekle.",
+   "translation": "Wait five minutes."
+  }
+ },
+ {
+  "id": "tr-çocuk",
+  "order": 135,
+  "word": "çocuk",
+  "gloss": "child",
+  "pos": "noun",
+  "freqRank": 219,
+  "example": {
+   "text": "İki çocuğum var.",
+   "translation": "I have two children."
+  }
+ },
+ {
+  "id": "tr-kadın",
+  "order": 136,
+  "word": "kadın",
+  "gloss": "woman",
+  "pos": "noun",
+  "freqRank": 256,
+  "example": {
+   "text": "O kadın öğretmen.",
+   "translation": "That woman is a teacher."
+  }
+ },
+ {
+  "id": "tr-erkek",
+  "order": 137,
+  "word": "erkek",
+  "gloss": "man, male",
+  "pos": "noun",
+  "freqRank": 327,
+  "example": {
+   "text": "Erkek kardeşim var.",
+   "translation": "I have a brother."
+  }
+ },
+ {
+  "id": "tr-arkadaş",
+  "order": 138,
+  "word": "arkadaş",
+  "gloss": "friend",
+  "pos": "noun",
+  "freqRank": 712,
+  "example": {
+   "text": "O benim en iyi arkadaşım.",
+   "translation": "He's my best friend."
+  }
+ },
+ {
+  "id": "tr-kardeş",
+  "order": 139,
+  "word": "kardeş",
+  "gloss": "sibling",
+  "pos": "noun",
+  "freqRank": 1659,
+  "example": {
+   "text": "Kaç kardeşin var?",
+   "translation": "How many siblings do you have?"
+  }
+ },
+ {
+  "id": "tr-aile",
+  "order": 140,
+  "word": "aile",
+  "gloss": "family",
+  "pos": "noun",
+  "freqRank": 673,
+  "example": {
+   "text": "Ailem büyük.",
+   "translation": "My family is big."
+  }
+ },
+ {
+  "id": "tr-insan",
+  "order": 141,
+  "word": "insan",
+  "gloss": "person, human",
+  "pos": "noun",
+  "freqRank": 320,
+  "example": {
+   "text": "Burada çok insan var.",
+   "translation": "There are lots of people here."
+  }
+ },
+ {
+  "id": "tr-dünya",
+  "order": 142,
+  "word": "dünya",
+  "gloss": "world",
+  "pos": "noun",
+  "freqRank": 375,
+  "example": {
+   "text": "Dünyayı gezmek istiyorum.",
+   "translation": "I want to travel the world."
+  }
+ },
+ {
+  "id": "tr-bugün",
+  "order": 143,
+  "word": "bugün",
+  "gloss": "today",
+  "pos": "adverb",
+  "freqRank": 185,
+  "example": {
+   "text": "Bugün çok sıcak.",
+   "translation": "It's very hot today."
+  }
+ },
+ {
+  "id": "tr-yarın",
+  "order": 144,
+  "word": "yarın",
+  "gloss": "tomorrow",
+  "pos": "adverb",
+  "freqRank": 278,
+  "example": {
+   "text": "Yarın görüşürüz.",
+   "translation": "See you tomorrow."
+  }
+ },
+ {
+  "id": "tr-dün",
+  "order": 145,
+  "word": "dün",
+  "gloss": "yesterday",
+  "pos": "adverb",
+  "freqRank": 329,
+  "example": {
+   "text": "Dün sinemaya gittim.",
+   "translation": "I went to the cinema yesterday."
+  }
+ },
+ {
+  "id": "tr-sabah",
+  "order": 146,
+  "word": "sabah",
+  "gloss": "morning",
+  "pos": "noun",
+  "freqRank": 348,
+  "example": {
+   "text": "Günaydın! Sabah kahvaltı yaptın mı?",
+   "translation": "Good morning! Did you have breakfast?"
+  }
+ },
+ {
+  "id": "tr-hafta",
+  "order": 147,
+  "word": "hafta",
+  "gloss": "week",
+  "pos": "noun",
+  "freqRank": 295,
+  "example": {
+   "text": "Gelecek hafta tatildeyim.",
+   "translation": "I'm on holiday next week."
+  }
+ },
+ {
+  "id": "tr-ay",
+  "order": 148,
+  "word": "ay",
+  "gloss": "month; moon",
+  "pos": "noun",
+  "freqRank": 359,
+  "example": {
+   "text": "Gelecek ay İstanbul'a gidiyorum.",
+   "translation": "I'm going to Istanbul next month."
+  }
+ },
+ {
+  "id": "tr-su",
+  "order": 149,
+  "word": "su",
+  "gloss": "water",
+  "pos": "noun",
+  "freqRank": 370,
+  "example": {
+   "text": "Bir şişe su, lütfen.",
+   "translation": "A bottle of water, please."
+  }
+ },
+ {
+  "id": "tr-çay",
+  "order": 150,
+  "word": "çay",
+  "gloss": "tea",
+  "pos": "noun",
+  "freqRank": 1352,
+  "example": {
+   "text": "Çay içelim mi?",
+   "translation": "Shall we drink tea?"
+  }
+ },
+ {
+  "id": "tr-kahve",
+  "order": 151,
+  "word": "kahve",
+  "gloss": "coffee",
+  "pos": "noun",
+  "freqRank": 726,
+  "example": {
+   "text": "Türk kahvesi çok güzel.",
+   "translation": "Turkish coffee is very nice."
+  }
+ },
+ {
+  "id": "tr-ekmek",
+  "order": 152,
+  "word": "ekmek",
+  "gloss": "bread",
+  "pos": "noun",
+  "freqRank": 2620,
+  "example": {
+   "text": "Taze ekmek aldım.",
+   "translation": "I bought fresh bread."
+  }
+ },
+ {
+  "id": "tr-kahvaltı",
+  "order": 153,
+  "word": "kahvaltı",
+  "gloss": "breakfast",
+  "pos": "noun",
+  "freqRank": 2188,
+  "example": {
+   "text": "Kahvaltıda peynir yiyorum.",
+   "translation": "I eat cheese for breakfast."
+  }
+ },
+ {
+  "id": "tr-buyurun",
+  "order": 154,
+  "word": "buyurun",
+  "gloss": "here you are; go ahead; come in",
+  "pos": "expression",
+  "freqRank": 1354,
+  "example": {
+   "text": "Buyurun, çayınız.",
+   "translation": "Here you are, your tea."
+  }
+ },
+ {
+  "id": "tr-afiyet_olsun",
+  "order": 155,
+  "word": "afiyet olsun",
+  "gloss": "enjoy your meal",
+  "pos": "expression",
+  "freqRank": null,
+  "example": {
+   "text": "Afiyet olsun!",
+   "translation": "Enjoy your meal!"
+  }
+ },
+ {
+  "id": "tr-kolay_gelsin",
+  "order": 156,
+  "word": "kolay gelsin",
+  "gloss": "may it be easy (said to someone working)",
+  "pos": "expression",
+  "freqRank": null,
+  "example": {
+   "text": "Kolay gelsin, usta!",
+   "translation": "Hope it goes easily, mate!"
+  }
+ },
+ {
+  "id": "tr-geçmiş_olsun",
+  "order": 157,
+  "word": "geçmiş olsun",
+  "gloss": "get well soon",
+  "pos": "expression",
+  "freqRank": null,
+  "example": {
+   "text": "Hasta mısın? Geçmiş olsun.",
+   "translation": "Are you ill? Get well soon."
+  }
+ },
+ {
+  "id": "tr-inşallah",
+  "order": 158,
+  "word": "inşallah",
+  "gloss": "hopefully",
+  "pos": "interjection",
+  "freqRank": 15119,
+  "example": {
+   "text": "Yarın görüşürüz inşallah.",
+   "translation": "See you tomorrow, hopefully."
+  }
+ },
+ {
+  "id": "tr-maşallah",
+  "order": 159,
+  "word": "maşallah",
+  "gloss": "wonderful (admiration)",
+  "pos": "interjection",
+  "freqRank": 25184,
+  "example": {
+   "text": "Maşallah, çok güzel bir bebek!",
+   "translation": "What a beautiful baby!"
+  }
+ },
+ {
+  "id": "tr-üç",
+  "order": 160,
+  "word": "üç",
+  "gloss": "three",
+  "pos": "number",
+  "freqRank": 206,
+  "example": {
+   "text": "Üç gün kalacağım.",
+   "translation": "I'll stay three days."
+  }
+ },
+ {
+  "id": "tr-dört",
+  "order": 161,
+  "word": "dört",
+  "gloss": "four",
+  "pos": "number",
+  "freqRank": 398,
+  "example": {
+   "text": "Saat dörtte buluşalım.",
+   "translation": "Let's meet at four."
+  }
+ },
+ {
+  "id": "tr-beş",
+  "order": 162,
+  "word": "beş",
+  "gloss": "five",
+  "pos": "number",
+  "freqRank": 345,
+  "example": {
+   "text": "Beş dakika sonra geliyorum.",
+   "translation": "I'm coming in five minutes."
+  }
+ },
+ {
+  "id": "tr-altı",
+  "order": 163,
+  "word": "altı",
+  "gloss": "six",
+  "pos": "number",
+  "freqRank": 539,
+  "example": {
+   "text": "Altı yaşında bir oğlum var.",
+   "translation": "I have a six-year-old son."
+  }
+ },
+ {
+  "id": "tr-yedi",
+  "order": 164,
+  "word": "yedi",
+  "gloss": "seven",
+  "pos": "number",
+  "freqRank": 834,
+  "example": {
+   "text": "Haftada yedi gün çalışıyor.",
+   "translation": "He works seven days a week."
+  }
+ },
+ {
+  "id": "tr-sekiz",
+  "order": 165,
+  "word": "sekiz",
+  "gloss": "eight",
+  "pos": "number",
+  "freqRank": 1096,
+  "example": {
+   "text": "Sekizde kalkıyorum.",
+   "translation": "I get up at eight."
+  }
+ },
+ {
+  "id": "tr-dokuz",
+  "order": 166,
+  "word": "dokuz",
+  "gloss": "nine",
+  "pos": "number",
+  "freqRank": 1723,
+  "example": {
+   "text": "Ders dokuzda başlıyor.",
+   "translation": "The lesson starts at nine."
+  }
+ },
+ {
+  "id": "tr-on",
+  "order": 167,
+  "word": "on",
+  "gloss": "ten",
+  "pos": "number",
+  "freqRank": 495,
+  "example": {
+   "text": "On lira, lütfen.",
+   "translation": "Ten lira, please."
+  }
+ },
+ {
+  "id": "tr-yüz",
+  "order": 168,
+  "word": "yüz",
+  "gloss": "hundred; face",
+  "pos": "number",
+  "freqRank": 770,
+  "example": {
+   "text": "Yüz lira çok pahalı.",
+   "translation": "A hundred lira is too expensive."
+  }
+ },
+ {
+  "id": "tr-bin",
+  "order": 169,
+  "word": "bin",
+  "gloss": "thousand",
+  "pos": "number",
+  "freqRank": 546,
+  "example": {
+   "text": "Bin yıl önce.",
+   "translation": "A thousand years ago."
+  }
+ },
+ {
+  "id": "tr-lira",
+  "order": 170,
+  "word": "lira",
+  "gloss": "lira (currency)",
+  "pos": "noun",
+  "freqRank": 16132,
+  "example": {
+   "text": "Bu kaç lira?",
+   "translation": "How many lira is this?"
+  }
+ },
+ {
+  "id": "tr-kaç",
+  "order": 171,
+  "word": "kaç",
+  "gloss": "how many",
+  "pos": "adverb",
+  "freqRank": 244,
+  "example": {
+   "text": "Kaç yaşındasın?",
+   "translation": "How old are you?"
+  }
+ },
+ {
+  "id": "tr-ne_kadar",
+  "order": 172,
+  "word": "ne kadar",
+  "gloss": "how much",
+  "pos": "adverb",
+  "freqRank": null,
+  "example": {
+   "text": "Bu ne kadar?",
+   "translation": "How much is this?"
+  }
+ },
+ {
+  "id": "tr-hangi",
+  "order": 173,
+  "word": "hangi",
+  "gloss": "which",
+  "pos": "determiner",
+  "freqRank": 393,
+  "example": {
+   "text": "Hangi otobüs Taksim'e gidiyor?",
+   "translation": "Which bus goes to Taksim?"
+  }
+ },
+ {
+  "id": "tr-nereye",
+  "order": 174,
+  "word": "nereye",
+  "gloss": "to where",
+  "pos": "adverb",
+  "freqRank": 237,
+  "example": {
+   "text": "Nereye gidiyorsun?",
+   "translation": "Where are you going?"
+  }
+ },
+ {
+  "id": "tr-nereden",
+  "order": 175,
+  "word": "nereden",
+  "gloss": "from where",
+  "pos": "adverb",
+  "freqRank": 311,
+  "example": {
+   "text": "Nereden geliyorsun?",
+   "translation": "Where are you coming from?"
+  }
+ },
+ {
+  "id": "tr-ne_zaman",
+  "order": 176,
+  "word": "ne zaman",
+  "gloss": "when",
+  "pos": "adverb",
+  "freqRank": null,
+  "example": {
+   "text": "Ne zaman geliyorsun?",
+   "translation": "When are you coming?"
+  }
+ },
+ {
+  "id": "tr-nereli",
+  "order": 177,
+  "word": "nereli",
+  "gloss": "from where (origin)",
+  "pos": "adjective",
+  "freqRank": 19617,
+  "example": {
+   "text": "Nerelisin?",
+   "translation": "Where are you from?"
+  }
+ },
+ {
+  "id": "tr-şehir",
+  "order": 178,
+  "word": "şehir",
+  "gloss": "city",
+  "pos": "noun",
+  "freqRank": 988,
+  "example": {
+   "text": "En sevdiğin şehir hangisi?",
+   "translation": "Which is your favourite city?"
+  }
+ },
+ {
+  "id": "tr-ülke",
+  "order": 179,
+  "word": "ülke",
+  "gloss": "country",
+  "pos": "noun",
+  "freqRank": 2172,
+  "example": {
+   "text": "Hangi ülkeden geliyorsun?",
+   "translation": "Which country are you from?"
+  }
+ },
+ {
+  "id": "tr-Türkçe",
+  "order": 180,
+  "word": "Türkçe",
+  "gloss": "Turkish (language)",
+  "pos": "noun",
+  "freqRank": 17327,
+  "example": {
+   "text": "Türkçe zor ama güzel.",
+   "translation": "Turkish is hard but beautiful."
+  }
+ },
+ {
+  "id": "tr-İngilizce",
+  "order": 181,
+  "word": "İngilizce",
+  "gloss": "English (language)",
+  "pos": "noun",
+  "freqRank": 2466,
+  "example": {
+   "text": "İngilizce biliyor musunuz?",
+   "translation": "Do you know English?"
+  }
+ },
+ {
+  "id": "tr-okul",
+  "order": 182,
+  "word": "okul",
+  "gloss": "school",
+  "pos": "noun",
+  "freqRank": 987,
+  "example": {
+   "text": "Okul saat sekizde başlıyor.",
+   "translation": "School starts at eight."
+  }
+ },
+ {
+  "id": "tr-öğretmen",
+  "order": 183,
+  "word": "öğretmen",
+  "gloss": "teacher",
+  "pos": "noun",
+  "freqRank": 2991,
+  "example": {
+   "text": "Öğretmenim çok sabırlı.",
+   "translation": "My teacher is very patient."
+  }
+ },
+ {
+  "id": "tr-öğrenci",
+  "order": 184,
+  "word": "öğrenci",
+  "gloss": "student",
+  "pos": "noun",
+  "freqRank": 2416,
+  "example": {
+   "text": "Ben üniversite öğrencisiyim.",
+   "translation": "I'm a university student."
+  }
+ },
+ {
+  "id": "tr-doktor",
+  "order": 185,
+  "word": "doktor",
+  "gloss": "doctor",
+  "pos": "noun",
+  "freqRank": 290,
+  "example": {
+   "text": "Doktora gitmem lazım.",
+   "translation": "I need to go to the doctor."
+  }
+ },
+ {
+  "id": "tr-hastane",
+  "order": 186,
+  "word": "hastane",
+  "gloss": "hospital",
+  "pos": "noun",
+  "freqRank": 2887,
+  "example": {
+   "text": "Hastane nerede?",
+   "translation": "Where is the hospital?"
+  }
+ },
+ {
+  "id": "tr-hasta",
+  "order": 187,
+  "word": "hasta",
+  "gloss": "ill, sick; patient",
+  "pos": "adjective",
+  "freqRank": 649,
+  "example": {
+   "text": "Bugün hastayım.",
+   "translation": "I'm sick today."
+  }
+ },
+ {
+  "id": "tr-kitap",
+  "order": 188,
+  "word": "kitap",
+  "gloss": "book",
+  "pos": "noun",
+  "freqRank": 1079,
+  "example": {
+   "text": "Bu kitap çok ilginç.",
+   "translation": "This book is very interesting."
+  }
+ },
+ {
+  "id": "tr-kapı",
+  "order": 189,
+  "word": "kapı",
+  "gloss": "door",
+  "pos": "noun",
+  "freqRank": 994,
+  "example": {
+   "text": "Kapıyı açar mısın?",
+   "translation": "Could you open the door?"
+  }
+ },
+ {
+  "id": "tr-pencere",
+  "order": 190,
+  "word": "pencere",
+  "gloss": "window",
+  "pos": "noun",
+  "freqRank": 5568,
+  "example": {
+   "text": "Pencere açık.",
+   "translation": "The window is open."
+  }
+ },
+ {
+  "id": "tr-oda",
+  "order": 191,
+  "word": "oda",
+  "gloss": "room",
+  "pos": "noun",
+  "freqRank": 923,
+  "example": {
+   "text": "Odam çok küçük.",
+   "translation": "My room is very small."
+  }
+ },
+ {
+  "id": "tr-masa",
+  "order": 192,
+  "word": "masa",
+  "gloss": "table",
+  "pos": "noun",
+  "freqRank": 2988,
+  "example": {
+   "text": "Masada bir kitap var.",
+   "translation": "There's a book on the table."
+  }
+ },
+ {
+  "id": "tr-sandalye",
+  "order": 193,
+  "word": "sandalye",
+  "gloss": "chair",
+  "pos": "noun",
+  "freqRank": 5036,
+  "example": {
+   "text": "Sandalyeye otur.",
+   "translation": "Sit on the chair."
+  }
+ },
+ {
+  "id": "tr-araba",
+  "order": 194,
+  "word": "araba",
+  "gloss": "car",
+  "pos": "noun",
+  "freqRank": 499,
+  "example": {
+   "text": "Yeni bir araba aldı.",
+   "translation": "He bought a new car."
+  }
+ },
+ {
+  "id": "tr-otobüs",
+  "order": 195,
+  "word": "otobüs",
+  "gloss": "bus",
+  "pos": "noun",
+  "freqRank": 2971,
+  "example": {
+   "text": "Otobüs geldi.",
+   "translation": "The bus has come."
+  }
+ },
+ {
+  "id": "tr-yol",
+  "order": 196,
+  "word": "yol",
+  "gloss": "road, way",
+  "pos": "noun",
+  "freqRank": 417,
+  "example": {
+   "text": "Yolu biliyor musun?",
+   "translation": "Do you know the way?"
+  }
+ },
+ {
+  "id": "tr-sokak",
+  "order": 197,
+  "word": "sokak",
+  "gloss": "street",
+  "pos": "noun",
+  "freqRank": 2303,
+  "example": {
+   "text": "Bu sokakta çok kafe var.",
+   "translation": "There are lots of cafés on this street."
+  }
+ },
+ {
+  "id": "tr-deniz",
+  "order": 198,
+  "word": "deniz",
+  "gloss": "sea",
+  "pos": "noun",
+  "freqRank": 1136,
+  "example": {
+   "text": "Denize girelim!",
+   "translation": "Let's go into the sea!"
+  }
+ },
+ {
+  "id": "tr-hava",
+  "order": 199,
+  "word": "hava",
+  "gloss": "weather; air",
+  "pos": "noun",
+  "freqRank": 551,
+  "example": {
+   "text": "Bugün hava nasıl?",
+   "translation": "How's the weather today?"
+  }
+ },
+ {
+  "id": "tr-sıcak",
+  "order": 200,
+  "word": "sıcak",
+  "gloss": "hot",
+  "pos": "adjective",
+  "freqRank": 749,
+  "example": {
+   "text": "Çay çok sıcak.",
+   "translation": "The tea is very hot."
+  }
+ },
+ {
+  "id": "tr-soğuk",
+  "order": 201,
+  "word": "soğuk",
+  "gloss": "cold",
+  "pos": "adjective",
+  "freqRank": 929,
+  "example": {
+   "text": "Hava soğuk.",
+   "translation": "The weather is cold."
+  }
+ },
+ {
+  "id": "tr-yağmur",
+  "order": 202,
+  "word": "yağmur",
+  "gloss": "rain",
+  "pos": "noun",
+  "freqRank": 1620,
+  "example": {
+   "text": "Yağmur yağıyor.",
+   "translation": "It's raining."
+  }
+ },
+ {
+  "id": "tr-güneş",
+  "order": 203,
+  "word": "güneş",
+  "gloss": "sun",
+  "pos": "noun",
+  "freqRank": 1010,
+  "example": {
+   "text": "Güneş çok güçlü.",
+   "translation": "The sun is very strong."
+  }
+ },
+ {
+  "id": "tr-kar",
+  "order": 204,
+  "word": "kar",
+  "gloss": "snow",
+  "pos": "noun",
+  "freqRank": 1904,
+  "example": {
+   "text": "Kar yağıyor.",
+   "translation": "It's snowing."
+  }
+ },
+ {
+  "id": "tr-telefon",
+  "order": 205,
+  "word": "telefon",
+  "gloss": "phone",
+  "pos": "noun",
+  "freqRank": 572,
+  "example": {
+   "text": "Telefonum nerede?",
+   "translation": "Where's my phone?"
+  }
+ },
+ {
+  "id": "tr-bilgisayar",
+  "order": 206,
+  "word": "bilgisayar",
+  "gloss": "computer",
+  "pos": "noun",
+  "freqRank": 1711,
+  "example": {
+   "text": "Bilgisayarda çalışıyorum.",
+   "translation": "I work on a computer."
+  }
+ },
+ {
+  "id": "tr-müzik",
+  "order": 207,
+  "word": "müzik",
+  "gloss": "music",
+  "pos": "noun",
+  "freqRank": 894,
+  "example": {
+   "text": "Türk müziği seviyorum.",
+   "translation": "I love Turkish music."
+  }
+ },
+ {
+  "id": "tr-film",
+  "order": 208,
+  "word": "film",
+  "gloss": "film, movie",
+  "pos": "noun",
+  "freqRank": 807,
+  "example": {
+   "text": "Bu film çok komik.",
+   "translation": "This film is very funny."
+  }
+ },
+ {
+  "id": "tr-dil",
+  "order": 209,
+  "word": "dil",
+  "gloss": "language; tongue",
+  "pos": "noun",
+  "freqRank": 4239,
+  "example": {
+   "text": "Kaç dil konuşuyorsun?",
+   "translation": "How many languages do you speak?"
+  }
+ },
+ {
+  "id": "tr-kelime",
+  "order": 210,
+  "word": "kelime",
+  "gloss": "word",
+  "pos": "noun",
+  "freqRank": 1080,
+  "example": {
+   "text": "Bu kelime ne demek?",
+   "translation": "What does this word mean?"
+  }
+ },
+ {
+  "id": "tr-soru",
+  "order": 211,
+  "word": "soru",
+  "gloss": "question",
+  "pos": "noun",
+  "freqRank": 549,
+  "example": {
+   "text": "Bir sorum var.",
+   "translation": "I have a question."
+  }
+ },
+ {
+  "id": "tr-cevap",
+  "order": 212,
+  "word": "cevap",
+  "gloss": "answer",
+  "pos": "noun",
+  "freqRank": 430,
+  "example": {
+   "text": "Cevabı bilmiyorum.",
+   "translation": "I don't know the answer."
+  }
+ },
+ {
+  "id": "tr-et",
+  "order": 213,
+  "word": "et",
+  "gloss": "meat",
+  "pos": "noun",
+  "freqRank": 120,
+  "example": {
+   "text": "Et yemiyorum.",
+   "translation": "I don't eat meat."
+  }
+ },
+ {
+  "id": "tr-tavuk",
+  "order": 214,
+  "word": "tavuk",
+  "gloss": "chicken",
+  "pos": "noun",
+  "freqRank": 1980,
+  "example": {
+   "text": "Tavuk şiş istiyorum.",
+   "translation": "I'd like chicken shish."
+  }
+ },
+ {
+  "id": "tr-balık",
+  "order": 215,
+  "word": "balık",
+  "gloss": "fish",
+  "pos": "noun",
+  "freqRank": 1235,
+  "example": {
+   "text": "Balık çok taze.",
+   "translation": "The fish is very fresh."
+  }
+ },
+ {
+  "id": "tr-peynir",
+  "order": 216,
+  "word": "peynir",
+  "gloss": "cheese",
+  "pos": "noun",
+  "freqRank": 3718,
+  "example": {
+   "text": "Beyaz peynir severim.",
+   "translation": "I like white cheese."
+  }
+ },
+ {
+  "id": "tr-yumurta",
+  "order": 217,
+  "word": "yumurta",
+  "gloss": "egg",
+  "pos": "noun",
+  "freqRank": 2535,
+  "example": {
+   "text": "Kahvaltıda yumurta yedim.",
+   "translation": "I had eggs for breakfast."
+  }
+ },
+ {
+  "id": "tr-meyve",
+  "order": 218,
+  "word": "meyve",
+  "gloss": "fruit",
+  "pos": "noun",
+  "freqRank": 3133,
+  "example": {
+   "text": "Meyve sever misin?",
+   "translation": "Do you like fruit?"
+  }
+ },
+ {
+  "id": "tr-sebze",
+  "order": 219,
+  "word": "sebze",
+  "gloss": "vegetable",
+  "pos": "noun",
+  "freqRank": 8500,
+  "example": {
+   "text": "Sebze yemeliyiz.",
+   "translation": "We should eat vegetables."
+  }
+ },
+ {
+  "id": "tr-şeker",
+  "order": 220,
+  "word": "şeker",
+  "gloss": "sugar; sweet",
+  "pos": "noun",
+  "freqRank": 1435,
+  "example": {
+   "text": "Çayına şeker ister misin?",
+   "translation": "Do you want sugar in your tea?"
+  }
+ },
+ {
+  "id": "tr-süt",
+  "order": 221,
+  "word": "süt",
+  "gloss": "milk",
+  "pos": "noun",
+  "freqRank": 2437,
+  "example": {
+   "text": "Sütlü kahve, lütfen.",
+   "translation": "Coffee with milk, please."
+  }
+ },
+ {
+  "id": "tr-hesap",
+  "order": 222,
+  "word": "hesap",
+  "gloss": "bill; account",
+  "pos": "noun",
+  "freqRank": 2840,
+  "example": {
+   "text": "Hesap, lütfen.",
+   "translation": "The bill, please."
+  }
+ },
+ {
+  "id": "tr-restoran",
+  "order": 223,
+  "word": "restoran",
+  "gloss": "restaurant",
+  "pos": "noun",
+  "freqRank": 6156,
+  "example": {
+   "text": "Güzel bir restoran biliyorum.",
+   "translation": "I know a nice restaurant."
+  }
+ },
+ {
+  "id": "tr-market",
+  "order": 224,
+  "word": "market",
+  "gloss": "supermarket, grocery",
+  "pos": "noun",
+  "freqRank": 10745,
+  "example": {
+   "text": "Markete gidiyorum.",
+   "translation": "I'm going to the shop."
+  }
+ },
+ {
+  "id": "tr-tuvalet",
+  "order": 225,
+  "word": "tuvalet",
+  "gloss": "toilet",
+  "pos": "noun",
+  "freqRank": 3272,
+  "example": {
+   "text": "Tuvalet nerede?",
+   "translation": "Where is the toilet?"
+  }
+ },
+ {
+  "id": "tr-otel",
+  "order": 226,
+  "word": "otel",
+  "gloss": "hotel",
+  "pos": "noun",
+  "freqRank": 1976,
+  "example": {
+   "text": "Otelimiz denize yakın.",
+   "translation": "Our hotel is close to the sea."
+  }
+ },
+ {
+  "id": "tr-bilet",
+  "order": 227,
+  "word": "bilet",
+  "gloss": "ticket",
+  "pos": "noun",
+  "freqRank": 2958,
+  "example": {
+   "text": "Bir bilet almak istiyorum.",
+   "translation": "I'd like to buy a ticket."
+  }
+ },
+ {
+  "id": "tr-havalimanı",
+  "order": 228,
+  "word": "havalimanı",
+  "gloss": "airport",
+  "pos": "noun",
+  "freqRank": 33838,
+  "example": {
+   "text": "Havalimanına nasıl gidebilirim?",
+   "translation": "How can I get to the airport?"
+  }
+ },
+ {
+  "id": "tr-tatil",
+  "order": 229,
+  "word": "tatil",
+  "gloss": "holiday",
+  "pos": "noun",
+  "freqRank": 2990,
+  "example": {
+   "text": "Tatilde Bodrum'a gidiyoruz.",
+   "translation": "We're going to Bodrum on holiday."
+  }
+ },
+ {
+  "id": "tr-pahalı",
+  "order": 230,
+  "word": "pahalı",
+  "gloss": "expensive",
+  "pos": "adjective",
+  "freqRank": 2286,
+  "example": {
+   "text": "Bu çok pahalı.",
+   "translation": "This is very expensive."
+  }
+ },
+ {
+  "id": "tr-ucuz",
+  "order": 231,
+  "word": "ucuz",
+  "gloss": "cheap",
+  "pos": "adjective",
+  "freqRank": 2231,
+  "example": {
+   "text": "Burası ucuz ve güzel.",
+   "translation": "This place is cheap and good."
+  }
+ },
+ {
+  "id": "tr-kolay",
+  "order": 232,
+  "word": "kolay",
+  "gloss": "easy",
+  "pos": "adjective",
+  "freqRank": 406,
+  "example": {
+   "text": "Türkçe kolay değil.",
+   "translation": "Turkish isn't easy."
+  }
+ },
+ {
+  "id": "tr-zor",
+  "order": 233,
+  "word": "zor",
+  "gloss": "difficult",
+  "pos": "adjective",
+  "freqRank": 259,
+  "example": {
+   "text": "Bu soru çok zor.",
+   "translation": "This question is very difficult."
+  }
+ },
+ {
+  "id": "tr-uzun",
+  "order": 234,
+  "word": "uzun",
+  "gloss": "long; tall",
+  "pos": "adjective",
+  "freqRank": 190,
+  "example": {
+   "text": "Uzun bir yolculuk.",
+   "translation": "A long journey."
+  }
+ },
+ {
+  "id": "tr-kısa",
+  "order": 235,
+  "word": "kısa",
+  "gloss": "short",
+  "pos": "adjective",
+  "freqRank": 559,
+  "example": {
+   "text": "Saçım kısa.",
+   "translation": "My hair is short."
+  }
+ },
+ {
+  "id": "tr-yakın",
+  "order": 236,
+  "word": "yakın",
+  "gloss": "near, close",
+  "pos": "adjective",
+  "freqRank": 490,
+  "example": {
+   "text": "Otel yakın mı?",
+   "translation": "Is the hotel close?"
+  }
+ },
+ {
+  "id": "tr-uzak",
+  "order": 237,
+  "word": "uzak",
+  "gloss": "far",
+  "pos": "adjective",
+  "freqRank": 482,
+  "example": {
+   "text": "İstasyon uzak değil.",
+   "translation": "The station isn't far."
+  }
+ },
+ {
+  "id": "tr-eski",
+  "order": 238,
+  "word": "eski",
+  "gloss": "old (things)",
+  "pos": "adjective",
+  "freqRank": 249,
+  "example": {
+   "text": "Bu çok eski bir bina.",
+   "translation": "This is a very old building."
+  }
+ },
+ {
+  "id": "tr-genç",
+  "order": 239,
+  "word": "genç",
+  "gloss": "young",
+  "pos": "adjective",
+  "freqRank": 436,
+  "example": {
+   "text": "O çok genç.",
+   "translation": "She's very young."
+  }
+ },
+ {
+  "id": "tr-yaşlı",
+  "order": 240,
+  "word": "yaşlı",
+  "gloss": "old (people)",
+  "pos": "adjective",
+  "freqRank": 619,
+  "example": {
+   "text": "Yaşlı bir adam.",
+   "translation": "An old man."
+  }
+ },
+ {
+  "id": "tr-mutlu",
+  "order": 241,
+  "word": "mutlu",
+  "gloss": "happy",
+  "pos": "adjective",
+  "freqRank": 304,
+  "example": {
+   "text": "Çok mutluyum.",
+   "translation": "I'm very happy."
+  }
+ },
+ {
+  "id": "tr-üzgün",
+  "order": 242,
+  "word": "üzgün",
+  "gloss": "sad; sorry",
+  "pos": "adjective",
+  "freqRank": 1385,
+  "example": {
+   "text": "Neden üzgünsün?",
+   "translation": "Why are you sad?"
+  }
+ },
+ {
+  "id": "tr-yorgun",
+  "order": 243,
+  "word": "yorgun",
+  "gloss": "tired",
+  "pos": "adjective",
+  "freqRank": 2897,
+  "example": {
+   "text": "Bugün çok yorgunum.",
+   "translation": "I'm very tired today."
+  }
+ },
+ {
+  "id": "tr-aç",
+  "order": 244,
+  "word": "aç",
+  "gloss": "hungry",
+  "pos": "adjective",
+  "freqRank": 484,
+  "example": {
+   "text": "Çok açım.",
+   "translation": "I'm very hungry."
+  }
+ },
+ {
+  "id": "tr-tok",
+  "order": 245,
+  "word": "tok",
+  "gloss": "full (not hungry)",
+  "pos": "adjective",
+  "freqRank": 15162,
+  "example": {
+   "text": "Teşekkürler, tokum.",
+   "translation": "Thanks, I'm full."
+  }
+ },
+ {
+  "id": "tr-lezzetli",
+  "order": 246,
+  "word": "lezzetli",
+  "gloss": "delicious",
+  "pos": "adjective",
+  "freqRank": 2901,
+  "example": {
+   "text": "Bu yemek çok lezzetli.",
+   "translation": "This food is very delicious."
+  }
+ },
+ {
+  "id": "tr-hazır",
+  "order": 247,
+  "word": "hazır",
+  "gloss": "ready",
+  "pos": "adjective",
+  "freqRank": 247,
+  "example": {
+   "text": "Yemek hazır!",
+   "translation": "Food's ready!"
+  }
+ },
+ {
+  "id": "tr-boş",
+  "order": 248,
+  "word": "boş",
+  "gloss": "empty; free",
+  "pos": "adjective",
+  "freqRank": 475,
+  "example": {
+   "text": "Bu masa boş mu?",
+   "translation": "Is this table free?"
+  }
+ },
+ {
+  "id": "tr-dolu",
+  "order": 249,
+  "word": "dolu",
+  "gloss": "full; occupied",
+  "pos": "adjective",
+  "freqRank": 622,
+  "example": {
+   "text": "Otobüs dolu.",
+   "translation": "The bus is full."
+  }
+ },
+ {
+  "id": "tr-açık",
+  "order": 250,
+  "word": "açık",
+  "gloss": "open; light (colour)",
+  "pos": "adjective",
+  "freqRank": 383,
+  "example": {
+   "text": "Market açık mı?",
+   "translation": "Is the shop open?"
+  }
+ },
+ {
+  "id": "tr-kapalı",
+  "order": 251,
+  "word": "kapalı",
+  "gloss": "closed",
+  "pos": "adjective",
+  "freqRank": 1355,
+  "example": {
+   "text": "Müze bugün kapalı.",
+   "translation": "The museum is closed today."
+  }
+ },
+ {
+  "id": "tr-beyaz",
+  "order": 252,
+  "word": "beyaz",
+  "gloss": "white",
+  "pos": "adjective",
+  "freqRank": 618,
+  "example": {
+   "text": "Beyaz bir gömlek.",
+   "translation": "A white shirt."
+  }
+ },
+ {
+  "id": "tr-siyah",
+  "order": 253,
+  "word": "siyah",
+  "gloss": "black",
+  "pos": "adjective",
+  "freqRank": 1047,
+  "example": {
+   "text": "Siyah kahve, lütfen.",
+   "translation": "Black coffee, please."
+  }
+ },
+ {
+  "id": "tr-kırmızı",
+  "order": 254,
+  "word": "kırmızı",
+  "gloss": "red",
+  "pos": "adjective",
+  "freqRank": 920,
+  "example": {
+   "text": "Kırmızı elma.",
+   "translation": "A red apple."
+  }
+ },
+ {
+  "id": "tr-mavi",
+  "order": 255,
+  "word": "mavi",
+  "gloss": "blue",
+  "pos": "adjective",
+  "freqRank": 1188,
+  "example": {
+   "text": "Deniz çok mavi.",
+   "translation": "The sea is very blue."
+  }
+ },
+ {
+  "id": "tr-yeşil",
+  "order": 256,
+  "word": "yeşil",
+  "gloss": "green",
+  "pos": "adjective",
+  "freqRank": 1543,
+  "example": {
+   "text": "Yeşil çay sever misin?",
+   "translation": "Do you like green tea?"
+  }
+ },
+ {
+  "id": "tr-önemli",
+  "order": 257,
+  "word": "önemli",
+  "gloss": "important",
+  "pos": "adjective",
+  "freqRank": 169,
+  "example": {
+   "text": "Bu çok önemli.",
+   "translation": "This is very important."
+  }
+ },
+ {
+  "id": "tr-mümkün",
+  "order": 258,
+  "word": "mümkün",
+  "gloss": "possible",
+  "pos": "adjective",
+  "freqRank": 620,
+  "example": {
+   "text": "Mümkün mü?",
+   "translation": "Is it possible?"
+  }
+ },
+ {
+  "id": "tr-lazım",
+  "order": 259,
+  "word": "lazım",
+  "gloss": "needed, necessary",
+  "pos": "adjective",
+  "freqRank": 191,
+  "example": {
+   "text": "Biraz para lazım.",
+   "translation": "Some money is needed."
+  }
+ },
+ {
+  "id": "tr-şimdiden",
+  "order": 260,
+  "word": "şimdiden",
+  "gloss": "already, in advance",
+  "pos": "adverb",
+  "freqRank": 1845,
+  "example": {
+   "text": "Şimdiden teşekkürler.",
+   "translation": "Thanks in advance."
+  }
+ },
+ {
+  "id": "tr-yine",
+  "order": 261,
+  "word": "yine",
+  "gloss": "again",
+  "pos": "adverb",
+  "freqRank": 180,
+  "example": {
+   "text": "Yine gel!",
+   "translation": "Come again!"
+  }
+ },
+ {
+  "id": "tr-hep",
+  "order": 262,
+  "word": "hep",
+  "gloss": "always",
+  "pos": "adverb",
+  "freqRank": 221,
+  "example": {
+   "text": "Hep birlikte!",
+   "translation": "All together!"
+  }
+ },
+ {
+  "id": "tr-bazen",
+  "order": 263,
+  "word": "bazen",
+  "gloss": "sometimes",
+  "pos": "adverb",
+  "freqRank": 419,
+  "example": {
+   "text": "Bazen balık yiyorum.",
+   "translation": "I sometimes eat fish."
+  }
+ },
+ {
+  "id": "tr-genelde",
+  "order": 264,
+  "word": "genelde",
+  "gloss": "usually",
+  "pos": "adverb",
+  "freqRank": 1380,
+  "example": {
+   "text": "Genelde erken kalkarım.",
+   "translation": "I usually get up early."
+  }
+ },
+ {
+  "id": "tr-erken",
+  "order": 265,
+  "word": "erken",
+  "gloss": "early",
+  "pos": "adverb",
+  "freqRank": 746,
+  "example": {
+   "text": "Erken geldin.",
+   "translation": "You came early."
+  }
+ },
+ {
+  "id": "tr-geç",
+  "order": 266,
+  "word": "geç",
+  "gloss": "late",
+  "pos": "adverb",
+  "freqRank": 302,
+  "example": {
+   "text": "Geç kaldım.",
+   "translation": "I'm late."
+  }
+ },
+ {
+  "id": "tr-yavaş",
+  "order": 267,
+  "word": "yavaş",
+  "gloss": "slow",
+  "pos": "adjective",
+  "freqRank": 731,
+  "example": {
+   "text": "Daha yavaş konuşur musunuz?",
+   "translation": "Could you speak more slowly?"
+  }
+ },
+ {
+  "id": "tr-hızlı",
+  "order": 268,
+  "word": "hızlı",
+  "gloss": "fast",
+  "pos": "adjective",
+  "freqRank": 465,
+  "example": {
+   "text": "Çok hızlı konuşuyorsun.",
+   "translation": "You speak very fast."
+  }
+ },
+ {
+  "id": "tr-birlikte",
+  "order": 269,
+  "word": "birlikte",
+  "gloss": "together",
+  "pos": "adverb",
+  "freqRank": 187,
+  "example": {
+   "text": "Birlikte gidelim.",
+   "translation": "Let's go together."
+  }
+ },
+ {
+  "id": "tr-yalnız",
+  "order": 270,
+  "word": "yalnız",
+  "gloss": "alone; only",
+  "pos": "adverb",
+  "freqRank": 319,
+  "example": {
+   "text": "Yalnız yaşıyorum.",
+   "translation": "I live alone."
+  }
+ },
+ {
+  "id": "tr-sağ",
+  "order": 271,
+  "word": "sağ",
+  "gloss": "right; alive",
+  "pos": "noun",
+  "freqRank": 274,
+  "example": {
+   "text": "Sağa dönün.",
+   "translation": "Turn right."
+  }
+ },
+ {
+  "id": "tr-sol",
+  "order": 272,
+  "word": "sol",
+  "gloss": "left",
+  "pos": "noun",
+  "freqRank": 1413,
+  "example": {
+   "text": "Solda bir eczane var.",
+   "translation": "There's a pharmacy on the left."
+  }
+ },
+ {
+  "id": "tr-düz",
+  "order": 273,
+  "word": "düz",
+  "gloss": "straight",
+  "pos": "adverb",
+  "freqRank": 3391,
+  "example": {
+   "text": "Dümdüz gidin.",
+   "translation": "Go straight ahead."
+  }
+ },
+ {
+  "id": "tr-iç",
+  "order": 274,
+  "word": "iç",
+  "gloss": "inside",
+  "pos": "noun",
+  "freqRank": 1009,
+  "example": {
+   "text": "İçeri gel.",
+   "translation": "Come inside."
+  }
+ },
+ {
+  "id": "tr-dış",
+  "order": 275,
+  "word": "dış",
+  "gloss": "outside",
+  "pos": "noun",
+  "freqRank": 2792,
+  "example": {
+   "text": "Dışarıda bekliyorum.",
+   "translation": "I'm waiting outside."
+  }
+ },
+ {
+  "id": "tr-üst",
+  "order": 276,
+  "word": "üst",
+  "gloss": "top",
+  "pos": "noun",
+  "freqRank": 1074,
+  "example": {
+   "text": "Masanın üstünde.",
+   "translation": "On top of the table."
+  }
+ },
+ {
+  "id": "tr-alt",
+  "order": 277,
+  "word": "alt",
+  "gloss": "bottom, under",
+  "pos": "noun",
+  "freqRank": 1247,
+  "example": {
+   "text": "Masanın altında bir kedi var.",
+   "translation": "There's a cat under the table."
+  }
+ },
+ {
+  "id": "tr-yan",
+  "order": 278,
+  "word": "yan",
+  "gloss": "side",
+  "pos": "noun",
+  "freqRank": 1589,
+  "example": {
+   "text": "Bankanın yanında.",
+   "translation": "Next to the bank."
+  }
+ },
+ {
+  "id": "tr-ön",
+  "order": 279,
+  "word": "ön",
+  "gloss": "front",
+  "pos": "noun",
+  "freqRank": 1216,
+  "example": {
+   "text": "Evin önünde bekliyor.",
+   "translation": "He's waiting in front of the house."
+  }
+ },
+ {
+  "id": "tr-arka",
+  "order": 280,
+  "word": "arka",
+  "gloss": "back, behind",
+  "pos": "noun",
+  "freqRank": 1050,
+  "example": {
+   "text": "Arkada oturuyorum.",
+   "translation": "I'm sitting at the back."
+  }
+ },
+ {
+  "id": "tr-kedi",
+  "order": 281,
+  "word": "kedi",
+  "gloss": "cat",
+  "pos": "noun",
+  "freqRank": 1777,
+  "example": {
+   "text": "Kedim çok tembel.",
+   "translation": "My cat is very lazy."
+  }
+ },
+ {
+  "id": "tr-köpek",
+  "order": 282,
+  "word": "köpek",
+  "gloss": "dog",
+  "pos": "noun",
+  "freqRank": 775,
+  "example": {
+   "text": "Köpeğin adı ne?",
+   "translation": "What's the dog's name?"
+  }
+ },
+ {
+  "id": "tr-el",
+  "order": 283,
+  "word": "el",
+  "gloss": "hand",
+  "pos": "noun",
+  "freqRank": 563,
+  "example": {
+   "text": "Ellerini yıka.",
+   "translation": "Wash your hands."
+  }
+ },
+ {
+  "id": "tr-göz",
+  "order": 284,
+  "word": "göz",
+  "gloss": "eye",
+  "pos": "noun",
+  "freqRank": 471,
+  "example": {
+   "text": "Gözlerin çok güzel.",
+   "translation": "Your eyes are very beautiful."
+  }
+ },
+ {
+  "id": "tr-baş",
+  "order": 285,
+  "word": "baş",
+  "gloss": "head",
+  "pos": "noun",
+  "freqRank": 696,
+  "example": {
+   "text": "Başım ağrıyor.",
+   "translation": "My head hurts."
+  }
+ },
+ {
+  "id": "tr-kalp",
+  "order": 286,
+  "word": "kalp",
+  "gloss": "heart",
+  "pos": "noun",
+  "freqRank": 1049,
+  "example": {
+   "text": "Kalbim hızlı atıyor.",
+   "translation": "My heart is beating fast."
+  }
+ },
+ {
+  "id": "tr-ağrımak",
+  "order": 287,
+  "word": "ağrımak",
+  "gloss": "to ache",
+  "pos": "verb",
+  "freqRank": null,
+  "example": {
+   "text": "Midem ağrıyor.",
+   "translation": "My stomach aches."
+  }
+ },
+ {
+  "id": "tr-getirmek",
+  "order": 288,
+  "word": "getirmek",
+  "gloss": "to bring",
+  "pos": "verb",
+  "freqRank": 2070,
+  "example": {
+   "text": "Bir su getirir misiniz?",
+   "translation": "Could you bring a water?"
+  }
+ },
+ {
+  "id": "tr-göndermek",
+  "order": 289,
+  "word": "göndermek",
+  "gloss": "to send",
+  "pos": "verb",
+  "freqRank": 5225,
+  "example": {
+   "text": "Sana mesaj gönderdim.",
+   "translation": "I sent you a message."
+  }
+ },
+ {
+  "id": "tr-aramak",
+  "order": 290,
+  "word": "aramak",
+  "gloss": "to call; to look for",
+  "pos": "verb",
+  "freqRank": 2812,
+  "example": {
+   "text": "Seni yarın ararım.",
+   "translation": "I'll call you tomorrow."
+  }
+ },
+ {
+  "id": "tr-bulunmak",
+  "order": 291,
+  "word": "bulunmak",
+  "gloss": "to be located",
+  "pos": "verb",
+  "freqRank": 6876,
+  "example": {
+   "text": "Otel merkezde bulunuyor.",
+   "translation": "The hotel is located in the centre."
+  }
+ },
+ {
+  "id": "tr-göstermek",
+  "order": 292,
+  "word": "göstermek",
+  "gloss": "to show",
+  "pos": "verb",
+  "freqRank": 1634,
+  "example": {
+   "text": "Bana yolu gösterir misin?",
+   "translation": "Could you show me the way?"
+  }
+ },
+ {
+  "id": "tr-hatırlamak",
+  "order": 293,
+  "word": "hatırlamak",
+  "gloss": "to remember",
+  "pos": "verb",
+  "freqRank": 8193,
+  "example": {
+   "text": "Adını hatırlamıyorum.",
+   "translation": "I don't remember his name."
+  }
+ },
+ {
+  "id": "tr-unutmak",
+  "order": 294,
+  "word": "unutmak",
+  "gloss": "to forget",
+  "pos": "verb",
+  "freqRank": 6925,
+  "example": {
+   "text": "Anahtarımı unuttum.",
+   "translation": "I forgot my key."
+  }
+ },
+ {
+  "id": "tr-sevinmek",
+  "order": 295,
+  "word": "sevinmek",
+  "gloss": "to be glad",
+  "pos": "verb",
+  "freqRank": null,
+  "example": {
+   "text": "Tanıştığımıza sevindim.",
+   "translation": "Nice to meet you."
+  }
+ },
+ {
+  "id": "tr-tanışmak",
+  "order": 296,
+  "word": "tanışmak",
+  "gloss": "to meet (get to know)",
+  "pos": "verb",
+  "freqRank": 2014,
+  "example": {
+   "text": "Onunla dün tanıştım.",
+   "translation": "I met him yesterday."
+  }
+ },
+ {
+  "id": "tr-buluşmak",
+  "order": 297,
+  "word": "buluşmak",
+  "gloss": "to meet up",
+  "pos": "verb",
+  "freqRank": 5908,
+  "example": {
+   "text": "Saat üçte buluşalım.",
+   "translation": "Let's meet at three."
+  }
+ },
+ {
+  "id": "tr-gezmek",
+  "order": 298,
+  "word": "gezmek",
+  "gloss": "to wander, to travel around",
+  "pos": "verb",
+  "freqRank": 13990,
+  "example": {
+   "text": "İstanbul'u gezmek istiyorum.",
+   "translation": "I want to explore Istanbul."
+  }
+ },
+ {
+  "id": "tr-yüzmek",
+  "order": 299,
+  "word": "yüzmek",
+  "gloss": "to swim",
+  "pos": "verb",
+  "freqRank": 13837,
+  "example": {
+   "text": "Denizde yüzdük.",
+   "translation": "We swam in the sea."
+  }
+ },
+ {
+  "id": "tr-oynamak",
+  "order": 300,
+  "word": "oynamak",
+  "gloss": "to play",
+  "pos": "verb",
+  "freqRank": 1846,
+  "example": {
+   "text": "Çocuklar parkta oynuyor.",
+   "translation": "The children are playing in the park."
+  }
+ },
+ {
+  "id": "tr-izlemek",
+  "order": 301,
+  "word": "izlemek",
+  "gloss": "to watch",
+  "pos": "verb",
+  "freqRank": 2414,
+  "example": {
+   "text": "Dizi izliyorum.",
+   "translation": "I'm watching a series."
+  }
+ },
+ {
+  "id": "tr-pişirmek",
+  "order": 302,
+  "word": "pişirmek",
+  "gloss": "to cook",
+  "pos": "verb",
+  "freqRank": 19067,
+  "example": {
+   "text": "Annem yemek pişiriyor.",
+   "translation": "My mum is cooking."
+  }
+ },
+ {
+  "id": "tr-temizlemek",
+  "order": 303,
+  "word": "temizlemek",
+  "gloss": "to clean",
+  "pos": "verb",
+  "freqRank": 6554,
+  "example": {
+   "text": "Odamı temizledim.",
+   "translation": "I cleaned my room."
+  }
+ },
+ {
+  "id": "tr-yıkamak",
+  "order": 304,
+  "word": "yıkamak",
+  "gloss": "to wash",
+  "pos": "verb",
+  "freqRank": 17426,
+  "example": {
+   "text": "Bulaşıkları yıkıyorum.",
+   "translation": "I'm washing the dishes."
+  }
+ },
+ {
+  "id": "tr-giymek",
+  "order": 305,
+  "word": "giymek",
+  "gloss": "to wear, to put on",
+  "pos": "verb",
+  "freqRank": 8028,
+  "example": {
+   "text": "Mont giy, hava soğuk.",
+   "translation": "Put on a coat, it's cold."
+  }
+ },
+ {
+  "id": "tr-kullanmak",
+  "order": 306,
+  "word": "kullanmak",
+  "gloss": "to use",
+  "pos": "verb",
+  "freqRank": 2275,
+  "example": {
+   "text": "Bunu nasıl kullanıyorsun?",
+   "translation": "How do you use this?"
+  }
+ },
+ {
+  "id": "tr-denemek",
+  "order": 307,
+  "word": "denemek",
+  "gloss": "to try",
+  "pos": "verb",
+  "freqRank": 2932,
+  "example": {
+   "text": "Bunu denemek istiyorum.",
+   "translation": "I want to try this."
+  }
+ },
+ {
+  "id": "tr-seçmek",
+  "order": 308,
+  "word": "seçmek",
+  "gloss": "to choose",
+  "pos": "verb",
+  "freqRank": 8971,
+  "example": {
+   "text": "Birini seç.",
+   "translation": "Choose one."
+  }
+ },
+ {
+  "id": "tr-karar_vermek",
+  "order": 309,
+  "word": "karar vermek",
+  "gloss": "to decide",
+  "pos": "verb",
+  "freqRank": null,
+  "example": {
+   "text": "Karar verdin mi?",
+   "translation": "Have you decided?"
+  }
+ },
+ {
+  "id": "tr-tanımak",
+  "order": 310,
+  "word": "tanımak",
+  "gloss": "to know (a person)",
+  "pos": "verb",
+  "freqRank": 5378,
+  "example": {
+   "text": "Onu tanıyor musun?",
+   "translation": "Do you know him?"
+  }
+ },
+ {
+  "id": "tr-inanmak",
+  "order": 311,
+  "word": "inanmak",
+  "gloss": "to believe",
+  "pos": "verb",
+  "freqRank": 3435,
+  "example": {
+   "text": "Sana inanıyorum.",
+   "translation": "I believe you."
+  }
+ },
+ {
+  "id": "tr-korkmak",
+  "order": 312,
+  "word": "korkmak",
+  "gloss": "to be afraid",
+  "pos": "verb",
+  "freqRank": 15587,
+  "example": {
+   "text": "Köpeklerden korkuyorum.",
+   "translation": "I'm afraid of dogs."
+  }
+ },
+ {
+  "id": "tr-gülmek",
+  "order": 313,
+  "word": "gülmek",
+  "gloss": "to laugh",
+  "pos": "verb",
+  "freqRank": 15113,
+  "example": {
+   "text": "Herkes güldü.",
+   "translation": "Everyone laughed."
+  }
+ },
+ {
+  "id": "tr-ağlamak",
+  "order": 314,
+  "word": "ağlamak",
+  "gloss": "to cry",
+  "pos": "verb",
+  "freqRank": 11219,
+  "example": {
+   "text": "Bebek ağlıyor.",
+   "translation": "The baby is crying."
+  }
+ },
+ {
+  "id": "tr-taşımak",
+  "order": 315,
+  "word": "taşımak",
+  "gloss": "to carry",
+  "pos": "verb",
+  "freqRank": 6774,
+  "example": {
+   "text": "Çantanı taşıyayım mı?",
+   "translation": "Shall I carry your bag?"
+  }
+ },
+ {
+  "id": "tr-kaybetmek",
+  "order": 316,
+  "word": "kaybetmek",
+  "gloss": "to lose",
+  "pos": "verb",
+  "freqRank": 3412,
+  "example": {
+   "text": "Cüzdanımı kaybettim.",
+   "translation": "I lost my wallet."
+  }
+ },
+ {
+  "id": "tr-kazanmak",
+  "order": 317,
+  "word": "kazanmak",
+  "gloss": "to win; to earn",
+  "pos": "verb",
+  "freqRank": 1924,
+  "example": {
+   "text": "Takımımız kazandı.",
+   "translation": "Our team won."
+  }
+ },
+ {
+  "id": "tr-anlatmak",
+  "order": 318,
+  "word": "anlatmak",
+  "gloss": "to tell, to explain",
+  "pos": "verb",
+  "freqRank": 2610,
+  "example": {
+   "text": "Bana her şeyi anlat.",
+   "translation": "Tell me everything."
+  }
+ },
+ {
+  "id": "tr-tekrar",
+  "order": 319,
+  "word": "tekrar",
+  "gloss": "again; repetition",
+  "pos": "adverb",
+  "freqRank": 170,
+  "example": {
+   "text": "Tekrar eder misiniz?",
+   "translation": "Could you repeat that?"
+  }
+ },
+ {
+  "id": "tr-demek",
+  "order": 320,
+  "word": "demek",
+  "gloss": "to say; to mean",
+  "pos": "verb",
+  "freqRank": 92,
+  "example": {
+   "text": "Bu ne demek?",
+   "translation": "What does this mean?"
+  }
+ },
+ {
+  "id": "tr-duymak",
+  "order": 321,
+  "word": "duymak",
+  "gloss": "to hear",
+  "pos": "verb",
+  "freqRank": 1137,
+  "example": {
+   "text": "Seni duyamıyorum.",
+   "translation": "I can't hear you."
+  }
+ },
+ {
+  "id": "tr-hissetmek",
+  "order": 322,
+  "word": "hissetmek",
+  "gloss": "to feel",
+  "pos": "verb",
+  "freqRank": 5504,
+  "example": {
+   "text": "Kendimi iyi hissediyorum.",
+   "translation": "I feel good."
+  }
+ },
+ {
+  "id": "tr-beğenmek",
+  "order": 323,
+  "word": "beğenmek",
+  "gloss": "to like (find good)",
+  "pos": "verb",
+  "freqRank": null,
+  "example": {
+   "text": "Bu elbiseyi beğendim.",
+   "translation": "I like this dress."
+  }
+ },
+ {
+  "id": "tr-çıkmak",
+  "order": 324,
+  "word": "çıkmak",
+  "gloss": "to go out; to go up",
+  "pos": "verb",
+  "freqRank": 1271,
+  "example": {
+   "text": "Akşam dışarı çıkıyoruz.",
+   "translation": "We're going out this evening."
+  }
+ },
+ {
+  "id": "tr-girmek",
+  "order": 325,
+  "word": "girmek",
+  "gloss": "to enter",
+  "pos": "verb",
+  "freqRank": 1740,
+  "example": {
+   "text": "İçeri girebilir miyim?",
+   "translation": "May I come in?"
+  }
+ },
+ {
+  "id": "tr-düşmek",
+  "order": 326,
+  "word": "düşmek",
+  "gloss": "to fall",
+  "pos": "verb",
+  "freqRank": 11046,
+  "example": {
+   "text": "Çocuk düştü.",
+   "translation": "The child fell."
+  }
+ },
+ {
+  "id": "tr-durmak",
+  "order": 327,
+  "word": "durmak",
+  "gloss": "to stop; to stand",
+  "pos": "verb",
+  "freqRank": 4919,
+  "example": {
+   "text": "Burada durun lütfen.",
+   "translation": "Stop here, please."
+  }
+ },
+ {
+  "id": "tr-taşınmak",
+  "order": 328,
+  "word": "taşınmak",
+  "gloss": "to move (house)",
+  "pos": "verb",
+  "freqRank": 9840,
+  "example": {
+   "text": "Yeni bir eve taşındık.",
+   "translation": "We moved to a new house."
+  }
+ },
+ {
+  "id": "tr-evlenmek",
+  "order": 329,
+  "word": "evlenmek",
+  "gloss": "to get married",
+  "pos": "verb",
+  "freqRank": 2481,
+  "example": {
+   "text": "Gelecek yıl evleniyorlar.",
+   "translation": "They're getting married next year."
+  }
+ },
+ {
+  "id": "tr-uçak",
+  "order": 330,
+  "word": "uçak",
+  "gloss": "plane",
+  "pos": "noun",
+  "freqRank": 1750,
+  "example": {
+   "text": "Uçak saat kaçta kalkıyor?",
+   "translation": "What time does the plane leave?"
+  }
+ },
+ {
+  "id": "tr-tren",
+  "order": 331,
+  "word": "tren",
+  "gloss": "train",
+  "pos": "noun",
+  "freqRank": 2174,
+  "example": {
+   "text": "Trenle Ankara'ya gittik.",
+   "translation": "We went to Ankara by train."
+  }
+ },
+ {
+  "id": "tr-metro",
+  "order": 332,
+  "word": "metro",
+  "gloss": "metro",
+  "pos": "noun",
+  "freqRank": 7541,
+  "example": {
+   "text": "Metro buraya yakın mı?",
+   "translation": "Is the metro close to here?"
+  }
+ },
+ {
+  "id": "tr-taksi",
+  "order": 333,
+  "word": "taksi",
+  "gloss": "taxi",
+  "pos": "noun",
+  "freqRank": 2224,
+  "example": {
+   "text": "Bir taksi çağırır mısınız?",
+   "translation": "Could you call a taxi?"
+  }
+ },
+ {
+  "id": "tr-durak",
+  "order": 334,
+  "word": "durak",
+  "gloss": "stop (bus)",
+  "pos": "noun",
+  "freqRank": 10893,
+  "example": {
+   "text": "Otobüs durağı nerede?",
+   "translation": "Where's the bus stop?"
+  }
+ },
+ {
+  "id": "tr-istasyon",
+  "order": 335,
+  "word": "istasyon",
+  "gloss": "station",
+  "pos": "noun",
+  "freqRank": 15899,
+  "example": {
+   "text": "İstasyona nasıl giderim?",
+   "translation": "How do I get to the station?"
+  }
+ },
+ {
+  "id": "tr-eczane",
+  "order": 336,
+  "word": "eczane",
+  "gloss": "pharmacy",
+  "pos": "noun",
+  "freqRank": 25075,
+  "example": {
+   "text": "Yakında eczane var mı?",
+   "translation": "Is there a pharmacy nearby?"
+  }
+ },
+ {
+  "id": "tr-banka",
+  "order": 337,
+  "word": "banka",
+  "gloss": "bank",
+  "pos": "noun",
+  "freqRank": 1985,
+  "example": {
+   "text": "Banka saat beşte kapanıyor.",
+   "translation": "The bank closes at five."
+  }
+ },
+ {
+  "id": "tr-dükkan",
+  "order": 338,
+  "word": "dükkan",
+  "gloss": "shop",
+  "pos": "noun",
+  "freqRank": 7506,
+  "example": {
+   "text": "Bu dükkan çok güzel.",
+   "translation": "This shop is very nice."
+  }
+ },
+ {
+  "id": "tr-çarşı",
+  "order": 339,
+  "word": "çarşı",
+  "gloss": "market, bazaar",
+  "pos": "noun",
+  "freqRank": null,
+  "example": {
+   "text": "Kapalı Çarşı'ya gittik.",
+   "translation": "We went to the Grand Bazaar."
+  }
+ },
+ {
+  "id": "tr-cami",
+  "order": 340,
+  "word": "cami",
+  "gloss": "mosque",
+  "pos": "noun",
+  "freqRank": 25871,
+  "example": {
+   "text": "Bu cami çok eski.",
+   "translation": "This mosque is very old."
+  }
+ },
+ {
+  "id": "tr-müze",
+  "order": 341,
+  "word": "müze",
+  "gloss": "museum",
+  "pos": "noun",
+  "freqRank": 12897,
+  "example": {
+   "text": "Müze kaçta açılıyor?",
+   "translation": "What time does the museum open?"
+  }
+ },
+ {
+  "id": "tr-park",
+  "order": 342,
+  "word": "park",
+  "gloss": "park",
+  "pos": "noun",
+  "freqRank": 990,
+  "example": {
+   "text": "Parkta yürüyüş yapıyorum.",
+   "translation": "I'm going for a walk in the park."
+  }
+ },
+ {
+  "id": "tr-plaj",
+  "order": 343,
+  "word": "plaj",
+  "gloss": "beach",
+  "pos": "noun",
+  "freqRank": 16210,
+  "example": {
+   "text": "Plaj çok kalabalık.",
+   "translation": "The beach is very crowded."
+  }
+ },
+ {
+  "id": "tr-dağ",
+  "order": 344,
+  "word": "dağ",
+  "gloss": "mountain",
+  "pos": "noun",
+  "freqRank": 4230,
+  "example": {
+   "text": "Dağa çıktık.",
+   "translation": "We climbed the mountain."
+  }
+ },
+ {
+  "id": "tr-ağaç",
+  "order": 345,
+  "word": "ağaç",
+  "gloss": "tree",
+  "pos": "noun",
+  "freqRank": 2776,
+  "example": {
+   "text": "Bahçede büyük bir ağaç var.",
+   "translation": "There's a big tree in the garden."
+  }
+ },
+ {
+  "id": "tr-çiçek",
+  "order": 346,
+  "word": "çiçek",
+  "gloss": "flower",
+  "pos": "noun",
+  "freqRank": 2176,
+  "example": {
+   "text": "Sana çiçek aldım.",
+   "translation": "I bought you flowers."
+  }
+ },
+ {
+  "id": "tr-bahçe",
+  "order": 347,
+  "word": "bahçe",
+  "gloss": "garden",
+  "pos": "noun",
+  "freqRank": 5799,
+  "example": {
+   "text": "Bahçede oturuyoruz.",
+   "translation": "We're sitting in the garden."
+  }
+ },
+ {
+  "id": "tr-mutfak",
+  "order": 348,
+  "word": "mutfak",
+  "gloss": "kitchen",
+  "pos": "noun",
+  "freqRank": 4743,
+  "example": {
+   "text": "Annem mutfakta.",
+   "translation": "Mum is in the kitchen."
+  }
+ },
+ {
+  "id": "tr-banyo",
+  "order": 349,
+  "word": "banyo",
+  "gloss": "bathroom",
+  "pos": "noun",
+  "freqRank": 2731,
+  "example": {
+   "text": "Banyo nerede?",
+   "translation": "Where's the bathroom?"
+  }
+ },
+ {
+  "id": "tr-yatak",
+  "order": 350,
+  "word": "yatak",
+  "gloss": "bed",
+  "pos": "noun",
+  "freqRank": 1434,
+  "example": {
+   "text": "Yatağım çok rahat.",
+   "translation": "My bed is very comfortable."
+  }
+ },
+ {
+  "id": "tr-anahtar",
+  "order": 351,
+  "word": "anahtar",
+  "gloss": "key",
+  "pos": "noun",
+  "freqRank": 2349,
+  "example": {
+   "text": "Anahtar masada.",
+   "translation": "The key is on the table."
+  }
+ },
+ {
+  "id": "tr-çanta",
+  "order": 352,
+  "word": "çanta",
+  "gloss": "bag",
+  "pos": "noun",
+  "freqRank": 3957,
+  "example": {
+   "text": "Çantam çok ağır.",
+   "translation": "My bag is very heavy."
+  }
+ },
+ {
+  "id": "tr-elbise",
+  "order": 353,
+  "word": "elbise",
+  "gloss": "dress",
+  "pos": "noun",
+  "freqRank": 2281,
+  "example": {
+   "text": "Güzel bir elbise.",
+   "translation": "A beautiful dress."
+  }
+ },
+ {
+  "id": "tr-ayakkabı",
+  "order": 354,
+  "word": "ayakkabı",
+  "gloss": "shoes",
+  "pos": "noun",
+  "freqRank": 2960,
+  "example": {
+   "text": "Ayakkabılarını çıkar.",
+   "translation": "Take off your shoes."
+  }
+ },
+ {
+  "id": "tr-kıyafet",
+  "order": 355,
+  "word": "kıyafet",
+  "gloss": "clothes",
+  "pos": "noun",
+  "freqRank": 4086,
+  "example": {
+   "text": "Yeni kıyafetler aldım.",
+   "translation": "I bought new clothes."
+  }
+ },
+ {
+  "id": "tr-hediye",
+  "order": 356,
+  "word": "hediye",
+  "gloss": "gift",
+  "pos": "noun",
+  "freqRank": 1158,
+  "example": {
+   "text": "Bu senin için bir hediye.",
+   "translation": "This is a gift for you."
+  }
+ },
+ {
+  "id": "tr-doğum_günü",
+  "order": 357,
+  "word": "doğum günü",
+  "gloss": "birthday",
+  "pos": "noun",
+  "freqRank": null,
+  "example": {
+   "text": "Doğum günün kutlu olsun!",
+   "translation": "Happy birthday!"
+  }
+ },
+ {
+  "id": "tr-parti",
+  "order": 358,
+  "word": "parti",
+  "gloss": "party",
+  "pos": "noun",
+  "freqRank": 828,
+  "example": {
+   "text": "Cumartesi parti var.",
+   "translation": "There's a party on Saturday."
+  }
+ },
+ {
+  "id": "tr-haber",
+  "order": 359,
+  "word": "haber",
+  "gloss": "news",
+  "pos": "noun",
+  "freqRank": 331,
+  "example": {
+   "text": "İyi haber!",
+   "translation": "Good news!"
+  }
+ },
+ {
+  "id": "tr-mesaj",
+  "order": 360,
+  "word": "mesaj",
+  "gloss": "message",
+  "pos": "noun",
+  "freqRank": 765,
+  "example": {
+   "text": "Mesajını aldım.",
+   "translation": "I got your message."
+  }
+ },
+ {
+  "id": "tr-fotoğraf",
+  "order": 361,
+  "word": "fotoğraf",
+  "gloss": "photo",
+  "pos": "noun",
+  "freqRank": 1551,
+  "example": {
+   "text": "Fotoğraf çekebilir miyim?",
+   "translation": "May I take a photo?"
+  }
+ },
+ {
+  "id": "tr-resim",
+  "order": 362,
+  "word": "resim",
+  "gloss": "picture",
+  "pos": "noun",
+  "freqRank": 1637,
+  "example": {
+   "text": "Duvarda güzel bir resim var.",
+   "translation": "There's a nice picture on the wall."
+  }
+ },
+ {
+  "id": "tr-oyun",
+  "order": 363,
+  "word": "oyun",
+  "gloss": "game",
+  "pos": "noun",
+  "freqRank": 575,
+  "example": {
+   "text": "Bu oyun çok eğlenceli.",
+   "translation": "This game is a lot of fun."
+  }
+ },
+ {
+  "id": "tr-spor",
+  "order": 364,
+  "word": "spor",
+  "gloss": "sport",
+  "pos": "noun",
+  "freqRank": 1678,
+  "example": {
+   "text": "Hangi sporu seviyorsun?",
+   "translation": "Which sport do you like?"
+  }
+ },
+ {
+  "id": "tr-futbol",
+  "order": 365,
+  "word": "futbol",
+  "gloss": "football",
+  "pos": "noun",
+  "freqRank": 2171,
+  "example": {
+   "text": "Futbol izlemeyi seviyorum.",
+   "translation": "I love watching football."
+  }
+ },
+ {
+  "id": "tr-ders",
+  "order": 366,
+  "word": "ders",
+  "gloss": "lesson",
+  "pos": "noun",
+  "freqRank": 1285,
+  "example": {
+   "text": "Türkçe dersim var.",
+   "translation": "I have a Turkish lesson."
+  }
+ },
+ {
+  "id": "tr-sınav",
+  "order": 367,
+  "word": "sınav",
+  "gloss": "exam",
+  "pos": "noun",
+  "freqRank": 6408,
+  "example": {
+   "text": "Yarın sınavım var.",
+   "translation": "I have an exam tomorrow."
+  }
+ },
+ {
+  "id": "tr-üniversite",
+  "order": 368,
+  "word": "üniversite",
+  "gloss": "university",
+  "pos": "noun",
+  "freqRank": 3023,
+  "example": {
+   "text": "Hangi üniversitede okuyorsun?",
+   "translation": "Which university do you study at?"
+  }
+ },
+ {
+  "id": "tr-şirket",
+  "order": 369,
+  "word": "şirket",
+  "gloss": "company",
+  "pos": "noun",
+  "freqRank": 1950,
+  "example": {
+   "text": "Büyük bir şirkette çalışıyorum.",
+   "translation": "I work at a big company."
+  }
+ },
+ {
+  "id": "tr-toplantı",
+  "order": 370,
+  "word": "toplantı",
+  "gloss": "meeting",
+  "pos": "noun",
+  "freqRank": 2581,
+  "example": {
+   "text": "Saat ikide toplantım var.",
+   "translation": "I have a meeting at two."
+  }
+ },
+ {
+  "id": "tr-koca",
+  "order": 371,
+  "word": "koca",
+  "gloss": "husband; huge",
+  "pos": "noun",
+  "freqRank": 817,
+  "example": {
+   "text": "Kocam aşçı.",
+   "translation": "My husband is a cook."
+  }
+ },
+ {
+  "id": "tr-eş",
+  "order": 372,
+  "word": "eş",
+  "gloss": "spouse",
+  "pos": "noun",
+  "freqRank": 3037,
+  "example": {
+   "text": "Eşim Türk.",
+   "translation": "My spouse is Turkish."
+  }
+ },
+ {
+  "id": "tr-oğul",
+  "order": 373,
+  "word": "oğul",
+  "gloss": "son",
+  "pos": "noun",
+  "freqRank": 6855,
+  "example": {
+   "text": "Oğlum yedi yaşında.",
+   "translation": "My son is seven."
+  }
+ },
+ {
+  "id": "tr-abla",
+  "order": 374,
+  "word": "abla",
+  "gloss": "older sister",
+  "pos": "noun",
+  "freqRank": 4353,
+  "example": {
+   "text": "Ablam İzmir'de yaşıyor.",
+   "translation": "My older sister lives in İzmir."
+  }
+ },
+ {
+  "id": "tr-abi",
+  "order": 375,
+  "word": "abi",
+  "gloss": "older brother",
+  "pos": "noun",
+  "freqRank": 1538,
+  "example": {
+   "text": "Abim futbol oynuyor.",
+   "translation": "My older brother plays football."
+  }
+ },
+ {
+  "id": "tr-teyze",
+  "order": 376,
+  "word": "teyze",
+  "gloss": "aunt (mother's side); auntie",
+  "pos": "noun",
+  "freqRank": 3042,
+  "example": {
+   "text": "Teyzem çok iyi yemek yapar.",
+   "translation": "My aunt cooks very well."
+  }
+ },
+ {
+  "id": "tr-amca",
+  "order": 377,
+  "word": "amca",
+  "gloss": "uncle (father's side); mister",
+  "pos": "noun",
+  "freqRank": 1378,
+  "example": {
+   "text": "Amcam Ankara'da.",
+   "translation": "My uncle is in Ankara."
+  }
+ },
+ {
+  "id": "tr-komşu",
+  "order": 378,
+  "word": "komşu",
+  "gloss": "neighbour",
+  "pos": "noun",
+  "freqRank": 6185,
+  "example": {
+   "text": "Komşularımız çok iyi.",
+   "translation": "Our neighbours are very nice."
+  }
+ },
+ {
+  "id": "tr-misafir",
+  "order": 379,
+  "word": "misafir",
+  "gloss": "guest",
+  "pos": "noun",
+  "freqRank": 4065,
+  "example": {
+   "text": "Bu akşam misafirimiz var.",
+   "translation": "We have guests this evening."
+  }
+ },
+ {
+  "id": "tr-pazartesi",
+  "order": 380,
+  "word": "pazartesi",
+  "gloss": "Monday",
+  "pos": "noun",
+  "freqRank": 2861,
+  "example": {
+   "text": "Pazartesi işe başlıyorum.",
+   "translation": "I start work on Monday."
+  }
+ },
+ {
+  "id": "tr-salı",
+  "order": 381,
+  "word": "salı",
+  "gloss": "Tuesday",
+  "pos": "noun",
+  "freqRank": 3497,
+  "example": {
+   "text": "Salı günü boşum.",
+   "translation": "I'm free on Tuesday."
+  }
+ },
+ {
+  "id": "tr-çarşamba",
+  "order": 382,
+  "word": "çarşamba",
+  "gloss": "Wednesday",
+  "pos": "noun",
+  "freqRank": 4672,
+  "example": {
+   "text": "Çarşamba görüşelim.",
+   "translation": "Let's meet on Wednesday."
+  }
+ },
+ {
+  "id": "tr-perşembe",
+  "order": 383,
+  "word": "perşembe",
+  "gloss": "Thursday",
+  "pos": "noun",
+  "freqRank": 3800,
+  "example": {
+   "text": "Perşembe akşamı ne yapıyorsun?",
+   "translation": "What are you doing Thursday evening?"
+  }
+ },
+ {
+  "id": "tr-cuma",
+  "order": 384,
+  "word": "cuma",
+  "gloss": "Friday",
+  "pos": "noun",
+  "freqRank": 1892,
+  "example": {
+   "text": "Cuma günü tatil.",
+   "translation": "Friday is a holiday."
+  }
+ },
+ {
+  "id": "tr-cumartesi",
+  "order": 385,
+  "word": "cumartesi",
+  "gloss": "Saturday",
+  "pos": "noun",
+  "freqRank": 2086,
+  "example": {
+   "text": "Cumartesi denize gidiyoruz.",
+   "translation": "We're going to the sea on Saturday."
+  }
+ },
+ {
+  "id": "tr-pazar",
+  "order": 386,
+  "word": "pazar",
+  "gloss": "Sunday; market",
+  "pos": "noun",
+  "freqRank": 1830,
+  "example": {
+   "text": "Pazar günü dinleniyorum.",
+   "translation": "I rest on Sunday."
+  }
+ },
+ {
+  "id": "tr-yaz",
+  "order": 387,
+  "word": "yaz",
+  "gloss": "summer",
+  "pos": "noun",
+  "freqRank": 1248,
+  "example": {
+   "text": "Yazın Türkiye çok sıcak.",
+   "translation": "Turkey is very hot in summer."
+  }
+ },
+ {
+  "id": "tr-kış",
+  "order": 388,
+  "word": "kış",
+  "gloss": "winter",
+  "pos": "noun",
+  "freqRank": 3731,
+  "example": {
+   "text": "Kışın kar yağıyor.",
+   "translation": "It snows in winter."
+  }
+ },
+ {
+  "id": "tr-ilkbahar",
+  "order": 389,
+  "word": "ilkbahar",
+  "gloss": "spring",
+  "pos": "noun",
+  "freqRank": 42687,
+  "example": {
+   "text": "İlkbahar en sevdiğim mevsim.",
+   "translation": "Spring is my favourite season."
+  }
+ },
+ {
+  "id": "tr-sonbahar",
+  "order": 390,
+  "word": "sonbahar",
+  "gloss": "autumn",
+  "pos": "noun",
+  "freqRank": 12594,
+  "example": {
+   "text": "Sonbaharda yapraklar düşer.",
+   "translation": "Leaves fall in autumn."
+  }
+ },
+ {
+  "id": "tr-öğle",
+  "order": 391,
+  "word": "öğle",
+  "gloss": "noon",
+  "pos": "noun",
+  "freqRank": 1590,
+  "example": {
+   "text": "Öğle yemeği yedin mi?",
+   "translation": "Have you had lunch?"
+  }
+ },
+ {
+  "id": "tr-şimdilik",
+  "order": 392,
+  "word": "şimdilik",
+  "gloss": "for now",
+  "pos": "adverb",
+  "freqRank": 1327,
+  "example": {
+   "text": "Şimdilik bu kadar.",
+   "translation": "That's all for now."
+  }
+ },
+ {
+  "id": "tr-hâlâ",
+  "order": 393,
+  "word": "hâlâ",
+  "gloss": "still",
+  "pos": "adverb",
+  "freqRank": 301,
+  "example": {
+   "text": "Hâlâ bekliyorum.",
+   "translation": "I'm still waiting."
+  }
+ },
+ {
+  "id": "tr-henüz",
+  "order": 394,
+  "word": "henüz",
+  "gloss": "yet",
+  "pos": "adverb",
+  "freqRank": 425,
+  "example": {
+   "text": "Henüz bilmiyorum.",
+   "translation": "I don't know yet."
+  }
+ },
+ {
+  "id": "tr-zaten",
+  "order": 395,
+  "word": "zaten",
+  "gloss": "already, anyway",
+  "pos": "adverb",
+  "freqRank": 193,
+  "example": {
+   "text": "Zaten biliyorum.",
+   "translation": "I already know."
+  }
+ },
+ {
+  "id": "tr-bence",
+  "order": 396,
+  "word": "bence",
+  "gloss": "in my opinion",
+  "pos": "adverb",
+  "freqRank": 182,
+  "example": {
+   "text": "Bence bu iyi bir fikir.",
+   "translation": "I think this is a good idea."
+  }
+ },
+ {
+  "id": "tr-fikir",
+  "order": 397,
+  "word": "fikir",
+  "gloss": "idea",
+  "pos": "noun",
+  "freqRank": 596,
+  "example": {
+   "text": "Harika bir fikir!",
+   "translation": "Great idea!"
+  }
+ },
+ {
+  "id": "tr-harika",
+  "order": 398,
+  "word": "harika",
+  "gloss": "wonderful",
+  "pos": "adjective",
+  "freqRank": 118,
+  "example": {
+   "text": "Harika görünüyorsun!",
+   "translation": "You look wonderful!"
+  }
+ },
+ {
+  "id": "tr-rahat",
+  "order": 399,
+  "word": "rahat",
+  "gloss": "comfortable",
+  "pos": "adjective",
+  "freqRank": 510,
+  "example": {
+   "text": "Bu koltuk çok rahat.",
+   "translation": "This armchair is very comfortable."
+  }
+ },
+ {
+  "id": "tr-temiz",
+  "order": 400,
+  "word": "temiz",
+  "gloss": "clean",
+  "pos": "adjective",
+  "freqRank": 864,
+  "example": {
+   "text": "Oda temiz.",
+   "translation": "The room is clean."
+  }
+ },
+ {
+  "id": "tr-kirli",
+  "order": 401,
+  "word": "kirli",
+  "gloss": "dirty",
+  "pos": "adjective",
+  "freqRank": 2759,
+  "example": {
+   "text": "Ellerim kirli.",
+   "translation": "My hands are dirty."
+  }
+ },
+ {
+  "id": "tr-ağır",
+  "order": 402,
+  "word": "ağır",
+  "gloss": "heavy",
+  "pos": "adjective",
+  "freqRank": 1018,
+  "example": {
+   "text": "Bu kutu ağır.",
+   "translation": "This box is heavy."
+  }
+ },
+ {
+  "id": "tr-hafif",
+  "order": 403,
+  "word": "hafif",
+  "gloss": "light (weight)",
+  "pos": "adjective",
+  "freqRank": 2604,
+  "example": {
+   "text": "Çantam hafif.",
+   "translation": "My bag is light."
+  }
+ },
+ {
+  "id": "tr-kalabalık",
+  "order": 404,
+  "word": "kalabalık",
+  "gloss": "crowded",
+  "pos": "adjective",
+  "freqRank": 3311,
+  "example": {
+   "text": "Metro çok kalabalık.",
+   "translation": "The metro is very crowded."
+  }
+ },
+ {
+  "id": "tr-sessiz",
+  "order": 405,
+  "word": "sessiz",
+  "gloss": "quiet",
+  "pos": "adjective",
+  "freqRank": 743,
+  "example": {
+   "text": "Burası çok sessiz.",
+   "translation": "It's very quiet here."
+  }
+ }
+]

@@ -26,6 +26,8 @@ interface AppState {
   setSettings(patch: Partial<Settings>): void;
   reloadFromStorage(): void;
   speak(text: string): boolean;
+  /** Load (cached) any installed pack, e.g. to list its audio for offline download. */
+  loadPackById(id: string): Promise<Pack>;
 }
 
 const Ctx = createContext<AppState | null>(null);
@@ -135,7 +137,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   const value = useMemo<AppState>(() => ({
     index, indexError, currentId, pack, packError, progress, allProgress, settings, today,
-    setCurrent, update, setSettings, reloadFromStorage, speak,
+    setCurrent, update, setSettings, reloadFromStorage, speak, loadPackById: getPack,
   }), [index, indexError, currentId, pack, packError, progress, allProgress, settings, today, setCurrent, update, setSettings, reloadFromStorage, speak]);
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

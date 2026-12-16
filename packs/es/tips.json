@@ -1,0 +1,26 @@
+[
+ {
+  "id": "es-t1",
+  "step": "frequency",
+  "title": "Hear the vowels",
+  "body": "Spanish has five pure vowels. Tap the speaker on each card and copy them exactly: no English glides."
+ },
+ {
+  "id": "es-t2",
+  "step": "frequency",
+  "title": "Learn verbs as chunks",
+  "body": "Learn 'quiero…', 'puedo…', 'tengo que…' + infinitive. Three chunks unlock hundreds of sentences."
+ },
+ {
+  "id": "es-t3",
+  "step": "context",
+  "title": "Dreaming Spanish first",
+  "body": "After ~100 words, watch Superbeginner videos daily and log your hours."
+ },
+ {
+  "id": "es-t4",
+  "step": "activate",
+  "title": "Speak with what you know",
+  "body": "Describe your day with only the words you've learned. Simple is fine."
+ }
+]

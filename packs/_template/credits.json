@@ -1,0 +1,12 @@
+[
+  {
+    "id": "data-frequency-list",
+    "kind": "data",
+    "title": "Where the word list came from",
+    "author": "Author or project",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://example.org/frequency-list",
+    "note": "freqRank values."
+  }
+]

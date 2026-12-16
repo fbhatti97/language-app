@@ -1,0 +1,252 @@
+[
+ {
+  "id": "ja-s01",
+  "prompt": "Greet someone for the first time and say your name.",
+  "target": "はじめまして、フェイサルです。よろしくお願いします。",
+  "reading": "はじめまして、フェイサルです。よろしくおねがいします。",
+  "roman": "hajimemashite, feisaru desu. yoroshiku onegai shimasu.",
+  "requires": [
+   "ja-はじめまして",
+   "ja-よろしく",
+   "ja-お願い"
+  ]
+ },
+ {
+  "id": "ja-s02",
+  "prompt": "Say good morning and ask how they are.",
+  "target": "おはようございます。お元気ですか。",
+  "reading": "おはようございます。おげんきですか。",
+  "roman": "ohayou gozaimasu. ogenki desu ka.",
+  "requires": [
+   "ja-おはよう",
+   "ja-元気"
+  ]
+ },
+ {
+  "id": "ja-s03",
+  "prompt": "Say you're a student.",
+  "target": "私は学生です。",
+  "reading": "わたしはがくせいです。",
+  "roman": "watashi wa gakusei desu.",
+  "requires": [
+   "ja-私",
+   "ja-学生"
+  ]
+ },
+ {
+  "id": "ja-s04",
+  "prompt": "Ask where the toilet is.",
+  "target": "すみません、トイレはどこですか。",
+  "reading": "すみません、トイレはどこですか。",
+  "roman": "sumimasen, toire wa doko desu ka.",
+  "requires": [
+   "ja-すみません",
+   "ja-トイレ",
+   "ja-どこ"
+  ]
+ },
+ {
+  "id": "ja-s05",
+  "prompt": "Order one coffee, please.",
+  "target": "コーヒーを一つください。",
+  "reading": "コーヒーをひとつください。",
+  "roman": "koohii o hitotsu kudasai.",
+  "requires": [
+   "ja-コーヒー",
+   "ja-一つ",
+   "ja-ください"
+  ]
+ },
+ {
+  "id": "ja-s06",
+  "prompt": "Ask how much this is.",
+  "target": "これはいくらですか。",
+  "reading": "これはいくらですか。",
+  "roman": "kore wa ikura desu ka.",
+  "requires": [
+   "ja-これ",
+   "ja-いくら"
+  ]
+ },
+ {
+  "id": "ja-s07",
+  "prompt": "Say you like Japanese food.",
+  "target": "日本の料理が好きです。",
+  "reading": "にほんのりょうりがすきです。",
+  "roman": "nihon no ryouri ga suki desu.",
+  "requires": [
+   "ja-日本",
+   "ja-料理",
+   "ja-好き"
+  ]
+ },
+ {
+  "id": "ja-s08",
+  "prompt": "Say you study Japanese every day.",
+  "target": "毎日日本語を勉強します。",
+  "reading": "まいにちにほんごをべんきょうします。",
+  "roman": "mainichi nihongo o benkyou shimasu.",
+  "requires": [
+   "ja-毎日",
+   "ja-日本語",
+   "ja-勉強"
+  ]
+ },
+ {
+  "id": "ja-s09",
+  "prompt": "Say you don't understand. Ask them to speak more slowly.",
+  "target": "分かりません。もっとゆっくり話してください。",
+  "reading": "わかりません。もっとゆっくりはなしてください。",
+  "roman": "wakarimasen. motto yukkuri hanashite kudasai.",
+  "requires": [
+   "ja-分かる",
+   "ja-もっと",
+   "ja-ゆっくり",
+   "ja-話す"
+  ]
+ },
+ {
+  "id": "ja-s10",
+  "prompt": "Say you want to go to Japan.",
+  "target": "日本に行きたいです。",
+  "reading": "にほんにいきたいです。",
+  "roman": "nihon ni ikitai desu.",
+  "requires": [
+   "ja-日本",
+   "ja-行く"
+  ]
+ },
+ {
+  "id": "ja-s11",
+  "prompt": "Say you're tired today.",
+  "target": "今日は疲れました。",
+  "reading": "きょうはつかれました。",
+  "roman": "kyou wa tsukaremashita.",
+  "requires": [
+   "ja-今日",
+   "ja-疲れる"
+  ]
+ },
+ {
+  "id": "ja-s12",
+  "prompt": "Say what you ate yesterday (e.g. sushi).",
+  "target": "昨日すしを食べました。",
+  "reading": "きのうすしをたべました。",
+  "roman": "kinou sushi o tabemashita.",
+  "requires": [
+   "ja-昨日",
+   "ja-食べる"
+  ]
+ },
+ {
+  "id": "ja-s13",
+  "prompt": "Say you live in Melbourne.",
+  "target": "メルボルンに住んでいます。",
+  "reading": "メルボルンにすんでいます。",
+  "roman": "meruborun ni sunde imasu.",
+  "requires": [
+   "ja-住む"
+  ]
+ },
+ {
+  "id": "ja-s14",
+  "prompt": "Ask if you may take a photo.",
+  "target": "写真を撮ってもいいですか。",
+  "reading": "しゃしんをとってもいいですか。",
+  "roman": "shashin o totte mo ii desu ka.",
+  "requires": [
+   "ja-写真",
+   "ja-撮る",
+   "ja-いい"
+  ]
+ },
+ {
+  "id": "ja-s15",
+  "prompt": "Invite someone to go together.",
+  "target": "一緒に行きませんか。",
+  "reading": "いっしょにいきませんか。",
+  "roman": "issho ni ikimasen ka.",
+  "requires": [
+   "ja-一緒",
+   "ja-行く"
+  ]
+ },
+ {
+  "id": "ja-s16",
+  "prompt": "Say you're hungry.",
+  "target": "お腹が空きました。",
+  "reading": "おなかがすきました。",
+  "roman": "onaka ga sukimashita.",
+  "requires": [
+   "ja-お腹",
+   "ja-空く"
+  ]
+ },
+ {
+  "id": "ja-s17",
+  "prompt": "Say there's a cat at home.",
+  "target": "家に猫がいます。",
+  "reading": "いえにねこがいます。",
+  "roman": "ie ni neko ga imasu.",
+  "requires": [
+   "ja-家",
+   "ja-猫",
+   "ja-いる"
+  ]
+ },
+ {
+  "id": "ja-s18",
+  "prompt": "Say this is your first time in Japan.",
+  "target": "日本は初めてです。",
+  "reading": "にほんははじめてです。",
+  "roman": "nihon wa hajimete desu.",
+  "requires": [
+   "ja-日本",
+   "ja-初めて"
+  ]
+ },
+ {
+  "id": "ja-s19",
+  "prompt": "Say thank you for the meal.",
+  "target": "ごちそうさまでした。",
+  "reading": "ごちそうさまでした。",
+  "roman": "gochisousama deshita.",
+  "requires": [
+   "ja-ごちそうさま"
+  ]
+ },
+ {
+  "id": "ja-s20",
+  "prompt": "Say you're looking forward to the trip.",
+  "target": "旅行が楽しみです。",
+  "reading": "りょこうがたのしみです。",
+  "roman": "ryokou ga tanoshimi desu.",
+  "requires": [
+   "ja-旅行",
+   "ja-楽しみ"
+  ]
+ },
+ {
+  "id": "ja-s21",
+  "prompt": "Ask what time it is now.",
+  "target": "今何時ですか。",
+  "reading": "いまなんじですか。",
+  "roman": "ima nanji desu ka.",
+  "requires": [
+   "ja-今",
+   "ja-何時"
+  ]
+ },
+ {
+  "id": "ja-s22",
+  "prompt": "Say 'See you tomorrow, then.'",
+  "target": "じゃあ、また明日。",
+  "reading": "じゃあ、またあした。",
+  "roman": "jaa, mata ashita.",
+  "requires": [
+   "ja-じゃあ",
+   "ja-また",
+   "ja-明日"
+  ]
+ }
+]

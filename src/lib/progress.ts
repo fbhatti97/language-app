@@ -42,14 +42,29 @@ export interface Settings {
   maxReviewsPerDay: number;
   direction: CardDirection;
   showRoman: boolean;
-  speechRate: number; // 0.5–1.5
+  speechRate: number; // 0.5–1.5 (speech synthesis fallback)
+  /** Play word audio automatically on new cards and on reveal. */
+  autoPlayAudio: boolean;
+  /** Playback speed for recorded pack audio. */
+  audioRate: AudioRate;
+  /** Show readings (e.g. kana) above words and under example sentences. */
+  showReadings: boolean;
+  /** Show the pitch-accent line on card backs (when the pack has it). */
+  showPitch: boolean;
 }
+
+export type AudioRate = 0.75 | 1;
+export const AUDIO_RATES: AudioRate[] = [0.75, 1];
 
 export const DEFAULT_SETTINGS: Settings = {
   ...DEFAULT_SRS,
   direction: 'forward',
   showRoman: true,
   speechRate: 0.9,
+  autoPlayAudio: true,
+  audioRate: 1,
+  showReadings: true,
+  showPitch: true,
 };
 
 export function emptyProgress(langId: string): LanguageProgress {
@@ -150,6 +165,10 @@ export function sanitizeSettings(s: unknown): Settings {
     direction: ['forward', 'reverse', 'mixed'].includes(o.direction as string) ? (o.direction as CardDirection) : DEFAULT_SETTINGS.direction,
     showRoman: typeof o.showRoman === 'boolean' ? o.showRoman : DEFAULT_SETTINGS.showRoman,
     speechRate: isNum(o.speechRate) ? Math.min(1.5, Math.max(0.5, o.speechRate)) : DEFAULT_SETTINGS.speechRate,
+    autoPlayAudio: typeof o.autoPlayAudio === 'boolean' ? o.autoPlayAudio : DEFAULT_SETTINGS.autoPlayAudio,
+    audioRate: AUDIO_RATES.includes(o.audioRate as AudioRate) ? (o.audioRate as AudioRate) : DEFAULT_SETTINGS.audioRate,
+    showReadings: typeof o.showReadings === 'boolean' ? o.showReadings : DEFAULT_SETTINGS.showReadings,
+    showPitch: typeof o.showPitch === 'boolean' ? o.showPitch : DEFAULT_SETTINGS.showPitch,
   };
 }
 

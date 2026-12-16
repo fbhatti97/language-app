@@ -1,0 +1,32 @@
+[
+  {
+    "id": "xx-t1",
+    "step": "scripts",
+    "title": "Learn the script first",
+    "body": "Do one lesson a day. Your first words unlock when the required script lessons are done."
+  },
+  {
+    "id": "xx-t2",
+    "step": "frequency",
+    "title": "Listen to every new word",
+    "body": "Tap the speaker on each card and say the word out loud once."
+  },
+  {
+    "id": "xx-t3",
+    "step": "context",
+    "title": "Find easy input",
+    "body": "Search YouTube for \"<language> comprehensible input\" and watch something you mostly understand."
+  },
+  {
+    "id": "xx-t4",
+    "step": "activate",
+    "title": "Speak badly, on purpose",
+    "body": "Use the speaking prompts. Being bad at first is part of the process."
+  },
+  {
+    "id": "xx-t5",
+    "step": "general",
+    "title": "Little and often",
+    "body": "Ten minutes every day beats an hour once a week."
+  }
+]

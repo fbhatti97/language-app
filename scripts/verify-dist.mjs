@@ -5,6 +5,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { checkCloudConfig } from './config-check.mjs';
+import { isAudioPath, AUDIO_CACHE } from './sw-audio.mjs';
 
 const DIST = resolve(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const fail = (msg) => { console.error(`✖ verify-dist: ${msg}`); process.exit(1); };
@@ -26,6 +27,19 @@ const missing = required.filter((u) => !precache.includes(u));
 if (missing.length) fail(`precache is missing: ${missing.join(', ')}`);
 if (!precache.some((u) => /^assets\/.*\.js$/.test(u))) fail('precache has no JS bundle');
 
+// Audio is cached on demand, never precached; the copied files must exist in dist.
+const precachedAudio = precache.filter((u) => isAudioPath(u) || /\.(mp3|ogg|m4a|wav)$/i.test(u));
+if (precachedAudio.length) fail(`audio must not be precached: ${precachedAudio.slice(0, 5).join(', ')}${precachedAudio.length > 5 ? ` (+${precachedAudio.length - 5} more)` : ''}`);
+if (!sw.includes(`'${AUDIO_CACHE}'`)) fail(`sw.js does not define the ${AUDIO_CACHE} cache`);
+if (/__[A-Z_]+__/.test(sw)) fail('sw.js still contains template placeholders');
+let audioFiles = 0;
+for (const p of index.packs) {
+  if (!p.audio || !p.audio.files) continue;
+  const dir = join(DIST, 'packs', p.id, 'audio');
+  if (!existsSync(dir)) fail(`pack ${p.id} has ${p.audio.files} audio files but dist/packs/${p.id}/audio is missing`);
+  audioFiles += p.audio.files;
+}
+
 // Cloud-sync config: present, precached (offline boot), and never a secret key.
 const ROOT = resolve(DIST, '..');
 for (const file of [join(ROOT, 'public', 'config.json'), join(DIST, 'config.json')]) {
@@ -45,4 +59,4 @@ if (absIcons.length) fail(`manifest icons must be relative and exist: ${absIcons
 const html = readFileSync(join(DIST, 'index.html'), 'utf8');
 if (/(src|href)="\/(?!\/)/.test(html)) fail('index.html contains absolute (/...) asset URLs');
 
-console.log(`✔ verify-dist: ${precache.length} precached URLs, all relative; ${index.packs.length} packs (${index.packs.map((p) => p.id).join(', ')}) fully precached`);
+console.log(`✔ verify-dist: ${precache.length} precached URLs, all relative; ${index.packs.length} packs (${index.packs.map((p) => p.id).join(', ')}) fully precached; ${audioFiles} audio files cached on demand (not precached)`);

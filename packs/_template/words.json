@@ -7,16 +7,35 @@
     "pos": "interjection",
     "roman": "konnichiwa",
     "freqRank": 120,
-    "example": { "text": "こんにちは、田中さん。", "translation": "Hello, Mr Tanaka.", "roman": "konnichiwa, tanaka-san." }
+    "example": {
+      "text": "こんにちは、田中さん。",
+      "translation": "Hello, Mr Tanaka.",
+      "roman": "konnichiwa, tanaka-san."
+    }
   },
   {
     "id": "xx-water",
     "order": 2,
     "word": "水",
+    "reading": "みず",
     "gloss": "water",
     "pos": "noun",
     "roman": "mizu",
     "freqRank": null,
-    "example": { "text": "水をください。", "translation": "Water, please.", "roman": "mizu o kudasai." }
+    "pitch": {
+      "downstep": 0,
+      "moras": [
+        "み",
+        "ず"
+      ],
+      "pattern": "LHH",
+      "label": "Heiban (flat): no drop"
+    },
+    "example": {
+      "text": "水をください。",
+      "reading": "みずをください。",
+      "translation": "Water, please.",
+      "roman": "mizu o kudasai."
+    }
   }
 ]

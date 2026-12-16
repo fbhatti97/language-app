@@ -2,7 +2,7 @@
 // resolved against the document base, so the app works from "/" and from a
 // GitHub Pages subpath. Never fetch "/packs/...".
 
-import type { Pack, PackIndex, PackIndexEntry, PackManifest, ScriptsFile } from './types';
+import type { Credit, Pack, PackIndex, PackIndexEntry, PackManifest, ScriptsFile, Tip } from './types';
 
 export const PACKS_DIR = 'packs';
 
@@ -44,12 +44,14 @@ export async function loadPack(entry: Pick<PackIndexEntry, 'id'>, fetchFn: Fetch
   const id = encodeURIComponent(entry.id);
   const manifest = await getJson<PackManifest>(`${id}/pack.json`, fetchFn, baseHref);
   const f = manifest.files;
-  const [words, grammar, resources, speaking, scripts] = await Promise.all([
+  const [words, grammar, resources, speaking, scripts, tips, credits] = await Promise.all([
     getJson<Pack['words']>(`${id}/${f.words}`, fetchFn, baseHref),
     getJson<Pack['grammar']>(`${id}/${f.grammar}`, fetchFn, baseHref),
     getJson<Pack['resources']>(`${id}/${f.resources}`, fetchFn, baseHref),
     getJson<Pack['speaking']>(`${id}/${f.speaking}`, fetchFn, baseHref),
     f.scripts ? getJson<ScriptsFile>(`${id}/${f.scripts}`, fetchFn, baseHref) : Promise.resolve({ scripts: [] }),
+    f.tips ? getJson<Tip[]>(`${id}/${f.tips}`, fetchFn, baseHref) : Promise.resolve([] as Tip[]),
+    f.credits ? getJson<Credit[]>(`${id}/${f.credits}`, fetchFn, baseHref) : Promise.resolve([] as Credit[]),
   ]);
   return {
     manifest,
@@ -58,5 +60,15 @@ export async function loadPack(entry: Pick<PackIndexEntry, 'id'>, fetchFn: Fetch
     resources,
     speaking,
     scripts: scripts.scripts,
+    tips,
+    credits,
   };
+}
+
+/** Just pack.json + credits.json (for the Credits screen, without loading every word list). */
+export async function loadPackCredits(entry: Pick<PackIndexEntry, 'id'>, fetchFn: FetchLike = fetch, baseHref = defaultBaseHref()): Promise<{ manifest: PackManifest; credits: Credit[] }> {
+  const id = encodeURIComponent(entry.id);
+  const manifest = await getJson<PackManifest>(`${id}/pack.json`, fetchFn, baseHref);
+  const credits = manifest.files.credits ? await getJson<Credit[]>(`${id}/${manifest.files.credits}`, fetchFn, baseHref) : [];
+  return { manifest, credits };
 }

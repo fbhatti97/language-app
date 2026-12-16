@@ -9,6 +9,9 @@ import { GrammarList, GrammarDetail } from './screens/Grammar';
 import { Context } from './screens/Context';
 import { Speak } from './screens/Speak';
 import { SettingsScreen } from './screens/Settings';
+import { Words } from './screens/Words';
+import { TipsScreen } from './screens/Tips';
+import { CreditsScreen } from './screens/Credits';
 import { useSync } from './sync';
 
 const TABS = [
@@ -108,6 +111,8 @@ export function App() {
     body = <div className="loading">Loading…</div>;
   } else if (first === 'settings') {
     body = <SettingsScreen />;
+  } else if (first === 'credits') {
+    body = <CreditsScreen />;
   } else if (first === 'pick' || !currentId) {
     body = <Picker />;
   } else if (packError) {
@@ -117,6 +122,8 @@ export function App() {
   } else {
     switch (first) {
       case 'study': body = <Study />; break;
+      case 'words': body = <Words />; break;
+      case 'tips': body = <TipsScreen />; break;
       case 'scripts': body = second ? <ScriptLessonView key={second} lessonId={second} /> : <Scripts />; break;
       case 'grammar': body = second ? <GrammarDetail id={second} /> : <GrammarList />; break;
       case 'context': body = <Context />; break;
@@ -126,7 +133,7 @@ export function App() {
   }
 
   const showNav = !!pack && !!currentId && first !== 'pick';
-  const active = first === 'scripts' ? 'study' : first === 'settings' ? 'settings' : first ?? '';
+  const active = first === 'scripts' || first === 'words' ? 'study' : first === 'tips' ? '' : first ?? '';
   return (
     <div className={`app${showNav ? ' with-nav' : ''}`}>
       <Header />

@@ -31,10 +31,10 @@ export function hasVoiceFor(lang: string, alts: string[] = []): boolean {
   return !!pickVoice(voicesCache, lang, alts);
 }
 
-export interface SpeakOptions { lang: string; alts?: string[]; rate?: number }
+export interface SpeakOptions { lang: string; alts?: string[]; rate?: number; onEnd?: () => void }
 
 /** Speak `text`. Returns false if speech synthesis is unavailable. */
-export function speak(text: string, { lang, alts = [], rate = 0.9 }: SpeakOptions): boolean {
+export function speak(text: string, { lang, alts = [], rate = 0.9, onEnd }: SpeakOptions): boolean {
   if (!ttsSupported()) return false;
   try {
     refreshVoices();
@@ -45,6 +45,7 @@ export function speak(text: string, { lang, alts = [], rate = 0.9 }: SpeakOption
     u.rate = rate;
     const v = pickVoice(voicesCache, lang, alts);
     if (v) u.voice = v;
+    if (onEnd) { u.onend = onEnd; u.onerror = onEnd; }
     synth.speak(u);
     return true;
   } catch {

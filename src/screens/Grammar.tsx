@@ -1,6 +1,6 @@
 import { usePack } from '../state';
 import { href } from '../router';
-import { Roman, SpeakButton, StepBadge, TargetText } from '../components/ui';
+import { ListenButton, ReadingLine, Roman, StepBadge, TargetText } from '../components/ui';
 
 export function GrammarList() {
   const { pack, progress } = usePack();
@@ -50,7 +50,8 @@ export function GrammarDetail({ id }: { id: string }) {
         <ul className="examples">
           {g.examples.map((ex, i) => (
             <li key={i}>
-              <div className="example-line"><TargetText>{ex.text}</TargetText> <SpeakButton text={ex.text} small /></div>
+              <div className="example-line"><TargetText>{ex.text}</TargetText> <ListenButton text={ex.text} audio={ex.audio} small /></div>
+              <ReadingLine text={ex.text} reading={ex.reading} />
               <Roman text={ex.roman} />
               <div className="muted">{ex.translation}</div>
             </li>

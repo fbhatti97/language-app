@@ -11,13 +11,15 @@
  "direction": "ltr",
  "hasRomanization": false,
  "scriptsFirst": false,
- "version": "1.0.0",
+ "version": "1.1.0",
  "updated": "2026-12-16",
  "files": {
   "words": "words.json",
   "grammar": "grammar.json",
   "resources": "resources.json",
-  "speaking": "speaking.json"
+  "speaking": "speaking.json",
+  "tips": "tips.json",
+  "credits": "credits.json"
  },
  "sources": [
   {
@@ -31,6 +33,18 @@
    "url": null,
    "license": "Personal use",
    "usedFor": "English glosses, example sentences, grammar explanations, speaking prompts"
+  },
+  {
+   "name": "Lingua Libre recordings via Wikimedia Commons",
+   "url": "https://lingualibre.org/",
+   "license": "CC BY 4.0 / CC BY-SA 4.0 (per file, see credits.json)",
+   "usedFor": "native word audio"
+  },
+  {
+   "name": "Supertonic-3 TTS by Supertone (run locally)",
+   "url": "https://huggingface.co/Supertone/supertonic-3",
+   "license": "OpenRAIL-M (model licence)",
+   "usedFor": "audio for example sentences and words without a native recording"
   },
   {
    "name": "Comprehensible-input resources verified on YouTube / Apple Podcasts / Spotify",

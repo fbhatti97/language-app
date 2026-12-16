@@ -1,0 +1,22 @@
+[
+ {
+  "id": "data-kanjium",
+  "kind": "data",
+  "title": "Kanjium pitch-accent data",
+  "author": "mifunetoshiro (Kanjium); EDRDG / Uros O.",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://github.com/mifunetoshiro/kanjium",
+  "note": "Downstep positions for word.pitch."
+ },
+ {
+  "id": "data-frequencywords",
+  "kind": "data",
+  "title": "FrequencyWords (OpenSubtitles 2016)",
+  "author": "Hermit Dave",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://github.com/hermitdave/FrequencyWords",
+  "note": "freqRank values."
+ }
+]

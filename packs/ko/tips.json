@@ -1,0 +1,26 @@
+[
+ {
+  "id": "ko-t1",
+  "step": "scripts",
+  "title": "Hangul in a day or two",
+  "body": "Finish the Hangul starter before words. It's a real alphabet, and romanisation will slow you down later."
+ },
+ {
+  "id": "ko-t2",
+  "step": "frequency",
+  "title": "Listen for sound changes",
+  "body": "Korean spelling and sound differ: 먹어요 sounds like 머거요. Tap the speaker on each card to hear the real pronunciation."
+ },
+ {
+  "id": "ko-t3",
+  "step": "context",
+  "title": "Start with Talk To Me In Korean",
+  "body": "After ~100 words, add slow 'Korean in Korean' videos, then easy vlogs with Korean subtitles."
+ },
+ {
+  "id": "ko-t4",
+  "step": "activate",
+  "title": "Use 요 endings",
+  "body": "Speak with polite -아요/-어요 endings. They're safe with strangers and easy to build from what you know."
+ }
+]

@@ -3,7 +3,11 @@
     "id": "xx-s01",
     "prompt": "Greet someone and ask for water.",
     "target": "こんにちは。水をください。",
+    "reading": "こんにちは。みずをください。",
     "roman": "konnichiwa. mizu o kudasai.",
-    "requires": ["xx-hello", "xx-water"]
+    "requires": [
+      "xx-hello",
+      "xx-water"
+    ]
   }
 ]

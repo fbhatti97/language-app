@@ -8,6 +8,7 @@
   "direction": "ltr",
   "hasRomanization": true,
   "romanizationName": "Name of the romanisation system",
+  "readingName": "Kana reading",
   "scriptsFirst": true,
   "version": "0.1.0",
   "updated": "2026-12-16",
@@ -16,7 +17,9 @@
     "grammar": "grammar.json",
     "resources": "resources.json",
     "speaking": "speaking.json",
-    "scripts": "scripts.json"
+    "scripts": "scripts.json",
+    "tips": "tips.json",
+    "credits": "credits.json"
   },
   "sources": [
     {

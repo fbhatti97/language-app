@@ -1,0 +1,69 @@
+{
+ "id": "ja",
+ "name": "Japanese",
+ "nativeName": "日本語",
+ "flag": "🇯🇵",
+ "speechLang": "ja-JP",
+ "altSpeechLangs": [],
+ "direction": "ltr",
+ "hasRomanization": true,
+ "romanizationName": "Hepburn-style romaji (auto-generated from the kana reading; long vowels written ou/ii)",
+ "readingName": "Kana reading",
+ "scriptsFirst": true,
+ "version": "1.0.0",
+ "updated": "2026-12-16",
+ "files": {
+  "words": "words.json",
+  "grammar": "grammar.json",
+  "resources": "resources.json",
+  "speaking": "speaking.json",
+  "scripts": "scripts.json",
+  "tips": "tips.json",
+  "credits": "credits.json"
+ },
+ "sources": [
+  {
+   "name": "Hermit Dave FrequencyWords (OpenSubtitles 2016, ja 50k)",
+   "url": "https://github.com/hermitdave/FrequencyWords",
+   "license": "CC BY-SA 4.0",
+   "usedFor": "word selection checks; freqRank = rank in that list (null when the word isn't a single token there)"
+  },
+  {
+   "name": "Self-written by Lingo (Faysal's language bot)",
+   "url": null,
+   "license": "Personal use",
+   "usedFor": "glosses, example sentences, grammar explanations, tips, speaking prompts, script lessons"
+  },
+  {
+   "name": "Lingua Libre recordings via Wikimedia Commons",
+   "url": "https://lingualibre.org/",
+   "license": "CC BY 4.0 / CC BY-SA 4.0 (per file, see credits.json)",
+   "usedFor": "native word audio"
+  },
+  {
+   "name": "Supertonic-3 TTS by Supertone (run locally)",
+   "url": "https://huggingface.co/Supertone/supertonic-3",
+   "license": "OpenRAIL-M (model licence)",
+   "usedFor": "audio for example sentences and words without a native recording"
+  },
+  {
+   "name": "Comprehensible-input resources verified on YouTube / Apple Podcasts / Spotify",
+   "url": null,
+   "license": "links only",
+   "usedFor": "resources.json, checked 2026-12-16"
+  },
+  {
+   "name": "Kanjium pitch-accent data (accents.txt)",
+   "url": "https://github.com/mifunetoshiro/kanjium",
+   "license": "CC BY-SA 4.0",
+   "usedFor": "word.pitch (downstep position and H/L pattern)"
+  },
+  {
+   "name": "fugashi + unidic-lite (MeCab)",
+   "url": "https://github.com/polm/fugashi",
+   "license": "MIT / BSD",
+   "usedFor": "example-sentence kana readings and romaji (hand-corrected)"
+  }
+ ],
+ "notes": "Learning order = 'order' (survival expressions, then core function words, verbs, adjectives, everyday nouns). Kanji appear only inside words, with kana readings. Research: docs/research-ja.md."
+}

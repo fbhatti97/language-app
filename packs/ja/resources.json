@@ -1,0 +1,236 @@
+[
+ {
+  "id": "cij-yt",
+  "title": "Natural Japanese (Comprehensible Japanese)",
+  "type": "youtube",
+  "level": "superbeginner",
+  "description": "The best place to start CI: complete-beginner videos told with drawings and gestures, sorted by level. Watch the 'Complete Beginner' playlist first.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@nijapanese"
+   },
+   {
+    "label": "Website",
+    "url": "https://cijapanese.com"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "mikurealjapanese-yt",
+  "title": "Miku Real Japanese",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Slow, clear Japanese about everyday life and culture, with Japanese subtitles.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@mikurealjapanese"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "teppei-beg-pod",
+  "title": "Nihongo con Teppei for Beginners",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Short daily episodes (3–5 min) in simple, slow Japanese. Hundreds of episodes: perfect for daily listening.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1471500012"
+   },
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@NihongoConTeppei"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "noriko-pod",
+  "title": "Learn Japanese with Noriko",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Slow, warm beginner episodes about daily life, entirely in Japanese.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1500470294"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "easyjapanese-pod",
+  "title": "EASY JAPANESE PODCAST",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Easy Japanese for learners, in Japanese.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1550835265"
+   },
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@EASYJAPANESE"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "shun-yt",
+  "title": "Japanese with Shun",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Beginner–intermediate Japanese spoken slowly, with natural topics and listening practice.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@JapaneseWithShun"
+   },
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1550709885"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "oyasumi-pod",
+  "title": "Oyasumi Japanese with Shun",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Calm bedtime stories in easy Japanese: easy listening at the end of the day.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1587644195"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "sjn-yt",
+  "title": "Speak Japanese Naturally",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Comprehensible-input style videos and podcast at beginner to intermediate level.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@SpeakJapaneseNaturally"
+   },
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1787503756"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "tokini-yt",
+  "title": "Tokini Andy",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Explains Japanese grammar and textbook content in English. Use it as a grammar companion, not CI.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@TokiniAndy"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "yuyu-pod",
+  "title": "YUYUの日本語Podcast",
+  "type": "podcast",
+  "level": "intermediate",
+  "description": "Natural-speed Japanese on everyday topics and culture, all in Japanese. One of the most popular learner podcasts.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1480155677"
+   },
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@yuyunihongopodcast"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "teppei-noriko-pod",
+  "title": "Japanese with Teppei and Noriko",
+  "type": "podcast",
+  "level": "intermediate",
+  "description": "Natural conversations between two teachers, a step up from the beginner shows.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1535151480"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "kaname-yt",
+  "title": "Kaname Naito",
+  "type": "youtube",
+  "level": "intermediate",
+  "description": "Explains the nuances of natural, real-life Japanese.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@kanamenaito"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "dogen-yt",
+  "title": "Dogen",
+  "type": "youtube",
+  "level": "intermediate",
+  "description": "Japanese phonetics and pitch accent, plus comedy. Watch once you can follow basic sentences.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@Dogen"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "moriyt",
+  "title": "日本語の森 (Nihongo no Mori)",
+  "type": "youtube",
+  "level": "intermediate",
+  "description": "Grammar and JLPT lessons taught in Japanese.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@nihongonomori2013"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "jpod101-yt",
+  "title": "JapanesePod101",
+  "type": "youtube",
+  "level": "superbeginner",
+  "description": "Huge library of short beginner lessons and listening practice (English explanations).",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@JapanesePod101"
+   }
+  ],
+  "verified": "2026-12-16"
+ }
+]

@@ -9,14 +9,16 @@
  "hasRomanization": true,
  "romanizationName": "Revised Romanization (auto-generated, pronunciation-adjusted; approximate)",
  "scriptsFirst": true,
- "version": "1.0.0",
+ "version": "1.1.0",
  "updated": "2026-12-16",
  "files": {
   "words": "words.json",
   "grammar": "grammar.json",
   "resources": "resources.json",
   "speaking": "speaking.json",
-  "scripts": "scripts.json"
+  "scripts": "scripts.json",
+  "tips": "tips.json",
+  "credits": "credits.json"
  },
  "sources": [
   {
@@ -36,6 +38,18 @@
    "url": "https://pypi.org/project/korean-romanizer/",
    "license": "MIT",
    "usedFor": "romanisation"
+  },
+  {
+   "name": "Lingua Libre recordings via Wikimedia Commons",
+   "url": "https://lingualibre.org/",
+   "license": "CC BY 4.0 / CC BY-SA 4.0 (per file, see credits.json)",
+   "usedFor": "native word audio"
+  },
+  {
+   "name": "Supertonic-3 TTS by Supertone (run locally)",
+   "url": "https://huggingface.co/Supertone/supertonic-3",
+   "license": "OpenRAIL-M (model licence)",
+   "usedFor": "audio for example sentences and words without a native recording"
   },
   {
    "name": "Comprehensible-input resources verified on YouTube / Apple Podcasts / Spotify",
