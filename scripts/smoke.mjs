@@ -167,6 +167,21 @@ try {
 
   const swOk = await evaluate(`navigator.serviceWorker.getRegistration().then(r => !!r && r.scope)`);
   check(typeof swOk === 'string' && swOk.endsWith('/lingo/'), `service worker registered with scope ${swOk}`);
+
+  // Offline: wait for the SW to be active, go offline, reload, study still works.
+  await waitFor(`navigator.serviceWorker.ready.then(r => !!r.active && r.active.state === 'activated')`, 15000);
+  await send('Network.enable');
+  await send('Network.emulateNetworkConditions', { offline: true, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });
+  server.close(); server.closeAllConnections?.(); // really gone, not just emulated
+  await send('Page.navigate', { url: BASE + '#/' });
+  await waitFor(`document.body.innerText.includes('Frequency maxxing')`, 8000);
+  await go('#/pick');
+  await click('🇰🇷');
+  await waitFor(`document.body.innerText.includes('15') && document.body.innerText.includes('words learned')`, 8000);
+  await go('#/grammar');
+  await waitFor(`document.body.innerText.includes('Word order')`, 8000);
+  check(true, 'app + both packs work offline from the service worker cache');
+  await send('Network.emulateNetworkConditions', { offline: false, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });
 } catch (e) {
   problems.push('fatal: ' + e.message);
 } finally {
@@ -175,6 +190,7 @@ try {
   server.close();
 }
 
-const real = problems.filter((p) => !/favicon/.test(p));
+// Failed network requests while deliberately offline are expected noise.
+const real = problems.filter((p) => !/favicon|ERR_INTERNET_DISCONNECTED/.test(p));
 if (real.length) { console.error('✖ smoke test problems:\n' + real.map((p) => '  - ' + p).join('\n')); process.exit(1); }
 console.log('✔ smoke test passed with no console errors');

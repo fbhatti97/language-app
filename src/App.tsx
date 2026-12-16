@@ -107,7 +107,7 @@ export function App() {
   return (
     <div className={`app${showNav ? ' with-nav' : ''}`}>
       <Header />
-      <main className="main">{body}</main>
+      <main className="main" key={currentId ?? "none"}>{body}</main>
       {showNav && <BottomNav active={active} />}
     </div>
   );
