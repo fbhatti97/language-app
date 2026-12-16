@@ -167,18 +167,18 @@ try {
     check(!t.includes('Account') && !t.includes('magic link') && !t.includes('Google'), 'empty config.json: no sign-in UI');
     check(!(await evaluate(`!!document.querySelector('.sync-badge')`)), 'empty config.json: no sync badge');
   } else {
-    await waitFor(`document.body.innerText.includes('Send magic link')`);
+    await waitFor(`document.body.innerText.includes('Email me a code')`);
     t = await text();
-    check(t.includes('Account & sync') && t.includes('Send magic link'), 'cloud config: Account section renders');
-    check(t.includes('Sign in') && t.includes('Create account') && /Home Screen/.test(t), 'cloud config: email + password sign-in/sign-up + iPhone hint shown');
-    check(!t.includes('Verify code'), 'cloud config: no 6-digit code box');
+    check(t.includes('Account & sync') && t.includes('Email me a code'), 'cloud config: Account section renders');
+    check(t.includes('Sign in') && t.includes('Create account') && /Home Screen/.test(t) && /never have to leave the app/.test(t), 'cloud config: email + password sign-in/sign-up + in-app code hint shown');
+    check(!/Safari|magic link/i.test(t), 'cloud config: no "open the link in Safari" / magic-link copy');
+    check(!(await evaluate(`!!document.querySelector('.code-input')`)), 'cloud config: code box only appears after a code is sent');
     check(t.includes('Continue with Google') === GOOGLE_ON, GOOGLE_ON ? 'cloud config: Google button shown (google: true)' : 'cloud config: Google button hidden (google not true)');
     if (DUMMY) {
       await evaluate(`(() => { const i = document.querySelector('input[type=email]'); const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set; set.call(i, 'test@example.com'); i.dispatchEvent(new Event('input', { bubbles: true })); })()`);
-      await click('Send magic link');
-      await waitFor(`document.body.innerText.includes('Could not send the link')`, 15000);
-      if (DUMMY) check(true, 'dummy config: failed magic-link request shows an error, no crash');
-      else check(!(await text()).includes('Could not send'), 'configured project: magic-link request did not show a send error');
+      await click('Email me a code');
+      await waitFor(`document.body.innerText.includes('Could not send the code')`, 15000);
+      check(!(await evaluate(`!!document.querySelector('.code-input')`)), 'dummy config: failed code request shows an error and stays on the form, no crash');
     }
     await snap('settings-account');
     // PKCE callback: ?code= is consumed and stripped; failure is reported, hash routing intact.
@@ -254,11 +254,11 @@ try {
   // Settings → Offline audio: download all Spanish audio.
   await go('#/settings');
   await waitFor(`document.body.innerText.includes('Download audio for offline')`);
-  check(/Download audio for offline \(231 files/.test(await text()), 'offline audio download offered with file count');
+  check(/Download audio for offline \(705 files/.test(await text()), 'offline audio download offered with file count');
   const esRow = `[...document.querySelectorAll('.offline-row')].find(r => r.innerText.includes('Spanish'))`;
   await evaluate(`[...${esRow}.querySelectorAll('button')].find(b => b.innerText.includes('Download audio')).click()`);
-  await waitFor(`${esRow}.innerText.includes('231 of 231 cached')`, 20000);
-  check(await evaluate(`${esRow}.innerText.includes('Remove offline audio')`), 'offline audio downloaded (231 of 231 cached)');
+  await waitFor(`${esRow}.innerText.includes('705 of 705 cached')`, 20000);
+  check(await evaluate(`${esRow}.innerText.includes('Remove offline audio')`), 'offline audio downloaded (705 of 705 cached)');
   await snap('settings-offline-audio');
   await send('Network.enable');
   await send('Network.emulateNetworkConditions', { offline: true, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });

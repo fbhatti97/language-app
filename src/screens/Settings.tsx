@@ -6,7 +6,8 @@ import {
   loadAllProgress, loadSettingsUpdatedAt, makeBackup, parseBackup, resetAll, resetLanguage, restoreBackup, type Backup, type CardDirection,
 } from '../lib/progress';
 import { makeSyncData } from '../lib/sync';
-import { useSync } from '../sync';
+import { useSync, type CodeKind } from '../sync';
+import { CODE_LENGTH, isCompleteCode, normalizeCode, RESEND_COOLDOWN_S } from '../lib/authCode';
 import { hasVoiceFor, ttsSupported } from '../lib/speech';
 import { Bar } from '../components/ui';
 import { AUDIO_RATES, type AudioRate } from '../lib/progress';
@@ -333,12 +334,76 @@ function AccountSection() {
   const [password, setPassword] = useState('');
   const canPw = !!email.trim() && password.length >= 6;
   const [busy, setBusy] = useState(false);
-  const run = async (fn: () => Promise<unknown>) => { setBusy(true); try { await fn(); } finally { setBusy(false); } };
+  const busyRef = useRef(false);
+  const run = async <T,>(fn: () => Promise<T>): Promise<T | undefined> => {
+    if (busyRef.current) return undefined;
+    busyRef.current = true; setBusy(true);
+    try { return await fn(); } finally { busyRef.current = false; setBusy(false); }
+  };
+
+  // In-app code entry: shown instead of the form after Create account / Email me a code /
+  // sign-in with an unconfirmed email. Nobody has to tap the emailed link.
+  const [codeStep, setCodeStep] = useState<{ kind: CodeKind; email: string; reason: 'created' | 'unconfirmed' | 'email' } | null>(null);
+  const [code, setCode] = useState('');
+  const [cooldownUntil, setCooldownUntil] = useState(0);
+  const [now, setNow] = useState(() => Date.now());
+  const cooldown = Math.max(0, Math.ceil((cooldownUntil - now) / 1000));
+  useEffect(() => {
+    if (cooldownUntil <= Date.now()) return;
+    const id = window.setInterval(() => setNow(Date.now()), 1000);
+    return () => window.clearInterval(id);
+  }, [cooldownUntil]);
+  const startCooldown = (s: number) => { const t = Date.now(); setNow(t); setCooldownUntil(t + s * 1000); };
+  const openCode = (kind: CodeKind, reason: 'created' | 'unconfirmed' | 'email', cool: boolean) => {
+    setCode('');
+    setCodeStep({ kind, email: email.trim(), reason });
+    if (cool) startCooldown(RESEND_COOLDOWN_S); else setCooldownUntil(0);
+  };
+  const back = () => { setCodeStep(null); setCode(''); sync.clearAuthMessage(); };
+  // Signed in (e.g. verified): leave the code screen behind.
+  useEffect(() => { if (sync.email) { setCodeStep(null); setCode(''); } }, [sync.email]);
+
+  const signIn = async () => {
+    const r = await run(() => sync.signInWithPassword(email, password));
+    if (r === 'unconfirmed') openCode('signup', 'unconfirmed', false);
+  };
+  const signUp = async () => {
+    const r = await run(() => sync.signUpWithPassword(email, password));
+    if (r === 'confirm') openCode('signup', 'created', true);
+  };
+  const emailCode = async () => {
+    const ok = await run(() => sync.sendEmailCode(email));
+    if (ok) openCode('email', 'email', true);
+  };
+  const verify = async (value = code) => {
+    if (!codeStep || !isCompleteCode(value)) return;
+    const ok = await run(() => sync.verifyCode(codeStep.email, value, codeStep.kind));
+    if (ok === false) setCode('');
+  };
+  const resend = async () => {
+    if (!codeStep || cooldown > 0) return;
+    const r = await run(() => sync.resendCode(codeStep.email, codeStep.kind));
+    if (!r) return;
+    if (r.ok) { setCode(''); startCooldown(RESEND_COOLDOWN_S); } else if (r.wait) startCooldown(r.wait);
+  };
+  const onCodeChange = (raw: string) => {
+    const next = normalizeCode(raw);
+    setCode(next);
+    // Auto-verify once all digits are in (typed, pasted or iOS one-time-code autofill).
+    if (isCompleteCode(next) && next !== code) void verify(next);
+  };
+
+  // Reserved-height status line so messages don't push the buttons around.
+  const status = (
+    <p className={`auth-status small ${sync.authMessage ? (sync.authMessage.ok ? 'ok' : 'bad') : ''}`} role="status" aria-live="polite">
+      {sync.authMessage?.text ?? ''}
+    </p>
+  );
 
   return (
     <section className="card stack account" aria-labelledby="account-h">
       <h2 className="h3" id="account-h">Account &amp; sync</h2>
-      {sync.authMessage && <p className={`small ${sync.authMessage.ok ? 'ok' : 'bad'}`} role="status">{sync.authMessage.text}</p>}
+      {sync.email && sync.authMessage && <p className={`small ${sync.authMessage.ok ? 'ok' : 'bad'}`} role="status">{sync.authMessage.text}</p>}
       {!sync.ready ? (
         <p className="muted small">Loading…</p>
       ) : sync.email ? (
@@ -355,10 +420,39 @@ function AccountSection() {
           </div>
           <p className="muted small">Progress is stored on this device first and synced to your account when online. Signing out keeps it on this device.</p>
         </>
+      ) : codeStep ? (
+        <div className="stack-sm code-step">
+          <p className="code-intro">
+            {codeStep.reason === 'created' && <>Account created! </>}
+            {codeStep.reason === 'unconfirmed' && <>Your email isn't confirmed yet. </>}
+            We emailed a 6-digit code to <b>{codeStep.email}</b>. Enter it here.
+          </p>
+          <form className="row-gap code-row" onSubmit={(e) => { e.preventDefault(); void verify(); }}>
+            <input
+              className="code-input" type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]*"
+              maxLength={CODE_LENGTH} aria-label="6-digit code" placeholder="123456" autoFocus
+              value={code} onChange={(e) => onCodeChange(e.target.value)}
+            />
+            <button type="submit" className="btn primary" disabled={busy || !isCompleteCode(code)}>Verify</button>
+          </form>
+          {status}
+          <p className="muted small">
+            {codeStep.reason === 'email'
+              ? <>You can type the code here instead of tapping the link in the email, so you never have to leave the app. </>
+              : codeStep.reason === 'unconfirmed'
+                ? <>Use the code from your confirmation email, or tap <b>Resend code</b> for a new one. No need to leave the app. </>
+                : <>Type the code here to confirm your email. No need to tap the link or leave the app. </>}
+            Can't find the email? Check your spam or junk folder.
+          </p>
+          <button type="button" className="btn block" disabled={busy || cooldown > 0} onClick={() => void resend()}>
+            {cooldown > 0 ? `Resend code (${cooldown}s)` : 'Resend code'}
+          </button>
+          <button type="button" className="link-btn back-link" onClick={back}>← Back · use a different email</button>
+        </div>
       ) : (
         <>
           <p className="muted small">Optional: sign in to sync progress between your devices. Everything keeps working offline without an account.</p>
-          <form className="stack-sm" onSubmit={(e) => { e.preventDefault(); if (canPw) void run(() => sync.signInWithPassword(email, password)); }}>
+          <form className="stack-sm" onSubmit={(e) => { e.preventDefault(); if (canPw) void signIn(); }}>
             <label className="field">
               <span>Email</span>
               <input type="email" autoComplete="email" inputMode="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" />
@@ -369,13 +463,14 @@ function AccountSection() {
             </label>
             <div className="row-gap">
               <button type="submit" className="btn primary" disabled={busy || !canPw}>Sign in</button>
-              <button type="button" className="btn" disabled={busy || !canPw} onClick={() => void run(() => sync.signUpWithPassword(email, password))}>Create account</button>
+              <button type="button" className="btn" disabled={busy || !canPw} onClick={() => void signUp()}>Create account</button>
             </div>
-            <p className="muted small">New here? Tap <b>Create account</b>, confirm with the link in the email (it may open in Safari, that's fine), then come back here and tap <b>Sign in</b>. Email + password works everywhere, including the iPhone Home Screen app.</p>
+            {status}
+            <p className="muted small">New here? Enter your email and a password, then tap <b>Create account</b>. We'll email you a 6-digit code to type in right here, so you never have to leave the app (this works in the iPhone Home Screen app too). Check your spam or junk folder if it doesn't arrive.</p>
           </form>
           <p className="divider-or">or</p>
-          <button type="button" className="btn block" disabled={busy || !email.trim()} onClick={() => void run(() => sync.sendMagicLink(email))}>Send magic link to this email</button>
-          <p className="muted small">The magic link signs you in only in the browser that opens it.</p>
+          <button type="button" className="btn block" disabled={busy || !email.trim()} onClick={() => void emailCode()}>Email me a code</button>
+          <p className="muted small">No password needed: we'll email a 6-digit code to type in here.</p>
           {sync.googleEnabled && (
             <>
               <p className="divider-or">or</p>

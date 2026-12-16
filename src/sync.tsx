@@ -10,6 +10,10 @@ import { appBaseUrl, takeAuthCallback } from './lib/authUrl';
 import { onLocalChange } from './lib/changes';
 import { errorMessage, readLocalData, SyncEngine, writeLocalData, type SyncState } from './lib/syncEngine';
 import { mergeData, type SyncData } from './lib/sync';
+import { friendlyAuthError, isEmailNotConfirmed, isExistingUserSignup, normalizeCode, retryAfterSeconds } from './lib/authCode';
+
+/** 'signup' = confirm a new email/password account; 'email' = one-time sign-in code. */
+export type CodeKind = 'signup' | 'email';
 
 const KEY_LAST_SYNC = 'lingo:sync:lastSyncAt';
 const KEY_PENDING = 'lingo:sync:pending';
@@ -23,11 +27,16 @@ export interface SyncCtx {
   email: string | null;
   state: SyncState;
   authMessage: { ok: boolean; text: string } | null;
-  sendMagicLink(email: string): Promise<boolean>;
-  verifyCode(email: string, code: string): Promise<boolean>;
+  clearAuthMessage(): void;
+  /** Email a one-time sign-in code (the email also has a link, but the code can be typed in the app). */
+  sendEmailCode(email: string): Promise<boolean>;
+  verifyCode(email: string, code: string, kind: CodeKind): Promise<boolean>;
+  /** Send a fresh code. `wait` = seconds the server asked us to wait, if rate-limited. */
+  resendCode(email: string, kind: CodeKind): Promise<{ ok: boolean; wait?: number }>;
   signInWithGoogle(): Promise<void>;
-  signInWithPassword(email: string, password: string): Promise<boolean>;
-  signUpWithPassword(email: string, password: string): Promise<boolean>;
+  signInWithPassword(email: string, password: string): Promise<'ok' | 'unconfirmed' | 'error'>;
+  /** 'confirm' = account created (or still unconfirmed): enter the emailed code. */
+  signUpWithPassword(email: string, password: string): Promise<'signed-in' | 'confirm' | 'exists' | 'error'>;
   signOut(): Promise<void>;
   syncNow(): Promise<void>;
   /** After a local "replace" (import/reset): overwrite the cloud copy too. */
@@ -89,7 +98,7 @@ export function SyncProvider({ children }: { children: ReactNode }) {
             const why = /verifier/i.test(error.message)
               ? 'this link was opened in a different browser or app than the one that requested it.'
               : error.message;
-            setAuthMessage({ ok: false, text: `Sign-in failed: ${why} If you just confirmed a new account, you're confirmed: sign in with your email and password. Otherwise request a new link.` });
+            setAuthMessage({ ok: false, text: `Sign-in failed: ${why} If you just confirmed a new account, you're confirmed: sign in with your email and password. Otherwise tap Email me a code.` });
           }
           else setAuthMessage({ ok: true, text: 'Signed in.' });
         }
@@ -176,51 +185,66 @@ export function SyncProvider({ children }: { children: ReactNode }) {
 
   const redirect = () => appBaseUrl(window.location);
 
-  const sendMagicLink = useCallback(async (addr: string) => {
+  const clearAuthMessage = useCallback(() => setAuthMessage(null), []);
+
+  const sendEmailCode = useCallback(async (addr: string) => {
     if (!client) return false;
     setAuthMessage(null);
     const { error } = await client.auth.signInWithOtp({ email: addr.trim(), options: { emailRedirectTo: redirect(), shouldCreateUser: true } });
-    if (error) { setAuthMessage({ ok: false, text: `Could not send the link: ${error.message}` }); return false; }
-    setAuthMessage({ ok: true, text: `Check ${addr.trim()} for a sign-in link.` });
+    if (error) { setAuthMessage({ ok: false, text: `Could not send the code: ${friendlyAuthError(error.message)}` }); return false; }
     return true;
   }, [client]);
 
-  const verifyCode = useCallback(async (addr: string, code: string) => {
+  const verifyCode = useCallback(async (addr: string, code: string, kind: CodeKind) => {
     if (!client) return false;
-    const { error } = await client.auth.verifyOtp({ email: addr.trim(), token: code.trim(), type: 'email' });
-    if (error) { setAuthMessage({ ok: false, text: `Code not accepted: ${error.message}` }); return false; }
-    setAuthMessage({ ok: true, text: 'Signed in.' });
+    setAuthMessage(null);
+    const { error } = await client.auth.verifyOtp({ email: addr.trim(), token: normalizeCode(code), type: kind });
+    if (error) { setAuthMessage({ ok: false, text: friendlyAuthError(error.message) }); return false; }
+    // The auth-state listener picks up the new session and starts syncing.
+    setAuthMessage({ ok: true, text: kind === 'signup' ? 'Email confirmed. You are signed in.' : 'Signed in.' });
     return true;
+  }, [client]);
+
+  const resendCode = useCallback(async (addr: string, kind: CodeKind) => {
+    if (!client) return { ok: false };
+    setAuthMessage(null);
+    const email = addr.trim();
+    const { error } = kind === 'signup'
+      ? await client.auth.resend({ type: 'signup', email, options: { emailRedirectTo: redirect() } })
+      : await client.auth.signInWithOtp({ email, options: { emailRedirectTo: redirect(), shouldCreateUser: true } });
+    if (error) {
+      setAuthMessage({ ok: false, text: `Could not resend the code: ${friendlyAuthError(error.message)}` });
+      return { ok: false, wait: retryAfterSeconds(error.message) ?? undefined };
+    }
+    setAuthMessage({ ok: true, text: `New code sent to ${email}. Use the code in the newest email.` });
+    return { ok: true };
   }, [client]);
 
   const signInWithPassword = useCallback(async (addr: string, password: string) => {
-    if (!client) return false;
+    if (!client) return 'error' as const;
     setAuthMessage(null);
     const { error } = await client.auth.signInWithPassword({ email: addr.trim(), password });
     if (error) {
-      const m = /not confirmed/i.test(error.message)
-        ? 'Email not confirmed yet. Open the confirmation link in your inbox (it can open in Safari), then sign in here.'
-        : error.message;
-      setAuthMessage({ ok: false, text: 'Could not sign in: ' + m });
-      return false;
+      if (isEmailNotConfirmed(error.message)) return 'unconfirmed' as const;
+      setAuthMessage({ ok: false, text: 'Could not sign in: ' + friendlyAuthError(error.message) });
+      return 'error' as const;
     }
     setAuthMessage({ ok: true, text: 'Signed in.' });
-    return true;
+    return 'ok' as const;
   }, [client]);
 
   const signUpWithPassword = useCallback(async (addr: string, password: string) => {
-    if (!client) return false;
+    if (!client) return 'error' as const;
     setAuthMessage(null);
     const { data, error } = await client.auth.signUp({ email: addr.trim(), password, options: { emailRedirectTo: redirect() } });
-    if (error) { setAuthMessage({ ok: false, text: 'Could not create the account: ' + error.message }); return false; }
-    if (data.session) { setAuthMessage({ ok: true, text: 'Account created and signed in.' }); return true; }
-    // Supabase returns an obfuscated user with no identities when the email is already registered.
-    if (data.user && Array.isArray(data.user.identities) && data.user.identities.length === 0) {
-      setAuthMessage({ ok: false, text: 'This email already has an account. Tap Sign in, or use a magic link.' });
-      return false;
+    if (error) { setAuthMessage({ ok: false, text: 'Could not create the account: ' + friendlyAuthError(error.message) }); return 'error' as const; }
+    if (data.session) { setAuthMessage({ ok: true, text: 'Account created and signed in.' }); return 'signed-in' as const; }
+    if (isExistingUserSignup(data.user)) {
+      setAuthMessage({ ok: false, text: 'This email already has an account. Tap Sign in instead (or Email me a code if you forgot the password).' });
+      return 'exists' as const;
     }
-    setAuthMessage({ ok: true, text: 'Account created. Open the confirmation email sent to ' + addr.trim() + ' (it can open in Safari), then come back and tap Sign in.' });
-    return true;
+    // Confirmation needed (a new account, or an unconfirmed one that Supabase re-sent a code for).
+    return 'confirm' as const;
   }, [client]);
 
   const signInWithGoogle = useCallback(async () => {
@@ -252,8 +276,8 @@ export function SyncProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const value = useMemo<SyncCtx>(() => ({
-    enabled, googleEnabled, ready, email, state, authMessage, sendMagicLink, verifyCode, signInWithGoogle, signInWithPassword, signUpWithPassword, signOut, syncNow, replaceRemote, mergeIn,
-  }), [enabled, googleEnabled, ready, email, state, authMessage, sendMagicLink, verifyCode, signInWithGoogle, signInWithPassword, signUpWithPassword, signOut, syncNow, replaceRemote, mergeIn]);
+    enabled, googleEnabled, ready, email, state, authMessage, clearAuthMessage, sendEmailCode, verifyCode, resendCode, signInWithGoogle, signInWithPassword, signUpWithPassword, signOut, syncNow, replaceRemote, mergeIn,
+  }), [enabled, googleEnabled, ready, email, state, authMessage, clearAuthMessage, sendEmailCode, verifyCode, resendCode, signInWithGoogle, signInWithPassword, signUpWithPassword, signOut, syncNow, replaceRemote, mergeIn]);
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
