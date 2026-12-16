@@ -7,7 +7,7 @@ import {
 } from '../lib/progress';
 import { makeSyncData } from '../lib/sync';
 import { useSync, type CodeKind } from '../sync';
-import { CODE_LENGTH, isCompleteCode, normalizeCode, RESEND_COOLDOWN_S } from '../lib/authCode';
+import { isCompleteCode, normalizeCode, RESEND_COOLDOWN_S } from '../lib/authCode';
 import { hasVoiceFor, ttsSupported } from '../lib/speech';
 import { Bar } from '../components/ui';
 import { AUDIO_RATES, type AudioRate } from '../lib/progress';
