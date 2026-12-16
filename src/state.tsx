@@ -7,6 +7,8 @@ import {
   saveSettings, emptyProgress, type DayLog, type LanguageProgress, type Settings,
 } from './lib/progress';
 import { speak as tts } from './lib/speech';
+import { touch } from './lib/sync';
+import { emitLocalChange } from './lib/changes';
 
 interface AppState {
   index: PackIndex | null;
@@ -103,16 +105,21 @@ export function AppProvider({ children }: { children: ReactNode }) {
     if (!currentId) return;
     setAllProgress((all) => {
       const day = toDayKey();
-      let next = fn(all[currentId] ?? loadProgress(currentId));
+      const prev = all[currentId] ?? loadProgress(currentId);
+      let next = fn(prev);
       if (opts.log) next = bumpLog(next, day, opts.log);
       if (opts.studied) next = markStudied(next, day);
+      if (next === prev) return all;
+      next = touch(prev, next, Date.now()); // timestamps for the sync merge
       saveProgress(next);
       return { ...all, [currentId]: next };
     });
+    emitLocalChange();
   }, [currentId]);
 
   const setSettings = useCallback((patch: Partial<Settings>) => {
-    setSettingsState((s) => { const n = { ...s, ...patch }; saveSettings(n); return n; });
+    setSettingsState((s) => { const n = { ...s, ...patch }; saveSettings(n, Date.now()); return n; });
+    emitLocalChange();
   }, []);
 
   const reloadFromStorage = useCallback(() => {

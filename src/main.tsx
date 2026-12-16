@@ -2,12 +2,20 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App';
 import { AppProvider } from './state';
+import { SyncProvider } from './sync';
+import { captureAuthCallback } from './lib/authUrl';
 import './styles.css';
+
+// Consume + strip Supabase auth-callback params (?code=…, #error=…) before the
+// hash router reads location.hash for the first time.
+captureAuthCallback();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <AppProvider>
-      <App />
+      <SyncProvider>
+        <App />
+      </SyncProvider>
     </AppProvider>
   </StrictMode>,
 );

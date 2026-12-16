@@ -4,6 +4,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { checkCloudConfig } from './config-check.mjs';
 
 const DIST = resolve(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const fail = (msg) => { console.error(`✖ verify-dist: ${msg}`); process.exit(1); };
@@ -24,6 +25,22 @@ for (const p of index.packs) for (const f of p.files) required.push(`packs/${p.i
 const missing = required.filter((u) => !precache.includes(u));
 if (missing.length) fail(`precache is missing: ${missing.join(', ')}`);
 if (!precache.some((u) => /^assets\/.*\.js$/.test(u))) fail('precache has no JS bundle');
+
+// Cloud-sync config: present, precached (offline boot), and never a secret key.
+const ROOT = resolve(DIST, '..');
+for (const file of [join(ROOT, 'public', 'config.json'), join(DIST, 'config.json')]) {
+  if (!existsSync(file)) fail(`${file} is missing`);
+  let cfg;
+  try { cfg = JSON.parse(readFileSync(file, 'utf8')); } catch { fail(`${file} is not valid JSON`); }
+  const problems = checkCloudConfig(cfg);
+  if (problems.length) fail(`${file}: ${problems.join('; ')}`);
+}
+if (!precache.includes('config.json')) fail('precache is missing config.json');
+if (!existsSync(join(DIST, '.nojekyll'))) fail('dist/.nojekyll is missing (GitHub Pages)');
+const manifest = JSON.parse(readFileSync(join(DIST, 'manifest.webmanifest'), 'utf8'));
+if (manifest.start_url !== './' || manifest.scope !== './') fail('manifest start_url/scope must be "./" (GitHub Pages subpath)');
+const absIcons = manifest.icons.filter((i) => i.src.startsWith('/') || /^[a-z]+:/i.test(i.src) || !existsSync(join(DIST, i.src)));
+if (absIcons.length) fail(`manifest icons must be relative and exist: ${absIcons.map((i) => i.src).join(', ')}`);
 
 const html = readFileSync(join(DIST, 'index.html'), 'utf8');
 if (/(src|href)="\/(?!\/)/.test(html)) fail('index.html contains absolute (/...) asset URLs');

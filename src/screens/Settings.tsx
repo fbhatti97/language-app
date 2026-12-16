@@ -2,16 +2,23 @@ import { useRef, useState } from 'react';
 import { useApp } from '../state';
 import { href } from '../router';
 import { NEW_PER_DAY_MAX, NEW_PER_DAY_MIN } from '../lib/srs';
-import { loadAllProgress, makeBackup, parseBackup, resetAll, resetLanguage, restoreBackup, type CardDirection } from '../lib/progress';
+import {
+  loadAllProgress, loadSettingsUpdatedAt, makeBackup, parseBackup, resetAll, resetLanguage, restoreBackup, type Backup, type CardDirection,
+} from '../lib/progress';
+import { makeSyncData } from '../lib/sync';
+import { useSync } from '../sync';
 import { hasVoiceFor, ttsSupported } from '../lib/speech';
 
 export function SettingsScreen() {
   const { settings, setSettings, pack, currentId, index, reloadFromStorage, speak } = useApp();
+  const sync = useSync();
+  const signedIn = !!(sync.enabled && sync.email);
   const fileRef = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const [pendingImport, setPendingImport] = useState<{ name: string; backup: Backup } | null>(null);
 
   const exportProgress = () => {
-    const backup = makeBackup(settings, currentId, loadAllProgress());
+    const backup = makeBackup(settings, currentId, loadAllProgress(), new Date(), loadSettingsUpdatedAt());
     const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -26,26 +33,51 @@ export function SettingsScreen() {
 
   const importProgress = async (file: File) => {
     const res = parseBackup(await file.text());
-    if (!res.ok) { setMsg({ ok: false, text: `Import failed: ${res.error}` }); return; }
-    const langs = Object.keys(res.backup.progress);
-    if (!window.confirm(`Replace ALL current progress with this backup (${langs.length ? langs.join(', ') : 'no languages'})?`)) return;
-    restoreBackup(res.backup);
-    reloadFromStorage();
-    setMsg({ ok: true, text: `Imported progress for ${langs.join(', ') || 'no languages'}.` });
+    if (!res.ok) { setMsg({ ok: false, text: `Import failed: ${res.error}` }); setPendingImport(null); return; }
+    setMsg(null);
+    setPendingImport({ name: file.name, backup: res.backup });
   };
 
-  const resetCurrent = () => {
-    if (currentId && window.confirm(`Reset all ${pack?.manifest.name ?? currentId} progress? This cannot be undone (export first!).`)) {
+  const langsOf = (b: Backup) => Object.keys(b.progress).join(', ') || 'no languages';
+
+  /** Merge: combine the backup with current progress (same rules as cloud sync; nothing is lost). */
+  const importMerge = () => {
+    if (!pendingImport) return;
+    const b = pendingImport.backup;
+    sync.mergeIn(makeSyncData(b.settings, b.settingsUpdatedAt ?? 0, b.progress));
+    setPendingImport(null);
+    setMsg({ ok: true, text: `Merged backup into your progress (${langsOf(b)}).` });
+  };
+
+  /** Replace: wipe current progress, use the backup as-is (and overwrite the cloud copy when signed in). */
+  const importReplace = async () => {
+    if (!pendingImport) return;
+    const b = pendingImport.backup;
+    const cloud = signedIn ? ' This also overwrites your cloud copy.' : '';
+    if (!window.confirm(`Replace ALL current progress with this backup (${langsOf(b)})?${cloud}`)) return;
+    restoreBackup(b);
+    reloadFromStorage();
+    setPendingImport(null);
+    setMsg({ ok: true, text: `Imported progress for ${langsOf(b)} (replaced).` });
+    if (signedIn) await sync.replaceRemote();
+  };
+
+  const cloudNote = signedIn ? ' It is also removed from your cloud copy.' : '';
+  const resetCurrent = async () => {
+    if (currentId && window.confirm(`Reset all ${pack?.manifest.name ?? currentId} progress? This cannot be undone (export first!).${cloudNote}`)) {
+      if (signedIn) await sync.syncNow(); // pick up other devices' changes to the languages we keep
       resetLanguage(currentId);
       reloadFromStorage();
       setMsg({ ok: true, text: 'Language progress reset.' });
+      if (signedIn) await sync.replaceRemote();
     }
   };
-  const resetEverything = () => {
-    if (window.confirm('Reset EVERYTHING (all languages and settings)? This cannot be undone.')) {
+  const resetEverything = async () => {
+    if (window.confirm(`Reset EVERYTHING (all languages and settings)? This cannot be undone.${cloudNote}`)) {
       resetAll();
       reloadFromStorage();
       setMsg({ ok: true, text: 'Everything reset.' });
+      if (signedIn) await sync.replaceRemote();
     }
   };
 
@@ -55,6 +87,8 @@ export function SettingsScreen() {
     <div className="stack settings">
       <h1>Settings</h1>
       {msg && <div className={`card ${msg.ok ? 'notice' : 'error'}`} role="status">{msg.text}</div>}
+
+      {sync.enabled && <AccountSection />}
 
       <section className="card stack">
         <h2 className="h3">Frequency maxxing</h2>
@@ -104,8 +138,19 @@ export function SettingsScreen() {
         <button type="button" className="btn block" onClick={() => fileRef.current?.click()}>⬆ Import progress (JSON)</button>
         <input ref={fileRef} type="file" accept="application/json,.json" hidden
           onChange={(e) => { const f = e.target.files?.[0]; if (f) void importProgress(f); e.target.value = ''; }} />
-        {currentId && <button type="button" className="btn block danger" onClick={resetCurrent}>Reset {pack?.manifest.name ?? currentId} progress</button>}
-        <button type="button" className="btn block danger" onClick={resetEverything}>Reset everything</button>
+        {pendingImport && (
+          <div className="card notice stack-sm" role="group" aria-label="Import options">
+            <p className="small"><b>{pendingImport.name}</b>: progress for {langsOf(pendingImport.backup)}{pendingImport.backup.exportedAt && `, exported ${pendingImport.backup.exportedAt.slice(0, 10)}`}.</p>
+            <p className="small muted"><b>Merge</b> keeps everything from both (newest review per word wins). <b>Replace</b> discards your current progress.</p>
+            <div className="row-gap">
+              <button type="button" className="btn primary" onClick={importMerge}>Merge</button>
+              <button type="button" className="btn danger" onClick={() => void importReplace()}>Replace</button>
+              <button type="button" className="link-btn" onClick={() => setPendingImport(null)}>Cancel</button>
+            </div>
+          </div>
+        )}
+        {currentId && <button type="button" className="btn block danger" onClick={() => void resetCurrent()}>Reset {pack?.manifest.name ?? currentId} progress</button>}
+        <button type="button" className="btn block danger" onClick={() => void resetEverything()}>Reset everything</button>
       </section>
 
       <section className="card stack about">
@@ -132,5 +177,72 @@ export function SettingsScreen() {
         <p className="small muted">{index?.packs.length ?? 0} language packs installed. <a href={href('pick')}>Switch language</a></p>
       </section>
     </div>
+  );
+}
+
+const STATUS_TEXT: Record<string, string> = {
+  idle: 'Not synced yet', syncing: 'Syncing…', synced: 'Synced', offline: 'Offline: changes will sync when you are back online', error: 'Sync error',
+};
+
+function formatTime(ms: number | null): string {
+  if (!ms) return 'never';
+  const d = new Date(ms);
+  const sameDay = d.toDateString() === new Date().toDateString();
+  return sameDay ? d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' }) : d.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
+}
+
+/** Settings → Account (only rendered when public/config.json enables cloud sync). */
+function AccountSection() {
+  const sync = useSync();
+  const [email, setEmail] = useState('');
+  const [code, setCode] = useState('');
+  const [sent, setSent] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const run = async (fn: () => Promise<unknown>) => { setBusy(true); try { await fn(); } finally { setBusy(false); } };
+
+  return (
+    <section className="card stack account" aria-labelledby="account-h">
+      <h2 className="h3" id="account-h">Account &amp; sync</h2>
+      {sync.authMessage && <p className={`small ${sync.authMessage.ok ? 'ok' : 'bad'}`} role="status">{sync.authMessage.text}</p>}
+      {!sync.ready ? (
+        <p className="muted small">Loading…</p>
+      ) : sync.email ? (
+        <>
+          <p>Signed in as <b>{sync.email}</b></p>
+          <p className="small">
+            <span className={sync.state.status === 'error' ? 'bad' : sync.state.status === 'synced' ? 'ok' : 'muted'}>{STATUS_TEXT[sync.state.status] ?? sync.state.status}</span>
+            {' · '}last sync: {formatTime(sync.state.lastSyncAt)}
+          </p>
+          {sync.state.error && <p className="small bad">{sync.state.error}</p>}
+          <div className="row-gap">
+            <button type="button" className="btn primary" disabled={busy || sync.state.status === 'syncing'} onClick={() => void run(sync.syncNow)}>Sync now</button>
+            <button type="button" className="btn" disabled={busy} onClick={() => void run(sync.signOut)}>Sign out</button>
+          </div>
+          <p className="muted small">Progress is stored on this device first and synced to your account when online. Signing out keeps it on this device.</p>
+        </>
+      ) : (
+        <>
+          <p className="muted small">Optional: sign in to sync progress between your devices. Everything keeps working offline without an account.</p>
+          <form className="stack-sm" onSubmit={(e) => { e.preventDefault(); if (email.trim()) void run(async () => { setSent(await sync.sendMagicLink(email)); }); }}>
+            <label className="field">
+              <span>Email</span>
+              <input type="email" autoComplete="email" inputMode="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" />
+            </label>
+            <button type="submit" className="btn primary block" disabled={busy || !email.trim()}>Send magic link</button>
+          </form>
+          {sent && (
+            <form className="stack-sm" onSubmit={(e) => { e.preventDefault(); if (code.trim()) void run(() => sync.verifyCode(email, code)); }}>
+              <label className="field">
+                <span>Or enter the code from the email <small className="muted">(handy for the installed app on iPhone)</small></span>
+                <input type="text" inputMode="numeric" autoComplete="one-time-code" value={code} onChange={(e) => setCode(e.target.value)} placeholder="123456" />
+              </label>
+              <button type="submit" className="btn block" disabled={busy || !code.trim()}>Verify code</button>
+            </form>
+          )}
+          <p className="divider-or">or</p>
+          <button type="button" className="btn block" disabled={busy} onClick={() => void run(sync.signInWithGoogle)}>Continue with Google</button>
+        </>
+      )}
+    </section>
   );
 }

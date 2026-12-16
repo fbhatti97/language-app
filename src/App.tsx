@@ -9,6 +9,7 @@ import { GrammarList, GrammarDetail } from './screens/Grammar';
 import { Context } from './screens/Context';
 import { Speak } from './screens/Speak';
 import { SettingsScreen } from './screens/Settings';
+import { useSync } from './sync';
 
 const TABS = [
   { path: '', icon: '🏠', label: 'Today' },
@@ -17,6 +18,27 @@ const TABS = [
   { path: 'context', icon: '📺', label: 'Context' },
   { path: 'speak', icon: '🗣️', label: 'Speak' },
 ];
+
+const BADGE: Record<string, { icon: string; label: string; cls: string }> = {
+  idle: { icon: '☁︎', label: 'Sync idle', cls: '' },
+  syncing: { icon: '⟳', label: 'Syncing…', cls: 'syncing' },
+  synced: { icon: '✓', label: 'Synced', cls: 'ok' },
+  offline: { icon: '⚡', label: 'Offline: changes will sync later', cls: 'warn' },
+  error: { icon: '!', label: 'Sync error', cls: 'bad' },
+};
+
+/** Small cloud-sync status indicator; renders nothing when sync is off or signed out. */
+function SyncBadge() {
+  const { enabled, email, state } = useSync();
+  if (!enabled || !email) return null;
+  const b = BADGE[state.status] ?? BADGE.idle;
+  const title = state.error ? `${b.label}: ${state.error}` : b.label;
+  return (
+    <a className={`sync-badge ${b.cls}`} href={href('settings')} title={title} aria-label={title} role="status">
+      <span aria-hidden="true">☁︎</span><span aria-hidden="true" className="sync-badge-state">{b.icon}</span>
+    </a>
+  );
+}
 
 function Header() {
   const { index, currentId, setCurrent } = useApp();
@@ -49,6 +71,7 @@ function Header() {
             )}
           </div>
         )}
+        <SyncBadge />
         <a className="icon-btn" href={href('settings')} aria-label="Settings">⚙️</a>
       </div>
     </header>

@@ -7,7 +7,8 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const TEMPLATE = join(dirname(fileURLToPath(import.meta.url)), 'sw-template.js');
-const SKIP = new Set(['sw.js']);
+// .nojekyll is a GitHub Pages marker, not an app file.
+const SKIP = new Set(['sw.js', '.nojekyll']);
 
 export function listFiles(dir, base = dir) {
   const out = [];

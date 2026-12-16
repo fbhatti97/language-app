@@ -1,7 +1,9 @@
 // Optional dev smoke test (not part of `npm test`): serves dist/ under a
 // GitHub-Pages-like subpath (/lingo/), drives headless Chrome over CDP,
 // visits every screen and fails on console errors / uncaught exceptions.
-// Usage: npm run build && node scripts/smoke.mjs [--shots <dir>]
+// Usage: npm run build && node scripts/smoke.mjs [--shots <dir>] [--dummy-config]
+//   --dummy-config serves a fake (non-empty) config.json so the cloud-sync UI
+//   renders; Supabase calls then fail (example.supabase.co), which must not crash.
 import { createServer } from 'node:http';
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { spawn } from 'node:child_process';
@@ -13,12 +15,16 @@ const DIST = resolve(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const shotsIdx = process.argv.indexOf('--shots');
 const SHOTS = shotsIdx > 0 ? resolve(process.argv[shotsIdx + 1]) : null;
 const CHROME = process.env.CHROME ?? 'google-chrome';
+const DUMMY = process.argv.includes('--dummy-config');
+const fakeJwt = (p) => [{ alg: 'HS256', typ: 'JWT' }, p].map((o) => Buffer.from(JSON.stringify(o)).toString('base64url')).join('.') + '.c2ln';
+const DUMMY_CONFIG = JSON.stringify({ supabaseUrl: 'https://example.supabase.co', supabaseAnonKey: fakeJwt({ iss: 'supabase', ref: 'example', role: 'anon' }) });
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' };
 
 const server = createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
   if (!url.pathname.startsWith('/lingo/')) { res.writeHead(404); return res.end('outside subpath: ' + url.pathname); }
   let p = decodeURIComponent(url.pathname.slice('/lingo/'.length)) || 'index.html';
+  if (DUMMY && p === 'config.json') { res.writeHead(200, { 'content-type': 'application/json' }); return res.end(DUMMY_CONFIG); }
   try {
     const body = await readFile(join(DIST, p));
     res.writeHead(200, { 'content-type': TYPES[extname(p)] ?? 'application/octet-stream' });
@@ -151,6 +157,25 @@ try {
   await go('#/settings');
   await waitFor(`document.body.innerText.includes('Export progress')`);
   check((await text()).includes('@busterlanguages'), 'about credits @busterlanguages');
+  if (!DUMMY) {
+    await sleep(500);
+    t = await text();
+    check(!t.includes('Account') && !t.includes('magic link') && !t.includes('Google'), 'empty config.json: no sign-in UI');
+    check(!(await evaluate(`!!document.querySelector('.sync-badge')`)), 'empty config.json: no sync badge');
+  } else {
+    await waitFor(`document.body.innerText.includes('Send magic link')`);
+    t = await text();
+    check(t.includes('Account & sync') && t.includes('Continue with Google'), 'dummy config: Account section renders');
+    await evaluate(`(() => { const i = document.querySelector('input[type=email]'); const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set; set.call(i, 'test@example.com'); i.dispatchEvent(new Event('input', { bubbles: true })); })()`);
+    await click('Send magic link');
+    await waitFor(`document.body.innerText.includes('Could not send the link')`, 15000);
+    check(true, 'dummy config: failed magic-link request shows an error, no crash');
+    await snap('settings-account');
+    // PKCE callback: ?code= is consumed and stripped; failure is reported, hash routing intact.
+    await send('Page.navigate', { url: BASE + '?code=not-a-real-code#/settings' });
+    await waitFor(`document.body.innerText.includes('Sign-in failed')`, 15000);
+    check(await evaluate(`location.search === '' && location.hash === '#/settings'`), 'auth callback ?code= stripped from the URL, route kept');
+  }
   await snap('settings');
 
   // Switch to Spanish (no script gating).
@@ -191,6 +216,6 @@ try {
 }
 
 // Failed network requests while deliberately offline are expected noise.
-const real = problems.filter((p) => !/favicon|ERR_INTERNET_DISCONNECTED/.test(p));
+const real = problems.filter((p) => !/favicon|ERR_INTERNET_DISCONNECTED/.test(p) && !(DUMMY && /example\.supabase\.co|ERR_NAME_NOT_RESOLVED|Failed to fetch|cloud sync/i.test(p)));
 if (real.length) { console.error('✖ smoke test problems:\n' + real.map((p) => '  - ' + p).join('\n')); process.exit(1); }
 console.log('✔ smoke test passed with no console errors');

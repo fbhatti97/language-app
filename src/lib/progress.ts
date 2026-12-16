@@ -12,7 +12,7 @@ export interface DayLog {
 }
 
 export interface LanguageProgress {
-  version: 1;
+  version: 2;
   langId: string;
   startedOn: DayKey | null; // day 1 of the journey = first study day
   studyDays: DayKey[]; // sorted, unique
@@ -22,8 +22,17 @@ export interface LanguageProgress {
   scriptLessonsDone: Record<string, DayKey>;
   scriptsSkipped: boolean;
   favourites: string[];
-  speaking: Record<string, { grade: SpeakGrade; day: DayKey }>;
+  speaking: Record<string, SpeakRecord>;
+  /**
+   * Sync bookkeeping (v2): epoch-ms of the last local add/remove of a set-like
+   * entry, keyed "fav:<id>", "grammar:<id>", "script:<id>", "scriptsSkipped".
+   * Lets a removal (unfavourite, mark unread) win over an older add on another
+   * device instead of being resurrected by the union merge.
+   */
+  edits: Record<string, number>;
 }
+
+export interface SpeakRecord { grade: SpeakGrade; day: DayKey; at?: number }
 
 export type SpeakGrade = 'nailed' | 'close' | 'missed';
 export type CardDirection = 'forward' | 'reverse' | 'mixed';
@@ -45,8 +54,8 @@ export const DEFAULT_SETTINGS: Settings = {
 
 export function emptyProgress(langId: string): LanguageProgress {
   return {
-    version: 1, langId, startedOn: null, studyDays: [], cards: {}, log: {}, grammarRead: {},
-    scriptLessonsDone: {}, scriptsSkipped: false, favourites: [], speaking: {},
+    version: 2, langId, startedOn: null, studyDays: [], cards: {}, log: {}, grammarRead: {},
+    scriptLessonsDone: {}, scriptsSkipped: false, favourites: [], speaking: {}, edits: {},
   };
 }
 
@@ -81,6 +90,7 @@ function validCard(id: string, c: unknown): string | null {
   if (!isNum(c.reps) || !isNum(c.lapses)) return `card ${id}: bad reps/lapses`;
   if (!isDayKey(c.due) || !isDayKey(c.introduced)) return `card ${id}: bad dates`;
   if (c.lastReviewed !== null && !isDayKey(c.lastReviewed)) return `card ${id}: bad lastReviewed`;
+  if (c.updatedAt !== undefined && !isNum(c.updatedAt)) return `card ${id}: bad updatedAt`;
   return null;
 }
 
@@ -88,7 +98,7 @@ function validCard(id: string, c: unknown): string | null {
 export function validateProgress(p: unknown, langId?: string): string[] {
   const errs: string[] = [];
   if (!isObj(p)) return ['progress is not an object'];
-  if (p.version !== 1) errs.push('unsupported progress version');
+  if (p.version !== 1 && p.version !== 2) errs.push('unsupported progress version');
   if (typeof p.langId !== 'string' || (langId !== undefined && p.langId !== langId)) errs.push('langId mismatch');
   if (p.startedOn !== null && !isDayKey(p.startedOn)) errs.push('bad startedOn');
   if (!Array.isArray(p.studyDays) || !p.studyDays.every(isDayKey)) errs.push('bad studyDays');
@@ -101,7 +111,35 @@ export function validateProgress(p: unknown, langId?: string): string[] {
   for (const k of ['grammarRead', 'scriptLessonsDone', 'speaking'] as const) if (!isObj(p[k])) errs.push(`bad ${k}`);
   if (typeof p.scriptsSkipped !== 'boolean') errs.push('bad scriptsSkipped');
   if (!Array.isArray(p.favourites) || !p.favourites.every((f) => typeof f === 'string')) errs.push('bad favourites');
+  if (p.edits !== undefined && (!isObj(p.edits) || !Object.values(p.edits).every(isNum))) errs.push('bad edits');
   return errs;
+}
+
+/** Midnight UTC of a day key, in epoch ms: the best timestamp we can derive for v1 data. */
+export function dayToMs(day: DayKey): number {
+  const [y, m, d] = day.split('-').map(Number);
+  return Date.UTC(y, m - 1, d);
+}
+
+/**
+ * Upgrade a *validated* v1/v2 progress object to v2: every card gets an
+ * `updatedAt` (derived from lastReviewed/introduced for old data), `edits`
+ * exists, studyDays/favourites are sorted + unique. Idempotent.
+ */
+export function migrateProgress(raw: LanguageProgress | (Omit<LanguageProgress, 'version' | 'edits'> & { version: 1; edits?: Record<string, number> })): LanguageProgress {
+  const base = { ...emptyProgress(raw.langId), ...raw } as LanguageProgress;
+  const cards: Record<string, CardState> = {};
+  for (const [id, c] of Object.entries(base.cards)) {
+    cards[id] = typeof c.updatedAt === 'number' ? c : { ...c, updatedAt: dayToMs(c.lastReviewed ?? c.introduced) };
+  }
+  return {
+    ...base,
+    version: 2,
+    cards,
+    studyDays: [...new Set(base.studyDays)].sort(),
+    favourites: [...new Set(base.favourites)].sort(),
+    edits: { ...(base.edits ?? {}) },
+  };
 }
 
 export function sanitizeSettings(s: unknown): Settings {
@@ -122,12 +160,14 @@ export interface Backup {
   backupVersion: 1;
   exportedAt: string;
   settings: Settings;
+  /** epoch ms of the last settings change (absent in older backups) */
+  settingsUpdatedAt?: number;
   current: string | null;
   progress: Record<string, LanguageProgress>;
 }
 
-export function makeBackup(settings: Settings, current: string | null, progress: Record<string, LanguageProgress>, now = new Date()): Backup {
-  return { app: 'lingo', backupVersion: 1, exportedAt: now.toISOString(), settings, current, progress };
+export function makeBackup(settings: Settings, current: string | null, progress: Record<string, LanguageProgress>, now = new Date(), settingsUpdatedAt?: number): Backup {
+  return { app: 'lingo', backupVersion: 1, exportedAt: now.toISOString(), settings, settingsUpdatedAt, current, progress };
 }
 
 export type ParseResult = { ok: true; backup: Backup } | { ok: false; error: string };
@@ -143,13 +183,19 @@ export function parseBackup(text: string): ParseResult {
     const errs = validateProgress(p, lang);
     if (errs.length) return { ok: false, error: `Progress for "${lang}" is invalid: ${errs.join('; ')}` };
   }
-  if (data.current !== null && typeof data.current !== 'string') return { ok: false, error: 'Invalid current language.' };
+  if (data.current !== undefined && data.current !== null && typeof data.current !== 'string') return { ok: false, error: 'Invalid current language.' };
+  const exportedAt = typeof data.exportedAt === 'string' ? data.exportedAt : '';
+  const exportedMs = Date.parse(exportedAt);
+  const progress: Record<string, LanguageProgress> = {};
+  for (const [lang, p] of Object.entries(data.progress)) progress[lang] = migrateProgress(p as LanguageProgress);
   return {
     ok: true,
     backup: {
-      app: 'lingo', backupVersion: 1, exportedAt: typeof data.exportedAt === 'string' ? data.exportedAt : '',
-      settings: sanitizeSettings(data.settings), current: (data.current as string | null) ?? null,
-      progress: data.progress as Record<string, LanguageProgress>,
+      app: 'lingo', backupVersion: 1, exportedAt,
+      settings: sanitizeSettings(data.settings),
+      settingsUpdatedAt: isNum(data.settingsUpdatedAt) ? data.settingsUpdatedAt : Number.isFinite(exportedMs) ? exportedMs : 0,
+      current: (data.current as string | null | undefined) ?? null,
+      progress,
     },
   };
 }
@@ -159,6 +205,7 @@ export function parseBackup(text: string): ParseResult {
 const PREFIX = 'lingo:v1:';
 const KEY_SETTINGS = `${PREFIX}settings`;
 const KEY_CURRENT = `${PREFIX}current`;
+const KEY_SETTINGS_AT = `${PREFIX}settingsUpdatedAt`;
 const progressKey = (id: string) => `${PREFIX}progress:${id}`;
 
 function storage(): Storage | null {
@@ -172,7 +219,15 @@ function readJson(key: string): unknown {
 }
 
 export function loadSettings(): Settings { return sanitizeSettings(readJson(KEY_SETTINGS)); }
-export function saveSettings(s: Settings) { storage()?.setItem(KEY_SETTINGS, JSON.stringify(s)); }
+/** Save settings; `at` = when they were changed (epoch ms), used by the sync merge. */
+export function saveSettings(s: Settings, at: number = Date.now()) {
+  storage()?.setItem(KEY_SETTINGS, JSON.stringify(s));
+  storage()?.setItem(KEY_SETTINGS_AT, String(at));
+}
+export function loadSettingsUpdatedAt(): number {
+  const n = Number(storage()?.getItem(KEY_SETTINGS_AT) ?? 0);
+  return Number.isFinite(n) ? n : 0;
+}
 export function loadCurrent(): string | null { return storage()?.getItem(KEY_CURRENT) ?? null; }
 export function saveCurrent(id: string | null) {
   if (id) storage()?.setItem(KEY_CURRENT, id); else storage()?.removeItem(KEY_CURRENT);
@@ -181,7 +236,7 @@ export function saveCurrent(id: string | null) {
 export function loadProgress(langId: string): LanguageProgress {
   const p = readJson(progressKey(langId));
   if (p !== undefined && validateProgress(p, langId).length === 0) {
-    return { ...emptyProgress(langId), ...(p as LanguageProgress) };
+    return migrateProgress(p as LanguageProgress);
   }
   return emptyProgress(langId);
 }
@@ -204,7 +259,7 @@ export function loadAllProgress(): Record<string, LanguageProgress> {
 
 export function restoreBackup(b: Backup) {
   resetAll();
-  saveSettings(b.settings);
+  saveSettings(b.settings, Date.now());
   saveCurrent(b.current);
   for (const p of Object.values(b.progress)) saveProgress(p);
 }

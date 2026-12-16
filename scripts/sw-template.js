@@ -31,6 +31,12 @@ self.addEventListener('fetch', (event) => {
     );
     return;
   }
+  // config.json (cloud-sync settings) is network-first so a changed key
+  // arrives without a rebuild; the precached copy keeps the app booting offline.
+  if (url.href === new URL('config.json', self.registration.scope).href) {
+    event.respondWith(networkFirst(req));
+    return;
+  }
   event.respondWith(
     caches.match(req, { ignoreSearch: true }).then((hit) => hit || fetch(req).then((res) => {
       if (res.ok && res.type === 'basic') {
@@ -41,3 +47,18 @@ self.addEventListener('fetch', (event) => {
     }))
   );
 });
+
+function networkFirst(req) {
+  const cached = () => caches.match(req, { ignoreSearch: true }).then((hit) => hit || Response.error());
+  const network = fetch(req).then((res) => {
+    if (res.ok) {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(req, copy));
+      return res;
+    }
+    return cached();
+  });
+  // Slow/lying networks: fall back to the cache after 4 s.
+  const timeout = new Promise((resolve) => setTimeout(resolve, 4000)).then(cached);
+  return Promise.race([network.catch(cached), timeout]);
+}

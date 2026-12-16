@@ -247,3 +247,15 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 1rem 0; }
 
 :focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
 @media (min-width: 700px) { .main { padding: 20px 16px 32px; } }
+
+/* cloud sync */
+.sync-badge { display: inline-flex; align-items: center; justify-content: center; gap: 1px; min-width: 44px; min-height: 44px; border-radius: 12px; text-decoration: none; color: var(--muted); font-size: 0.95rem; }
+.sync-badge .sync-badge-state { font-size: 0.75rem; font-weight: 800; }
+.sync-badge.ok { color: var(--ok); }
+.sync-badge.warn { color: var(--warn); }
+.sync-badge.bad { color: var(--bad); }
+.sync-badge.syncing .sync-badge-state { display: inline-block; animation: lingo-spin 1s linear infinite; }
+@keyframes lingo-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .sync-badge.syncing .sync-badge-state { animation: none; } }
+.field input[type='email'], .field input[type='text'] { min-height: 44px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; }
+.divider-or { text-align: center; color: var(--muted); font-size: 0.85rem; }

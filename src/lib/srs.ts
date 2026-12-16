@@ -28,6 +28,8 @@ export interface CardState {
   due: DayKey;
   introduced: DayKey;
   lastReviewed: DayKey | null;
+  /** epoch ms of the last local change (intro/review); set by the app, used by sync merge */
+  updatedAt?: number;
 }
 
 export const DEFAULT_EASE = 2.5;
