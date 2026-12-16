@@ -68,9 +68,15 @@ export function validatePack(dir, folderName) {
   return { entry, errors };
 }
 
-/** Scan a packs directory. Returns { index, errors } where errors is { [folder]: string[] }. */
+/**
+ * Scan a packs directory. Returns { index, errors } where errors is { [folder]: string[] }.
+ * @param {string} [packsDir]
+ * @returns {{ index: { generated: string, packs: any[] }, errors: Record<string, string[]> }}
+ */
 export function scanPacks(packsDir = DEFAULT_PACKS_DIR) {
+  /** @type {any[]} */
   const packs = [];
+  /** @type {Record<string, string[]>} */
   const errors = {};
   if (!existsSync(packsDir)) return { index: { generated: new Date().toISOString(), packs }, errors: { '.': [`packs directory not found: ${packsDir}`] } };
   const folders = readdirSync(packsDir)

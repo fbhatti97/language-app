@@ -93,3 +93,19 @@ describe('similarity + voices', () => {
     expect(pickVoice(voices, 'ja-JP')).toBeNull();
   });
 });
+
+import { buildQuiz } from '../src/lib/quiz';
+describe('script quiz', () => {
+  it('builds one question per item with unique choices including the answer', () => {
+    const items = [{ symbol: 'あ', roman: 'a' }, { symbol: 'い', roman: 'i' }];
+    const pool = [...items, { symbol: 'う', roman: 'u' }, { symbol: 'え', roman: 'e' }, { symbol: 'お', roman: 'o' }];
+    const q = buildQuiz(items, pool);
+    expect(q).toHaveLength(2);
+    for (const x of q) {
+      expect(x.choices).toHaveLength(4);
+      expect(new Set(x.choices).size).toBe(4);
+      expect(x.choices).toContain(x.answer);
+    }
+    expect(buildQuiz([{ symbol: '一', roman: 'ichi' }], [{ symbol: '一', roman: 'ichi' }])[0].choices).toEqual(['ichi']);
+  });
+});
