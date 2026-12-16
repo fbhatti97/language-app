@@ -6,7 +6,12 @@
   "requires": [
    "es-hola",
    "es-llamar"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/ef3822ed0728.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s02",
@@ -16,7 +21,12 @@
    "es-querer",
    "es-aprender",
    "es-español"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/e31171a776e6.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s03",
@@ -25,7 +35,12 @@
   "requires": [
    "es-no",
    "es-entender"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/051e73d47965.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s04",
@@ -35,7 +50,12 @@
    "es-dónde",
    "es-estar",
    "es-baño"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/c0f6ddf5b49d.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s05",
@@ -44,7 +64,12 @@
   "requires": [
    "es-tener",
    "es-hambre"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/85ff82a5dc35.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s06",
@@ -53,7 +78,12 @@
   "requires": [
    "es-un",
    "es-favor"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/5d9c9af8ca29.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s07",
@@ -61,7 +91,12 @@
   "target": "¿Cuánto cuesta?",
   "requires": [
    "es-cuánto"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/18aa5647f26e.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s08",
@@ -70,7 +105,12 @@
   "requires": [
    "es-vivir",
    "es-en"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/6e9764e3c47e.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s09",
@@ -81,7 +121,12 @@
    "es-hacer",
    "es-mucho",
    "es-calor"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/9f1f6ef8dc63.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s10",
@@ -91,7 +136,12 @@
    "es-no",
    "es-tener",
    "es-tiempo"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/687a019ebe3e.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s11",
@@ -101,7 +151,12 @@
    "es-ayer",
    "es-ir",
    "es-playa"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/9f3f21e99492.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s12",
@@ -110,7 +165,12 @@
   "requires": [
    "es-me",
    "es-gustar"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/d9178b063121.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s13",
@@ -121,7 +181,12 @@
    "es-hacer",
    "es-fin",
    "es-semana"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/9e7a508eeeb0.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s14",
@@ -130,7 +195,12 @@
   "requires": [
    "es-mucho",
    "es-gracias"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/0a330a4c51e9.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s15",
@@ -138,7 +208,12 @@
   "target": "Estoy cansado.",
   "requires": [
    "es-estar"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/ad145d653cd7.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s16",
@@ -148,7 +223,12 @@
    "es-mañana",
    "es-ir",
    "es-estudiar"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/fa37eea9fd24.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s17",
@@ -158,7 +238,12 @@
    "es-tener",
    "es-dos",
    "es-hermano"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/08b29c8b2a76.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s18",
@@ -168,7 +253,12 @@
    "es-poder",
    "es-pagar",
    "es-con"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/dd1a6d4b0fc7.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s19",
@@ -177,7 +267,12 @@
   "requires": [
    "es-hasta",
    "es-luego"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/c67a724f23ef.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s20",
@@ -187,7 +282,12 @@
    "es-ser",
    "es-bueno",
    "es-idea"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/b6277d401e54.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s21",
@@ -196,7 +296,12 @@
   "requires": [
    "es-necesitar",
    "es-ayuda"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/206a0a8d3865.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "es-s22",
@@ -204,6 +309,11 @@
   "target": "Lo siento.",
   "requires": [
    "es-sentir"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/7aabe3775cd8.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  }
 ]

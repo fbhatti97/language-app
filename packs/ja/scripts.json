@@ -1175,6 +1175,133 @@
        }
       }
      ]
+    },
+    {
+     "id": "kata-extras",
+     "title": "Voiced katakana, small kana and the long bar ー",
+     "explanation": "The same rules as hiragana, in angular shapes: ゛ voices a sound (カ→ガ, サ→ザ, タ→ダ, ハ→バ) and ゜ turns ハ→パ. Small ャュョ fuse with the kana before them (キャ = kya). Small ッ is a short pause before a doubled consonant (カップ = kappu). The bar ー holds the vowel before it longer (コーヒー = koohii); it is everywhere in loanwords. Katakana also adds combinations for foreign sounds, such as ファ (fa), ティ (ti) and ウィ (wi).",
+     "items": [
+      {
+       "symbol": "ガ",
+       "roman": "ga",
+       "hint": "カ + ゛ (voiced)",
+       "example": {
+        "text": "ガソリン",
+        "roman": "gasorin",
+        "gloss": "petrol"
+       }
+      },
+      {
+       "symbol": "ザ",
+       "roman": "za",
+       "hint": "サ + ゛",
+       "example": {
+        "text": "ピザ",
+        "roman": "piza",
+        "gloss": "pizza"
+       }
+      },
+      {
+       "symbol": "ダ",
+       "roman": "da",
+       "hint": "タ + ゛",
+       "example": {
+        "text": "サラダ",
+        "roman": "sarada",
+        "gloss": "salad"
+       }
+      },
+      {
+       "symbol": "バ",
+       "roman": "ba",
+       "hint": "ハ + ゛",
+       "example": {
+        "text": "バス",
+        "roman": "basu",
+        "gloss": "bus"
+       }
+      },
+      {
+       "symbol": "パ",
+       "roman": "pa",
+       "hint": "ハ + ゜ (little circle)",
+       "example": {
+        "text": "パン",
+        "roman": "pan",
+        "gloss": "bread"
+       }
+      },
+      {
+       "symbol": "キャ",
+       "roman": "kya",
+       "hint": "キ + small ャ, one beat",
+       "example": {
+        "text": "キャンプ",
+        "roman": "kyanpu",
+        "gloss": "camping"
+       }
+      },
+      {
+       "symbol": "シャ",
+       "roman": "sha",
+       "hint": "シ + small ャ",
+       "example": {
+        "text": "シャワー",
+        "roman": "shawaa",
+        "gloss": "shower"
+       }
+      },
+      {
+       "symbol": "ジョ",
+       "roman": "jo",
+       "hint": "ジ + small ョ",
+       "example": {
+        "text": "ジュース",
+        "roman": "juusu",
+        "gloss": "juice"
+       }
+      },
+      {
+       "symbol": "ッ",
+       "roman": "(double)",
+       "hint": "Small ツ: pause, then double the next consonant",
+       "example": {
+        "text": "カップ",
+        "roman": "kappu",
+        "gloss": "cup"
+       }
+      },
+      {
+       "symbol": "ー",
+       "roman": "(long)",
+       "hint": "Long-vowel bar: hold the vowel before it",
+       "example": {
+        "text": "コーヒー",
+        "roman": "koohii",
+        "gloss": "coffee"
+       }
+      },
+      {
+       "symbol": "ファ",
+       "roman": "fa",
+       "hint": "フ + small ァ (foreign sounds)",
+       "example": {
+        "text": "ソファー",
+        "roman": "sofaa",
+        "gloss": "sofa"
+       }
+      },
+      {
+       "symbol": "ティ",
+       "roman": "ti",
+       "hint": "テ + small ィ (foreign sounds)",
+       "example": {
+        "text": "パーティー",
+        "roman": "paatii",
+        "gloss": "party"
+       }
+      }
+     ]
     }
    ]
   }

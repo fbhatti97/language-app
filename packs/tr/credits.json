@@ -1,5 +1,104 @@
 [
  {
+  "id": "ll-toprakm-cc-by-4-0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by ToprakM",
+  "author": "ToprakM",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_ToprakM",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 159
+ },
+ {
+  "id": "tts-supertonic3-m1",
+  "kind": "tts",
+  "title": "Supertonic-3 text-to-speech, voice M1",
+  "author": "Supertone Inc. (model); generated locally by Lingo",
+  "license": "OpenRAIL-M",
+  "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+  "url": "https://huggingface.co/Supertone/supertonic-3",
+  "note": "Synthetic voice, not a native speaker. Used where no open native recording was found.",
+  "count": 509
+ },
+ {
+  "id": "ll-toprakm-cc-by-sa-4-0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by ToprakM",
+  "author": "ToprakM",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_ToprakM",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 153
+ },
+ {
+  "id": "ll-veravi95-cc0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by Veravi95",
+  "author": "Veravi95",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_Veravi95",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 40
+ },
+ {
+  "id": "ll-kurmanbek-cc0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by Kurmanbek",
+  "author": "Kurmanbek",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_Kurmanbek",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 1
+ },
+ {
+  "id": "ll-toprakm-cc0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by ToprakM",
+  "author": "ToprakM",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_ToprakM",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 15
+ },
+ {
+  "id": "ll-mustafacavlak-cc-by-sa-4-0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by MustafaCavlak",
+  "author": "MustafaCavlak",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_MustafaCavlak",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 7
+ },
+ {
+  "id": "ll-mustafacavlak-cc-by-4-0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by MustafaCavlak",
+  "author": "MustafaCavlak",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_MustafaCavlak",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 1
+ },
+ {
+  "id": "ll-usuyus-cc-by-4-0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by UsuYus",
+  "author": "UsuYus",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_UsuYus",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 1
+ },
+ {
   "id": "data-frequencywords",
   "kind": "data",
   "title": "FrequencyWords (OpenSubtitles 2016)",

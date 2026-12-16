@@ -8,10 +8,15 @@
   "freqRank": 1,
   "example": {
    "text": "Soy de Australia.",
-   "translation": "I'm from Australia."
+   "translation": "I'm from Australia.",
+   "audio": {
+    "src": "audio/x/82b2101f004e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/45f552bd0f.mp3",
+   "src": "audio/w/05aab76fbf13.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-de.wav"
@@ -26,10 +31,15 @@
   "freqRank": 2,
   "example": {
    "text": "Creo que es verdad.",
-   "translation": "I think that it's true."
+   "translation": "I think that it's true.",
+   "audio": {
+    "src": "audio/x/97949a954ea5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/59c9c704f3.mp3",
+   "src": "audio/w/46db74796344.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-que.wav"
@@ -44,10 +54,15 @@
   "freqRank": 3,
   "example": {
    "text": "No entiendo.",
-   "translation": "I don't understand."
+   "translation": "I don't understand.",
+   "audio": {
+    "src": "audio/x/7e0402bc9cb8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/6ecdf1c4bd.mp3",
+   "src": "audio/w/b58dbe80bca4.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-no.wav"
@@ -62,10 +77,15 @@
   "freqRank": 4,
   "example": {
    "text": "Voy a la playa.",
-   "translation": "I'm going to the beach."
+   "translation": "I'm going to the beach.",
+   "audio": {
+    "src": "audio/x/3260ad73095a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/72248c14a0.mp3",
+   "src": "audio/w/ace52b4693bd.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-a.wav"
@@ -80,10 +100,15 @@
   "freqRank": 6,
   "example": {
    "text": "El café está caliente.",
-   "translation": "The coffee is hot."
+   "translation": "The coffee is hot.",
+   "audio": {
+    "src": "audio/x/9dda14d588c0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/ec97795e81.mp3",
+   "src": "audio/w/cb9187c00341.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-el.wav"
@@ -98,10 +123,15 @@
   "freqRank": 5,
   "example": {
    "text": "La casa es grande.",
-   "translation": "The house is big."
+   "translation": "The house is big.",
+   "audio": {
+    "src": "audio/x/ab1b62c6e460.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/81073423df.mp3",
+   "src": "audio/w/453b541d267f.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-la.wav"
@@ -116,10 +146,15 @@
   "freqRank": 7,
   "example": {
    "text": "Tengo un perro y un gato.",
-   "translation": "I have a dog and a cat."
+   "translation": "I have a dog and a cat.",
+   "audio": {
+    "src": "audio/x/c5d0fb08e151.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/5ffc7c7c3f.mp3",
+   "src": "audio/w/057f030a13dc.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-y.wav"
@@ -134,10 +169,15 @@
   "freqRank": 63,
   "example": {
    "text": "Soy estudiante.",
-   "translation": "I'm a student."
+   "translation": "I'm a student.",
+   "audio": {
+    "src": "audio/x/ee2d459649ca.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/437230c212.mp3",
+   "src": "audio/w/563082bb309e.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ser.wav"
@@ -152,10 +192,15 @@
   "freqRank": 9,
   "example": {
    "text": "Vivo en Melbourne.",
-   "translation": "I live in Melbourne."
+   "translation": "I live in Melbourne.",
+   "audio": {
+    "src": "audio/x/16db1feffeba.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/34664ecdac.mp3",
+   "src": "audio/w/8ff3f7092d17.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-en.wav"
@@ -170,10 +215,15 @@
   "freqRank": 11,
   "example": {
    "text": "Tengo un hermano.",
-   "translation": "I have a brother."
+   "translation": "I have a brother.",
+   "audio": {
+    "src": "audio/x/21239d3ef34b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/93cf7c6a31.mp3",
+   "src": "audio/w/2362049f9182.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-un.wav"
@@ -188,10 +238,15 @@
   "freqRank": 15,
   "example": {
    "text": "Quiero una cerveza.",
-   "translation": "I want a beer."
+   "translation": "I want a beer.",
+   "audio": {
+    "src": "audio/x/1ad27e96abca.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/45ef964d37.mp3",
+   "src": "audio/w/dd25060dc99a.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-una.wav"
@@ -206,10 +261,15 @@
   "freqRank": 12,
   "example": {
    "text": "Gracias por todo.",
-   "translation": "Thanks for everything."
+   "translation": "Thanks for everything.",
+   "audio": {
+    "src": "audio/x/80e38480655d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/9a5c58cdcb.mp3",
+   "src": "audio/w/c7708b9d4d68.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-por.wav"
@@ -224,10 +284,15 @@
   "freqRank": 13,
   "example": {
    "text": "¿Qué es esto?",
-   "translation": "What is this?"
+   "translation": "What is this?",
+   "audio": {
+    "src": "audio/x/2f93084f4455.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/62c22f99d5.mp3",
+   "src": "audio/w/f838ec69c78e.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-qu%C3%A9.wav"
@@ -242,10 +307,15 @@
   "freqRank": 14,
   "example": {
    "text": "Me gusta el chocolate.",
-   "translation": "I like chocolate."
+   "translation": "I like chocolate.",
+   "audio": {
+    "src": "audio/x/8ba220c975bd.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/5697c93827.mp3",
+   "src": "audio/w/c3d47171a568.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-me.wav"
@@ -260,10 +330,15 @@
   "freqRank": 17,
   "example": {
    "text": "Se llama Ana.",
-   "translation": "Her name is Ana."
+   "translation": "Her name is Ana.",
+   "audio": {
+    "src": "audio/x/0fa6883b19b2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/9842f6be4a.mp3",
+   "src": "audio/w/5df26fb43326.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-se.wav"
@@ -278,10 +353,15 @@
   "freqRank": 18,
   "example": {
    "text": "Te quiero.",
-   "translation": "I love you."
+   "translation": "I love you.",
+   "audio": {
+    "src": "audio/x/0d7dd7cebee0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/eddc0a177a.mp3",
+   "src": "audio/w/4f745876da75.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-te.wav"
@@ -296,10 +376,15 @@
   "freqRank": 19,
   "example": {
    "text": "Vivo con mis padres.",
-   "translation": "I live with my parents."
+   "translation": "I live with my parents.",
+   "audio": {
+    "src": "audio/x/c7e8affe4629.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/1a8e2e83a8.mp3",
+   "src": "audio/w/496dad3f28be.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-con.wav"
@@ -314,10 +399,15 @@
   "freqRank": 20,
   "example": {
    "text": "Es para ti.",
-   "translation": "It's for you."
+   "translation": "It's for you.",
+   "audio": {
+    "src": "audio/x/d52fe0ad738f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/3eb9047f64.mp3",
+   "src": "audio/w/3d52a0f36a7c.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-para.wav"
@@ -332,10 +422,15 @@
   "freqRank": 131,
   "example": {
    "text": "Estoy cansado.",
-   "translation": "I'm tired."
+   "translation": "I'm tired.",
+   "audio": {
+    "src": "audio/x/7715aba4ac9f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/3706385fa4.mp3",
+   "src": "audio/w/149f9e4d0f95.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-estar.wav"
@@ -350,10 +445,15 @@
   "freqRank": 22,
   "example": {
    "text": "Mi casa es tu casa.",
-   "translation": "My house is your house."
+   "translation": "My house is your house.",
+   "audio": {
+    "src": "audio/x/b7f6388f4d6c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/9612e57c51.mp3",
+   "src": "audio/w/c8b5c98f98a7.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mi.wav"
@@ -368,10 +468,15 @@
   "freqRank": 23,
   "example": {
    "text": "Es caro, pero es bueno.",
-   "translation": "It's expensive, but it's good."
+   "translation": "It's expensive, but it's good.",
+   "audio": {
+    "src": "audio/x/97fb2dfb4bd5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/521fad5714.mp3",
+   "src": "audio/w/6b48c7cc33ab.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-pero.wav"
@@ -386,10 +491,15 @@
   "freqRank": 24,
   "example": {
    "text": "Sí, claro.",
-   "translation": "Yes, of course."
+   "translation": "Yes, of course.",
+   "audio": {
+    "src": "audio/x/2c11a3a50348.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/9b43a56099.mp3",
+   "src": "audio/w/8f4f207aa212.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-s%C3%AD.wav"
@@ -404,10 +514,15 @@
   "freqRank": 25,
   "example": {
    "text": "Si llueve, no voy.",
-   "translation": "If it rains, I'm not going."
+   "translation": "If it rains, I'm not going.",
+   "audio": {
+    "src": "audio/x/c4a5f5c8b906.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/1bf245f795.mp3",
+   "src": "audio/w/b09dc34e1f3b.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-si.wav"
@@ -422,10 +537,15 @@
   "freqRank": 26,
   "example": {
    "text": "Estoy bien, gracias.",
-   "translation": "I'm fine, thanks."
+   "translation": "I'm fine, thanks.",
+   "audio": {
+    "src": "audio/x/b3b80f8a3008.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/a4c706a8cb.mp3",
+   "src": "audio/w/790372e64e98.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-bien.wav"
@@ -440,10 +560,15 @@
   "freqRank": 27,
   "example": {
    "text": "Eso es verdad.",
-   "translation": "That's true."
+   "translation": "That's true.",
+   "audio": {
+    "src": "audio/x/3bf31aa2d453.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/74e3dd0f82.mp3",
+   "src": "audio/w/33908cafe61a.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-eso.wav"
@@ -458,10 +583,15 @@
   "freqRank": 28,
   "example": {
    "text": "Su casa es bonita.",
-   "translation": "Her house is pretty."
+   "translation": "Her house is pretty.",
+   "audio": {
+    "src": "audio/x/c39116eee8e6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/b077da1bcb.mp3",
+   "src": "audio/w/c2c98afa5bf0.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-su.wav"
@@ -476,10 +606,15 @@
   "freqRank": 30,
   "example": {
    "text": "Yo soy Faysal.",
-   "translation": "I'm Faysal."
+   "translation": "I'm Faysal.",
+   "audio": {
+    "src": "audio/x/e14c2a8678c3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/3ace53ae58.mp3",
+   "src": "audio/w/867555636a36.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-yo.wav"
@@ -494,10 +629,15 @@
   "freqRank": 32,
   "example": {
    "text": "Habla como un niño.",
-   "translation": "He talks like a child."
+   "translation": "He talks like a child.",
+   "audio": {
+    "src": "audio/x/ee593d0bb2ae.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/c6adb96b11.mp3",
+   "src": "audio/w/7551dbf5c789.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-como.wav"
@@ -512,10 +652,15 @@
   "freqRank": 33,
   "example": {
    "text": "Vivo aquí.",
-   "translation": "I live here."
+   "translation": "I live here.",
+   "audio": {
+    "src": "audio/x/781f4ba843b2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/51c0a99aba.mp3",
+   "src": "audio/w/0399c2d50482.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-aqu%C3%AD.wav"
@@ -530,10 +675,15 @@
   "freqRank": 34,
   "example": {
    "text": "¿Cuál es tu nombre?",
-   "translation": "What's your name?"
+   "translation": "What's your name?",
+   "audio": {
+    "src": "audio/x/2a0d0b999fb2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/9e7cc3c60c.mp3",
+   "src": "audio/w/564f00948352.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-tu.wav"
@@ -548,10 +698,15 @@
   "freqRank": 36,
   "example": {
    "text": "Quiero más agua.",
-   "translation": "I want more water."
+   "translation": "I want more water.",
+   "audio": {
+    "src": "audio/x/510ed722b4fb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/6b18451615.mp3",
+   "src": "audio/w/05c2fc06e8d9.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-m%C3%A1s.wav"
@@ -566,10 +721,15 @@
   "freqRank": 37,
   "example": {
    "text": "Le doy el libro.",
-   "translation": "I give him the book."
+   "translation": "I give him the book.",
+   "audio": {
+    "src": "audio/x/45dfca860f67.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/24aeca3111.mp3",
+   "src": "audio/w/e929b673b77d.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-le.wav"
@@ -584,10 +744,15 @@
   "freqRank": 38,
   "example": {
    "text": "¿Qué es esto?",
-   "translation": "What's this?"
+   "translation": "What's this?",
+   "audio": {
+    "src": "audio/x/b3aca23aa3b0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/107b50810a.mp3",
+   "src": "audio/w/94927b2abd9c.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-esto.wav"
@@ -602,10 +767,15 @@
   "freqRank": 39,
   "example": {
    "text": "Todo está bien.",
-   "translation": "Everything is fine."
+   "translation": "Everything is fine.",
+   "audio": {
+    "src": "audio/x/0cb251994131.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/673547909a.mp3",
+   "src": "audio/w/448c50fbf0f3.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-todo.wav"
@@ -620,10 +790,15 @@
   "freqRank": 40,
   "example": {
    "text": "Ya comí.",
-   "translation": "I already ate."
+   "translation": "I already ate.",
+   "audio": {
+    "src": "audio/x/8ba423156476.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/2d90f285a6.mp3",
+   "src": "audio/w/891d39097a7f.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ya.wav"
@@ -638,10 +813,15 @@
   "freqRank": 42,
   "example": {
    "text": "Ahora no puedo.",
-   "translation": "I can't right now."
+   "translation": "I can't right now.",
+   "audio": {
+    "src": "audio/x/c2109d7ce739.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/10952946f6.mp3",
+   "src": "audio/w/60281b47c3b3.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ahora.wav"
@@ -656,10 +836,15 @@
   "freqRank": 43,
   "example": {
    "text": "Es muy fácil.",
-   "translation": "It's very easy."
+   "translation": "It's very easy.",
+   "audio": {
+    "src": "audio/x/8389520f7be3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/31cd27e2a0.mp3",
+   "src": "audio/w/00741417e1fe.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-muy.wav"
@@ -674,10 +859,15 @@
   "freqRank": 210,
   "example": {
    "text": "Hay un problema.",
-   "translation": "There's a problem."
+   "translation": "There's a problem.",
+   "audio": {
+    "src": "audio/x/55f58ac77049.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/78b5b3fd00.mp3",
+   "src": "audio/w/abb6b5d234c5.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-haber.wav"
@@ -692,10 +882,15 @@
   "freqRank": 60,
   "example": {
    "text": "Este libro es bueno.",
-   "translation": "This book is good."
+   "translation": "This book is good.",
+   "audio": {
+    "src": "audio/x/5fd800822ccb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/4867159eed.mp3",
+   "src": "audio/w/335ce29cb84c.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-este.wav"
@@ -710,10 +905,15 @@
   "freqRank": 46,
   "example": {
    "text": "Hazlo así.",
-   "translation": "Do it like this."
+   "translation": "Do it like this.",
+   "audio": {
+    "src": "audio/x/6bd448b498ae.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/80183a2ee3.mp3",
+   "src": "audio/w/501f64166194.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-as%C3%AD.wav"
@@ -728,10 +928,15 @@
   "freqRank": 128,
   "example": {
    "text": "Vamos a la playa.",
-   "translation": "Let's go to the beach."
+   "translation": "Let's go to the beach.",
+   "audio": {
+    "src": "audio/x/d8eb4edde0d3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/048001090c.mp3",
+   "src": "audio/w/0c74281343ec.mp3",
    "kind": "native",
    "credit": "ll-rodrigo5260-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-ir.wav"
@@ -746,10 +951,15 @@
   "freqRank": 48,
   "example": {
    "text": "¿Quieres algo?",
-   "translation": "Do you want something?"
+   "translation": "Do you want something?",
+   "audio": {
+    "src": "audio/x/8a807f1de084.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/70bbc97158.mp3",
+   "src": "audio/w/50bfbf551689.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-algo.wav"
@@ -764,10 +974,15 @@
   "freqRank": 50,
   "example": {
    "text": "Es un buen día.",
-   "translation": "It's a good day."
+   "translation": "It's a good day.",
+   "audio": {
+    "src": "audio/x/00d41303d8e6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/7475d65070.mp3",
+   "src": "audio/w/80556a182c14.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-bueno.wav"
@@ -782,10 +997,15 @@
   "freqRank": 169,
   "example": {
    "text": "Tengo dos hermanas.",
-   "translation": "I have two sisters."
+   "translation": "I have two sisters.",
+   "audio": {
+    "src": "audio/x/e588b378c89f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/0228cc06cd.mp3",
+   "src": "audio/w/2acb5ea6f971.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tener.wav"
@@ -800,10 +1020,15 @@
   "freqRank": 52,
   "example": {
    "text": "Él es mi amigo.",
-   "translation": "He's my friend."
+   "translation": "He's my friend.",
+   "audio": {
+    "src": "audio/x/a65398d1d429.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/709ad47082.mp3",
+   "src": "audio/w/9701bdd1f311.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-%C3%A9l.wav"
@@ -818,10 +1043,15 @@
   "freqRank": 53,
   "example": {
    "text": "Cuando llego a casa, como.",
-   "translation": "When I get home, I eat."
+   "translation": "When I get home, I eat.",
+   "audio": {
+    "src": "audio/x/69e2d576da41.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f51e26dbe4.mp3",
+   "src": "audio/w/d1f0f3cc4220.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cuando.wav"
@@ -836,10 +1066,15 @@
   "freqRank": 236,
   "example": {
    "text": "No sé.",
-   "translation": "I don't know."
+   "translation": "I don't know.",
+   "audio": {
+    "src": "audio/x/7360bfde57d6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/1421ba721e.mp3",
+   "src": "audio/w/e2cf03b2024b.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-saber.wav"
@@ -854,10 +1089,15 @@
   "freqRank": 56,
   "example": {
    "text": "¿Tú eres de aquí?",
-   "translation": "Are you from here?"
+   "translation": "Are you from here?",
+   "audio": {
+    "src": "audio/x/69dd0e54b5d4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/6cf433f11e.mp3",
+   "src": "audio/w/c3243588d78a.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-t%C3%BA.wav"
@@ -872,10 +1112,15 @@
   "freqRank": 57,
   "example": {
    "text": "Nos vemos mañana.",
-   "translation": "See you tomorrow."
+   "translation": "See you tomorrow.",
+   "audio": {
+    "src": "audio/x/6eff299fd399.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/60ba3311be.mp3",
+   "src": "audio/w/bd76ae36373a.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-nos.wav"
@@ -890,10 +1135,15 @@
   "freqRank": 58,
   "example": {
    "text": "No pasa nada.",
-   "translation": "It's no big deal."
+   "translation": "It's no big deal.",
+   "audio": {
+    "src": "audio/x/68eef3034c38.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/c8ea85fe89.mp3",
+   "src": "audio/w/767ec318ae24.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-nada.wav"
@@ -908,10 +1158,15 @@
   "freqRank": 59,
   "example": {
    "text": "¿Cómo estás?",
-   "translation": "How are you?"
+   "translation": "How are you?",
+   "audio": {
+    "src": "audio/x/ebfe876dd3e8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/2e924a052b.mp3",
+   "src": "audio/w/474575decdc7.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-c%C3%B3mo.wav"
@@ -926,10 +1181,15 @@
   "freqRank": 61,
   "example": {
    "text": "¿Café o té?",
-   "translation": "Coffee or tea?"
+   "translation": "Coffee or tea?",
+   "audio": {
+    "src": "audio/x/0bf47e0a6e94.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/fb1c200099.mp3",
+   "src": "audio/w/a6efed91770b.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-o.wav"
@@ -944,10 +1204,15 @@
   "freqRank": 362,
   "example": {
    "text": "¿Puedo entrar?",
-   "translation": "Can I come in?"
+   "translation": "Can I come in?",
+   "audio": {
+    "src": "audio/x/4ef9d5550f9e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/cab05e5d0b.mp3",
+   "src": "audio/w/d80f3f0bd3c9.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-poder.wav"
@@ -962,10 +1227,15 @@
   "freqRank": 66,
   "example": {
    "text": "Ella es doctora.",
-   "translation": "She's a doctor."
+   "translation": "She's a doctor.",
+   "audio": {
+    "src": "audio/x/f65a482ded03.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/a767ac64dd.mp3",
+   "src": "audio/w/acba01f8e350.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ella.wav"
@@ -980,10 +1250,15 @@
   "freqRank": 1557,
   "example": {
    "text": "Quiero aprender español.",
-   "translation": "I want to learn Spanish."
+   "translation": "I want to learn Spanish.",
+   "audio": {
+    "src": "audio/x/5df43c64e248.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/0a6eaa8d7d.mp3",
+   "src": "audio/w/528c4c48f823.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-querer.wav"
@@ -998,10 +1273,15 @@
   "freqRank": 68,
   "example": {
    "text": "¿Qué haces?",
-   "translation": "What are you doing?"
+   "translation": "What are you doing?",
+   "audio": {
+    "src": "audio/x/95a07f70d4a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/0de0016909.mp3",
+   "src": "audio/w/c2dd814138a7.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-hacer.wav"
@@ -1016,10 +1296,15 @@
   "freqRank": 70,
   "example": {
    "text": "Muchas gracias.",
-   "translation": "Thank you very much."
+   "translation": "Thank you very much.",
+   "audio": {
+    "src": "audio/x/2a33e6984009.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f5b0c2be77.mp3",
+   "src": "audio/w/73c2771605d3.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-gracias.wav"
@@ -1034,10 +1319,15 @@
   "freqRank": 71,
   "example": {
    "text": "Otra vez, por favor.",
-   "translation": "Again, please."
+   "translation": "Again, please.",
+   "audio": {
+    "src": "audio/x/0b4314aac4eb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/347c614933.mp3",
+   "src": "audio/w/419fbe9c5b4a.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-vez.wav"
@@ -1052,10 +1342,15 @@
   "freqRank": 74,
   "example": {
    "text": "Solo quiero un café.",
-   "translation": "I just want a coffee."
+   "translation": "I just want a coffee.",
+   "audio": {
+    "src": "audio/x/9f8090a2dcc4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f8e8c94a07.mp3",
+   "src": "audio/w/22422f160b05.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-s%C3%B3lo.wav"
@@ -1070,10 +1365,15 @@
   "freqRank": 75,
   "example": {
    "text": "Todos están aquí.",
-   "translation": "Everyone is here."
+   "translation": "Everyone is here.",
+   "audio": {
+    "src": "audio/x/b657bcac8866.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/8a292b4fbb.mp3",
+   "src": "audio/w/ab6850d26a0b.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-todos.wav"
@@ -1088,10 +1388,15 @@
   "freqRank": 76,
   "example": {
    "text": "Como porque tengo hambre.",
-   "translation": "I'm eating because I'm hungry."
+   "translation": "I'm eating because I'm hungry.",
+   "audio": {
+    "src": "audio/x/240a58bcd1a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/5fc6270e57.mp3",
+   "src": "audio/w/73df8ca877c4.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-porque.wav"
@@ -1106,10 +1411,15 @@
   "freqRank": 497,
   "example": {
    "text": "Creo que sí.",
-   "translation": "I think so."
+   "translation": "I think so.",
+   "audio": {
+    "src": "audio/x/54436a0f03ef.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f582ad12ac.mp3",
+   "src": "audio/w/ab1c10dc03c7.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-creer.wav"
@@ -1124,10 +1434,15 @@
   "freqRank": 85,
   "example": {
    "text": "Ese coche es rojo.",
-   "translation": "That car is red."
+   "translation": "That car is red.",
+   "audio": {
+    "src": "audio/x/54bff7d82fad.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/fdbbec9b94.mp3",
+   "src": "audio/w/be67a048e7a8.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ese.wav"
@@ -1142,10 +1457,15 @@
   "freqRank": 86,
   "example": {
    "text": "¿Usted habla inglés?",
-   "translation": "Do you speak English?"
+   "translation": "Do you speak English?",
+   "audio": {
+    "src": "audio/x/33cf88ae3441.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/fb2ac646bf.mp3",
+   "src": "audio/w/d9de4a8206a9.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-usted.wav"
@@ -1160,10 +1480,15 @@
   "freqRank": 87,
   "example": {
    "text": "Entonces, ¿vamos?",
-   "translation": "So, shall we go?"
+   "translation": "So, shall we go?",
+   "audio": {
+    "src": "audio/x/237b150ab3ce.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/a88dafb2ea.mp3",
+   "src": "audio/w/58109f1c689e.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-entonces.wav"
@@ -1178,10 +1503,15 @@
   "freqRank": 88,
   "example": {
    "text": "Hola, ¿qué tal?",
-   "translation": "Hi, how's it going?"
+   "translation": "Hi, how's it going?",
+   "audio": {
+    "src": "audio/x/c8413b28bb28.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/3b2f9c8efd.mp3",
+   "src": "audio/w/1066497e0999.mp3",
    "kind": "native",
    "credit": "ll-nicolas-lopez-de-silanes-wmfr-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Nicolas_Lopez_de_Silanes_WMFr-hola.wav"
@@ -1196,10 +1526,15 @@
   "freqRank": 90,
   "example": {
    "text": "Es verdad.",
-   "translation": "It's true."
+   "translation": "It's true.",
+   "audio": {
+    "src": "audio/x/878a3267793c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/459874d256.mp3",
+   "src": "audio/w/15beba177a87.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-verdad.wav"
@@ -1214,10 +1549,15 @@
   "freqRank": 91,
   "example": {
    "text": "Estoy en casa.",
-   "translation": "I'm at home."
+   "translation": "I'm at home.",
+   "audio": {
+    "src": "audio/x/562ac175dbf9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/4564c8c0db.mp3",
+   "src": "audio/w/bc0e71c2a382.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-casa.wav"
@@ -1232,10 +1572,15 @@
   "freqRank": 92,
   "example": {
    "text": "Eres tan amable.",
-   "translation": "You're so kind."
+   "translation": "You're so kind.",
+   "audio": {
+    "src": "audio/x/88375643001d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/a2626b35da.mp3",
+   "src": "audio/w/aa02d6a262a2.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tan.wav"
@@ -1250,10 +1595,15 @@
   "freqRank": 93,
   "example": {
    "text": "¿Quién es ella?",
-   "translation": "Who is she?"
+   "translation": "Who is she?",
+   "audio": {
+    "src": "audio/x/73ead6d7d7ca.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/dc173f0311.mp3",
+   "src": "audio/w/eb0920397608.mp3",
    "kind": "native",
    "credit": "ll-rodelar-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodelar-qui%C3%A9n.wav"
@@ -1268,10 +1618,15 @@
   "freqRank": 95,
   "example": {
    "text": "No tengo tiempo.",
-   "translation": "I don't have time."
+   "translation": "I don't have time.",
+   "audio": {
+    "src": "audio/x/9386800f718d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/371aca9d17.mp3",
+   "src": "audio/w/0556dff38be5.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tiempo.wav"
@@ -1286,10 +1641,15 @@
   "freqRank": 96,
   "example": {
    "text": "Tengo dos gatos.",
-   "translation": "I have two cats."
+   "translation": "I have two cats.",
+   "audio": {
+    "src": "audio/x/7b4602922e63.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/3d89a9e625.mp3",
+   "src": "audio/w/54ba19048ed8.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-dos.wav"
@@ -1304,10 +1664,15 @@
   "freqRank": 98,
   "example": {
    "text": "Nunca como carne.",
-   "translation": "I never eat meat."
+   "translation": "I never eat meat.",
+   "audio": {
+    "src": "audio/x/5448b4f6d597.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/17165391e0.mp3",
+   "src": "audio/w/914d6999a786.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-nunca.wav"
@@ -1322,10 +1687,15 @@
   "freqRank": 99,
   "example": {
    "text": "¿Dónde está el baño?",
-   "translation": "Where is the bathroom?"
+   "translation": "Where is the bathroom?",
+   "audio": {
+    "src": "audio/x/de21acb900b1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/2f1825d68b.mp3",
+   "src": "audio/w/e81be37e0a48.mp3",
    "kind": "native",
    "credit": "ll-rodelar-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodelar-d%C3%B3nde.wav"
@@ -1340,10 +1710,15 @@
   "freqRank": 102,
   "example": {
    "text": "Un café, por favor.",
-   "translation": "A coffee, please."
+   "translation": "A coffee, please.",
+   "audio": {
+    "src": "audio/x/06bd3d58503a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/9a9a24d40a.mp3",
+   "src": "audio/w/3618994ecae7.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-favor.wav"
@@ -1358,10 +1733,15 @@
   "freqRank": 103,
   "example": {
    "text": "Te quiero mucho.",
-   "translation": "I love you a lot."
+   "translation": "I love you a lot.",
+   "audio": {
+    "src": "audio/x/bdceb04832d5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/59e714ba12.mp3",
+   "src": "audio/w/8eb69ac00f42.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mucho.wav"
@@ -1376,10 +1756,15 @@
   "freqRank": 798,
   "example": {
    "text": "Lo siento mucho.",
-   "translation": "I'm very sorry."
+   "translation": "I'm very sorry.",
+   "audio": {
+    "src": "audio/x/50a961345828.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f400ddf71c.mp3",
+   "src": "audio/w/e675fe1b4982.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-sentir.wav"
@@ -1394,10 +1779,15 @@
   "freqRank": 107,
   "example": {
    "text": "Buenos días, señor.",
-   "translation": "Good morning, sir."
+   "translation": "Good morning, sir.",
+   "audio": {
+    "src": "audio/x/45247ac626fa.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/4e01f943ef.mp3",
+   "src": "audio/w/d62b63f1d32b.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-se%C3%B1or.wav"
@@ -1412,10 +1802,15 @@
   "freqRank": 108,
   "example": {
    "text": "Es mejor así.",
-   "translation": "It's better this way."
+   "translation": "It's better this way.",
+   "audio": {
+    "src": "audio/x/051c28250481.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/a475ef7d98.mp3",
+   "src": "audio/w/f2c449ac364e.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mejor.wav"
@@ -1430,10 +1825,15 @@
   "freqRank": 111,
   "example": {
    "text": "¿Qué dices?",
-   "translation": "What are you saying?"
+   "translation": "What are you saying?",
+   "audio": {
+    "src": "audio/x/325c25af8cb2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/d05f1e8e5f.mp3",
+   "src": "audio/w/46c7ad1e365c.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-decir.wav"
@@ -1448,10 +1848,15 @@
   "freqRank": 112,
   "example": {
    "text": "Yo también.",
-   "translation": "Me too."
+   "translation": "Me too.",
+   "audio": {
+    "src": "audio/x/03555cbef5e6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/7cfd31dfe4.mp3",
+   "src": "audio/w/b3a97b0342f9.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tambi%C3%A9n.wav"
@@ -1466,10 +1871,15 @@
   "freqRank": 113,
   "example": {
    "text": "Es un libro sobre historia.",
-   "translation": "It's a book about history."
+   "translation": "It's a book about history.",
+   "audio": {
+    "src": "audio/x/1f6d9fa725a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/815110a719.mp3",
+   "src": "audio/w/7c1aa8d04021.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-sobre.wav"
@@ -1484,10 +1894,15 @@
   "freqRank": 115,
   "example": {
    "text": "Café sin azúcar, por favor.",
-   "translation": "Coffee without sugar, please."
+   "translation": "Coffee without sugar, please.",
+   "audio": {
+    "src": "audio/x/e2ffad614c04.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/843249563d.mp3",
+   "src": "audio/w/a4c28ac4ccb1.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-sin.wav"
@@ -1502,10 +1917,15 @@
   "freqRank": 120,
   "example": {
    "text": "Vamos a ver una película.",
-   "translation": "Let's watch a movie."
+   "translation": "Let's watch a movie.",
+   "audio": {
+    "src": "audio/x/b204cdd3e498.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/21d4dbdb48.mp3",
+   "src": "audio/w/5ef2f89eadf0.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ver.wav"
@@ -1520,10 +1940,15 @@
   "freqRank": 121,
   "example": {
    "text": "Ese hombre es mi padre.",
-   "translation": "That man is my father."
+   "translation": "That man is my father.",
+   "audio": {
+    "src": "audio/x/77e62177824e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/edaa460818.mp3",
+   "src": "audio/w/a0439a069bab.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-hombre.wav"
@@ -1538,10 +1963,15 @@
   "freqRank": 122,
   "example": {
    "text": "La vida es bella.",
-   "translation": "Life is beautiful."
+   "translation": "Life is beautiful.",
+   "audio": {
+    "src": "audio/x/5361c0601025.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/fe6ad51a6e.mp3",
+   "src": "audio/w/c2f27a488c99.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-vida.wav"
@@ -1556,10 +1986,15 @@
   "freqRank": 123,
   "example": {
    "text": "¿Hay alguien aquí?",
-   "translation": "Is anyone here?"
+   "translation": "Is anyone here?",
+   "audio": {
+    "src": "audio/x/62004b8c4996.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e8fc9e659f.mp3",
+   "src": "audio/w/e314a602b51a.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-alguien.wav"
@@ -1574,10 +2009,15 @@
   "freqRank": 187,
   "example": {
    "text": "Tengo muchas cosas que hacer.",
-   "translation": "I have lots of things to do."
+   "translation": "I have lots of things to do.",
+   "audio": {
+    "src": "audio/x/a82eeabb2c43.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/40496aba0d.mp3",
+   "src": "audio/w/b5c3c0e8f9a8.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-cosa.wav"
@@ -1592,10 +2032,15 @@
   "freqRank": 125,
   "example": {
    "text": "Siempre llego tarde.",
-   "translation": "I'm always late."
+   "translation": "I'm always late.",
+   "audio": {
+    "src": "audio/x/9c9b5447a479.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/74c7747c69.mp3",
+   "src": "audio/w/2dc5346c9632.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-siempre.wav"
@@ -1610,10 +2055,15 @@
   "freqRank": 126,
   "example": {
    "text": "Hasta mañana.",
-   "translation": "See you tomorrow."
+   "translation": "See you tomorrow.",
+   "audio": {
+    "src": "audio/x/d31b52764985.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/20a8e82b22.mp3",
+   "src": "audio/w/a3b44815ba00.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-hasta.wav"
@@ -1628,10 +2078,15 @@
   "freqRank": 127,
   "example": {
    "text": "Ahí está el autobús.",
-   "translation": "There's the bus."
+   "translation": "There's the bus.",
+   "audio": {
+    "src": "audio/x/870bae8c5d5f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e7a124b411.mp3",
+   "src": "audio/w/91e940d7b45a.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-ah%C3%AD.wav"
@@ -1646,10 +2101,15 @@
   "freqRank": 331,
   "example": {
    "text": "Tengo treinta años.",
-   "translation": "I'm thirty years old."
+   "translation": "I'm thirty years old.",
+   "audio": {
+    "src": "audio/x/6432a62fd307.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e55161bb60.mp3",
+   "src": "audio/w/89a52bdd8784.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-a%C3%B1o.wav"
@@ -1664,10 +2124,15 @@
   "freqRank": 130,
   "example": {
    "text": "Antes vivía en Sídney.",
-   "translation": "I used to live in Sydney."
+   "translation": "I used to live in Sydney.",
+   "audio": {
+    "src": "audio/x/dc0edc60d5c0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/10a1e0bb0a.mp3",
+   "src": "audio/w/98ace39cbff1.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-antes.wav"
@@ -1682,10 +2147,15 @@
   "freqRank": 132,
   "example": {
    "text": "No tengo ni idea.",
-   "translation": "I have no idea."
+   "translation": "I have no idea.",
+   "audio": {
+    "src": "audio/x/e24a86f0f8a1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/6f0030cbbb.mp3",
+   "src": "audio/w/ed88a163c5ec.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ni.wav"
@@ -1700,10 +2170,15 @@
   "freqRank": 133,
   "example": {
    "text": "Hablo un poco de español.",
-   "translation": "I speak a little Spanish."
+   "translation": "I speak a little Spanish.",
+   "audio": {
+    "src": "audio/x/4b8bead04dc7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/67b9a995b5.mp3",
+   "src": "audio/w/48c1bd7f3871.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-poco.wav"
@@ -1718,10 +2193,15 @@
   "freqRank": 134,
   "example": {
    "text": "Buenos días.",
-   "translation": "Good morning."
+   "translation": "Good morning.",
+   "audio": {
+    "src": "audio/x/8af9b7e41150.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/df5ec4103a.mp3",
+   "src": "audio/w/a71f53d2f9c1.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-d%C3%ADa.wav"
@@ -1736,10 +2216,15 @@
   "freqRank": 135,
   "example": {
    "text": "Solo uno, por favor.",
-   "translation": "Just one, please."
+   "translation": "Just one, please.",
+   "audio": {
+    "src": "audio/x/8d3177b9804a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/fab22f6cc2.mp3",
+   "src": "audio/w/7f1a0aaaeea8.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-uno.wav"
@@ -1754,10 +2239,15 @@
   "freqRank": 136,
   "example": {
    "text": "Buenas noches.",
-   "translation": "Good night."
+   "translation": "Good night.",
+   "audio": {
+    "src": "audio/x/8f7c2b3195aa.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/95a4dc8b78.mp3",
+   "src": "audio/w/cf3fdff976a1.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-noche.wav"
@@ -1772,10 +2262,15 @@
   "freqRank": 171,
   "example": {
    "text": "Quiero otro café.",
-   "translation": "I want another coffee."
+   "translation": "I want another coffee.",
+   "audio": {
+    "src": "audio/x/8c5164ce7db3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/3cfbd3b098.mp3",
+   "src": "audio/w/4aa2ef566b4c.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-otro.wav"
@@ -1790,10 +2285,15 @@
   "freqRank": 141,
   "example": {
    "text": "De acuerdo.",
-   "translation": "Agreed. / OK."
+   "translation": "Agreed. / OK.",
+   "audio": {
+    "src": "audio/x/505b4f90e3ae.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/3446b076a8.mp3",
+   "src": "audio/w/36ec46b9c02e.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-acuerdo.wav"
@@ -1808,10 +2308,15 @@
   "freqRank": 142,
   "example": {
    "text": "Voy al trabajo.",
-   "translation": "I'm going to work."
+   "translation": "I'm going to work.",
+   "audio": {
+    "src": "audio/x/3cbea97cb9ab.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/9d9c3d8832.mp3",
+   "src": "audio/w/51aaf756237e.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-trabajo.wav"
@@ -1826,10 +2331,15 @@
   "freqRank": 143,
   "example": {
    "text": "Nosotros somos amigos.",
-   "translation": "We are friends."
+   "translation": "We are friends.",
+   "audio": {
+    "src": "audio/x/742e1339dbd4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/7249016699.mp3",
+   "src": "audio/w/730dc92c4116.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-nosotros.wav"
@@ -1844,10 +2354,15 @@
   "freqRank": 1211,
   "example": {
    "text": "Parece fácil.",
-   "translation": "It seems easy."
+   "translation": "It seems easy.",
+   "audio": {
+    "src": "audio/x/6c3cfc8ca1fd.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/aa2ce7b3d0.mp3",
+   "src": "audio/w/1d5074f2d8be.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-parecer.wav"
@@ -1862,10 +2377,15 @@
   "freqRank": 145,
   "example": {
    "text": "Hay mucha gente aquí.",
-   "translation": "There are a lot of people here."
+   "translation": "There are a lot of people here.",
+   "audio": {
+    "src": "audio/x/23415f59bbe1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/adf3281a39.mp3",
+   "src": "audio/w/14293da31755.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-gente.wav"
@@ -1880,10 +2400,15 @@
   "freqRank": 147,
   "example": {
    "text": "Mi padre trabaja mucho.",
-   "translation": "My father works a lot."
+   "translation": "My father works a lot.",
+   "audio": {
+    "src": "audio/x/fbc9344d8499.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/33f5168617.mp3",
+   "src": "audio/w/ee2ad98bcc6d.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-padre.wav"
@@ -1898,10 +2423,15 @@
   "freqRank": 1065,
   "example": {
    "text": "¡Mira!",
-   "translation": "Look!"
+   "translation": "Look!",
+   "audio": {
+    "src": "audio/x/bb32b0a2c4b0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/91e0800e89.mp3",
+   "src": "audio/w/e26838630513.mp3",
    "kind": "native",
    "credit": "ll-rodrigo5260-cc0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-mirar.wav"
@@ -1916,10 +2446,15 @@
   "freqRank": 149,
   "example": {
    "text": "Tenemos el mismo coche.",
-   "translation": "We have the same car."
+   "translation": "We have the same car.",
+   "audio": {
+    "src": "audio/x/357f69eed7ba.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/5f8e754e1e.mp3",
+   "src": "audio/w/13e50be2e941.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mismo.wav"
@@ -1934,10 +2469,15 @@
   "freqRank": 151,
   "example": {
    "text": "No hay nadie.",
-   "translation": "There's nobody here."
+   "translation": "There's nobody here.",
+   "audio": {
+    "src": "audio/x/e14ce21c26b1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e24bca9834.mp3",
+   "src": "audio/w/95abc246e11a.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-nadie.wav"
@@ -1952,10 +2492,15 @@
   "freqRank": 154,
   "example": {
    "text": "¿Hablas español?",
-   "translation": "Do you speak Spanish?"
+   "translation": "Do you speak Spanish?",
+   "audio": {
+    "src": "audio/x/ff3ea1a59759.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/5708282319.mp3",
+   "src": "audio/w/838e112ee4d4.mp3",
    "kind": "native",
    "credit": "ll-rodrigo5260-cc0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-hablar.wav"
@@ -1970,10 +2515,15 @@
   "freqRank": 156,
   "example": {
    "text": "Ellos viven en México.",
-   "translation": "They live in Mexico."
+   "translation": "They live in Mexico.",
+   "audio": {
+    "src": "audio/x/992b9640eb66.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/782c1ba2d7.mp3",
+   "src": "audio/w/be37bcf0f117.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ellos.wav"
@@ -1988,10 +2538,15 @@
   "freqRank": 323,
   "example": {
    "text": "¿Qué pasa?",
-   "translation": "What's happening?"
+   "translation": "What's happening?",
+   "audio": {
+    "src": "audio/x/1846fd889900.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/0a994f4885.mp3",
+   "src": "audio/w/7690c30ea43f.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-pasar.wav"
@@ -2006,10 +2561,15 @@
   "freqRank": 160,
   "example": {
    "text": "Está fuera.",
-   "translation": "He's outside."
+   "translation": "He's outside.",
+   "audio": {
+    "src": "audio/x/dab1c15cecd1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/b0ea5fae33.mp3",
+   "src": "audio/w/5e85db3de0c2.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-fuera.wav"
@@ -2024,10 +2584,15 @@
   "freqRank": 161,
   "example": {
    "text": "Te llamo después.",
-   "translation": "I'll call you later."
+   "translation": "I'll call you later.",
+   "audio": {
+    "src": "audio/x/fb8a3cbcd2e7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/bc154df644.mp3",
+   "src": "audio/w/0b057aa552ed.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-despu%C3%A9s.wav"
@@ -2042,10 +2607,15 @@
   "freqRank": 163,
   "example": {
    "text": "Vivo aquí desde 2020.",
-   "translation": "I've lived here since 2020."
+   "translation": "I've lived here since 2020.",
+   "audio": {
+    "src": "audio/x/3f49d1dc9cc7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/c6c93af554.mp3",
+   "src": "audio/w/f59f5cbec9d6.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-desde.wav"
@@ -2060,10 +2630,15 @@
   "freqRank": 164,
   "example": {
    "text": "No tengo dinero.",
-   "translation": "I don't have money."
+   "translation": "I don't have money.",
+   "audio": {
+    "src": "audio/x/d0fcdfa42b4c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e0304602bb.mp3",
+   "src": "audio/w/fc08b109fb0b.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-dinero.wav"
@@ -2078,10 +2653,15 @@
   "freqRank": 165,
   "example": {
    "text": "Quiero viajar por el mundo.",
-   "translation": "I want to travel the world."
+   "translation": "I want to travel the world.",
+   "audio": {
+    "src": "audio/x/f9b4f9f4ba56.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/dbb358b57c.mp3",
+   "src": "audio/w/ffbf98e9128e.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mundo.wav"
@@ -2096,10 +2676,15 @@
   "freqRank": 166,
   "example": {
    "text": "¡Claro que sí!",
-   "translation": "Of course!"
+   "translation": "Of course!",
+   "audio": {
+    "src": "audio/x/3fbeedd264f1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/b2fedbebec.mp3",
+   "src": "audio/w/adb41764c528.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-claro.wav"
@@ -2114,10 +2699,15 @@
   "freqRank": 167,
   "example": {
    "text": "Un momento, por favor.",
-   "translation": "One moment, please."
+   "translation": "One moment, please.",
+   "audio": {
+    "src": "audio/x/e6126c9c5a45.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/729154fd6f.mp3",
+   "src": "audio/w/baa6ca491dff.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-momento.wav"
@@ -2132,10 +2722,15 @@
   "freqRank": 173,
   "example": {
    "text": "Nos vemos mañana.",
-   "translation": "See you tomorrow."
+   "translation": "See you tomorrow.",
+   "audio": {
+    "src": "audio/x/2dc5b50bff67.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/92ea3ebd73.mp3",
+   "src": "audio/w/69bba599f4c8.mp3",
    "kind": "native",
    "credit": "ll-rodrigo5260-cc0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-ma%C3%B1ana.wav"
@@ -2150,10 +2745,15 @@
   "freqRank": 175,
   "example": {
    "text": "Mi madre cocina muy bien.",
-   "translation": "My mother cooks very well."
+   "translation": "My mother cooks very well.",
+   "audio": {
+    "src": "audio/x/868c2f672b3a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/32ea45973b.mp3",
+   "src": "audio/w/caf8e7408df9.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-madre.wav"
@@ -2168,10 +2768,15 @@
   "freqRank": 177,
   "example": {
    "text": "Es un lugar bonito.",
-   "translation": "It's a beautiful place."
+   "translation": "It's a beautiful place.",
+   "audio": {
+    "src": "audio/x/2558dd7b7f03.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e716715275.mp3",
+   "src": "audio/w/a53596a77a62.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-lugar.wav"
@@ -2186,10 +2791,15 @@
   "freqRank": 179,
   "example": {
    "text": "Esta es la casa donde vivo.",
-   "translation": "This is the house where I live."
+   "translation": "This is the house where I live.",
+   "audio": {
+    "src": "audio/x/43d1e4426b8d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/1f92c750c7.mp3",
+   "src": "audio/w/bbb6baff47a4.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-donde.wav"
@@ -2204,10 +2814,15 @@
   "freqRank": 180,
   "example": {
    "text": "¿Estás seguro?",
-   "translation": "Are you sure?"
+   "translation": "Are you sure?",
+   "audio": {
+    "src": "audio/x/c7bb68f5f63a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/79d88ce9b8.mp3",
+   "src": "audio/w/ab91d05d1042.mp3",
    "kind": "native",
    "credit": "ll-rodrigo5260-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-seguro.wav"
@@ -2222,7 +2837,17 @@
   "freqRank": 522,
   "example": {
    "text": "Espera un momento.",
-   "translation": "Wait a moment."
+   "translation": "Wait a moment.",
+   "audio": {
+    "src": "audio/x/a491d5819025.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/da12be96b046.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
   }
  },
  {
@@ -2234,10 +2859,15 @@
   "freqRank": 185,
   "example": {
    "text": "Tengo un teléfono nuevo.",
-   "translation": "I have a new phone."
+   "translation": "I have a new phone.",
+   "audio": {
+    "src": "audio/x/a675ebbea7e5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/beb3b9448f.mp3",
+   "src": "audio/w/a97043f5bac7.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-nuevo.wav"
@@ -2252,10 +2882,15 @@
   "freqRank": 188,
   "example": {
    "text": "Mi hijo tiene cinco años.",
-   "translation": "My son is five years old."
+   "translation": "My son is five years old.",
+   "audio": {
+    "src": "audio/x/91e2b83c541f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e2a519d4e5.mp3",
+   "src": "audio/w/0fb928968dc7.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hijo.wav"
@@ -2270,10 +2905,15 @@
   "freqRank": 189,
   "example": {
    "text": "Allí está mi casa.",
-   "translation": "My house is over there."
+   "translation": "My house is over there.",
+   "audio": {
+    "src": "audio/x/c6392f4a4209.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/49ea91d8b5.mp3",
+   "src": "audio/w/b5b9b461ffbf.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-all%C3%AD.wav"
@@ -2288,10 +2928,15 @@
   "freqRank": 190,
   "example": {
    "text": "Quiero menos azúcar.",
-   "translation": "I want less sugar."
+   "translation": "I want less sugar.",
+   "audio": {
+    "src": "audio/x/91c865bff9a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/dd59b6fbe8.mp3",
+   "src": "audio/w/b43ac3cf5f38.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-menos.wav"
@@ -2306,10 +2951,15 @@
   "freqRank": 192,
   "example": {
    "text": "Él es mi mejor amigo.",
-   "translation": "He's my best friend."
+   "translation": "He's my best friend.",
+   "audio": {
+    "src": "audio/x/7191eb001594.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/76a62dadf6.mp3",
+   "src": "audio/w/636173499e11.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-amigo.wav"
@@ -2324,10 +2974,15 @@
   "freqRank": 193,
   "example": {
    "text": "Es una gran idea.",
-   "translation": "It's a great idea."
+   "translation": "It's a great idea.",
+   "audio": {
+    "src": "audio/x/b5da541122e5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/516168b0ca.mp3",
+   "src": "audio/w/03209d3067f2.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-gran.wav"
@@ -2342,10 +2997,15 @@
   "freqRank": 194,
   "example": {
    "text": "Nuestro perro es pequeño.",
-   "translation": "Our dog is small."
+   "translation": "Our dog is small.",
+   "audio": {
+    "src": "audio/x/aff3604ea1d8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/2d2adaeda2.mp3",
+   "src": "audio/w/23c22c1a3a18.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-nuestro.wav"
@@ -2360,10 +3020,15 @@
   "freqRank": 195,
   "example": {
    "text": "Esa mujer es mi profesora.",
-   "translation": "That woman is my teacher."
+   "translation": "That woman is my teacher.",
+   "audio": {
+    "src": "audio/x/c1987f3d7305.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/01216e109e.mp3",
+   "src": "audio/w/fee3801ee59c.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mujer.wav"
@@ -2378,10 +3043,15 @@
   "freqRank": 196,
   "example": {
    "text": "Te quiero, mamá.",
-   "translation": "I love you, Mum."
+   "translation": "I love you, Mum.",
+   "audio": {
+    "src": "audio/x/12ccfffd71f0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/52fb9af496.mp3",
+   "src": "audio/w/d9bf027445f6.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-mam%C3%A1.wav"
@@ -2396,10 +3066,15 @@
   "freqRank": 197,
   "example": {
    "text": "Hasta luego.",
-   "translation": "See you later."
+   "translation": "See you later.",
+   "audio": {
+    "src": "audio/x/180436e9b7b2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/57de7ea94a.mp3",
+   "src": "audio/w/dc076b0079bc.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-luego.wav"
@@ -2414,10 +3089,15 @@
   "freqRank": 198,
   "example": {
    "text": "Mi papá es alto.",
-   "translation": "My dad is tall."
+   "translation": "My dad is tall.",
+   "audio": {
+    "src": "audio/x/759d791fdc19.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/334198c104.mp3",
+   "src": "audio/w/94a4f016b06e.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pap%C3%A1.wav"
@@ -2432,10 +3112,15 @@
   "freqRank": 201,
   "example": {
    "text": "Hoy hace calor.",
-   "translation": "It's hot today."
+   "translation": "It's hot today.",
+   "audio": {
+    "src": "audio/x/52099cf47e8e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/1cab5d68be.mp3",
+   "src": "audio/w/9e8ee28f8295.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-hoy.wav"
@@ -2450,10 +3135,15 @@
   "freqRank": 202,
   "example": {
    "text": "Son las tres.",
-   "translation": "It's three o'clock."
+   "translation": "It's three o'clock.",
+   "audio": {
+    "src": "audio/x/a3ca027b3c0a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f42aa1b64a.mp3",
+   "src": "audio/w/9f1b8ac7d5e4.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tres.wav"
@@ -2468,10 +3158,15 @@
   "freqRank": 1692,
   "example": {
    "text": "Necesito ayuda.",
-   "translation": "I need help."
+   "translation": "I need help.",
+   "audio": {
+    "src": "audio/x/2e34698ca9fc.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/5dacbbbc48.mp3",
+   "src": "audio/w/5d43536208ea.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-necesitar.wav"
@@ -2486,10 +3181,15 @@
   "freqRank": 1079,
   "example": {
    "text": "¿Me oyes?",
-   "translation": "Can you hear me?"
+   "translation": "Can you hear me?",
+   "audio": {
+    "src": "audio/x/653f91ffa3cf.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/d15d40e28d.mp3",
+   "src": "audio/w/ed323927b3ac.mp3",
    "kind": "native",
    "credit": "ll-rodelar-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodelar-o%C3%ADr.wav"
@@ -2504,10 +3204,15 @@
   "freqRank": 4220,
   "example": {
    "text": "Me gusta la música.",
-   "translation": "I like music."
+   "translation": "I like music.",
+   "audio": {
+    "src": "audio/x/84bb8e378b54.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/13be6265a1.mp3",
+   "src": "audio/w/983f1109d24c.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-gustar.wav"
@@ -2522,10 +3227,15 @@
   "freqRank": 211,
   "example": {
    "text": "Es parte del plan.",
-   "translation": "It's part of the plan."
+   "translation": "It's part of the plan.",
+   "audio": {
+    "src": "audio/x/5f2d1fe51bd0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/23d70bde7f.mp3",
+   "src": "audio/w/bae373192217.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-parte.wav"
@@ -2540,10 +3250,15 @@
   "freqRank": 216,
   "example": {
    "text": "Mi nombre es Faysal.",
-   "translation": "My name is Faysal."
+   "translation": "My name is Faysal.",
+   "audio": {
+    "src": "audio/x/e505e203adb2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/c81f4e97ca.mp3",
+   "src": "audio/w/de2995348792.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-nombre.wav"
@@ -2558,10 +3273,15 @@
   "freqRank": 219,
   "example": {
    "text": "Me siento mal.",
-   "translation": "I feel bad."
+   "translation": "I feel bad.",
+   "audio": {
+    "src": "audio/x/d5cec2036a92.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/cbf9499287.mp3",
+   "src": "audio/w/81e41f2a8644.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-mal.wav"
@@ -2576,10 +3296,15 @@
   "freqRank": 1969,
   "example": {
    "text": "Debes descansar.",
-   "translation": "You should rest."
+   "translation": "You should rest.",
+   "audio": {
+    "src": "audio/x/125bbb3f4ac6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/593947f210.mp3",
+   "src": "audio/w/b237475d69b0.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-deber.wav"
@@ -2594,7 +3319,17 @@
   "freqRank": 221,
   "example": {
    "text": "Es realmente bueno.",
-   "translation": "It's really good."
+   "translation": "It's really good.",
+   "audio": {
+    "src": "audio/x/59a909f795ff.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/75facae54a10.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
   }
  },
  {
@@ -2606,10 +3341,15 @@
   "freqRank": 223,
   "example": {
    "text": "Aún no he comido.",
-   "translation": "I still haven't eaten."
+   "translation": "I still haven't eaten.",
+   "audio": {
+    "src": "audio/x/5e20fbab4069.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/ba77b52538.mp3",
+   "src": "audio/w/03808e3356c5.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-a%C3%BAn.wav"
@@ -2624,10 +3364,15 @@
   "freqRank": 227,
   "example": {
    "text": "Estudio cada día.",
-   "translation": "I study every day."
+   "translation": "I study every day.",
+   "audio": {
+    "src": "audio/x/41450c008b3a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/695c80101f.mp3",
+   "src": "audio/w/8d989b04af09.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cada.wav"
@@ -2642,10 +3387,15 @@
   "freqRank": 3519,
   "example": {
    "text": "No importa.",
-   "translation": "It doesn't matter."
+   "translation": "It doesn't matter.",
+   "audio": {
+    "src": "audio/x/bac05baee641.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/497b239824.mp3",
+   "src": "audio/w/6ec4fcde909d.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-importar.wav"
@@ -2660,10 +3410,15 @@
   "freqRank": 215,
   "example": {
    "text": "¿Vienes conmigo?",
-   "translation": "Are you coming with me?"
+   "translation": "Are you coming with me?",
+   "audio": {
+    "src": "audio/x/d06d39c05cb1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e6cb1cdab8.mp3",
+   "src": "audio/w/0d6a630aaba9.mp3",
    "kind": "native",
    "credit": "ll-rodrigo5260-cc0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-conmigo.wav"
@@ -2678,10 +3433,15 @@
   "freqRank": 230,
   "example": {
    "text": "Voy contigo.",
-   "translation": "I'll go with you."
+   "translation": "I'll go with you.",
+   "audio": {
+    "src": "audio/x/dce4c3b90fa6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/fb12c8c99e.mp3",
+   "src": "audio/w/f3bfe72fab96.mp3",
    "kind": "native",
    "credit": "ll-rodrigo5260-cc0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-contigo.wav"
@@ -2696,10 +3456,15 @@
   "freqRank": 233,
   "example": {
    "text": "Tienes razón.",
-   "translation": "You're right."
+   "translation": "You're right.",
+   "audio": {
+    "src": "audio/x/6e702fc28b0c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/400f5020f7.mp3",
+   "src": "audio/w/d807620e4581.mp3",
    "kind": "native",
    "credit": "ll-rodrigo5260-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-raz%C3%B3n.wav"
@@ -2714,10 +3479,15 @@
   "freqRank": 235,
   "example": {
    "text": "Gracias por tanto.",
-   "translation": "Thanks for so much."
+   "translation": "Thanks for so much.",
+   "audio": {
+    "src": "audio/x/a8958d3f8eff.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e4dedb3dbe.mp3",
+   "src": "audio/w/25b0b6a88945.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tanto.wav"
@@ -2732,10 +3502,15 @@
   "freqRank": 241,
   "example": {
    "text": "¡Buena idea!",
-   "translation": "Good idea!"
+   "translation": "Good idea!",
+   "audio": {
+    "src": "audio/x/73f36ce01e98.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/fe9c8f4f45.mp3",
+   "src": "audio/w/ad624e63f4b2.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-idea.wav"
@@ -2750,10 +3525,15 @@
   "freqRank": 243,
   "example": {
    "text": "Es tarde.",
-   "translation": "It's late."
+   "translation": "It's late.",
+   "audio": {
+    "src": "audio/x/d31072bd415a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/184f2698a2.mp3",
+   "src": "audio/w/582613ab7502.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-tarde.wav"
@@ -2768,10 +3548,15 @@
   "freqRank": 244,
   "example": {
    "text": "No hay problema.",
-   "translation": "No problem."
+   "translation": "No problem.",
+   "audio": {
+    "src": "audio/x/acd67d747065.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/535f98e74c.mp3",
+   "src": "audio/w/f5000ea23bc4.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-problema.wav"
@@ -2786,10 +3571,15 @@
   "freqRank": 245,
   "example": {
    "text": "¿Qué hora es?",
-   "translation": "What time is it?"
+   "translation": "What time is it?",
+   "audio": {
+    "src": "audio/x/df4ffaaba831.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/9d68211378.mp3",
+   "src": "audio/w/284387d63aa4.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hora.wav"
@@ -2804,10 +3594,15 @@
   "freqRank": 246,
   "example": {
    "text": "Es cierto.",
-   "translation": "It's true."
+   "translation": "It's true.",
+   "audio": {
+    "src": "audio/x/a1b4683bef6c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/78fd5228c8.mp3",
+   "src": "audio/w/153f34dc484c.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cierto.wav"
@@ -2822,10 +3617,15 @@
   "freqRank": 249,
   "example": {
    "text": "Es demasiado caro.",
-   "translation": "It's too expensive."
+   "translation": "It's too expensive.",
+   "audio": {
+    "src": "audio/x/ca9ba6af8e6e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/558b2d713c.mp3",
+   "src": "audio/w/9e4db2bfcf37.mp3",
    "kind": "native",
    "credit": "ll-glyphenjoyer-cc0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-GlyphEnjoyer-demasiado.wav"
@@ -2840,7 +3640,17 @@
   "freqRank": 250,
   "example": {
    "text": "El amor es importante.",
-   "translation": "Love is important."
+   "translation": "Love is important.",
+   "audio": {
+    "src": "audio/x/651f2a6a3689.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/db7fb20a8b7c.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
   }
  },
  {
@@ -2852,10 +3662,15 @@
   "freqRank": 251,
   "example": {
    "text": "Está entre el banco y el café.",
-   "translation": "It's between the bank and the café."
+   "translation": "It's between the bank and the café.",
+   "audio": {
+    "src": "audio/x/b7196c5159d7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/bffacbd0a2.mp3",
+   "src": "audio/w/acb65ed63323.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-entre.wav"
@@ -2870,10 +3685,15 @@
   "freqRank": 254,
   "example": {
    "text": "Mi familia es grande.",
-   "translation": "My family is big."
+   "translation": "My family is big.",
+   "audio": {
+    "src": "audio/x/1f0a1b5ad0a0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/fe24c3bc20.mp3",
+   "src": "audio/w/1553e6a13277.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-familia.wav"
@@ -2888,10 +3708,15 @@
   "freqRank": 258,
   "example": {
    "text": "¿Ustedes son de aquí?",
-   "translation": "Are you all from here?"
+   "translation": "Are you all from here?",
+   "audio": {
+    "src": "audio/x/129db0cc28b2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f7dee570d5.mp3",
+   "src": "audio/w/b098a22729b8.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-ustedes.wav"
@@ -2906,10 +3731,15 @@
   "freqRank": 259,
   "example": {
    "text": "La chica lee un libro.",
-   "translation": "The girl is reading a book."
+   "translation": "The girl is reading a book.",
+   "audio": {
+    "src": "audio/x/cf43d117ac95.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/1e4d2e8bca.mp3",
+   "src": "audio/w/ebfe73d890ee.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-chica.wav"
@@ -2924,10 +3754,15 @@
   "freqRank": 293,
   "example": {
    "text": "El chico juega al fútbol.",
-   "translation": "The boy plays soccer."
+   "translation": "The boy plays soccer.",
+   "audio": {
+    "src": "audio/x/09b9ed141ecd.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/fab3ed1695.mp3",
+   "src": "audio/w/199c7f2f3867.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-chico.wav"
@@ -2942,10 +3777,15 @@
   "freqRank": 262,
   "example": {
    "text": "La cuenta, por favor.",
-   "translation": "The bill, please."
+   "translation": "The bill, please.",
+   "audio": {
+    "src": "audio/x/2e53b8396c10.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/d1337e94dc.mp3",
+   "src": "audio/w/74555bb72e64.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cuenta.wav"
@@ -2960,10 +3800,15 @@
   "freqRank": 265,
   "example": {
    "text": "Salgo a las cinco.",
-   "translation": "I leave at five."
+   "translation": "I leave at five.",
+   "audio": {
+    "src": "audio/x/d737d6c64c30.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/bb27f084e1.mp3",
+   "src": "audio/w/e6d16e35fbff.mp3",
    "kind": "native",
    "credit": "ll-glyphenjoyer-cc0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-GlyphEnjoyer-salir.wav"
@@ -2978,10 +3823,15 @@
   "freqRank": 264,
   "example": {
    "text": "Todavía estoy aquí.",
-   "translation": "I'm still here."
+   "translation": "I'm still here.",
+   "audio": {
+    "src": "audio/x/a1096af87f7a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f460fc4d34.mp3",
+   "src": "audio/w/cea2eefa481a.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-todav%C3%ADa.wav"
@@ -2996,10 +3846,15 @@
   "freqRank": 271,
   "example": {
    "text": "Mi hermano vive en Perth.",
-   "translation": "My brother lives in Perth."
+   "translation": "My brother lives in Perth.",
+   "audio": {
+    "src": "audio/x/285a68249769.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/fe9c748866.mp3",
+   "src": "audio/w/0f9a77d0fb1c.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hermano.wav"
@@ -3014,10 +3869,15 @@
   "freqRank": 423,
   "example": {
    "text": "Pienso en ti.",
-   "translation": "I think about you."
+   "translation": "I think about you.",
+   "audio": {
+    "src": "audio/x/5750beeffb8c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/95a4865995.mp3",
+   "src": "audio/w/3686a49752ed.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-pensar.wav"
@@ -3032,10 +3892,15 @@
   "freqRank": 274,
   "example": {
    "text": "Me duele la cabeza.",
-   "translation": "I have a headache."
+   "translation": "I have a headache.",
+   "audio": {
+    "src": "audio/x/c0d0403975d6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/290888d5ad.mp3",
+   "src": "audio/w/4ff5df8531f7.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-cabeza.wav"
@@ -3050,7 +3915,17 @@
   "freqRank": 276,
   "example": {
    "text": "Hola, cariño.",
-   "translation": "Hi, darling."
+   "translation": "Hi, darling.",
+   "audio": {
+    "src": "audio/x/7142d167a128.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5fb7e232244b.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
   }
  },
  {
@@ -3062,10 +3937,15 @@
   "freqRank": 280,
   "example": {
    "text": "Buenas tardes.",
-   "translation": "Good afternoon."
+   "translation": "Good afternoon.",
+   "audio": {
+    "src": "audio/x/63ce200672b5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/8678442744.mp3",
+   "src": "audio/w/a8a548066ae3.mp3",
    "kind": "native",
    "credit": "ll-emanuelps27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-buenas.wav"
@@ -3080,10 +3960,15 @@
   "freqRank": 282,
   "example": {
    "text": "Llámame a cualquier hora.",
-   "translation": "Call me any time."
+   "translation": "Call me any time.",
+   "audio": {
+    "src": "audio/x/ce4d61a3c332.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/ddfd5b07b5.mp3",
+   "src": "audio/w/42f96a707d3c.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cualquier.wav"
@@ -3098,10 +3983,15 @@
   "freqRank": 283,
   "example": {
    "text": "Es una forma fácil.",
-   "translation": "It's an easy way."
+   "translation": "It's an easy way.",
+   "audio": {
+    "src": "audio/x/d8b75baefae5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f6703e2ca5.mp3",
+   "src": "audio/w/65907811132a.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-forma.wav"
@@ -3116,10 +4006,15 @@
   "freqRank": 284,
   "example": {
    "text": "Escucho música mientras cocino.",
-   "translation": "I listen to music while I cook."
+   "translation": "I listen to music while I cook.",
+   "audio": {
+    "src": "audio/x/d134e7ff903b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/795103d48b.mp3",
+   "src": "audio/w/329df5830619.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mientras.wav"
@@ -3134,10 +4029,15 @@
   "freqRank": 285,
   "example": {
    "text": "Está al lado del banco.",
-   "translation": "It's next to the bank."
+   "translation": "It's next to the bank.",
+   "audio": {
+    "src": "audio/x/de7f562e3f2c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/4937ca6393.mp3",
+   "src": "audio/w/fa846a5fe1bc.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-lado.wav"
@@ -3152,10 +4052,15 @@
   "freqRank": 288,
   "example": {
    "text": "En ese caso, vamos.",
-   "translation": "In that case, let's go."
+   "translation": "In that case, let's go.",
+   "audio": {
+    "src": "audio/x/c6f95bc05016.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/69caf06b95.mp3",
+   "src": "audio/w/d8464294b116.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-caso.wav"
@@ -3170,10 +4075,15 @@
   "freqRank": 324,
   "example": {
    "text": "Es mi primer día.",
-   "translation": "It's my first day."
+   "translation": "It's my first day.",
+   "audio": {
+    "src": "audio/x/f6c44e63cb09.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/38cd3db2ed.mp3",
+   "src": "audio/w/5489dcbf94a3.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-primero.wav"
@@ -3188,10 +4098,15 @@
   "freqRank": 292,
   "example": {
    "text": "¡Qué genial!",
-   "translation": "How awesome!"
+   "translation": "How awesome!",
+   "audio": {
+    "src": "audio/x/5e2ef56ec9e7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/0bf58d451f.mp3",
+   "src": "audio/w/65ba3b0fa35c.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-genial.wav"
@@ -3206,7 +4121,17 @@
   "freqRank": 294,
   "example": {
    "text": "Por supuesto.",
-   "translation": "Of course."
+   "translation": "Of course.",
+   "audio": {
+    "src": "audio/x/7efc67358842.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/20f1d2cfe0bc.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
   }
  },
  {
@@ -3218,10 +4143,15 @@
   "freqRank": 296,
   "example": {
    "text": "Pues, no sé.",
-   "translation": "Well, I don't know."
+   "translation": "Well, I don't know.",
+   "audio": {
+    "src": "audio/x/17d20c9554c8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/d9242d4501.mp3",
+   "src": "audio/w/0af650181f7c.mp3",
    "kind": "native",
    "credit": "ll-glyphenjoyer-cc0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-GlyphEnjoyer-pues.wav"
@@ -3236,7 +4166,17 @@
   "freqRank": 297,
   "example": {
    "text": "Adiós, hasta luego.",
-   "translation": "Goodbye, see you later."
+   "translation": "Goodbye, see you later.",
+   "audio": {
+    "src": "audio/x/9659c6a405bf.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ca4675edf683.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
   }
  },
  {
@@ -3248,10 +4188,15 @@
   "freqRank": 310,
   "example": {
    "text": "Es una buena persona.",
-   "translation": "She's a good person."
+   "translation": "She's a good person.",
+   "audio": {
+    "src": "audio/x/684d84b2c525.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/14c9411f58.mp3",
+   "src": "audio/w/48516964eb65.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-persona.wav"
@@ -3266,10 +4211,15 @@
   "freqRank": 300,
   "example": {
    "text": "Gracias, señora.",
-   "translation": "Thank you, madam."
+   "translation": "Thank you, madam.",
+   "audio": {
+    "src": "audio/x/8ea6e7758876.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/1772995a33.mp3",
+   "src": "audio/w/33ae798e7384.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-se%C3%B1ora.wav"
@@ -3284,10 +4234,15 @@
   "freqRank": 301,
   "example": {
    "text": "Vuelvo a las seis.",
-   "translation": "I'm back at six."
+   "translation": "I'm back at six.",
+   "audio": {
+    "src": "audio/x/b68189b9774e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/ffc6200eae.mp3",
+   "src": "audio/w/990c72ad10cb.mp3",
    "kind": "native",
    "credit": "ll-rodrigo5260-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-volver.wav"
@@ -3302,10 +4257,15 @@
   "freqRank": 303,
   "example": {
    "text": "Quizá mañana.",
-   "translation": "Maybe tomorrow."
+   "translation": "Maybe tomorrow.",
+   "audio": {
+    "src": "audio/x/1e2e6d8a3ac2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/89a6ade569.mp3",
+   "src": "audio/w/09f91c8ef380.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-quiz%C3%A1.wav"
@@ -3320,10 +4280,15 @@
   "freqRank": 304,
   "example": {
    "text": "Estoy contra la idea.",
-   "translation": "I'm against the idea."
+   "translation": "I'm against the idea.",
+   "audio": {
+    "src": "audio/x/d65fdeaa4a43.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/bbe14d6773.mp3",
+   "src": "audio/w/947698862fd0.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-contra.wav"
@@ -3338,10 +4303,15 @@
   "freqRank": 305,
   "example": {
    "text": "Estoy en camino.",
-   "translation": "I'm on my way."
+   "translation": "I'm on my way.",
+   "audio": {
+    "src": "audio/x/ecf3b2ebdefa.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/27f9dd9347.mp3",
+   "src": "audio/w/20055ff39458.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-camino.wav"
@@ -3356,10 +4326,15 @@
   "freqRank": 306,
   "example": {
    "text": "Duermo durante el viaje.",
-   "translation": "I sleep during the trip."
+   "translation": "I sleep during the trip.",
+   "audio": {
+    "src": "audio/x/8a13b4087ce7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/ec55d2ee8f.mp3",
+   "src": "audio/w/e46792c6a359.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-durante.wav"
@@ -3374,10 +4349,15 @@
   "freqRank": 308,
   "example": {
    "text": "De ninguna manera.",
-   "translation": "No way."
+   "translation": "No way.",
+   "audio": {
+    "src": "audio/x/016da561e261.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/c841260abe.mp3",
+   "src": "audio/w/84addaf60801.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-manera.wav"
@@ -3392,10 +4372,15 @@
   "freqRank": 309,
   "example": {
    "text": "La planta está muerta.",
-   "translation": "The plant is dead."
+   "translation": "The plant is dead.",
+   "audio": {
+    "src": "audio/x/97b9b3744469.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/7e40f2ffa2.mp3",
+   "src": "audio/w/5aff94dbc08e.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-muerto.wav"
@@ -3410,10 +4395,15 @@
   "freqRank": 311,
   "example": {
    "text": "Habla muy rápido.",
-   "translation": "He talks very fast."
+   "translation": "He talks very fast.",
+   "audio": {
+    "src": "audio/x/ea3a359d53a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/c0753b7d69.mp3",
+   "src": "audio/w/d16501db11cf.mp3",
    "kind": "native",
    "credit": "ll-rodrigo5260-cc0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-r%C3%A1pido.wav"
@@ -3428,10 +4418,15 @@
   "freqRank": 312,
   "example": {
    "text": "¿Cuál prefieres?",
-   "translation": "Which one do you prefer?"
+   "translation": "Which one do you prefer?",
+   "audio": {
+    "src": "audio/x/477f83bf4082.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/59f0f83f72.mp3",
+   "src": "audio/w/5fb8f6840402.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cu%C3%A1l.wav"
@@ -3446,10 +4441,15 @@
   "freqRank": 313,
   "example": {
    "text": "Gracias por tu ayuda.",
-   "translation": "Thanks for your help."
+   "translation": "Thanks for your help.",
+   "audio": {
+    "src": "audio/x/d1505d8f7128.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/cc12fceff2.mp3",
+   "src": "audio/w/0ef78fa3965a.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ayuda.wav"
@@ -3464,10 +4464,15 @@
   "freqRank": 314,
   "example": {
    "text": "Es una historia interesante.",
-   "translation": "It's an interesting story."
+   "translation": "It's an interesting story.",
+   "audio": {
+    "src": "audio/x/943877854ef4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/06957d3c6c.mp3",
+   "src": "audio/w/fc34f959c63f.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-historia.wav"
@@ -3482,10 +4487,15 @@
   "freqRank": 7765,
   "example": {
    "text": "Supongo que sí.",
-   "translation": "I suppose so."
+   "translation": "I suppose so.",
+   "audio": {
+    "src": "audio/x/c69ec0919b1d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/7b5334edfb.mp3",
+   "src": "audio/w/3bed0239774f.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-suponer.wav"
@@ -3500,10 +4510,15 @@
   "freqRank": 1064,
   "example": {
    "text": "No entiendo.",
-   "translation": "I don't understand."
+   "translation": "I don't understand.",
+   "audio": {
+    "src": "audio/x/4fe9a01fe6f6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/61316d49c8.mp3",
+   "src": "audio/w/98b7467b857f.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-entender.wav"
@@ -3518,10 +4533,15 @@
   "freqRank": 319,
   "example": {
    "text": "Está dentro de la caja.",
-   "translation": "It's inside the box."
+   "translation": "It's inside the box.",
+   "audio": {
+    "src": "audio/x/b2a98b479be5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/bd73437682.mp3",
+   "src": "audio/w/0e8ef4fe01a0.mp3",
    "kind": "native",
    "credit": "ll-glyphenjoyer-cc0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-GlyphEnjoyer-dentro.wav"
@@ -3536,10 +4556,15 @@
   "freqRank": 320,
   "example": {
    "text": "Casi son las ocho.",
-   "translation": "It's almost eight."
+   "translation": "It's almost eight.",
+   "audio": {
+    "src": "audio/x/d32ea026d127.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/c9516e0453.mp3",
+   "src": "audio/w/1cd8a3408a97.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-casi.wav"
@@ -3554,10 +4579,15 @@
   "freqRank": 321,
   "example": {
    "text": "Cierra la puerta, por favor.",
-   "translation": "Close the door, please."
+   "translation": "Close the door, please.",
+   "audio": {
+    "src": "audio/x/08cf3d2b3e79.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e98b97e336.mp3",
+   "src": "audio/w/94d0bd507b49.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-puerta.wav"
@@ -3572,10 +4602,15 @@
   "freqRank": 7183,
   "example": {
    "text": "¿Qué significa esto?",
-   "translation": "What does this mean?"
+   "translation": "What does this mean?",
+   "audio": {
+    "src": "audio/x/ae3ba727f523.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/678e3c5c50.mp3",
+   "src": "audio/w/5caeb783cf62.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-significar.wav"
@@ -3590,10 +4625,15 @@
   "freqRank": 326,
   "example": {
    "text": "Trabajo cinco días a la semana.",
-   "translation": "I work five days a week."
+   "translation": "I work five days a week.",
+   "audio": {
+    "src": "audio/x/ccd2f0230260.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/90a79e577d.mp3",
+   "src": "audio/w/903f59a67777.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-semana.wav"
@@ -3608,10 +4648,15 @@
   "freqRank": 327,
   "example": {
    "text": "Camino hacia el parque.",
-   "translation": "I'm walking towards the park."
+   "translation": "I'm walking towards the park.",
+   "audio": {
+    "src": "audio/x/45ab38fa3a6d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/be0ac6dab7.mp3",
+   "src": "audio/w/854ed69f79d2.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-hacia.wav"
@@ -3626,7 +4671,17 @@
   "freqRank": 330,
   "example": {
    "text": "Vamos juntos.",
-   "translation": "Let's go together."
+   "translation": "Let's go together.",
+   "audio": {
+    "src": "audio/x/9c922fec0aab.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/8cc7ab7288e0.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
   }
  },
  {
@@ -3638,10 +4693,15 @@
   "freqRank": 375,
   "example": {
    "text": "El niño está jugando.",
-   "translation": "The boy is playing."
+   "translation": "The boy is playing.",
+   "audio": {
+    "src": "audio/x/d6dcf65e4fa6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/916688f7ca.mp3",
+   "src": "audio/w/e12b0bebe68d.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-ni%C3%B1o.wav"
@@ -3656,10 +4716,15 @@
   "freqRank": 333,
   "example": {
    "text": "Hasta pronto.",
-   "translation": "See you soon."
+   "translation": "See you soon.",
+   "audio": {
+    "src": "audio/x/50ad1d4cef7c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/d7c0d7f5ee.mp3",
+   "src": "audio/w/00cc8e3655a1.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pronto.wav"
@@ -3674,10 +4739,15 @@
   "freqRank": 334,
   "example": {
    "text": "Mi tío vive en Madrid.",
-   "translation": "My uncle lives in Madrid."
+   "translation": "My uncle lives in Madrid.",
+   "audio": {
+    "src": "audio/x/79b57acb3da4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e93218c272.mp3",
+   "src": "audio/w/776edae19045.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-t%C3%ADo.wav"
@@ -3692,10 +4762,15 @@
   "freqRank": 335,
   "example": {
    "text": "¡Buena suerte!",
-   "translation": "Good luck!"
+   "translation": "Good luck!",
+   "audio": {
+    "src": "audio/x/37d30267db31.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/0347db0895.mp3",
+   "src": "audio/w/683e73cf3d2c.mp3",
    "kind": "native",
    "credit": "ll-eavqwiki-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-suerte.wav"
@@ -3710,10 +4785,15 @@
   "freqRank": 336,
   "example": {
    "text": "Melbourne es una ciudad bonita.",
-   "translation": "Melbourne is a beautiful city."
+   "translation": "Melbourne is a beautiful city.",
+   "audio": {
+    "src": "audio/x/99fb1256556a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f4bfa62ec1.mp3",
+   "src": "audio/w/b83916bd5e2e.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ciudad.wav"
@@ -3728,10 +4808,15 @@
   "freqRank": 338,
   "example": {
    "text": "Estoy muy feliz.",
-   "translation": "I'm very happy."
+   "translation": "I'm very happy.",
+   "audio": {
+    "src": "audio/x/bbcbc68d7e9b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/990c19da09.mp3",
+   "src": "audio/w/f0124dcad155.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-feliz.wav"
@@ -3746,10 +4831,15 @@
   "freqRank": 339,
   "example": {
    "text": "¿Vienes a la fiesta?",
-   "translation": "Are you coming to the party?"
+   "translation": "Are you coming to the party?",
+   "audio": {
+    "src": "audio/x/2d9d6f1e03cc.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/acad024f2e.mp3",
+   "src": "audio/w/14c3c899c44d.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-venir.wav"
@@ -3764,10 +4854,15 @@
   "freqRank": 340,
   "example": {
    "text": "Mi hija tiene diez años.",
-   "translation": "My daughter is ten."
+   "translation": "My daughter is ten.",
+   "audio": {
+    "src": "audio/x/e6c5e650c439.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/56cb51c3e5.mp3",
+   "src": "audio/w/b5f121bb3a37.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hija.wav"
@@ -3782,10 +4877,15 @@
   "freqRank": 579,
   "example": {
    "text": "Espera cinco minutos.",
-   "translation": "Wait five minutes."
+   "translation": "Wait five minutes.",
+   "audio": {
+    "src": "audio/x/0a0961282bb5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/7015171ae1.mp3",
+   "src": "audio/w/872d5b259f21.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-minuto.wav"
@@ -3800,10 +4900,15 @@
   "freqRank": 343,
   "example": {
    "text": "¿Cuánto cuesta?",
-   "translation": "How much does it cost?"
+   "translation": "How much does it cost?",
+   "audio": {
+    "src": "audio/x/0644f988b387.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/7a0f421364.mp3",
+   "src": "audio/w/eafe6ddf4df4.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cu%C3%A1nto.wav"
@@ -3818,10 +4923,15 @@
   "freqRank": 346,
   "example": {
    "text": "La muerte es parte de la vida.",
-   "translation": "Death is part of life."
+   "translation": "Death is part of life.",
+   "audio": {
+    "src": "audio/x/01813a911f78.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e0125a483e.mp3",
+   "src": "audio/w/c403d7fb0d30.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-muerte.wav"
@@ -3836,10 +4946,15 @@
   "freqRank": 347,
   "example": {
    "text": "Déjame ver.",
-   "translation": "Let me see."
+   "translation": "Let me see.",
+   "audio": {
+    "src": "audio/x/9d4637ea2485.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/0db0ce6b0c.mp3",
+   "src": "audio/w/a4a66cce727c.mp3",
    "kind": "native",
    "credit": "ll-glyphenjoyer-cc0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-GlyphEnjoyer-dejar.wav"
@@ -3854,10 +4969,15 @@
   "freqRank": 348,
   "example": {
    "text": "En realidad, no sé.",
-   "translation": "Actually, I don't know."
+   "translation": "Actually, I don't know.",
+   "audio": {
+    "src": "audio/x/4bfca606b4ce.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/2e33bea026.mp3",
+   "src": "audio/w/5340d2d19375.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-realidad.wav"
@@ -3872,10 +4992,15 @@
   "freqRank": 453,
   "example": {
    "text": "Te doy mi número.",
-   "translation": "I'll give you my number."
+   "translation": "I'll give you my number.",
+   "audio": {
+    "src": "audio/x/0114c54cc167.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/4818bd9c53.mp3",
+   "src": "audio/w/9f8a2ccb227c.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-dar.wav"
@@ -3890,10 +5015,15 @@
   "freqRank": 353,
   "example": {
    "text": "Es muy importante.",
-   "translation": "It's very important."
+   "translation": "It's very important.",
+   "audio": {
+    "src": "audio/x/e0c7304145f7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f7d8282549.mp3",
+   "src": "audio/w/ce3f3bf8e4cc.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-importante.wav"
@@ -3908,10 +5038,15 @@
   "freqRank": 355,
   "example": {
    "text": "Tiene un buen corazón.",
-   "translation": "She has a good heart."
+   "translation": "She has a good heart.",
+   "audio": {
+    "src": "audio/x/510f0afeff15.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/ad8623be31.mp3",
+   "src": "audio/w/4ff6a0568dde.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-coraz%C3%B3n.wav"
@@ -3926,10 +5061,15 @@
   "freqRank": 356,
   "example": {
    "text": "Tengo miedo.",
-   "translation": "I'm scared."
+   "translation": "I'm scared.",
+   "audio": {
+    "src": "audio/x/5f28a0fafccc.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/1137ccbdf1.mp3",
+   "src": "audio/w/d3540c5a5eec.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-miedo.wav"
@@ -3944,10 +5084,15 @@
   "freqRank": 357,
   "example": {
    "text": "Mi jefe es simpático.",
-   "translation": "My boss is nice."
+   "translation": "My boss is nice.",
+   "audio": {
+    "src": "audio/x/0d97c5af7ff5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/9242c4b628.mp3",
+   "src": "audio/w/7e6234423083.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-jefe.wav"
@@ -3962,10 +5107,15 @@
   "freqRank": 358,
   "example": {
    "text": "Un vaso de agua, por favor.",
-   "translation": "A glass of water, please."
+   "translation": "A glass of water, please.",
+   "audio": {
+    "src": "audio/x/2207ae312070.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/97fbad3f50.mp3",
+   "src": "audio/w/a447790cf1d9.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-agua.wav"
@@ -3980,10 +5130,15 @@
   "freqRank": 360,
   "example": {
    "text": "No es justo.",
-   "translation": "It's not fair."
+   "translation": "It's not fair.",
+   "audio": {
+    "src": "audio/x/2e8f6c2684e6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/ad9a20d739.mp3",
+   "src": "audio/w/9534440a447e.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-justo.wav"
@@ -3998,10 +5153,15 @@
   "freqRank": 364,
   "example": {
    "text": "Mi esposa es profesora.",
-   "translation": "My wife is a teacher."
+   "translation": "My wife is a teacher.",
+   "audio": {
+    "src": "audio/x/1f9690c3a513.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/8b5954c750.mp3",
+   "src": "audio/w/d5896ad45595.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-esposa.wav"
@@ -4016,10 +5176,15 @@
   "freqRank": 373,
   "example": {
    "text": "Lávate las manos.",
-   "translation": "Wash your hands."
+   "translation": "Wash your hands.",
+   "audio": {
+    "src": "audio/x/81059c9c8de0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/2b75814ea7.mp3",
+   "src": "audio/w/726d1958d8c3.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-mano.wav"
@@ -4034,10 +5199,15 @@
   "freqRank": 1240,
   "example": {
    "text": "Tiene los ojos azules.",
-   "translation": "She has blue eyes."
+   "translation": "She has blue eyes.",
+   "audio": {
+    "src": "audio/x/d5452beb46a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/5eb7abc027.mp3",
+   "src": "audio/w/42759fd4ade4.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-ojo.wav"
@@ -4052,10 +5222,15 @@
   "freqRank": 374,
   "example": {
    "text": "Tengo cinco euros.",
-   "translation": "I have five euros."
+   "translation": "I have five euros.",
+   "audio": {
+    "src": "audio/x/5387626af7c9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/0e1c80bdb8.mp3",
+   "src": "audio/w/d56b1292c87e.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cinco.wav"
@@ -4070,10 +5245,15 @@
   "freqRank": 371,
   "example": {
    "text": "¡Adelante!",
-   "translation": "Come in! / Go ahead!"
+   "translation": "Come in! / Go ahead!",
+   "audio": {
+    "src": "audio/x/608f1a09b890.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/02ccf1f080.mp3",
+   "src": "audio/w/7ee4ea9da120.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-adelante.wav"
@@ -4088,10 +5268,15 @@
   "freqRank": 372,
   "example": {
    "text": "No encuentro mis llaves.",
-   "translation": "I can't find my keys."
+   "translation": "I can't find my keys.",
+   "audio": {
+    "src": "audio/x/751c5c95a451.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/66c622a7bd.mp3",
+   "src": "audio/w/4adeef746611.mp3",
    "kind": "native",
    "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-encontrar.wav"
@@ -4106,10 +5291,15 @@
   "freqRank": 985,
   "example": {
    "text": "No tengo ninguna pregunta.",
-   "translation": "I don't have any questions."
+   "translation": "I don't have any questions.",
+   "audio": {
+    "src": "audio/x/2a5b83109d65.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/e33b955f61.mp3",
+   "src": "audio/w/9fb6d8c40583.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ninguno.wav"
@@ -4124,10 +5314,15 @@
   "freqRank": 378,
   "example": {
    "text": "Lávate la cara.",
-   "translation": "Wash your face."
+   "translation": "Wash your face.",
+   "audio": {
+    "src": "audio/x/461150d1d53f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/30b7520443.mp3",
+   "src": "audio/w/a957c869cef4.mp3",
    "kind": "native",
    "credit": "ll-eavqwiki-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-cara.wav"
@@ -4142,10 +5337,15 @@
   "freqRank": 379,
   "example": {
    "text": "¡Ten cuidado!",
-   "translation": "Be careful!"
+   "translation": "Be careful!",
+   "audio": {
+    "src": "audio/x/f53139742560.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/6c95b1ea0c.mp3",
+   "src": "audio/w/848377ea2414.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cuidado.wav"
@@ -4160,10 +5360,15 @@
   "freqRank": 380,
   "example": {
    "text": "Mi hermano es bajo.",
-   "translation": "My brother is short."
+   "translation": "My brother is short.",
+   "audio": {
+    "src": "audio/x/083f98d4ec51.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/c2ca708d44.mp3",
+   "src": "audio/w/0a7706ff7677.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-bajo.wav"
@@ -4178,10 +5383,15 @@
   "freqRank": 381,
   "example": {
    "text": "El banco está cerca.",
-   "translation": "The bank is close."
+   "translation": "The bank is close.",
+   "audio": {
+    "src": "audio/x/899487967f09.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/2226eeba6a.mp3",
+   "src": "audio/w/f46c712bf49d.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cerca.wav"
@@ -4196,10 +5406,15 @@
   "freqRank": 382,
   "example": {
    "text": "Mi coche es viejo.",
-   "translation": "My car is old."
+   "translation": "My car is old.",
+   "audio": {
+    "src": "audio/x/bb7fcc81a43d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/fff01bfebd.mp3",
+   "src": "audio/w/aa23ed61c6c2.mp3",
    "kind": "native",
    "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-viejo.wav"
@@ -4214,10 +5429,15 @@
   "freqRank": 385,
   "example": {
    "text": "Es bastante caro.",
-   "translation": "It's quite expensive."
+   "translation": "It's quite expensive.",
+   "audio": {
+    "src": "audio/x/6086916d3d47.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/de4051d546.mp3",
+   "src": "audio/w/aa9f4f69c311.mp3",
    "kind": "native",
    "credit": "ll-marreromarco-cc-by-sa-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-bastante.wav"
@@ -4232,10 +5452,15 @@
   "freqRank": 386,
   "example": {
    "text": "¿Qué haces el fin de semana?",
-   "translation": "What are you doing on the weekend?"
+   "translation": "What are you doing on the weekend?",
+   "audio": {
+    "src": "audio/x/eb5eb85817cf.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
   },
   "audio": {
-   "src": "audio/w/f561e02fd9.mp3",
+   "src": "audio/w/925e2af87207.mp3",
    "kind": "native",
    "credit": "ll-precision27-cc-by-4-0",
    "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-fin.wav"
@@ -4250,7 +5475,18 @@
   "freqRank": 387,
   "example": {
    "text": "Tomo café por la mañana.",
-   "translation": "I drink coffee in the morning."
+   "translation": "I drink coffee in the morning.",
+   "audio": {
+    "src": "audio/x/13bc032d66f3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/15e8756e4101.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-tomar.wav"
   }
  },
  {
@@ -4262,7 +5498,18 @@
   "freqRank": 888,
   "example": {
    "text": "Escucho música.",
-   "translation": "I listen to music."
+   "translation": "I listen to music.",
+   "audio": {
+    "src": "audio/x/33c3c8e39449.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/63b9264f689a.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-escuchar.wav"
   }
  },
  {
@@ -4274,7 +5521,18 @@
   "freqRank": 392,
   "example": {
    "text": "Es suficiente.",
-   "translation": "That's enough."
+   "translation": "That's enough.",
+   "audio": {
+    "src": "audio/x/5a8ad6bf5f09.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/214355632358.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-suficiente.wav"
   }
  },
  {
@@ -4286,7 +5544,18 @@
   "freqRank": 397,
   "example": {
    "text": "Mi equipo ganó.",
-   "translation": "My team won."
+   "translation": "My team won.",
+   "audio": {
+    "src": "audio/x/9cd08e72b783.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2f0a49642060.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-equipo.wav"
   }
  },
  {
@@ -4298,7 +5567,18 @@
   "freqRank": 398,
   "example": {
    "text": "La casa es grande.",
-   "translation": "The house is big."
+   "translation": "The house is big.",
+   "audio": {
+    "src": "audio/x/dbfe184d627b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/060cb6732c21.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-grande.wav"
   }
  },
  {
@@ -4310,7 +5590,18 @@
   "freqRank": 400,
   "example": {
    "text": "Llego a las ocho.",
-   "translation": "I arrive at eight."
+   "translation": "I arrive at eight.",
+   "audio": {
+    "src": "audio/x/1e428471c32d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2f850bec6254.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-llegar.wav"
   }
  },
  {
@@ -4322,7 +5613,18 @@
   "freqRank": 401,
   "example": {
    "text": "Incluso los niños lo saben.",
-   "translation": "Even the kids know it."
+   "translation": "Even the kids know it.",
+   "audio": {
+    "src": "audio/x/399084eb1559.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/6adfdc4352cc.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-incluso.wav"
   }
  },
  {
@@ -4334,7 +5636,18 @@
   "freqRank": 402,
   "example": {
    "text": "Tengo algunos amigos aquí.",
-   "translation": "I have some friends here."
+   "translation": "I have some friends here.",
+   "audio": {
+    "src": "audio/x/40ce55a3b4c8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d9e40a40c2ba.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-algunos.wav"
   }
  },
  {
@@ -4346,7 +5659,18 @@
   "freqRank": 403,
   "example": {
    "text": "Necesito un doctor.",
-   "translation": "I need a doctor."
+   "translation": "I need a doctor.",
+   "audio": {
+    "src": "audio/x/9b81457dd72e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/1d955f32fc1f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-doctor.wav"
   }
  },
  {
@@ -4358,7 +5682,18 @@
   "freqRank": 404,
   "example": {
    "text": "El español no es difícil.",
-   "translation": "Spanish isn't difficult."
+   "translation": "Spanish isn't difficult.",
+   "audio": {
+    "src": "audio/x/22c97c6b8262.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2c568a6f1b9e.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-dif%C3%ADcil.wav"
   }
  },
  {
@@ -4370,7 +5705,18 @@
   "freqRank": 405,
   "example": {
    "text": "Voy, aunque llueva.",
-   "translation": "I'm going, even if it rains."
+   "translation": "I'm going, even if it rains.",
+   "audio": {
+    "src": "audio/x/6368f615c6fb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d2984e631ace.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-aunque.wav"
   }
  },
  {
@@ -4382,7 +5728,18 @@
   "freqRank": 408,
   "example": {
    "text": "Mi coche es azul.",
-   "translation": "My car is blue."
+   "translation": "My car is blue.",
+   "audio": {
+    "src": "audio/x/746507c4a9d1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/edce940849e3.mp3",
+   "kind": "native",
+   "credit": "ll-eavqwiki-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-coche.wav"
   }
  },
  {
@@ -4394,7 +5751,18 @@
   "freqRank": 410,
   "example": {
    "text": "Tengo clase a las nueve.",
-   "translation": "I have class at nine."
+   "translation": "I have class at nine.",
+   "audio": {
+    "src": "audio/x/6e11d7037b64.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e186abd07c0f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-clase.wav"
   }
  },
  {
@@ -4406,7 +5774,18 @@
   "freqRank": 411,
   "example": {
    "text": "Somos cuatro.",
-   "translation": "There are four of us."
+   "translation": "There are four of us.",
+   "audio": {
+    "src": "audio/x/f9c219b283e5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b2751fedb62f.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cuatro.wav"
   }
  },
  {
@@ -4418,7 +5797,18 @@
   "freqRank": 414,
   "example": {
    "text": "Es un perro pequeño.",
-   "translation": "It's a small dog."
+   "translation": "It's a small dog.",
+   "audio": {
+    "src": "audio/x/84445bc79b73.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/170789f404da.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-peque%C3%B1o.wav"
   }
  },
  {
@@ -4430,7 +5820,18 @@
   "freqRank": 581,
   "example": {
    "text": "Me llamo Faysal.",
-   "translation": "My name is Faysal."
+   "translation": "My name is Faysal.",
+   "audio": {
+    "src": "audio/x/437c817bcdcd.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2418084f2f44.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-llamar.wav"
   }
  },
  {
@@ -4442,7 +5843,18 @@
   "freqRank": 418,
   "example": {
    "text": "Ven acá, no allá.",
-   "translation": "Come here, not over there."
+   "translation": "Come here, not over there.",
+   "audio": {
+    "src": "audio/x/dc59223ab873.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0578ea0341c1.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-all%C3%A1.wav"
   }
  },
  {
@@ -4454,7 +5866,18 @@
   "freqRank": 542,
   "example": {
    "text": "Es la última vez.",
-   "translation": "It's the last time."
+   "translation": "It's the last time.",
+   "audio": {
+    "src": "audio/x/911b1014c9b8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2d2a57ee0d73.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-%C3%BAltimo.wav"
   }
  },
  {
@@ -4466,7 +5889,18 @@
   "freqRank": 420,
   "example": {
    "text": "Mi cuarto está arriba.",
-   "translation": "My room is upstairs."
+   "translation": "My room is upstairs.",
+   "audio": {
+    "src": "audio/x/16bd7c3f592d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/11bcbeda85ef.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-arriba.wav"
   }
  },
  {
@@ -4478,7 +5912,18 @@
   "freqRank": 421,
   "example": {
    "text": "La tierra es redonda.",
-   "translation": "The earth is round."
+   "translation": "The earth is round.",
+   "audio": {
+    "src": "audio/x/e8bc62cc6fa7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/f74e6a31a3a9.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-tierra.wav"
   }
  },
  {
@@ -4490,7 +5935,18 @@
   "freqRank": 422,
   "example": {
    "text": "No queremos la guerra.",
-   "translation": "We don't want war."
+   "translation": "We don't want war.",
+   "audio": {
+    "src": "audio/x/181eb18c9152.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2a3b3a3efd03.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-guerra.wav"
   }
  },
  {
@@ -4502,7 +5958,18 @@
   "freqRank": 425,
   "example": {
    "text": "Es igual.",
-   "translation": "It's all the same."
+   "translation": "It's all the same.",
+   "audio": {
+    "src": "audio/x/ef86ccdab0dc.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/33fef04f2309.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-igual.wav"
   }
  },
  {
@@ -4514,7 +5981,18 @@
   "freqRank": 426,
   "example": {
    "text": "¿Estás loco?",
-   "translation": "Are you crazy?"
+   "translation": "Are you crazy?",
+   "audio": {
+    "src": "audio/x/edd5acda6c58.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/22ba755b580a.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-loco.wav"
   }
  },
  {
@@ -4526,7 +6004,18 @@
   "freqRank": 431,
   "example": {
    "text": "Trabajo en una oficina.",
-   "translation": "I work in an office."
+   "translation": "I work in an office.",
+   "audio": {
+    "src": "audio/x/25719fac359b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/359a9e33b550.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-trabajar.wav"
   }
  },
  {
@@ -4538,7 +6027,18 @@
   "freqRank": 433,
   "example": {
    "text": "Es un juego divertido.",
-   "translation": "It's a fun game."
+   "translation": "It's a fun game.",
+   "audio": {
+    "src": "audio/x/8faf69dcc88a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e129e573b172.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-juego.wav"
   }
  },
  {
@@ -4550,7 +6050,18 @@
   "freqRank": 435,
   "example": {
    "text": "El cuerpo necesita agua.",
-   "translation": "The body needs water."
+   "translation": "The body needs water.",
+   "audio": {
+    "src": "audio/x/5f8ddb43f8a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/3799bb6ea127.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-cuerpo.wav"
   }
  },
  {
@@ -4562,7 +6073,18 @@
   "freqRank": 438,
   "example": {
    "text": "¿Puedo entrar?",
-   "translation": "May I come in?"
+   "translation": "May I come in?",
+   "audio": {
+    "src": "audio/x/5299cb00481e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/12dbfc910fa9.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-entrar.wav"
   }
  },
  {
@@ -4574,7 +6096,18 @@
   "freqRank": 442,
   "example": {
    "text": "Es una gran oportunidad.",
-   "translation": "It's a great opportunity."
+   "translation": "It's a great opportunity.",
+   "audio": {
+    "src": "audio/x/e76c1c21dd81.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/61901be31cfb.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-oportunidad.wav"
   }
  },
  {
@@ -4586,7 +6119,18 @@
   "freqRank": 443,
   "example": {
    "text": "¿Cuál es tu número de teléfono?",
-   "translation": "What's your phone number?"
+   "translation": "What's your phone number?",
+   "audio": {
+    "src": "audio/x/db2168d8732f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/034446066968.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-tel%C3%A9fono.wav"
   }
  },
  {
@@ -4598,7 +6142,18 @@
   "freqRank": 445,
   "example": {
    "text": "Me gusta el final.",
-   "translation": "I like the ending."
+   "translation": "I like the ending.",
+   "audio": {
+    "src": "audio/x/377610e1f812.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/59fd5205d388.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-final.wav"
   }
  },
  {
@@ -4610,7 +6165,18 @@
   "freqRank": 446,
   "example": {
    "text": "¿Estás listo?",
-   "translation": "Are you ready?"
+   "translation": "Are you ready?",
+   "audio": {
+    "src": "audio/x/1bf1fb5cadf1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/4b2aeef06a53.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-listo.wav"
   }
  },
  {
@@ -4622,7 +6188,18 @@
   "freqRank": 447,
   "example": {
    "text": "Hay una fiesta esta noche.",
-   "translation": "There's a party tonight."
+   "translation": "There's a party tonight.",
+   "audio": {
+    "src": "audio/x/c4fecd28e805.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/c18ca51eec15.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-fiesta.wav"
   }
  },
  {
@@ -4634,7 +6211,18 @@
   "freqRank": 454,
   "example": {
    "text": "Vivo en Australia.",
-   "translation": "I live in Australia."
+   "translation": "I live in Australia.",
+   "audio": {
+    "src": "audio/x/25507591dd60.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/91218a902708.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-vivir.wav"
   }
  },
  {
@@ -4646,7 +6234,18 @@
   "freqRank": 455,
   "example": {
    "text": "Todo es posible.",
-   "translation": "Everything is possible."
+   "translation": "Everything is possible.",
+   "audio": {
+    "src": "audio/x/8dc710dd626f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/de31443f9910.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-posible.wav"
   }
  },
  {
@@ -4658,7 +6257,18 @@
   "freqRank": 457,
   "example": {
    "text": "Mi hermana es médica.",
-   "translation": "My sister is a doctor."
+   "translation": "My sister is a doctor.",
+   "audio": {
+    "src": "audio/x/60accc18b415.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/4bd073c2554f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hermana.wav"
   }
  },
  {
@@ -4670,7 +6280,18 @@
   "freqRank": 458,
   "example": {
    "text": "Dame tu número.",
-   "translation": "Give me your number."
+   "translation": "Give me your number.",
+   "audio": {
+    "src": "audio/x/ee245ff1324c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d1a599803ce3.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-n%C3%BAmero.wav"
   }
  },
  {
@@ -4682,7 +6303,18 @@
   "freqRank": 822,
   "example": {
    "text": "Voy a México el próximo mes.",
-   "translation": "I'm going to Mexico next month."
+   "translation": "I'm going to Mexico next month.",
+   "audio": {
+    "src": "audio/x/895dbe85f060.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/93b04b6ab3fb.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-mes.wav"
   }
  },
  {
@@ -4694,7 +6326,18 @@
   "freqRank": 460,
   "example": {
    "text": "Exactamente.",
-   "translation": "Exactly."
+   "translation": "Exactly.",
+   "audio": {
+    "src": "audio/x/249625fd563c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7492d707a92a.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-exactamente.wav"
   }
  },
  {
@@ -4706,7 +6349,18 @@
   "freqRank": 461,
   "example": {
    "text": "No es tu culpa.",
-   "translation": "It's not your fault."
+   "translation": "It's not your fault.",
+   "audio": {
+    "src": "audio/x/28d5b085f325.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ef750ec1d73b.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-culpa.wav"
   }
  },
  {
@@ -4718,7 +6372,18 @@
   "freqRank": 462,
   "example": {
    "text": "La cocina está abajo.",
-   "translation": "The kitchen is downstairs."
+   "translation": "The kitchen is downstairs.",
+   "audio": {
+    "src": "audio/x/16ea36bdb3d3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/bee90418be1f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-abajo.wav"
   }
  },
  {
@@ -4730,7 +6395,18 @@
   "freqRank": 463,
   "example": {
    "text": "Los niños van a la escuela.",
-   "translation": "The kids go to school."
+   "translation": "The kids go to school.",
+   "audio": {
+    "src": "audio/x/40a962a19cf1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/fd280acaab91.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-escuela.wav"
   }
  },
  {
@@ -4742,7 +6418,18 @@
   "freqRank": 465,
   "example": {
    "text": "Eres muy fuerte.",
-   "translation": "You're very strong."
+   "translation": "You're very strong.",
+   "audio": {
+    "src": "audio/x/c6925464e1ab.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/1fe4063fd27e.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-fuerte.wav"
   }
  },
  {
@@ -4754,7 +6441,18 @@
   "freqRank": 470,
   "example": {
    "text": "Tengo una pregunta.",
-   "translation": "I have a question."
+   "translation": "I have a question.",
+   "audio": {
+    "src": "audio/x/e7d7036f5f43.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ebe8910669a8.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-pregunta.wav"
   }
  },
  {
@@ -4766,7 +6464,18 @@
   "freqRank": 475,
   "example": {
    "text": "Está atrás.",
-   "translation": "It's at the back."
+   "translation": "It's at the back.",
+   "audio": {
+    "src": "audio/x/23cb815e0a24.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/06ee0fd0fb7c.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-atr%C3%A1s.wav"
   }
  },
  {
@@ -4778,7 +6487,18 @@
   "freqRank": 476,
   "example": {
    "text": "Es una mala idea.",
-   "translation": "It's a bad idea."
+   "translation": "It's a bad idea.",
+   "audio": {
+    "src": "audio/x/7578531c37fe.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5882c3288e56.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-malo.wav"
   }
  },
  {
@@ -4790,7 +6510,18 @@
   "freqRank": 479,
   "example": {
    "text": "El bebé duerme.",
-   "translation": "The baby is sleeping."
+   "translation": "The baby is sleeping.",
+   "audio": {
+    "src": "audio/x/6c35fb663324.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/54e8eaacdca2.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-beb%C3%A9.wav"
   }
  },
  {
@@ -4802,7 +6533,18 @@
   "freqRank": 480,
   "example": {
    "text": "Es mi segundo año aquí.",
-   "translation": "It's my second year here."
+   "translation": "It's my second year here.",
+   "audio": {
+    "src": "audio/x/fd611359b2c7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/841f203ee422.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-segundo.wav"
   }
  },
  {
@@ -4814,7 +6556,18 @@
   "freqRank": 482,
   "example": {
    "text": "Es mi hermano mayor.",
-   "translation": "He's my older brother."
+   "translation": "He's my older brother.",
+   "audio": {
+    "src": "audio/x/ac9218bd85eb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e4a80a3aed84.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mayor.wav"
   }
  },
  {
@@ -4826,7 +6579,18 @@
   "freqRank": 483,
   "example": {
    "text": "La comida está lista.",
-   "translation": "The food is ready."
+   "translation": "The food is ready.",
+   "audio": {
+    "src": "audio/x/c837bd57b532.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/859100c51e3e.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-comida.wav"
   }
  },
  {
@@ -4838,7 +6602,18 @@
   "freqRank": 484,
   "example": {
    "text": "Me muero de hambre.",
-   "translation": "I'm starving."
+   "translation": "I'm starving.",
+   "audio": {
+    "src": "audio/x/2389796d7322.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0764e408e7d5.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-morir.wav"
   }
  },
  {
@@ -4850,7 +6625,18 @@
   "freqRank": 1039,
   "example": {
    "text": "¿Conoces a Ana?",
-   "translation": "Do you know Ana?"
+   "translation": "Do you know Ana?",
+   "audio": {
+    "src": "audio/x/a6cd70a69bc4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/95a487287b2b.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-conocer.wav"
   }
  },
  {
@@ -4862,7 +6648,18 @@
   "freqRank": 487,
   "example": {
    "text": "Es muy fácil.",
-   "translation": "It's very easy."
+   "translation": "It's very easy.",
+   "audio": {
+    "src": "audio/x/dafa7409709b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/141346ed97e8.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-f%C3%A1cil.wav"
   }
  },
  {
@@ -4874,7 +6671,18 @@
   "freqRank": 488,
   "example": {
    "text": "¿Quieres comer algo?",
-   "translation": "Do you want to eat something?"
+   "translation": "Do you want to eat something?",
+   "audio": {
+    "src": "audio/x/8d6b8ff38c6c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e25b39c2e18f.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-comer.wav"
   }
  },
  {
@@ -4886,7 +6694,18 @@
   "freqRank": 489,
   "example": {
    "text": "Una copa de vino, por favor.",
-   "translation": "A glass of wine, please."
+   "translation": "A glass of wine, please.",
+   "audio": {
+    "src": "audio/x/ace044e58845.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/de2b52e5e698.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-vino.wav"
   }
  },
  {
@@ -4898,7 +6717,18 @@
   "freqRank": 494,
   "example": {
    "text": "Probablemente llueva.",
-   "translation": "It'll probably rain."
+   "translation": "It'll probably rain.",
+   "audio": {
+    "src": "audio/x/ca32d7a74099.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/8a1b23c95161.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-probablemente.wav"
   }
  },
  {
@@ -4910,7 +6740,18 @@
   "freqRank": 495,
   "example": {
    "text": "Mis padres viven en Melbourne.",
-   "translation": "My parents live in Melbourne."
+   "translation": "My parents live in Melbourne.",
+   "audio": {
+    "src": "audio/x/16129181b450.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7f6f5dfa9c50.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-padres.wav"
   }
  },
  {
@@ -4922,7 +6763,18 @@
   "freqRank": 496,
   "example": {
    "text": "Mi habitación es pequeña.",
-   "translation": "My room is small."
+   "translation": "My room is small.",
+   "audio": {
+    "src": "audio/x/6c9bdb9680a1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5d1f72c18c17.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-habitaci%C3%B3n.wav"
   }
  },
  {
@@ -4934,7 +6786,17 @@
   "freqRank": 635,
   "example": {
    "text": "Busco un hotel.",
-   "translation": "I'm looking for a hotel."
+   "translation": "I'm looking for a hotel.",
+   "audio": {
+    "src": "audio/x/35b787bf9a1c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/00197b094456.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
   }
  },
  {
@@ -4946,7 +6808,18 @@
   "freqRank": 622,
   "example": {
    "text": "Tengo un perro.",
-   "translation": "I have a dog."
+   "translation": "I have a dog.",
+   "audio": {
+    "src": "audio/x/0ed9a35fdbf7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/f0385ac9e1ea.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-perro.wav"
   }
  },
  {
@@ -4958,7 +6831,18 @@
   "freqRank": 1531,
   "example": {
    "text": "El gato duerme mucho.",
-   "translation": "The cat sleeps a lot."
+   "translation": "The cat sleeps a lot.",
+   "audio": {
+    "src": "audio/x/28a18b9cc2d8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/123b8675838a.mp3",
+   "kind": "native",
+   "credit": "ll-eavqwiki-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-gato.wav"
   }
  },
  {
@@ -4970,7 +6854,18 @@
   "freqRank": 612,
   "example": {
    "text": "Estoy leyendo un libro.",
-   "translation": "I'm reading a book."
+   "translation": "I'm reading a book.",
+   "audio": {
+    "src": "audio/x/94e2c233217c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/06d9e6309852.mp3",
+   "kind": "native",
+   "credit": "ll-eavqwiki-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-libro.wav"
   }
  },
  {
@@ -4982,7 +6877,18 @@
   "freqRank": 1171,
   "example": {
    "text": "Me gusta leer.",
-   "translation": "I like reading."
+   "translation": "I like reading.",
+   "audio": {
+    "src": "audio/x/246748867152.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/cafa4e488e27.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-leer.wav"
   }
  },
  {
@@ -4994,7 +6900,18 @@
   "freqRank": 1178,
   "example": {
    "text": "Escribe tu nombre aquí.",
-   "translation": "Write your name here."
+   "translation": "Write your name here.",
+   "audio": {
+    "src": "audio/x/ba36de129180.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a8c883c4c97f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-escribir.wav"
   }
  },
  {
@@ -5006,7 +6923,18 @@
   "freqRank": 1229,
   "example": {
    "text": "Quiero aprender español.",
-   "translation": "I want to learn Spanish."
+   "translation": "I want to learn Spanish.",
+   "audio": {
+    "src": "audio/x/7f98c7f3de75.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d0d0e5a3ae58.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-aprender.wav"
   }
  },
  {
@@ -5018,7 +6946,18 @@
   "freqRank": 2477,
   "example": {
    "text": "Estudio todos los días.",
-   "translation": "I study every day."
+   "translation": "I study every day.",
+   "audio": {
+    "src": "audio/x/3e683fb3402d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/98ea8a7140f5.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-estudiar.wav"
   }
  },
  {
@@ -5030,7 +6969,18 @@
   "freqRank": 3233,
   "example": {
    "text": "Hablo un poco de español.",
-   "translation": "I speak a little Spanish."
+   "translation": "I speak a little Spanish.",
+   "audio": {
+    "src": "audio/x/f0e0cdba08ad.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0ce7cb2e4406.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-espa%C3%B1ol.wav"
   }
  },
  {
@@ -5042,7 +6992,18 @@
   "freqRank": 1432,
   "example": {
    "text": "¿Hablas inglés?",
-   "translation": "Do you speak English?"
+   "translation": "Do you speak English?",
+   "audio": {
+    "src": "audio/x/02b7c449f2c3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/80ff32d80e5a.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-ingl%C3%A9s.wav"
   }
  },
  {
@@ -5054,7 +7015,18 @@
   "freqRank": 1053,
   "example": {
    "text": "Bebo mucha agua.",
-   "translation": "I drink a lot of water."
+   "translation": "I drink a lot of water.",
+   "audio": {
+    "src": "audio/x/75c49244a8ae.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2cfdefc3e684.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-beber.wav"
   }
  },
  {
@@ -5066,7 +7038,18 @@
   "freqRank": 557,
   "example": {
    "text": "Duermo ocho horas.",
-   "translation": "I sleep eight hours."
+   "translation": "I sleep eight hours.",
+   "audio": {
+    "src": "audio/x/c0fcf81c63a3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7fde94230869.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-dormir.wav"
   }
  },
  {
@@ -5078,7 +7061,18 @@
   "freqRank": 818,
   "example": {
    "text": "Voy a comprar pan.",
-   "translation": "I'm going to buy bread."
+   "translation": "I'm going to buy bread.",
+   "audio": {
+    "src": "audio/x/598dc56d3f2a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/94b059db0395.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-comprar.wav"
   }
  },
  {
@@ -5090,7 +7084,17 @@
   "freqRank": 775,
   "example": {
    "text": "¿Puedo pagar con tarjeta?",
-   "translation": "Can I pay by card?"
+   "translation": "Can I pay by card?",
+   "audio": {
+    "src": "audio/x/0e02fd7a881e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0d9d18240dba.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
   }
  },
  {
@@ -5102,7 +7106,18 @@
   "freqRank": 1798,
   "example": {
    "text": "La tienda cierra a las nueve.",
-   "translation": "The shop closes at nine."
+   "translation": "The shop closes at nine.",
+   "audio": {
+    "src": "audio/x/099b6477d7b7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2bc23c97263b.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-cerrar.wav"
   }
  },
  {
@@ -5114,7 +7129,18 @@
   "freqRank": 1261,
   "example": {
    "text": "Abre la ventana, por favor.",
-   "translation": "Open the window, please."
+   "translation": "Open the window, please.",
+   "audio": {
+    "src": "audio/x/dde317b38841.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0c02c6ca152f.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-abrir.wav"
   }
  },
  {
@@ -5126,7 +7152,18 @@
   "freqRank": 619,
   "example": {
    "text": "La clase empieza a las diez.",
-   "translation": "Class starts at ten."
+   "translation": "Class starts at ten.",
+   "audio": {
+    "src": "audio/x/241223454905.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/66fe2d69457f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-empezar.wav"
   }
  },
  {
@@ -5138,7 +7175,17 @@
   "freqRank": 909,
   "example": {
    "text": "Ya terminé.",
-   "translation": "I've already finished."
+   "translation": "I've already finished.",
+   "audio": {
+    "src": "audio/x/41ce1f6baec9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/1f960d7eb361.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
   }
  },
  {
@@ -5150,7 +7197,17 @@
   "freqRank": 670,
   "example": {
    "text": "Ayer fui al cine.",
-   "translation": "Yesterday I went to the cinema."
+   "translation": "Yesterday I went to the cinema.",
+   "audio": {
+    "src": "audio/x/102786ae9b54.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b0d31ba82463.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
   }
  },
  {
@@ -5162,7 +7219,18 @@
   "freqRank": 1369,
   "example": {
    "text": "Hace mucho calor.",
-   "translation": "It's very hot."
+   "translation": "It's very hot.",
+   "audio": {
+    "src": "audio/x/89c2934ac08a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/469fe8db81df.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-calor.wav"
   }
  },
  {
@@ -5174,7 +7242,18 @@
   "freqRank": 1044,
   "example": {
    "text": "Tengo frío.",
-   "translation": "I'm cold."
+   "translation": "I'm cold.",
+   "audio": {
+    "src": "audio/x/8d4038635e9f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/660d853dc63b.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-fr%C3%ADo.wav"
   }
  },
  {
@@ -5186,7 +7265,18 @@
   "freqRank": 826,
   "example": {
    "text": "Tengo hambre.",
-   "translation": "I'm hungry."
+   "translation": "I'm hungry.",
+   "audio": {
+    "src": "audio/x/4d2770307113.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/9a955e83c846.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hambre.wav"
   }
  },
  {
@@ -5198,7 +7288,18 @@
   "freqRank": 3034,
   "example": {
    "text": "Este hotel es caro.",
-   "translation": "This hotel is expensive."
+   "translation": "This hotel is expensive.",
+   "audio": {
+    "src": "audio/x/a280e0f09a96.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/161660b583ba.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-caro.wav"
   }
  },
  {
@@ -5210,7 +7311,18 @@
   "freqRank": 3627,
   "example": {
    "text": "La comida es barata.",
-   "translation": "The food is cheap."
+   "translation": "The food is cheap.",
+   "audio": {
+    "src": "audio/x/d592e09b1ec0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0152eb02a534.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-barato.wav"
   }
  },
  {
@@ -5222,7 +7334,18 @@
   "freqRank": 715,
   "example": {
    "text": "¿Dónde está el baño?",
-   "translation": "Where's the bathroom?"
+   "translation": "Where's the bathroom?",
+   "audio": {
+    "src": "audio/x/538e079985b7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/8b4dbf91d6d6.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-ba%C3%B1o.wav"
   }
  },
  {
@@ -5234,7 +7357,18 @@
   "freqRank": 607,
   "example": {
    "text": "Vivo en esta calle.",
-   "translation": "I live on this street."
+   "translation": "I live on this street.",
+   "audio": {
+    "src": "audio/x/25fb22a77d7f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/4b25db671183.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-calle.wav"
   }
  },
  {
@@ -5246,7 +7380,18 @@
   "freqRank": 817,
   "example": {
    "text": "La tienda está cerrada.",
-   "translation": "The shop is closed."
+   "translation": "The shop is closed.",
+   "audio": {
+    "src": "audio/x/5073aea98056.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/63d89e64cd98.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-tienda.wav"
   }
  },
  {
@@ -5258,7 +7403,18 @@
   "freqRank": 2530,
   "example": {
    "text": "Me encanta viajar.",
-   "translation": "I love travelling."
+   "translation": "I love travelling.",
+   "audio": {
+    "src": "audio/x/3d0cbd74978e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d007d20c95ad.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-viajar.wav"
   }
  },
  {
@@ -5270,7 +7426,18 @@
   "freqRank": 1619,
   "example": {
    "text": "Vamos a la playa.",
-   "translation": "Let's go to the beach."
+   "translation": "Let's go to the beach.",
+   "audio": {
+    "src": "audio/x/cbda1d262467.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/bf9e798db814.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-playa.wav"
   }
  },
  {
@@ -5282,7 +7449,18 @@
   "freqRank": 594,
   "example": {
    "text": "Son las diez.",
-   "translation": "It's ten o'clock."
+   "translation": "It's ten o'clock.",
+   "audio": {
+    "src": "audio/x/cfa6c33130d6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/352b24e30fe5.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-diez.wav"
   }
  },
  {
@@ -5294,7 +7472,18 @@
   "freqRank": 1899,
   "example": {
    "text": "Cuesta cien pesos.",
-   "translation": "It costs a hundred pesos."
+   "translation": "It costs a hundred pesos.",
+   "audio": {
+    "src": "audio/x/421cfb90d9d9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0a58123b3a25.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-cien.wav"
   }
  },
  {
@@ -5306,7 +7495,18 @@
   "freqRank": 716,
   "example": {
    "text": "Mil gracias.",
-   "translation": "Thanks a million."
+   "translation": "Thanks a million.",
+   "audio": {
+    "src": "audio/x/974fc7a4a2bb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e36de52feec6.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-mil.wav"
   }
  }
 ]

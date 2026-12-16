@@ -8,7 +8,18 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_Precision27",
   "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
-  "count": 124
+  "count": 137
+ },
+ {
+  "id": "tts-supertonic3-f1",
+  "kind": "tts",
+  "title": "Supertonic-3 text-to-speech, voice F1",
+  "author": "Supertone Inc. (model); generated locally by Lingo",
+  "license": "OpenRAIL-M",
+  "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+  "url": "https://huggingface.co/Supertone/supertonic-3",
+  "note": "Synthetic voice, not a native speaker. Used where no open native recording was found.",
+  "count": 389
  },
  {
   "id": "ll-adrianabdulbaha-cc-by-sa-4-0",
@@ -19,7 +30,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_AdrianAbdulBaha",
   "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
-  "count": 44
+  "count": 89
  },
  {
   "id": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
@@ -30,7 +41,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_Anonymât_(Kvardek_du)",
   "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
-  "count": 26
+  "count": 38
  },
  {
   "id": "ll-rodrigo5260-cc-by-sa-4-0",
@@ -41,7 +52,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_Rodrigo5260",
   "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
-  "count": 4
+  "count": 6
  },
  {
   "id": "ll-nicolas-lopez-de-silanes-wmfr-cc-by-sa-4-0",
@@ -74,7 +85,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_Marreromarco",
   "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
-  "count": 15
+  "count": 22
  },
  {
   "id": "ll-rodrigo5260-cc0",
@@ -85,7 +96,7 @@
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_Rodrigo5260",
   "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
-  "count": 6
+  "count": 9
  },
  {
   "id": "ll-glyphenjoyer-cc0",
@@ -118,7 +129,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_Eavqwiki",
   "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
-  "count": 2
+  "count": 5
  },
  {
   "id": "data-frequencywords",

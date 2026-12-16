@@ -7,7 +7,12 @@
    "tr-merhaba",
    "tr-ben",
    "tr-ad"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/c93ceedf82f8.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s02",
@@ -16,7 +21,12 @@
   "requires": [
    "tr-günaydın",
    "tr-nasıl"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/de0fbf89793a.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s03",
@@ -25,7 +35,12 @@
   "requires": [
    "tr-Türkçe",
    "tr-öğrenmek"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/468655303687.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s04",
@@ -35,7 +50,12 @@
    "tr-biraz",
    "tr-Türkçe",
    "tr-konuşmak"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/64bb80d9b99e.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s05",
@@ -46,7 +66,12 @@
    "tr-daha",
    "tr-yavaş",
    "tr-konuşmak"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/ed827868e27b.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s06",
@@ -56,7 +81,12 @@
    "tr-iki",
    "tr-çay",
    "tr-lütfen"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/76999057c067.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s07",
@@ -65,7 +95,12 @@
   "requires": [
    "tr-bu",
    "tr-ne_kadar"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/e86966eac5d7.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s08",
@@ -75,7 +110,12 @@
    "tr-pardon",
    "tr-tuvalet",
    "tr-nerede"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/da0d9c4ee4a8.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s09",
@@ -84,7 +124,12 @@
   "requires": [
    "tr-hesap",
    "tr-lütfen"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/8126f67fc625.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s10",
@@ -92,7 +137,12 @@
   "target": "Avustralya'dan geliyorum.",
   "requires": [
    "tr-gelmek"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/b803b8741060.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s11",
@@ -100,7 +150,12 @@
   "target": "Melbourne'da yaşıyorum.",
   "requires": [
    "tr-yaşamak"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/82d769eb4e79.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s12",
@@ -110,7 +165,12 @@
    "tr-bugün",
    "tr-çok",
    "tr-yorgun"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/96c8f2839af7.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s13",
@@ -119,7 +179,12 @@
   "requires": [
    "tr-çok",
    "tr-aç"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/ad55e02d009f.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s14",
@@ -129,7 +194,12 @@
    "tr-yemek",
    "tr-çok",
    "tr-lezzetli"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/f1f6d26ff4da.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s15",
@@ -139,7 +209,12 @@
    "tr-çay",
    "tr-içmek",
    "tr-mi"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/27301a648e06.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s16",
@@ -148,7 +223,12 @@
   "requires": [
    "tr-gitmek",
    "tr-istemek"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/24852480b58b.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s17",
@@ -157,7 +237,12 @@
   "requires": [
    "tr-dün",
    "tr-gitmek"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/2a5cb65fbe69.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s18",
@@ -167,7 +252,12 @@
    "tr-yarın",
    "tr-sen",
    "tr-aramak"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/e09ac0b438f4.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s19",
@@ -176,7 +266,12 @@
   "requires": [
    "tr-çok",
    "tr-teşekkürler"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/c54ae09bcc14.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s20",
@@ -186,7 +281,12 @@
    "tr-bir",
    "tr-soru",
    "tr-var"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/938e31a18fae.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s21",
@@ -197,7 +297,12 @@
    "tr-kelime",
    "tr-ne",
    "tr-demek"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/122959679fb4.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "tr-s22",
@@ -206,6 +311,11 @@
   "requires": [
    "tr-yarın",
    "tr-görüşürüz"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/2303b91c82fd.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  }
 ]

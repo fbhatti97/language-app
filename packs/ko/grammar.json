@@ -9,12 +9,22 @@
    {
     "text": "저는 밥을 먹어요.",
     "translation": "I eat rice.",
-    "roman": "jeoneun babeul meogeoyo."
+    "roman": "jeoneun babeul meogeoyo.",
+    "audio": {
+     "src": "audio/g/5bc8c09e2b0d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "친구가 커피를 마셔요.",
     "translation": "My friend drinks coffee.",
-    "roman": "chinguga keopireul masyeoyo."
+    "roman": "chinguga keopireul masyeoyo.",
+    "audio": {
+     "src": "audio/g/22c68530e59f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 1
@@ -29,12 +39,22 @@
    {
     "text": "저는 학생이에요.",
     "translation": "I'm a student.",
-    "roman": "jeoneun haksaengieyo."
+    "roman": "jeoneun haksaengieyo.",
+    "audio": {
+     "src": "audio/g/cb72f8abc504.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "오늘은 바빠요.",
     "translation": "Today (as for today) I'm busy.",
-    "roman": "oneureun bappayo."
+    "roman": "oneureun bappayo.",
+    "audio": {
+     "src": "audio/g/2bcd60219a05.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 2
@@ -49,12 +69,22 @@
    {
     "text": "시간이 있어요.",
     "translation": "I have time. (Time exists.)",
-    "roman": "sigani isseoyo."
+    "roman": "sigani isseoyo.",
+    "audio": {
+     "src": "audio/g/10d7ecbaf57f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "날씨가 좋아요.",
     "translation": "The weather is nice.",
-    "roman": "nalssiga joayo."
+    "roman": "nalssiga joayo.",
+    "audio": {
+     "src": "audio/g/cf5d68219bb6.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 3
@@ -69,12 +99,22 @@
    {
     "text": "물을 마셔요.",
     "translation": "I drink water.",
-    "roman": "mureul masyeoyo."
+    "roman": "mureul masyeoyo.",
+    "audio": {
+     "src": "audio/g/5a0534f4627b.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "영화를 봐요.",
     "translation": "I watch a movie.",
-    "roman": "yeonghwareul bwayo."
+    "roman": "yeonghwareul bwayo.",
+    "audio": {
+     "src": "audio/g/818793b1d820.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 4
@@ -89,12 +129,22 @@
    {
     "text": "저는 페이살이에요.",
     "translation": "I'm Faysal.",
-    "roman": "jeoneun peisarieyo."
+    "roman": "jeoneun peisarieyo.",
+    "audio": {
+     "src": "audio/g/20af45b4d7d2.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "이건 커피가 아니에요.",
     "translation": "This isn't coffee.",
-    "roman": "igeon keopiga anieyo."
+    "roman": "igeon keopiga anieyo.",
+    "audio": {
+     "src": "audio/g/f44e0c6e493b.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 5
@@ -109,12 +159,22 @@
    {
     "text": "저는 한국어를 공부해요.",
     "translation": "I study Korean.",
-    "roman": "jeoneun hangugeoreul gongbuhaeyo."
+    "roman": "jeoneun hangugeoreul gongbuhaeyo.",
+    "audio": {
+     "src": "audio/g/ee84ad2bbd8e.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "어디 가요?",
     "translation": "Where are you going?",
-    "roman": "eodi gayo?"
+    "roman": "eodi gayo?",
+    "audio": {
+     "src": "audio/g/587dd1c6e1ac.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 6
@@ -129,12 +189,22 @@
    {
     "text": "어제 영화를 봤어요.",
     "translation": "I watched a movie yesterday.",
-    "roman": "eoje yeonghwareul bwasseoyo."
+    "roman": "eoje yeonghwareul bwasseoyo.",
+    "audio": {
+     "src": "audio/g/0addf9aac14a.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "밥 먹었어요?",
     "translation": "Have you eaten?",
-    "roman": "bap meogeosseoyo?"
+    "roman": "bap meogeosseoyo?",
+    "audio": {
+     "src": "audio/g/3732cbc6972d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 7
@@ -149,12 +219,22 @@
    {
     "text": "고기를 안 먹어요.",
     "translation": "I don't eat meat.",
-    "roman": "gogireul an meogeoyo."
+    "roman": "gogireul an meogeoyo.",
+    "audio": {
+     "src": "audio/g/0e09ff1a977f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "오늘은 못 가요.",
     "translation": "I can't go today.",
-    "roman": "oneureun mot gayo."
+    "roman": "oneureun mot gayo.",
+    "audio": {
+     "src": "audio/g/bd7f7f183087.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 8
@@ -169,12 +249,22 @@
    {
     "text": "학교에 가요.",
     "translation": "I go to school.",
-    "roman": "hakgyoe gayo."
+    "roman": "hakgyoe gayo.",
+    "audio": {
+     "src": "audio/g/56387c6ea0f1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "카페에서 공부해요.",
     "translation": "I study at a café.",
-    "roman": "kapeeseo gongbuhaeyo."
+    "roman": "kapeeseo gongbuhaeyo.",
+    "audio": {
+     "src": "audio/g/ab7c286a1a9e.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 9
@@ -189,12 +279,22 @@
    {
     "text": "한국에 가고 싶어요.",
     "translation": "I want to go to Korea.",
-    "roman": "hanguge gago sipeoyo."
+    "roman": "hanguge gago sipeoyo.",
+    "audio": {
+     "src": "audio/g/a47ff4aa115a.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "뭐 먹고 싶어요?",
     "translation": "What do you want to eat?",
-    "roman": "mwo meokgo sipeoyo?"
+    "roman": "mwo meokgo sipeoyo?",
+    "audio": {
+     "src": "audio/g/ab44264468c1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 10
@@ -209,12 +309,22 @@
    {
     "text": "한국어를 조금 할 수 있어요.",
     "translation": "I can speak a little Korean.",
-    "roman": "hangugeoreul jogeum hal su isseoyo."
+    "roman": "hangugeoreul jogeum hal su isseoyo.",
+    "audio": {
+     "src": "audio/g/f706109440b4.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "지금은 먹을 수 없어요.",
     "translation": "I can't eat right now.",
-    "roman": "jigeumeun meogeul su eopseoyo."
+    "roman": "jigeumeun meogeul su eopseoyo.",
+    "audio": {
+     "src": "audio/g/58a2cae17138.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 11
@@ -229,12 +339,22 @@
    {
     "text": "내일 친구를 만날 거예요.",
     "translation": "I'll meet a friend tomorrow.",
-    "roman": "naeil chingureul mannal geoyeyo."
+    "roman": "naeil chingureul mannal geoyeyo.",
+    "audio": {
+     "src": "audio/g/0b3f5e4c72c0.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "비가 올 거예요.",
     "translation": "It's going to rain.",
-    "roman": "biga ol geoyeyo."
+    "roman": "biga ol geoyeyo.",
+    "audio": {
+     "src": "audio/g/f563668a1823.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 12
@@ -249,17 +369,32 @@
    {
     "text": "여기 앉으세요.",
     "translation": "Please sit here.",
-    "roman": "yeogi anjeuseyo."
+    "roman": "yeogi anjeuseyo.",
+    "audio": {
+     "src": "audio/g/5d35edb558e8.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "천천히 말해 주세요.",
     "translation": "Please speak slowly.",
-    "roman": "cheoncheonhi malhae juseyo."
+    "roman": "cheoncheonhi malhae juseyo.",
+    "audio": {
+     "src": "audio/g/af73ef17d9a9.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "물 주세요.",
     "translation": "Water, please.",
-    "roman": "mul juseyo."
+    "roman": "mul juseyo.",
+    "audio": {
+     "src": "audio/g/c3f4c0a01a2d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 13
@@ -274,12 +409,22 @@
    {
     "text": "밥을 먹고 커피를 마셔요.",
     "translation": "I eat and then drink coffee.",
-    "roman": "babeul meokgo keopireul masyeoyo."
+    "roman": "babeul meokgo keopireul masyeoyo.",
+    "audio": {
+     "src": "audio/g/867ecc171105.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "비싸지만 맛있어요.",
     "translation": "It's expensive but tasty.",
-    "roman": "bissajiman masisseoyo."
+    "roman": "bissajiman masisseoyo.",
+    "audio": {
+     "src": "audio/g/376687c4d6c7.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 14
@@ -294,12 +439,22 @@
    {
     "text": "사과 두 개 주세요.",
     "translation": "Two apples, please.",
-    "roman": "sagwa du gae juseyo."
+    "roman": "sagwa du gae juseyo.",
+    "audio": {
+     "src": "audio/g/ab6cf05e5cec.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "지금 세 시 십 분이에요.",
     "translation": "It's 3:10 now.",
-    "roman": "jigeum se si sip bunieyo."
+    "roman": "jigeum se si sip bunieyo.",
+    "audio": {
+     "src": "audio/g/3d138412710c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 15

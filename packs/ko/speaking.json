@@ -7,7 +7,12 @@
    "ko-안녕하다",
    "ko-저"
   ],
-  "roman": "annyeonghaseyo! jeoneun peisarieyo."
+  "roman": "annyeonghaseyo! jeoneun peisarieyo.",
+  "audio": {
+   "src": "audio/s/7daa7f020802.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s02",
@@ -18,7 +23,12 @@
    "ko-한국어",
    "ko-배우다"
   ],
-  "roman": "jeoneun hangugeoreul baewoyo."
+  "roman": "jeoneun hangugeoreul baewoyo.",
+  "audio": {
+   "src": "audio/s/0aafa2ec9d83.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s03",
@@ -30,7 +40,12 @@
    "ko-천천히",
    "ko-말하다"
   ],
-  "roman": "jal moreugesseoyo. cheoncheonhi malhae juseyo."
+  "roman": "jal moreugesseoyo. cheoncheonhi malhae juseyo.",
+  "audio": {
+   "src": "audio/s/e063db381678.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s04",
@@ -40,7 +55,12 @@
    "ko-화장실",
    "ko-어디"
   ],
-  "roman": "hwajangsiri eodiyeyo?"
+  "roman": "hwajangsiri eodiyeyo?",
+  "audio": {
+   "src": "audio/s/f08706af8eca.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s05",
@@ -52,7 +72,12 @@
    "ko-먹다",
    "ko-싶다"
   ],
-  "roman": "baegopayo. bap meokgo sipeoyo."
+  "roman": "baegopayo. bap meokgo sipeoyo.",
+  "audio": {
+   "src": "audio/s/4b81a3bf339f.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s06",
@@ -62,7 +87,12 @@
    "ko-커피",
    "ko-주다"
   ],
-  "roman": "keopi han jan juseyo."
+  "roman": "keopi han jan juseyo.",
+  "audio": {
+   "src": "audio/s/01d20c3060d2.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s07",
@@ -72,7 +102,12 @@
    "ko-이것",
    "ko-얼마"
   ],
-  "roman": "igeo eolmayeyo?"
+  "roman": "igeo eolmayeyo?",
+  "audio": {
+   "src": "audio/s/c0a46e816d60.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s08",
@@ -82,7 +117,12 @@
    "ko-저",
    "ko-살다"
   ],
-  "roman": "jeoneun melbeoreune sarayo."
+  "roman": "jeoneun melbeoreune sarayo.",
+  "audio": {
+   "src": "audio/s/622e03982c23.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s09",
@@ -93,7 +133,12 @@
    "ko-날씨",
    "ko-좋다"
   ],
-  "roman": "oneul nalssiga joayo."
+  "roman": "oneul nalssiga joayo.",
+  "audio": {
+   "src": "audio/s/5940c5c6b62f.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s10",
@@ -103,7 +148,12 @@
    "ko-요즘",
    "ko-바쁘다"
   ],
-  "roman": "yojeum bappayo."
+  "roman": "yojeum bappayo.",
+  "audio": {
+   "src": "audio/s/bfce2e57ebd0.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s11",
@@ -114,7 +164,12 @@
    "ko-친구",
    "ko-만나다"
   ],
-  "roman": "eoje chingureul mannasseoyo."
+  "roman": "eoje chingureul mannasseoyo.",
+  "audio": {
+   "src": "audio/s/ddd16f565ca1.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s12",
@@ -124,7 +179,12 @@
    "ko-음식",
    "ko-좋아하다"
   ],
-  "roman": "hanguk eumsigeul joahaeyo."
+  "roman": "hanguk eumsigeul joahaeyo.",
+  "audio": {
+   "src": "audio/s/776ef16d99f4.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s13",
@@ -135,7 +195,12 @@
    "ko-뭐",
    "ko-하다"
   ],
-  "roman": "jumare mwo haeyo?"
+  "roman": "jumare mwo haeyo?",
+  "audio": {
+   "src": "audio/s/1aad9eeb895c.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s14",
@@ -146,7 +211,12 @@
    "ko-시간",
    "ko-없다"
   ],
-  "roman": "oneureun sigani eopseoyo."
+  "roman": "oneureun sigani eopseoyo.",
+  "audio": {
+   "src": "audio/s/7b611a670c7a.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s15",
@@ -156,7 +226,12 @@
    "ko-정말",
    "ko-감사하다"
   ],
-  "roman": "jeongmal gamsahamnida."
+  "roman": "jeongmal gamsahamnida.",
+  "audio": {
+   "src": "audio/s/e228eb574ce2.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s16",
@@ -166,7 +241,12 @@
    "ko-가다",
    "ko-싶다"
   ],
-  "roman": "hanguge gago sipeoyo."
+  "roman": "hanguge gago sipeoyo.",
+  "audio": {
+   "src": "audio/s/d11ff437e8df.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s17",
@@ -177,7 +257,12 @@
    "ko-너무",
    "ko-춥다"
   ],
-  "roman": "oneul neomu chuwoyo."
+  "roman": "oneul neomu chuwoyo.",
+  "audio": {
+   "src": "audio/s/1b2847ce67fa.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s18",
@@ -187,7 +272,12 @@
    "ko-나중",
    "ko-전화"
   ],
-  "roman": "najunge jeonhwahalgeyo."
+  "roman": "najunge jeonhwahalgeyo.",
+  "audio": {
+   "src": "audio/s/849ed106596e.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s19",
@@ -198,7 +288,12 @@
    "ko-영화",
    "ko-보다"
   ],
-  "roman": "jibeseo yeonghwareul bwasseoyo."
+  "roman": "jibeseo yeonghwareul bwasseoyo.",
+  "audio": {
+   "src": "audio/s/2c024262c172.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s20",
@@ -210,7 +305,12 @@
    "ko-못",
    "ko-가다"
   ],
-  "roman": "mianhaeyo. oneureun mot gayo."
+  "roman": "mianhaeyo. oneureun mot gayo.",
+  "audio": {
+   "src": "audio/s/bcabb311901f.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s21",
@@ -221,7 +321,12 @@
    "ko-가족",
    "ko-명"
   ],
-  "roman": "uri gajogeun ne myeongieyo."
+  "roman": "uri gajogeun ne myeongieyo.",
+  "audio": {
+   "src": "audio/s/6d2a3632cbdd.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  },
  {
   "id": "ko-s22",
@@ -230,6 +335,11 @@
   "requires": [
    "ko-괜찮다"
   ],
-  "roman": "gwaenchanayo?"
+  "roman": "gwaenchanayo?",
+  "audio": {
+   "src": "audio/s/0ce29f7a1345.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
  }
 ]

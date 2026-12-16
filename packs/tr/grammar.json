@@ -8,15 +8,30 @@
   "examples": [
    {
     "text": "evler, kitaplar",
-    "translation": "houses, books"
+    "translation": "houses, books",
+    "audio": {
+     "src": "audio/g/8dcb6037d1d9.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "gözüm, okulum",
-    "translation": "my eye, my school"
+    "translation": "my eye, my school",
+    "audio": {
+     "src": "audio/g/ade424780e57.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Türkçe biliyor musun?",
-    "translation": "Do you know Turkish?"
+    "translation": "Do you know Turkish?",
+    "audio": {
+     "src": "audio/g/d68730b75396.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 1
@@ -30,15 +45,30 @@
   "examples": [
    {
     "text": "Kediler uyuyor.",
-    "translation": "The cats are sleeping."
+    "translation": "The cats are sleeping.",
+    "audio": {
+     "src": "audio/g/8c58f0a5be17.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "İki çay, lütfen.",
-    "translation": "Two teas, please."
+    "translation": "Two teas, please.",
+    "audio": {
+     "src": "audio/g/adc242d324f2.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Çocuklar parkta.",
-    "translation": "The children are in the park."
+    "translation": "The children are in the park.",
+    "audio": {
+     "src": "audio/g/eaec3aad9e4e.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 2
@@ -52,15 +82,30 @@
   "examples": [
    {
     "text": "Ben öğrenciyim.",
-    "translation": "I'm a student."
+    "translation": "I'm a student.",
+    "audio": {
+     "src": "audio/g/a905014c5dc7.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Yorgun musun?",
-    "translation": "Are you tired?"
+    "translation": "Are you tired?",
+    "audio": {
+     "src": "audio/g/e7ef0937406e.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Biz Türk değiliz.",
-    "translation": "We aren't Turkish."
+    "translation": "We aren't Turkish.",
+    "audio": {
+     "src": "audio/g/2a08fdad07db.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 3
@@ -74,15 +119,30 @@
   "examples": [
    {
     "text": "Bir sorum var.",
-    "translation": "I have a question."
+    "translation": "I have a question.",
+    "audio": {
+     "src": "audio/g/c6bbd01877a4.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Param yok.",
-    "translation": "I don't have money."
+    "translation": "I don't have money.",
+    "audio": {
+     "src": "audio/g/04b3acbf7fb6.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Yakında eczane var mı?",
-    "translation": "Is there a pharmacy nearby?"
+    "translation": "Is there a pharmacy nearby?",
+    "audio": {
+     "src": "audio/g/7b44260b1626.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 4
@@ -96,15 +156,30 @@
   "examples": [
    {
     "text": "Çay ister misin?",
-    "translation": "Would you like tea?"
+    "translation": "Would you like tea?",
+    "audio": {
+     "src": "audio/g/5e042df77612.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Bu doğru mu?",
-    "translation": "Is this true?"
+    "translation": "Is this true?",
+    "audio": {
+     "src": "audio/g/f7d952359658.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Hazır mısınız?",
-    "translation": "Are you ready?"
+    "translation": "Are you ready?",
+    "audio": {
+     "src": "audio/g/ca2ff0c5e491.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 5
@@ -118,15 +193,30 @@
   "examples": [
    {
     "text": "Köpeğin adı ne?",
-    "translation": "What's the dog's name?"
+    "translation": "What's the dog's name?",
+    "audio": {
+     "src": "audio/g/e52587253ff1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Kitapta yazıyor.",
-    "translation": "It's written in the book."
+    "translation": "It's written in the book.",
+    "audio": {
+     "src": "audio/g/3ef2e8b64287.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Dün markete gittim.",
-    "translation": "I went to the shop yesterday."
+    "translation": "I went to the shop yesterday.",
+    "audio": {
+     "src": "audio/g/db1b97ab0e77.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 6
@@ -140,15 +230,30 @@
   "examples": [
    {
     "text": "Ne yapıyorsun?",
-    "translation": "What are you doing?"
+    "translation": "What are you doing?",
+    "audio": {
+     "src": "audio/g/f558357c1a4d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Türkçe öğreniyorum.",
-    "translation": "I'm learning Turkish."
+    "translation": "I'm learning Turkish.",
+    "audio": {
+     "src": "audio/g/c84ba07e9bc1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Anlamıyorum.",
-    "translation": "I don't understand."
+    "translation": "I don't understand.",
+    "audio": {
+     "src": "audio/g/73db06ce4725.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 7
@@ -162,15 +267,30 @@
   "examples": [
    {
     "text": "Adın ne?",
-    "translation": "What's your name?"
+    "translation": "What's your name?",
+    "audio": {
+     "src": "audio/g/2642f7926293.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Benim adım Faysal.",
-    "translation": "My name is Faysal."
+    "translation": "My name is Faysal.",
+    "audio": {
+     "src": "audio/g/b115a9caec36.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Annem öğretmen.",
-    "translation": "My mother is a teacher."
+    "translation": "My mother is a teacher.",
+    "audio": {
+     "src": "audio/g/7889a75d6f21.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 8
@@ -184,15 +304,30 @@
   "examples": [
    {
     "text": "Ben evdeyim.",
-    "translation": "I'm at home."
+    "translation": "I'm at home.",
+    "audio": {
+     "src": "audio/g/530f398a24be.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Annem mutfakta.",
-    "translation": "Mum is in the kitchen."
+    "translation": "Mum is in the kitchen.",
+    "audio": {
+     "src": "audio/g/4ce45d4f166c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "İstanbul'da yaşıyorum.",
-    "translation": "I live in Istanbul."
+    "translation": "I live in Istanbul.",
+    "audio": {
+     "src": "audio/g/a23e4132baaa.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 9
@@ -206,15 +341,30 @@
   "examples": [
    {
     "text": "Eve gidiyorum.",
-    "translation": "I'm going home."
+    "translation": "I'm going home.",
+    "audio": {
+     "src": "audio/g/6173fbdc5d73.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Otobüse biniyoruz.",
-    "translation": "We're getting on the bus."
+    "translation": "We're getting on the bus.",
+    "audio": {
+     "src": "audio/g/dc4970d1b8b2.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Bana bak.",
-    "translation": "Look at me."
+    "translation": "Look at me.",
+    "audio": {
+     "src": "audio/g/128e1c5e05f5.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 10
@@ -228,15 +378,30 @@
   "examples": [
    {
     "text": "Avustralya'dan geliyorum.",
-    "translation": "I'm coming from Australia."
+    "translation": "I'm coming from Australia.",
+    "audio": {
+     "src": "audio/g/ae747387a9a0.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "İşten sonra görüşelim.",
-    "translation": "Let's meet after work."
+    "translation": "Let's meet after work.",
+    "audio": {
+     "src": "audio/g/f988cc945109.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Köpeklerden korkuyorum.",
-    "translation": "I'm afraid of dogs."
+    "translation": "I'm afraid of dogs.",
+    "audio": {
+     "src": "audio/g/d48dd1b11aeb.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 11
@@ -250,15 +415,30 @@
   "examples": [
    {
     "text": "Kapıyı açar mısın?",
-    "translation": "Could you open the door?"
+    "translation": "Could you open the door?",
+    "audio": {
+     "src": "audio/g/ca7473bc2b1b.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Seni seviyorum.",
-    "translation": "I love you."
+    "translation": "I love you.",
+    "audio": {
+     "src": "audio/g/d13674255000.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Onu tanıyor musun?",
-    "translation": "Do you know him?"
+    "translation": "Do you know him?",
+    "audio": {
+     "src": "audio/g/7c9326f7128f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 12
@@ -272,15 +452,30 @@
   "examples": [
    {
     "text": "Köpeğin adı ne?",
-    "translation": "What's the dog's name?"
+    "translation": "What's the dog's name?",
+    "audio": {
+     "src": "audio/g/1c36a65a4266.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Bankanın yanında.",
-    "translation": "Next to the bank."
+    "translation": "Next to the bank.",
+    "audio": {
+     "src": "audio/g/9d209302ac47.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Türk kahvesi çok güzel.",
-    "translation": "Turkish coffee is very nice."
+    "translation": "Turkish coffee is very nice.",
+    "audio": {
+     "src": "audio/g/88da1b6308d5.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 13
@@ -294,15 +489,30 @@
   "examples": [
    {
     "text": "Dün sinemaya gittim.",
-    "translation": "I went to the cinema yesterday."
+    "translation": "I went to the cinema yesterday.",
+    "audio": {
+     "src": "audio/g/2028743619fa.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Anlamadım.",
-    "translation": "I didn't understand."
+    "translation": "I didn't understand.",
+    "audio": {
+     "src": "audio/g/bb49f375dc49.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Yemek yedin mi?",
-    "translation": "Did you eat?"
+    "translation": "Did you eat?",
+    "audio": {
+     "src": "audio/g/571b6e035bb3.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 14
@@ -316,15 +526,30 @@
   "examples": [
    {
     "text": "Yarın seni arayacağım.",
-    "translation": "I'll call you tomorrow."
+    "translation": "I'll call you tomorrow.",
+    "audio": {
+     "src": "audio/g/f338e33f3bd8.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Bu yaz Türkiye'ye gideceğiz.",
-    "translation": "We'll go to Turkey this summer."
+    "translation": "We'll go to Turkey this summer.",
+    "audio": {
+     "src": "audio/g/6700417241de.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Gelecek misin?",
-    "translation": "Will you come?"
+    "translation": "Will you come?",
+    "audio": {
+     "src": "audio/g/52ec669e9264.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 15
@@ -338,15 +563,30 @@
   "examples": [
    {
     "text": "Türkçe öğrenmek istiyorum.",
-    "translation": "I want to learn Turkish."
+    "translation": "I want to learn Turkish.",
+    "audio": {
+     "src": "audio/g/48354b4673ac.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Yardım edebilir misiniz?",
-    "translation": "Could you help?"
+    "translation": "Could you help?",
+    "audio": {
+     "src": "audio/g/9a2a15aca17e.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Biraz zaman lazım.",
-    "translation": "Some time is needed."
+    "translation": "Some time is needed.",
+    "audio": {
+     "src": "audio/g/bcc306c3e011.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 16
@@ -360,15 +600,30 @@
   "examples": [
    {
     "text": "Çay içer misin?",
-    "translation": "Would you like some tea?"
+    "translation": "Would you like some tea?",
+    "audio": {
+     "src": "audio/g/aab62f039cc1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Genelde erken kalkarım.",
-    "translation": "I usually get up early."
+    "translation": "I usually get up early.",
+    "audio": {
+     "src": "audio/g/262916624e7b.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Et yemem.",
-    "translation": "I don't eat meat."
+    "translation": "I don't eat meat.",
+    "audio": {
+     "src": "audio/g/855bc3de26e9.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 17
@@ -382,15 +637,30 @@
   "examples": [
    {
     "text": "Arkadaşımla sinemaya gittim.",
-    "translation": "I went to the cinema with my friend."
+    "translation": "I went to the cinema with my friend.",
+    "audio": {
+     "src": "audio/g/5178227eeebb.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Otobüsle geliyorum.",
-    "translation": "I'm coming by bus."
+    "translation": "I'm coming by bus.",
+    "audio": {
+     "src": "audio/g/f4ee17edc3b3.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    },
    {
     "text": "Kartla ödeyebilir miyim?",
-    "translation": "Can I pay by card?"
+    "translation": "Can I pay by card?",
+    "audio": {
+     "src": "audio/g/7e62f25d0813.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
    }
   ],
   "order": 18

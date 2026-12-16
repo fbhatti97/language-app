@@ -10,19 +10,34 @@
     "text": "私は学生です。",
     "translation": "I'm a student.",
     "reading": "わたしはがくせいです。",
-    "roman": "watashi wa gakusei desu."
+    "roman": "watashi wa gakusei desu.",
+    "audio": {
+     "src": "audio/g/fdfa6dc2ff13.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "これは水です。",
     "translation": "This is water.",
     "reading": "これはみずです。",
-    "roman": "kore wa mizu desu."
+    "roman": "kore wa mizu desu.",
+    "audio": {
+     "src": "audio/g/5aa39212dfca.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "田中さんは先生です。",
     "translation": "Mr Tanaka is a teacher.",
     "reading": "たなかさんはせんせいです。",
-    "roman": "tanakasan wa sensei desu."
+    "roman": "tanakasan wa sensei desu.",
+    "audio": {
+     "src": "audio/g/6c5546cbf777.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 1
@@ -38,19 +53,34 @@
     "text": "学生ですか。",
     "translation": "Are you a student?",
     "reading": "がくせいですか。",
-    "roman": "gakusei desu ka."
+    "roman": "gakusei desu ka.",
+    "audio": {
+     "src": "audio/g/8134ad96e872.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "トイレはどこですか。",
     "translation": "Where is the toilet?",
     "reading": "トイレはどこですか。",
-    "roman": "toire wa doko desu ka."
+    "roman": "toire wa doko desu ka.",
+    "audio": {
+     "src": "audio/g/10b63554efc8.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "これは何ですか。",
     "translation": "What is this?",
     "reading": "これはなんですか。",
-    "roman": "kore wa nan desu ka."
+    "roman": "kore wa nan desu ka.",
+    "audio": {
+     "src": "audio/g/cdc622aefd04.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 2
@@ -66,19 +96,34 @@
     "text": "私は先生じゃないです。",
     "translation": "I'm not a teacher.",
     "reading": "わたしはせんせいじゃないです。",
-    "roman": "watashi wa sensei ja nai desu."
+    "roman": "watashi wa sensei ja nai desu.",
+    "audio": {
+     "src": "audio/g/4ec5c9ba93aa.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "今日は休みでした。",
     "translation": "Today was a day off.",
     "reading": "きょうはやすみでした。",
-    "roman": "kyou wa yasumi deshita."
+    "roman": "kyou wa yasumi deshita.",
+    "audio": {
+     "src": "audio/g/866bfc33f562.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "それは私のじゃありません。",
     "translation": "That isn't mine.",
     "reading": "それはわたしのじゃありません。",
-    "roman": "sore wa watashi no ja arimasen."
+    "roman": "sore wa watashi no ja arimasen.",
+    "audio": {
+     "src": "audio/g/40d12c7432c2.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 3
@@ -94,19 +139,34 @@
     "text": "私の名前はフェイサルです。",
     "translation": "My name is Faysal.",
     "reading": "わたしのなまえはフェイサルです。",
-    "roman": "watashi no namae wa feisaru desu."
+    "roman": "watashi no namae wa feisaru desu.",
+    "audio": {
+     "src": "audio/g/4b0a3ac19937.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "日本の料理が好きです。",
     "translation": "I like Japanese food.",
     "reading": "にほんのりょうりがすきです。",
-    "roman": "nihon no ryouri ga suki desu."
+    "roman": "nihon no ryouri ga suki desu.",
+    "audio": {
+     "src": "audio/g/cd34acab823a.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "これは友達の車です。",
     "translation": "This is my friend's car.",
     "reading": "これはともだちのくるまです。",
-    "roman": "kore wa tomodachi no kuruma desu."
+    "roman": "kore wa tomodachi no kuruma desu.",
+    "audio": {
+     "src": "audio/g/27bebeb4bdfb.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 4
@@ -122,19 +182,34 @@
     "text": "これをください。",
     "translation": "This one, please.",
     "reading": "これをください。",
-    "roman": "kore o kudasai."
+    "roman": "kore o kudasai.",
+    "audio": {
+     "src": "audio/g/6b00147a4f71.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "あの人はだれですか。",
     "translation": "Who is that person?",
     "reading": "あのひとはだれですか。",
-    "roman": "ano hito wa dare desu ka."
+    "roman": "ano hito wa dare desu ka.",
+    "audio": {
+     "src": "audio/g/71589377f968.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "駅はどこですか。",
     "translation": "Where is the station?",
     "reading": "えきはどこですか。",
-    "roman": "eki wa doko desu ka."
+    "roman": "eki wa doko desu ka.",
+    "audio": {
+     "src": "audio/g/5a5fd6f9bc23.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 5
@@ -150,19 +225,34 @@
     "text": "毎日日本語を勉強します。",
     "translation": "I study Japanese every day.",
     "reading": "まいにちにほんごをべんきょうします。",
-    "roman": "mainichi nihongo o benkyou shimasu."
+    "roman": "mainichi nihongo o benkyou shimasu.",
+    "audio": {
+     "src": "audio/g/51878d4a7b88.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "肉は食べません。",
     "translation": "I don't eat meat.",
     "reading": "にくはたべません。",
-    "roman": "niku wa tabemasen."
+    "roman": "niku wa tabemasen.",
+    "audio": {
+     "src": "audio/g/97c29ea48fd8.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "昨日映画を見ました。",
     "translation": "I watched a movie yesterday.",
     "reading": "きのうえいがをみました。",
-    "roman": "kinou eiga o mimashita."
+    "roman": "kinou eiga o mimashita.",
+    "audio": {
+     "src": "audio/g/a6b7baefe3ec.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 6
@@ -178,19 +268,34 @@
     "text": "水を飲みます。",
     "translation": "I drink water.",
     "reading": "みずをのみます。",
-    "roman": "mizu o nomimasu."
+    "roman": "mizu o nomimasu.",
+    "audio": {
+     "src": "audio/g/83c5f7dde496.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "本を読みました。",
     "translation": "I read a book.",
     "reading": "ほんをよみました。",
-    "roman": "hon o yomimashita."
+    "roman": "hon o yomimashita.",
+    "audio": {
+     "src": "audio/g/6cd2a4a4852f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "何を買いますか。",
     "translation": "What will you buy?",
     "reading": "なにをかいますか。",
-    "roman": "nani o kaimasu ka."
+    "roman": "nani o kaimasu ka.",
+    "audio": {
+     "src": "audio/g/f3495f9b2a94.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 7
@@ -206,25 +311,45 @@
     "text": "7時に起きます。",
     "translation": "I get up at seven.",
     "reading": "7じにおきます。",
-    "roman": "7 ji ni okimasu."
+    "roman": "7 ji ni okimasu.",
+    "audio": {
+     "src": "audio/g/13cbba54257c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "学校へ行きます。",
     "translation": "I go to school.",
     "reading": "がっこうへいきます。",
-    "roman": "gakkou e ikimasu."
+    "roman": "gakkou e ikimasu.",
+    "audio": {
+     "src": "audio/g/7eba03afd347.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "家で晩ご飯を食べます。",
     "translation": "I eat dinner at home.",
     "reading": "いえでばんごはんをたべます。",
-    "roman": "ie de bangohan o tabemasu."
+    "roman": "ie de bangohan o tabemasu.",
+    "audio": {
+     "src": "audio/g/cb9473c07a9c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "電車で行きます。",
     "translation": "I'll go by train.",
     "reading": "でんしゃでいきます。",
-    "roman": "densha de ikimasu."
+    "roman": "densha de ikimasu.",
+    "audio": {
+     "src": "audio/g/c8c9a2973601.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 8
@@ -240,19 +365,34 @@
     "text": "私は猫が好きです。",
     "translation": "I like cats.",
     "reading": "わたしはねこがすきです。",
-    "roman": "watashi wa neko ga suki desu."
+    "roman": "watashi wa neko ga suki desu.",
+    "audio": {
+     "src": "audio/g/eb1ab886b4b3.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "だれが来ましたか。",
     "translation": "Who came?",
     "reading": "だれがきましたか。",
-    "roman": "dare ga kimashita ka."
+    "roman": "dare ga kimashita ka.",
+    "audio": {
+     "src": "audio/g/ec5cd066fd19.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "時間がありません。",
     "translation": "I don't have time.",
     "reading": "じかんがありません。",
-    "roman": "jikan ga arimasen."
+    "roman": "jikan ga arimasen.",
+    "audio": {
+     "src": "audio/g/a1616976386d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 9
@@ -268,19 +408,34 @@
     "text": "机の上に本があります。",
     "translation": "There's a book on the desk.",
     "reading": "つくえのうえにほんがあります。",
-    "roman": "tsukue no ue ni hon ga arimasu."
+    "roman": "tsukue no ue ni hon ga arimasu.",
+    "audio": {
+     "src": "audio/g/90c8b22856f7.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "猫がいます。",
     "translation": "There's a cat.",
     "reading": "ねこがいます。",
-    "roman": "neko ga imasu."
+    "roman": "neko ga imasu.",
+    "audio": {
+     "src": "audio/g/b62eb3e2653a.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "兄弟がいますか。",
     "translation": "Do you have siblings?",
     "reading": "きょうだいがいますか。",
-    "roman": "kyoudai ga imasu ka."
+    "roman": "kyoudai ga imasu ka.",
+    "audio": {
+     "src": "audio/g/22d467c956ba.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 10
@@ -296,19 +451,34 @@
     "text": "この本は高いです。",
     "translation": "This book is expensive.",
     "reading": "このほんはたかいです。",
-    "roman": "kono hon wa takai desu."
+    "roman": "kono hon wa takai desu.",
+    "audio": {
+     "src": "audio/g/3607da2b1a12.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "暑くないです。",
     "translation": "It isn't hot.",
     "reading": "あつくないです。",
-    "roman": "atsuku nai desu."
+    "roman": "atsuku nai desu.",
+    "audio": {
+     "src": "audio/g/c29e31e56bf2.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "静かな町が好きです。",
     "translation": "I like quiet towns.",
     "reading": "しずかなまちがすきです。",
-    "roman": "shizukana machi ga suki desu."
+    "roman": "shizukana machi ga suki desu.",
+    "audio": {
+     "src": "audio/g/c0be321453ad.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 11
@@ -324,19 +494,34 @@
     "text": "明日行く？",
     "translation": "Are you going tomorrow? (casual)",
     "reading": "あしたいく？",
-    "roman": "ashita iku?"
+    "roman": "ashita iku?",
+    "audio": {
+     "src": "audio/g/fbeba0e3d6ab.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "うん、行く。",
     "translation": "Yeah, I'm going.",
     "reading": "うん、いく。",
-    "roman": "un, iku."
+    "roman": "un, iku.",
+    "audio": {
+     "src": "audio/g/f9518338c514.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "まだ食べてない。",
     "translation": "I haven't eaten yet. (casual)",
     "reading": "まだたべてない。",
-    "roman": "mada tabetenai."
+    "roman": "mada tabetenai.",
+    "audio": {
+     "src": "audio/g/a8db6bc1491e.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 12
@@ -352,19 +537,34 @@
     "text": "ちょっと待ってください。",
     "translation": "Please wait a moment.",
     "reading": "ちょっとまってください。",
-    "roman": "chotto matte kudasai."
+    "roman": "chotto matte kudasai.",
+    "audio": {
+     "src": "audio/g/b90673a9c254.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "今、本を読んでいます。",
     "translation": "I'm reading a book now.",
     "reading": "いま、ほんをよんでいます。",
-    "roman": "ima, hon o yonde imasu."
+    "roman": "ima, hon o yonde imasu.",
+    "audio": {
+     "src": "audio/g/e0c3ca8e0edf.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "東京に住んでいます。",
     "translation": "I live in Tokyo.",
     "reading": "とうきょうにすんでいます。",
-    "roman": "toukyou ni sunde imasu."
+    "roman": "toukyou ni sunde imasu.",
+    "audio": {
+     "src": "audio/g/2c9c2ede4710.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 13
@@ -380,19 +580,34 @@
     "text": "日本に行きたいです。",
     "translation": "I want to go to Japan.",
     "reading": "にほんにいきたいです。",
-    "roman": "nihon ni ikitai desu."
+    "roman": "nihon ni ikitai desu.",
+    "audio": {
+     "src": "audio/g/cb3a7a4af403.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "今日は何も食べたくないです。",
     "translation": "I don't want to eat anything today.",
     "reading": "きょうはなにもたべたくないです。",
-    "roman": "kyou wa nani mo tabetaku nai desu."
+    "roman": "kyou wa nani mo tabetaku nai desu.",
+    "audio": {
+     "src": "audio/g/34fc103674d1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "新しいスマホが欲しいです。",
     "translation": "I want a new phone.",
     "reading": "あたらしいスマホがほしいです。",
-    "roman": "atarashii sumaho ga hoshii desu."
+    "roman": "atarashii sumaho ga hoshii desu.",
+    "audio": {
+     "src": "audio/g/c4eec6639331.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 14
@@ -408,19 +623,34 @@
     "text": "一緒に行きませんか。",
     "translation": "Would you like to go together?",
     "reading": "いっしょにいきませんか。",
-    "roman": "issho ni ikimasen ka."
+    "roman": "issho ni ikimasen ka.",
+    "audio": {
+     "src": "audio/g/beccc6b68b07.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "食べましょう！",
     "translation": "Let's eat!",
     "reading": "たべましょう！",
-    "roman": "tabemashou!"
+    "roman": "tabemashou!",
+    "audio": {
+     "src": "audio/g/0487e3684edc.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "また会いましょう。",
     "translation": "Let's meet again.",
     "reading": "またあいましょう。",
-    "roman": "mata aimashou."
+    "roman": "mata aimashou.",
+    "audio": {
+     "src": "audio/g/c21936898693.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 15
@@ -436,19 +666,34 @@
     "text": "写真を撮ってもいいですか。",
     "translation": "May I take a photo?",
     "reading": "しゃしんをとってもいいですか。",
-    "roman": "shashin o totte mo ii desu ka."
+    "roman": "shashin o totte mo ii desu ka.",
+    "audio": {
+     "src": "audio/g/5e4b33686c84.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "ここに座ってもいいですか。",
     "translation": "May I sit here?",
     "reading": "ここにすわってもいいですか。",
-    "roman": "koko ni suwatte mo ii desu ka."
+    "roman": "koko ni suwatte mo ii desu ka.",
+    "audio": {
+     "src": "audio/g/2d688aaa9476.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "ここでタバコを吸ってはいけません。",
     "translation": "You must not smoke here.",
     "reading": "ここでタバコをすってはいけません。",
-    "roman": "koko de tabako o sutte wa ikemasen."
+    "roman": "koko de tabako o sutte wa ikemasen.",
+    "audio": {
+     "src": "audio/g/64d16ce2fce1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 16
@@ -464,19 +709,34 @@
     "text": "りんごを二つください。",
     "translation": "Two apples, please.",
     "reading": "りんごをふたつください。",
-    "roman": "ringo o futatsu kudasai."
+    "roman": "ringo o futatsu kudasai.",
+    "audio": {
+     "src": "audio/g/9fc740a21f5c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "三人です。",
     "translation": "Three people. (at a restaurant)",
     "reading": "さんにんです。",
-    "roman": "sannin desu."
+    "roman": "sannin desu.",
+    "audio": {
+     "src": "audio/g/d7877761e3af.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "今、二時十分です。",
     "translation": "It's 2:10 now.",
     "reading": "いま、にじじゅうぶんです。",
-    "roman": "ima, ni ji juubun desu."
+    "roman": "ima, ni ji juubun desu.",
+    "audio": {
+     "src": "audio/g/7c61b94ca675.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 17
@@ -492,19 +752,34 @@
     "text": "疲れたから、帰ります。",
     "translation": "I'm tired, so I'm going home.",
     "reading": "つかれたから、かえります。",
-    "roman": "tsukareta kara, kaerimasu."
+    "roman": "tsukareta kara, kaerimasu.",
+    "audio": {
+     "src": "audio/g/4b3c6a5ed68f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "高いけど、おいしいです。",
     "translation": "It's expensive but tasty.",
     "reading": "たかいけど、おいしいです。",
-    "roman": "takai kedo, oishii desu."
+    "roman": "takai kedo, oishii desu.",
+    "audio": {
+     "src": "audio/g/3201a738d58b.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "雨だから、家にいます。",
     "translation": "It's raining, so I'm staying home.",
     "reading": "あめだから、いえにいます。",
-    "roman": "ame da kara, ie ni imasu."
+    "roman": "ame da kara, ie ni imasu.",
+    "audio": {
+     "src": "audio/g/01b83a8c8ad1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 18

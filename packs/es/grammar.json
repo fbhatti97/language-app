@@ -8,11 +8,21 @@
   "examples": [
    {
     "text": "El libro es nuevo.",
-    "translation": "The book is new."
+    "translation": "The book is new.",
+    "audio": {
+     "src": "audio/g/15d2eff6a6ce.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "Quiero una cerveza.",
-    "translation": "I want a beer."
+    "translation": "I want a beer.",
+    "audio": {
+     "src": "audio/g/775b6188db49.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 1
@@ -26,11 +36,21 @@
   "examples": [
    {
     "text": "Tengo dos perros pequeños.",
-    "translation": "I have two small dogs."
+    "translation": "I have two small dogs.",
+    "audio": {
+     "src": "audio/g/af5df5a0a747.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "La casa es bonita.",
-    "translation": "The house is pretty."
+    "translation": "The house is pretty.",
+    "audio": {
+     "src": "audio/g/ea6283d153b9.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 2
@@ -44,11 +64,21 @@
   "examples": [
    {
     "text": "Hablo un poco de español.",
-    "translation": "I speak a little Spanish."
+    "translation": "I speak a little Spanish.",
+    "audio": {
+     "src": "audio/g/994b52e31b24.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "¿Usted es de aquí?",
-    "translation": "Are you from here? (formal)"
+    "translation": "Are you from here? (formal)",
+    "audio": {
+     "src": "audio/g/0e46f5827cfb.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 3
@@ -62,11 +92,21 @@
   "examples": [
    {
     "text": "Vivo en Melbourne.",
-    "translation": "I live in Melbourne."
+    "translation": "I live in Melbourne.",
+    "audio": {
+     "src": "audio/g/026ab0c4e043.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "¿Comes carne?",
-    "translation": "Do you eat meat?"
+    "translation": "Do you eat meat?",
+    "audio": {
+     "src": "audio/g/d2e1a3ba97aa.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 4
@@ -80,15 +120,30 @@
   "examples": [
    {
     "text": "Soy de Australia.",
-    "translation": "I'm from Australia."
+    "translation": "I'm from Australia.",
+    "audio": {
+     "src": "audio/g/7dc10485ca2c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "Estoy cansado.",
-    "translation": "I'm tired."
+    "translation": "I'm tired.",
+    "audio": {
+     "src": "audio/g/a5e56df10c7d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "¿Dónde está el baño?",
-    "translation": "Where is the bathroom?"
+    "translation": "Where is the bathroom?",
+    "audio": {
+     "src": "audio/g/6fffc8a0e868.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 5
@@ -102,11 +157,21 @@
   "examples": [
    {
     "text": "Tengo hambre.",
-    "translation": "I'm hungry."
+    "translation": "I'm hungry.",
+    "audio": {
+     "src": "audio/g/8ae8ab715529.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "Tengo que trabajar.",
-    "translation": "I have to work."
+    "translation": "I have to work.",
+    "audio": {
+     "src": "audio/g/38344ded4e51.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 6
@@ -120,11 +185,21 @@
   "examples": [
    {
     "text": "Voy a estudiar.",
-    "translation": "I'm going to study."
+    "translation": "I'm going to study.",
+    "audio": {
+     "src": "audio/g/b3fb7036d3a3.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "Vamos a comer.",
-    "translation": "Let's eat."
+    "translation": "Let's eat.",
+    "audio": {
+     "src": "audio/g/d495dd6d8ae5.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 7
@@ -138,11 +213,21 @@
   "examples": [
    {
     "text": "No entiendo nada.",
-    "translation": "I don't understand anything."
+    "translation": "I don't understand anything.",
+    "audio": {
+     "src": "audio/g/dc2366a9b633.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "¿Dónde vives?",
-    "translation": "Where do you live?"
+    "translation": "Where do you live?",
+    "audio": {
+     "src": "audio/g/0afd8c0b72df.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 8
@@ -156,11 +241,21 @@
   "examples": [
    {
     "text": "Me gusta la música.",
-    "translation": "I like music."
+    "translation": "I like music.",
+    "audio": {
+     "src": "audio/g/a474e84f66ef.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "¿Te gustan los gatos?",
-    "translation": "Do you like cats?"
+    "translation": "Do you like cats?",
+    "audio": {
+     "src": "audio/g/540e3b7dcdac.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 9
@@ -174,11 +269,21 @@
   "examples": [
    {
     "text": "¿Puedo pagar con tarjeta?",
-    "translation": "Can I pay by card?"
+    "translation": "Can I pay by card?",
+    "audio": {
+     "src": "audio/g/844be429d071.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "Quiero aprender español.",
-    "translation": "I want to learn Spanish."
+    "translation": "I want to learn Spanish.",
+    "audio": {
+     "src": "audio/g/1c5698e39a67.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 10
@@ -192,11 +297,21 @@
   "examples": [
    {
     "text": "Ayer comí paella.",
-    "translation": "Yesterday I ate paella."
+    "translation": "Yesterday I ate paella.",
+    "audio": {
+     "src": "audio/g/3b3dbfe9cca3.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "Fui al cine.",
-    "translation": "I went to the cinema."
+    "translation": "I went to the cinema.",
+    "audio": {
+     "src": "audio/g/c58325f1cd4e.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 11
@@ -210,11 +325,21 @@
   "examples": [
    {
     "text": "Te quiero.",
-    "translation": "I love you."
+    "translation": "I love you.",
+    "audio": {
+     "src": "audio/g/e53aa9c7f13c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "Lo compro.",
-    "translation": "I'll buy it."
+    "translation": "I'll buy it.",
+    "audio": {
+     "src": "audio/g/8580468d6c53.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 12
@@ -228,11 +353,21 @@
   "examples": [
    {
     "text": "Mi casa es tu casa.",
-    "translation": "My house is your house."
+    "translation": "My house is your house.",
+    "audio": {
+     "src": "audio/g/c2f3deb8aa63.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "Nuestros amigos son de México.",
-    "translation": "Our friends are from Mexico."
+    "translation": "Our friends are from Mexico.",
+    "audio": {
+     "src": "audio/g/b68e1b337858.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 13
@@ -246,11 +381,21 @@
   "examples": [
    {
     "text": "Hay un problema.",
-    "translation": "There's a problem."
+    "translation": "There's a problem.",
+    "audio": {
+     "src": "audio/g/20a4afc9d84d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    },
    {
     "text": "¿Hay un banco cerca?",
-    "translation": "Is there a bank nearby?"
+    "translation": "Is there a bank nearby?",
+    "audio": {
+     "src": "audio/g/2db3b0ccff5f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
    }
   ],
   "order": 14

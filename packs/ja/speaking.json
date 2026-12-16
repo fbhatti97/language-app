@@ -9,7 +9,12 @@
    "ja-はじめまして",
    "ja-よろしく",
    "ja-お願い"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/0e3d065a3367.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s02",
@@ -20,7 +25,12 @@
   "requires": [
    "ja-おはよう",
    "ja-元気"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/0ed1328b6202.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s03",
@@ -31,7 +41,12 @@
   "requires": [
    "ja-私",
    "ja-学生"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/4dd9658346cc.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s04",
@@ -43,7 +58,12 @@
    "ja-すみません",
    "ja-トイレ",
    "ja-どこ"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/80c329200bd8.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s05",
@@ -55,7 +75,12 @@
    "ja-コーヒー",
    "ja-一つ",
    "ja-ください"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/ea9ec98fcca1.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s06",
@@ -66,7 +91,12 @@
   "requires": [
    "ja-これ",
    "ja-いくら"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/c53c79774bba.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s07",
@@ -78,7 +108,12 @@
    "ja-日本",
    "ja-料理",
    "ja-好き"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/e2a249776b61.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s08",
@@ -90,7 +125,12 @@
    "ja-毎日",
    "ja-日本語",
    "ja-勉強"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/bd1043688fe2.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s09",
@@ -103,7 +143,12 @@
    "ja-もっと",
    "ja-ゆっくり",
    "ja-話す"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/872d3e900a08.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s10",
@@ -114,7 +159,12 @@
   "requires": [
    "ja-日本",
    "ja-行く"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/f22cbe1bdfd6.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s11",
@@ -125,7 +175,12 @@
   "requires": [
    "ja-今日",
    "ja-疲れる"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/e623b0f86539.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s12",
@@ -136,7 +191,12 @@
   "requires": [
    "ja-昨日",
    "ja-食べる"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/c3daa69fadb5.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s13",
@@ -146,7 +206,12 @@
   "roman": "meruborun ni sunde imasu.",
   "requires": [
    "ja-住む"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/a9f3bd0c3d6d.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s14",
@@ -158,7 +223,12 @@
    "ja-写真",
    "ja-撮る",
    "ja-いい"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/a76ec408efc7.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s15",
@@ -169,7 +239,12 @@
   "requires": [
    "ja-一緒",
    "ja-行く"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/972d19ca5f8f.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s16",
@@ -180,7 +255,12 @@
   "requires": [
    "ja-お腹",
    "ja-空く"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/95ec4abe2260.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s17",
@@ -192,7 +272,12 @@
    "ja-家",
    "ja-猫",
    "ja-いる"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/44b9c8cc2e03.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s18",
@@ -203,7 +288,12 @@
   "requires": [
    "ja-日本",
    "ja-初めて"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/c19aad04b0be.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s19",
@@ -213,7 +303,12 @@
   "roman": "gochisousama deshita.",
   "requires": [
    "ja-ごちそうさま"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/c47f43184c43.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s20",
@@ -224,7 +319,12 @@
   "requires": [
    "ja-旅行",
    "ja-楽しみ"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/c4c4031188e9.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s21",
@@ -235,7 +335,12 @@
   "requires": [
    "ja-今",
    "ja-何時"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/416a4e35930f.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  },
  {
   "id": "ja-s22",
@@ -247,6 +352,11 @@
    "ja-じゃあ",
    "ja-また",
    "ja-明日"
-  ]
+  ],
+  "audio": {
+   "src": "audio/s/7eb36c26d57f.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
  }
 ]
