@@ -7,7 +7,7 @@ import {
 } from '../lib/progress';
 import { makeSyncData } from '../lib/sync';
 import { useSync, type CodeKind } from '../sync';
-import { isCompleteCode, normalizeCode, RESEND_COOLDOWN_S } from '../lib/authCode';
+import { isCompleteCode, normalizeCode, shouldAutoSubmit, RESEND_COOLDOWN_S } from '../lib/authCode';
 import { hasVoiceFor, ttsSupported } from '../lib/speech';
 import { Bar } from '../components/ui';
 import { AUDIO_RATES, type AudioRate } from '../lib/progress';
@@ -389,8 +389,8 @@ function AccountSection() {
   const onCodeChange = (raw: string) => {
     const next = normalizeCode(raw);
     setCode(next);
-    // Auto-verify once all digits are in (typed, pasted or iOS one-time-code autofill).
-    if (isCompleteCode(next) && next !== code) void verify(next);
+    // Auto-verify at 8 digits (typed, pasted or iOS one-time-code autofill); other lengths use Verify.
+    if (shouldAutoSubmit(next) && next !== code) void verify(next);
   };
 
   // Reserved-height status line so messages don't push the buttons around.
@@ -425,12 +425,12 @@ function AccountSection() {
           <p className="code-intro">
             {codeStep.reason === 'created' && <>Account created! </>}
             {codeStep.reason === 'unconfirmed' && <>Your email isn't confirmed yet. </>}
-            We emailed a 6-digit code to <b>{codeStep.email}</b>. Enter it here.
+            We emailed a code to <b>{codeStep.email}</b>. Enter it here.
           </p>
           <form className="row-gap code-row" onSubmit={(e) => { e.preventDefault(); void verify(); }}>
             <input
               className="code-input" type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]*"
-              maxLength={16} aria-label="6-digit code" placeholder="123456" autoFocus
+              maxLength={16} aria-label="Code from the email" placeholder="12345678" autoFocus
               value={code} onChange={(e) => onCodeChange(e.target.value)}
             />
             <button type="submit" className="btn primary" disabled={busy || !isCompleteCode(code)}>Verify</button>
@@ -466,11 +466,11 @@ function AccountSection() {
               <button type="button" className="btn" disabled={busy || !canPw} onClick={() => void signUp()}>Create account</button>
             </div>
             {status}
-            <p className="muted small">New here? Enter your email and a password, then tap <b>Create account</b>. We'll email you a 6-digit code to type in right here, so you never have to leave the app (this works in the iPhone Home Screen app too). Check your spam or junk folder if it doesn't arrive.</p>
+            <p className="muted small">New here? Enter your email and a password, then tap <b>Create account</b>. We'll email you a code to type in right here, so you never have to leave the app (this works in the iPhone Home Screen app too). Check your spam or junk folder if it doesn't arrive.</p>
           </form>
           <p className="divider-or">or</p>
           <button type="button" className="btn block" disabled={busy || !email.trim()} onClick={() => void emailCode()}>Email me a code</button>
-          <p className="muted small">No password needed: we'll email a 6-digit code to type in here.</p>
+          <p className="muted small">No password needed: we'll email you a code to type in here.</p>
           {sync.googleEnabled && (
             <>
               <p className="divider-or">or</p>
