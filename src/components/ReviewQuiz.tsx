@@ -80,7 +80,13 @@ export function ReviewQuiz({ word, card, pool, direction, day, attempt, speechLa
     onDone({ grade: answer.grade, correct, almost: answer.result === 'almost' });
   };
 
-  useEffect(() => { if (answer) nextRef.current?.focus({ preventScroll: true }); }, [answer]);
+  const fbRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!answer) return;
+    nextRef.current?.focus({ preventScroll: true });
+    // Keep the verdict and Next in view on a phone.
+    fbRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }, [answer]);
 
   // Keyboard: 1–4 pick an option, Enter = Next after answering.
   useEffect(() => {
@@ -154,7 +160,7 @@ export function ReviewQuiz({ word, card, pool, direction, day, attempt, speechLa
         </form>
       )}
 
-      <div className="rq-feedback" aria-live="polite">
+      <div className="rq-feedback" aria-live="polite" ref={fbRef}>
         {answer && (
           <>
             <p className={'rq-verdict ' + (ok ? (answer.result === 'almost' && !answer.overridden ? 'almost' : 'ok') : 'bad')}>
