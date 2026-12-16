@@ -34,7 +34,7 @@ describe('pack index generation', () => {
       expect(p.audio.native + p.audio.tts).toBe(p.audio.files);
     }
     expect(ko.hasAudio).toBe(true);
-    expect(index.packs.find((p: { id: string }) => p.id === 'tr').hasAudio).toBe(false);
+    expect(index.packs.find((p: { id: string }) => p.id === 'tr').hasAudio).toBe(true);
   });
 
   it('the _template pack itself is valid (so copying it is a good start)', () => {
