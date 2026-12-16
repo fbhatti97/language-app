@@ -1,0 +1,88 @@
+[
+ {
+  "id": "ll-fukujinzuke-cc-by-4-0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by Fukujinzuke",
+  "author": "Fukujinzuke",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_Fukujinzuke",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 361
+ },
+ {
+  "id": "tts-supertonic3-f1",
+  "kind": "tts",
+  "title": "Supertonic-3 text-to-speech, voice F1",
+  "author": "Supertone Inc. (model); generated locally by Lingo",
+  "license": "OpenRAIL-M",
+  "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+  "url": "https://huggingface.co/Supertone/supertonic-3",
+  "note": "Synthetic voice, not a native speaker. Used where no open native recording was found.",
+  "count": 511
+ },
+ {
+  "id": "ll-ckali-cc0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by CKali",
+  "author": "CKali",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_CKali",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 4
+ },
+ {
+  "id": "ll-293fe81162-cc0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by 葵心",
+  "author": "葵心",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_葵心",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 17
+ },
+ {
+  "id": "ll-4031061c31-cc0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by フィリピン人",
+  "author": "フィリピン人",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_フィリピン人",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 1
+ },
+ {
+  "id": "ll-higa4-cc0",
+  "kind": "native",
+  "title": "Lingua Libre pronunciation recordings by Higa4",
+  "author": "Higa4",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "url": "https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation_by_Higa4",
+  "note": "Volunteer recordings from Lingua Libre (Wikimedia France), hosted on Wikimedia Commons. Trimmed, normalised and converted to 24 kbps mono MP3.",
+  "count": 3
+ },
+ {
+  "id": "data-kanjium",
+  "kind": "data",
+  "title": "Kanjium pitch-accent data",
+  "author": "mifunetoshiro (Kanjium); EDRDG / Uros O.",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://github.com/mifunetoshiro/kanjium",
+  "note": "Downstep positions for word.pitch."
+ },
+ {
+  "id": "data-frequencywords",
+  "kind": "data",
+  "title": "FrequencyWords (OpenSubtitles 2016)",
+  "author": "Hermit Dave",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://github.com/hermitdave/FrequencyWords",
+  "note": "freqRank values."
+ }
+]

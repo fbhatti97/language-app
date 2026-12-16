@@ -1,0 +1,38 @@
+[
+ {
+  "id": "ja-t1",
+  "step": "scripts",
+  "title": "Kana first, in two weeks",
+  "body": "Do one kana row a day with the mnemonic stories: hiragana first, then katakana. Read every word card in kana, not romaji."
+ },
+ {
+  "id": "ja-t2",
+  "step": "frequency",
+  "title": "Kanji arrive inside words",
+  "body": "Don't study kanji lists yet. Each card shows the kanji with its kana reading on top. Recognising it inside a word you know is enough for now."
+ },
+ {
+  "id": "ja-t3",
+  "step": "frequency",
+  "title": "Listen to every new word",
+  "body": "Tap the speaker on each new card. Listen for long vowels (おばあさん vs おばさん) and the little pause of っ (きって)."
+ },
+ {
+  "id": "ja-t4",
+  "step": "frequency",
+  "title": "Pitch: glance, don't drill",
+  "body": "The H/L pattern shows where the pitch drops. Notice it while listening. Your ear will pick it up from native audio."
+ },
+ {
+  "id": "ja-t5",
+  "step": "context",
+  "title": "Start with Natural Japanese",
+  "body": "After ~100 words, watch the Complete Beginner videos on Natural Japanese daily, then add Teppei for Beginners as a podcast."
+ },
+ {
+  "id": "ja-t6",
+  "step": "activate",
+  "title": "Speak politely first",
+  "body": "Use です/ます forms when you speak. They're safe with everyone. Casual forms will come naturally from listening."
+ }
+]

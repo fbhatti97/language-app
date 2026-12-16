@@ -1,0 +1,156 @@
+{
+  "generated": "2026-12-16T07:54:38.101Z",
+  "packs": [
+    {
+      "id": "ja",
+      "name": "Japanese",
+      "nativeName": "日本語",
+      "flag": "🇯🇵",
+      "speechLang": "ja-JP",
+      "direction": "ltr",
+      "hasRomanization": true,
+      "scriptsFirst": true,
+      "version": "1.0.0",
+      "updated": "2026-12-16",
+      "counts": {
+        "words": 410,
+        "grammar": 18,
+        "resources": 15,
+        "speaking": 22,
+        "scripts": 2,
+        "scriptLessons": 22,
+        "tips": 6
+      },
+      "audio": {
+        "native": 386,
+        "tts": 511,
+        "files": 897,
+        "bytes": 3289406
+      },
+      "hasAudio": true,
+      "files": [
+        "pack.json",
+        "words.json",
+        "grammar.json",
+        "resources.json",
+        "speaking.json",
+        "scripts.json",
+        "tips.json",
+        "credits.json"
+      ]
+    },
+    {
+      "id": "ko",
+      "name": "Korean",
+      "nativeName": "한국어",
+      "flag": "🇰🇷",
+      "speechLang": "ko-KR",
+      "direction": "ltr",
+      "hasRomanization": true,
+      "scriptsFirst": true,
+      "version": "1.1.0",
+      "updated": "2026-12-16",
+      "counts": {
+        "words": 402,
+        "grammar": 15,
+        "resources": 19,
+        "speaking": 22,
+        "scripts": 1,
+        "scriptLessons": 7,
+        "tips": 4
+      },
+      "audio": {
+        "native": 151,
+        "tts": 706,
+        "files": 857,
+        "bytes": 2547637
+      },
+      "hasAudio": true,
+      "files": [
+        "pack.json",
+        "words.json",
+        "grammar.json",
+        "resources.json",
+        "speaking.json",
+        "scripts.json",
+        "tips.json",
+        "credits.json"
+      ]
+    },
+    {
+      "id": "es",
+      "name": "Spanish",
+      "nativeName": "Español",
+      "flag": "🇪🇸",
+      "speechLang": "es-ES",
+      "direction": "ltr",
+      "hasRomanization": false,
+      "scriptsFirst": false,
+      "version": "1.1.0",
+      "updated": "2026-12-16",
+      "counts": {
+        "words": 327,
+        "grammar": 14,
+        "resources": 17,
+        "speaking": 22,
+        "scripts": 0,
+        "scriptLessons": 0,
+        "tips": 4
+      },
+      "audio": {
+        "native": 316,
+        "tts": 389,
+        "files": 705,
+        "bytes": 2345466
+      },
+      "hasAudio": true,
+      "files": [
+        "pack.json",
+        "words.json",
+        "grammar.json",
+        "resources.json",
+        "speaking.json",
+        "tips.json",
+        "credits.json"
+      ]
+    },
+    {
+      "id": "tr",
+      "name": "Turkish",
+      "nativeName": "Türkçe",
+      "flag": "🇹🇷",
+      "speechLang": "tr-TR",
+      "direction": "ltr",
+      "hasRomanization": false,
+      "scriptsFirst": false,
+      "version": "1.0.0",
+      "updated": "2026-12-16",
+      "counts": {
+        "words": 405,
+        "grammar": 18,
+        "resources": 11,
+        "speaking": 22,
+        "scripts": 1,
+        "scriptLessons": 4,
+        "tips": 6
+      },
+      "audio": {
+        "native": 377,
+        "tts": 509,
+        "files": 886,
+        "bytes": 2741884
+      },
+      "hasAudio": true,
+      "files": [
+        "pack.json",
+        "words.json",
+        "grammar.json",
+        "resources.json",
+        "speaking.json",
+        "scripts.json",
+        "tips.json",
+        "credits.json"
+      ]
+    }
+  ]
+}

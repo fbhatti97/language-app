@@ -1,0 +1,260 @@
+[
+ {
+  "id": "dreaming-spanish",
+  "title": "Dreaming Spanish",
+  "type": "youtube",
+  "level": "superbeginner",
+  "description": "The standout Spanish CI channel: videos sorted from Superbeginner to Advanced, no English.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@DreamingSpanish"
+   },
+   {
+    "label": "Website",
+    "url": "https://www.dreamingspanish.com"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "espanol-con-juan",
+  "title": "Español con Juan",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Fun, clear Spanish from a teacher in Spain.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@EspanolconJuan"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "butterfly-spanish",
+  "title": "Butterfly Spanish",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Friendly beginner lessons and vocabulary.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@ButterflySpanish"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "unlimited-spanish-yt",
+  "title": "Oscar - Unlimited Spanish with mini-stories",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Mini-stories built on repetition and questions.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@UnlimitedSpanish"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "easy-spanish",
+  "title": "Easy Spanish",
+  "type": "youtube",
+  "level": "intermediate",
+  "description": "Street interviews with Spanish + English subtitles (Easy Languages network).",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@EasySpanish"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "espanol-automatico",
+  "title": "Español Automático",
+  "type": "youtube",
+  "level": "intermediate",
+  "description": "Natural Spanish for intermediate learners.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@EspanolAutomatico"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "slc-yt",
+  "title": "Spanish Language Coach",
+  "type": "youtube",
+  "level": "intermediate",
+  "description": "Intermediate and advanced listening in Spanish.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@spanishlanguagecoach"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "nate",
+  "title": "Nate Tecotzky (Spanish with Nate)",
+  "type": "youtube",
+  "level": "intermediate",
+  "description": "Learner-turned-fluent tips and Spanish content.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@SpanishWithNate"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "ds-pod",
+  "title": "Dreaming Spanish Podcast – Chats in Beginner Spanish",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Slow, easy conversations on everyday topics.",
+  "links": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/show/5up150GvfRWVlNHNCLqtyW"
+   },
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/dreaming-spanish-podcast-chats-in-beginner-spanish/id1776743104"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "cuentame",
+  "title": "¡Cuéntame! | Learn Spanish with Comprehensible Input",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Stories and everyday topics in basic-to-intermediate Spanish.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/cu%C3%A9ntame-learn-spanish-with-comprehensible-input/id1571791000"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "false-beginners",
+  "title": "Spanish for False Beginners",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Spanish Language Coach's slow podcast for early learners.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/spanish-for-false-beginners-espa%C3%B1ol-para-falsos-principiantes/id1620249469"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "coffee-break",
+  "title": "Coffee Break Spanish",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Structured audio lessons from Coffee Break Languages.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/coffee-break-spanish/id201598403"
+   },
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@CoffeeBreakLanguages"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "language-transfer",
+  "title": "Language Transfer – Complete Spanish",
+  "type": "course",
+  "level": "superbeginner",
+  "description": "Free 90-track audio course that builds grammar by thinking, not memorising (recommended in the reel's comments).",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/language-transfer/id909994948"
+   },
+   {
+    "label": "YouTube playlist",
+    "url": "https://www.youtube.com/playlist?list=PLeA5t3dWTWvvwf5fw0Nl7mVk0OUjP1Ln2"
+   },
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@languagetransfer"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "unlimited-pod",
+  "title": "Unlimited Spanish podcast with Oscar",
+  "type": "podcast",
+  "level": "intermediate",
+  "description": "Mini-stories and conversations for intermediate learners.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/unlimited-spanish-podcast-with-oscar/id1060671460"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "espanolistos",
+  "title": "Españolistos",
+  "type": "podcast",
+  "level": "intermediate",
+  "description": "Fun conversations in Spanish.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/espa%C3%B1olistos-learn-spanish-with-fun-conversations/id1166015603"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "slc-int",
+  "title": "Intermediate Spanish Podcast - Español Intermedio",
+  "type": "podcast",
+  "level": "intermediate",
+  "description": "All-Spanish intermediate episodes.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/intermediate-spanish-podcast-espa%C3%B1ol-intermedio/id1479285354"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "duolingo-pod",
+  "title": "Duolingo Spanish Podcast",
+  "type": "podcast",
+  "level": "intermediate",
+  "description": "True stories told in easy Spanish with English narration (archive; no longer updated).",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/duolingo-spanish-podcast/id1317493077"
+   }
+  ],
+  "verified": "2026-12-16"
+ }
+]

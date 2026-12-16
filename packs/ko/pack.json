@@ -1,0 +1,62 @@
+{
+ "id": "ko",
+ "name": "Korean",
+ "nativeName": "한국어",
+ "flag": "🇰🇷",
+ "speechLang": "ko-KR",
+ "altSpeechLangs": [],
+ "direction": "ltr",
+ "hasRomanization": true,
+ "romanizationName": "Revised Romanization (auto-generated, pronunciation-adjusted; approximate)",
+ "scriptsFirst": true,
+ "version": "1.1.0",
+ "updated": "2026-12-16",
+ "files": {
+  "words": "words.json",
+  "grammar": "grammar.json",
+  "resources": "resources.json",
+  "speaking": "speaking.json",
+  "scripts": "scripts.json",
+  "tips": "tips.json",
+  "credits": "credits.json"
+ },
+ "sources": [
+  {
+   "name": "National Institute of Korean Language learner vocabulary list (한국어 학습용 어휘 목록), via Wiktionary 'Frequency lists/Korean 5800'",
+   "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Korean_5800",
+   "license": "CC BY-SA 4.0",
+   "usedFor": "word selection; freqRank = position in that list (the list is graded, not strictly frequency-sorted)"
+  },
+  {
+   "name": "Self-written by Lingo (Faysal's language bot)",
+   "url": null,
+   "license": "Personal use",
+   "usedFor": "English glosses, example sentences, grammar explanations, speaking prompts, Hangul starter lesson"
+  },
+  {
+   "name": "korean-romanizer (Python package) + assimilation fixes",
+   "url": "https://pypi.org/project/korean-romanizer/",
+   "license": "MIT",
+   "usedFor": "romanisation"
+  },
+  {
+   "name": "Lingua Libre recordings via Wikimedia Commons",
+   "url": "https://lingualibre.org/",
+   "license": "CC BY 4.0 / CC BY-SA 4.0 (per file, see credits.json)",
+   "usedFor": "native word audio"
+  },
+  {
+   "name": "Supertonic-3 TTS by Supertone (run locally)",
+   "url": "https://huggingface.co/Supertone/supertonic-3",
+   "license": "OpenRAIL-M (model licence)",
+   "usedFor": "audio for example sentences and words without a native recording"
+  },
+  {
+   "name": "Comprehensible-input resources verified on YouTube / Apple Podcasts / Spotify",
+   "url": null,
+   "license": "links only",
+   "usedFor": "resources.json, checked 2026-12-16"
+  }
+ ],
+ "notes": "Learning order = 'order' field (curated: survival basics first, then high-frequency words)."
+}

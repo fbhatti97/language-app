@@ -1,0 +1,160 @@
+[
+ {
+  "id": "cit-yt",
+  "title": "Comprehensible Turkish",
+  "type": "youtube",
+  "level": "superbeginner",
+  "description": "Small comprehensible-input channel: very simple Turkish with visuals. Start here.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@Comprehensible.Turkish"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "slowturkish-yt",
+  "title": "Slow Turkish",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Turkish spoken slowly and clearly for learners.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@slowturkish"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "easyturkish-yt",
+  "title": "Easy Turkish",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Street interviews with real Turks in Istanbul, with Turkish and English subtitles. Natural speech at learner-friendly pacing; the best single CI source.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@EasyTurkish"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "easyturkish-pod",
+  "title": "Easy Turkish Podcast",
+  "type": "podcast",
+  "level": "intermediate",
+  "description": "The Easy Turkish hosts chat about life in Türkiye, partly in Turkish. Transcripts on easyturkish.fm.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1633455697"
+   },
+   {
+    "label": "Website",
+    "url": "https://www.easyturkish.fm"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "turkishle-yt",
+  "title": "Turkishle",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Grammar and vocabulary explained clearly (in English and Turkish).",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@Turkishle"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "tc101-yt",
+  "title": "TurkishClass101",
+  "type": "youtube",
+  "level": "superbeginner",
+  "description": "Large library of short beginner lessons and listening practice.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@TurkishClass101"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "tc101-pod",
+  "title": "Learn Turkish | TurkishClass101",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Audio lessons for beginners, in English and Turkish.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id535704693"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "lokum-pod",
+  "title": "Lokum Podcast",
+  "type": "podcast",
+  "level": "intermediate",
+  "description": "Turkish learner podcast on culture and daily life.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1561346410"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "trconv-pod",
+  "title": "Turkish Conversation",
+  "type": "podcast",
+  "level": "intermediate",
+  "description": "Conversations in Turkish for learners.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1561753498"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "fexingo-pod",
+  "title": "Learn Turkish with Fexingo",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Bite-sized Turkish learning episodes.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/podcast/id1894406799"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "tr-a1a2-spotify",
+  "title": "Turkish Lessons for Beginners A1–A2",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Beginner lessons series on Spotify.",
+  "links": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/show/7MVCj15omdiJ5r3FEmUqW6"
+   }
+  ],
+  "verified": "2026-12-16"
+ }
+]

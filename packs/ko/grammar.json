@@ -1,0 +1,462 @@
+[
+ {
+  "id": "ko-g01",
+  "title": "Word order: Subject–Object–Verb",
+  "summary": "The verb always comes last.",
+  "explanation": "Korean sentences end with the verb or adjective. Everything else (who, what, where) comes before it, marked by small particles. You can often drop the subject when it's obvious.",
+  "pattern": "[topic/subject] + [object] + VERB",
+  "examples": [
+   {
+    "text": "저는 밥을 먹어요.",
+    "translation": "I eat rice.",
+    "roman": "jeoneun babeul meogeoyo.",
+    "audio": {
+     "src": "audio/g/5bc8c09e2b0d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "친구가 커피를 마셔요.",
+    "translation": "My friend drinks coffee.",
+    "roman": "chinguga keopireul masyeoyo.",
+    "audio": {
+     "src": "audio/g/22c68530e59f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "ko-g02",
+  "title": "Topic marker 은/는",
+  "summary": "Marks what the sentence is about: 'as for…'.",
+  "explanation": "Use 은 after a consonant and 는 after a vowel. It introduces or contrasts the topic. 저는 = 'as for me'.",
+  "pattern": "N + 은/는",
+  "examples": [
+   {
+    "text": "저는 학생이에요.",
+    "translation": "I'm a student.",
+    "roman": "jeoneun haksaengieyo.",
+    "audio": {
+     "src": "audio/g/cb72f8abc504.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "오늘은 바빠요.",
+    "translation": "Today (as for today) I'm busy.",
+    "roman": "oneureun bappayo.",
+    "audio": {
+     "src": "audio/g/2bcd60219a05.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "ko-g03",
+  "title": "Subject marker 이/가",
+  "summary": "Marks the grammatical subject, often new information.",
+  "explanation": "이 after a consonant, 가 after a vowel. Common with 있다/없다 and adjectives: 'X exists', 'X is good'.",
+  "pattern": "N + 이/가",
+  "examples": [
+   {
+    "text": "시간이 있어요.",
+    "translation": "I have time. (Time exists.)",
+    "roman": "sigani isseoyo.",
+    "audio": {
+     "src": "audio/g/10d7ecbaf57f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "날씨가 좋아요.",
+    "translation": "The weather is nice.",
+    "roman": "nalssiga joayo.",
+    "audio": {
+     "src": "audio/g/cf5d68219bb6.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "ko-g04",
+  "title": "Object marker 을/를",
+  "summary": "Marks the thing the action is done to.",
+  "explanation": "을 after a consonant, 를 after a vowel. In casual speech it's often dropped.",
+  "pattern": "N + 을/를 + verb",
+  "examples": [
+   {
+    "text": "물을 마셔요.",
+    "translation": "I drink water.",
+    "roman": "mureul masyeoyo.",
+    "audio": {
+     "src": "audio/g/5a0534f4627b.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "영화를 봐요.",
+    "translation": "I watch a movie.",
+    "roman": "yeonghwareul bwayo.",
+    "audio": {
+     "src": "audio/g/818793b1d820.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 4
+ },
+ {
+  "id": "ko-g05",
+  "title": "'To be': 이에요/예요 and 아니에요",
+  "summary": "Say what something is, or isn't.",
+  "explanation": "Noun + 이에요 (after a consonant) or 예요 (after a vowel) = 'is'. Negative: N이/가 아니에요 = 'is not'.",
+  "pattern": "N + 이에요/예요 · N + 이/가 아니에요",
+  "examples": [
+   {
+    "text": "저는 페이살이에요.",
+    "translation": "I'm Faysal.",
+    "roman": "jeoneun peisarieyo.",
+    "audio": {
+     "src": "audio/g/20af45b4d7d2.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "이건 커피가 아니에요.",
+    "translation": "This isn't coffee.",
+    "roman": "igeon keopiga anieyo.",
+    "audio": {
+     "src": "audio/g/f44e0c6e493b.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 5
+ },
+ {
+  "id": "ko-g06",
+  "title": "Polite present tense -아요/어요/해요",
+  "summary": "The everyday polite ending.",
+  "explanation": "Drop 다 from the dictionary form. If the last vowel is ㅏ or ㅗ add 아요, otherwise add 어요; 하다 becomes 해요. Vowels often merge: 가다→가요, 보다→봐요, 마시다→마셔요. The same form works for statements, questions (rising tone) and suggestions.",
+  "pattern": "stem + 아요/어요 · 하다 → 해요",
+  "examples": [
+   {
+    "text": "저는 한국어를 공부해요.",
+    "translation": "I study Korean.",
+    "roman": "jeoneun hangugeoreul gongbuhaeyo.",
+    "audio": {
+     "src": "audio/g/ee84ad2bbd8e.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "어디 가요?",
+    "translation": "Where are you going?",
+    "roman": "eodi gayo?",
+    "audio": {
+     "src": "audio/g/587dd1c6e1ac.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 6
+ },
+ {
+  "id": "ko-g07",
+  "title": "Past tense -았어요/었어요/했어요",
+  "summary": "Talk about what happened.",
+  "explanation": "Same vowel rule as the present: ㅏ/ㅗ → 았어요, others → 었어요, 하다 → 했어요.",
+  "pattern": "stem + 았/었/했 + 어요",
+  "examples": [
+   {
+    "text": "어제 영화를 봤어요.",
+    "translation": "I watched a movie yesterday.",
+    "roman": "eoje yeonghwareul bwasseoyo.",
+    "audio": {
+     "src": "audio/g/0addf9aac14a.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "밥 먹었어요?",
+    "translation": "Have you eaten?",
+    "roman": "bap meogeosseoyo?",
+    "audio": {
+     "src": "audio/g/3732cbc6972d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 7
+ },
+ {
+  "id": "ko-g08",
+  "title": "Negation: 안 and 못",
+  "summary": "'don't' and 'can't'.",
+  "explanation": "Put 안 before the verb for 'not', 못 for 'can't'. For 하다 verbs it goes before 하다: 공부 안 해요. Longer form: stem + 지 않아요.",
+  "pattern": "안/못 + verb · stem + 지 않아요",
+  "examples": [
+   {
+    "text": "고기를 안 먹어요.",
+    "translation": "I don't eat meat.",
+    "roman": "gogireul an meogeoyo.",
+    "audio": {
+     "src": "audio/g/0e09ff1a977f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "오늘은 못 가요.",
+    "translation": "I can't go today.",
+    "roman": "oneureun mot gayo.",
+    "audio": {
+     "src": "audio/g/bd7f7f183087.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 8
+ },
+ {
+  "id": "ko-g09",
+  "title": "Place particles 에 and 에서",
+  "summary": "'to/at' a place vs 'doing something at' a place.",
+  "explanation": "에 marks a destination or where something exists (가다, 오다, 있다). 에서 marks where an action happens (공부하다, 먹다). 에 also marks time: 세 시에.",
+  "pattern": "place + 에 (go/exist) · place + 에서 (do)",
+  "examples": [
+   {
+    "text": "학교에 가요.",
+    "translation": "I go to school.",
+    "roman": "hakgyoe gayo.",
+    "audio": {
+     "src": "audio/g/56387c6ea0f1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "카페에서 공부해요.",
+    "translation": "I study at a café.",
+    "roman": "kapeeseo gongbuhaeyo.",
+    "audio": {
+     "src": "audio/g/ab7c286a1a9e.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 9
+ },
+ {
+  "id": "ko-g10",
+  "title": "Want to: -고 싶어요",
+  "summary": "Say what you want to do.",
+  "explanation": "Verb stem + 고 싶어요. Negative: 안 -고 싶어요 or -고 싶지 않아요.",
+  "pattern": "stem + 고 싶어요",
+  "examples": [
+   {
+    "text": "한국에 가고 싶어요.",
+    "translation": "I want to go to Korea.",
+    "roman": "hanguge gago sipeoyo.",
+    "audio": {
+     "src": "audio/g/a47ff4aa115a.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "뭐 먹고 싶어요?",
+    "translation": "What do you want to eat?",
+    "roman": "mwo meokgo sipeoyo?",
+    "audio": {
+     "src": "audio/g/ab44264468c1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 10
+ },
+ {
+  "id": "ko-g11",
+  "title": "Can: -(으)ㄹ 수 있어요 / 없어요",
+  "summary": "Ability and possibility.",
+  "explanation": "Stem ending in a vowel + ㄹ 수 있어요; consonant + 을 수 있어요. Swap 있어요 for 없어요 for 'can't'.",
+  "pattern": "stem + (으)ㄹ 수 있어요/없어요",
+  "examples": [
+   {
+    "text": "한국어를 조금 할 수 있어요.",
+    "translation": "I can speak a little Korean.",
+    "roman": "hangugeoreul jogeum hal su isseoyo.",
+    "audio": {
+     "src": "audio/g/f706109440b4.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "지금은 먹을 수 없어요.",
+    "translation": "I can't eat right now.",
+    "roman": "jigeumeun meogeul su eopseoyo.",
+    "audio": {
+     "src": "audio/g/58a2cae17138.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 11
+ },
+ {
+  "id": "ko-g12",
+  "title": "Future: -(으)ㄹ 거예요",
+  "summary": "Plans and predictions.",
+  "explanation": "Vowel stem + ㄹ 거예요, consonant stem + 을 거예요. Also means 'probably will'.",
+  "pattern": "stem + (으)ㄹ 거예요",
+  "examples": [
+   {
+    "text": "내일 친구를 만날 거예요.",
+    "translation": "I'll meet a friend tomorrow.",
+    "roman": "naeil chingureul mannal geoyeyo.",
+    "audio": {
+     "src": "audio/g/0b3f5e4c72c0.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "비가 올 거예요.",
+    "translation": "It's going to rain.",
+    "roman": "biga ol geoyeyo.",
+    "audio": {
+     "src": "audio/g/f563668a1823.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 12
+ },
+ {
+  "id": "ko-g13",
+  "title": "Requests: -(으)세요 and -아/어 주세요",
+  "summary": "Politely ask someone to do something.",
+  "explanation": "-(으)세요 is a polite command ('please do'). -아/어 주세요 means 'please do it for me'. Noun + 주세요 = 'please give me N'.",
+  "pattern": "stem + (으)세요 · stem + 아/어 주세요 · N + 주세요",
+  "examples": [
+   {
+    "text": "여기 앉으세요.",
+    "translation": "Please sit here.",
+    "roman": "yeogi anjeuseyo.",
+    "audio": {
+     "src": "audio/g/5d35edb558e8.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "천천히 말해 주세요.",
+    "translation": "Please speak slowly.",
+    "roman": "cheoncheonhi malhae juseyo.",
+    "audio": {
+     "src": "audio/g/af73ef17d9a9.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "물 주세요.",
+    "translation": "Water, please.",
+    "roman": "mul juseyo.",
+    "audio": {
+     "src": "audio/g/c3f4c0a01a2d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 13
+ },
+ {
+  "id": "ko-g14",
+  "title": "Linking: -고 (and) and -지만 (but)",
+  "summary": "Join two clauses.",
+  "explanation": "Stem + 고 = 'and (then)'. Stem + 지만 = 'but'. Only the last verb carries the polite ending.",
+  "pattern": "stem + 고 / 지만, …",
+  "examples": [
+   {
+    "text": "밥을 먹고 커피를 마셔요.",
+    "translation": "I eat and then drink coffee.",
+    "roman": "babeul meokgo keopireul masyeoyo.",
+    "audio": {
+     "src": "audio/g/867ecc171105.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "비싸지만 맛있어요.",
+    "translation": "It's expensive but tasty.",
+    "roman": "bissajiman masisseoyo.",
+    "audio": {
+     "src": "audio/g/376687c4d6c7.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 14
+ },
+ {
+  "id": "ko-g15",
+  "title": "Two number systems",
+  "summary": "Native (하나, 둘…) and Sino (일, 이, 삼…).",
+  "explanation": "Native numbers count things and hours (한 시, 사과 두 개, 세 명). Sino-Korean numbers are for minutes, money, dates and phone numbers (십 분, 삼월). 하나/둘/셋/넷 shorten to 한/두/세/네 before counters.",
+  "pattern": "native + counter (개, 명, 시) · sino + 분/원/월",
+  "examples": [
+   {
+    "text": "사과 두 개 주세요.",
+    "translation": "Two apples, please.",
+    "roman": "sagwa du gae juseyo.",
+    "audio": {
+     "src": "audio/g/ab6cf05e5cec.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   },
+   {
+    "text": "지금 세 시 십 분이에요.",
+    "translation": "It's 3:10 now.",
+    "roman": "jigeum se si sip bunieyo.",
+    "audio": {
+     "src": "audio/g/3d138412710c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-m1"
+    }
+   }
+  ],
+  "order": 15
+ }
+]

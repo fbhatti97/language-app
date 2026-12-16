@@ -1,0 +1,38 @@
+[
+ {
+  "id": "tr-t1",
+  "step": "scripts",
+  "title": "Read anything in 20 minutes",
+  "body": "Turkish is spelled as it sounds. Learn ı/i, ö/ü, c=j, ç=ch, ş=sh and soft ğ, and you can read every word aloud."
+ },
+ {
+  "id": "tr-t2",
+  "step": "frequency",
+  "title": "Hear the harmony",
+  "body": "Notice how endings change: evler but kitaplar, evim but okulum. Say both aloud. Vowel harmony becomes automatic by ear."
+ },
+ {
+  "id": "tr-t3",
+  "step": "frequency",
+  "title": "Chunk long words",
+  "body": "Split long words into root + suffixes: ev-ler-im-de = house-s-my-in. Every suffix you learn unlocks thousands of words."
+ },
+ {
+  "id": "tr-t4",
+  "step": "frequency",
+  "title": "Learn the set phrases",
+  "body": "Hoş geldiniz, kolay gelsin, afiyet olsun, geçmiş olsun: Turks use these all day. They're your fastest wins in real conversations."
+ },
+ {
+  "id": "tr-t5",
+  "step": "context",
+  "title": "Easy Turkish every day",
+  "body": "Watch an Easy Turkish street interview with Turkish subtitles on. Natural speech, real people, learner-friendly pace."
+ },
+ {
+  "id": "tr-t6",
+  "step": "activate",
+  "title": "-iyor and -di first",
+  "body": "For speaking, lean on the present (geliyorum) and past (geldim). They cover most of what you'll want to say."
+ }
+]

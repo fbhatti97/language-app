@@ -1,0 +1,1309 @@
+{
+ "scripts": [
+  {
+   "id": "hiragana",
+   "name": "Hiragana (ひらがな)",
+   "required": true,
+   "intro": "Japanese mixes three scripts. Hiragana (46 basic characters) writes grammar endings, particles and native words. Learn it first, with a picture story for each character; most learners can read it in 1–2 weeks of short daily sessions. Wean yourself off romaji as soon as you can: it trains bad pronunciation habits.",
+   "lessons": [
+    {
+     "id": "hira-vowels",
+     "title": "Vowels あいうえお",
+     "explanation": "Every Japanese sound is a vowel, or a consonant + vowel. These five vowels are short and pure: a (father), i (machine), u (food, lips relaxed), e (pet), o (go, no glide). Learn them first; every other row reuses them.",
+     "items": [
+      {
+       "symbol": "あ",
+       "roman": "a",
+       "hint": "A cross with a swirl: say 'Ah!' as you fall over it",
+       "example": {
+        "text": "あさ",
+        "roman": "asa",
+        "gloss": "morning"
+       }
+      },
+      {
+       "symbol": "い",
+       "roman": "i",
+       "hint": "Two strokes side by side, like two 'ee'ls swimming",
+       "example": {
+        "text": "いぬ",
+        "roman": "inu",
+        "gloss": "dog"
+       }
+      },
+      {
+       "symbol": "う",
+       "roman": "u",
+       "hint": "A face with a tilted cap, going 'oo'",
+       "example": {
+        "text": "うみ",
+        "roman": "umi",
+        "gloss": "sea"
+       }
+      },
+      {
+       "symbol": "え",
+       "roman": "e",
+       "hint": "A sprinter leaning forward: 'eh, wait!'",
+       "example": {
+        "text": "えき",
+        "roman": "eki",
+        "gloss": "station"
+       }
+      },
+      {
+       "symbol": "お",
+       "roman": "o",
+       "hint": "A cross, a loop and a dot: a golfer shouting 'oh!' as the ball flies",
+       "example": {
+        "text": "おちゃ",
+        "roman": "ocha",
+        "gloss": "green tea"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hira-k",
+     "title": "K-row かきくけこ",
+     "explanation": "K + vowel. Each row of the kana chart is a consonant combined with a i u e o, so learning goes row by row.",
+     "items": [
+      {
+       "symbol": "か",
+       "roman": "ka",
+       "hint": "A blade swinging with a spark beside it: 'kah!'",
+       "example": {
+        "text": "かさ",
+        "roman": "kasa",
+        "gloss": "umbrella"
+       }
+      },
+      {
+       "symbol": "き",
+       "roman": "ki",
+       "hint": "A key with two teeth",
+       "example": {
+        "text": "きた",
+        "roman": "kita",
+        "gloss": "north"
+       }
+      },
+      {
+       "symbol": "く",
+       "roman": "ku",
+       "hint": "A beak going 'coo coo'",
+       "example": {
+        "text": "くち",
+        "roman": "kuchi",
+        "gloss": "mouth"
+       }
+      },
+      {
+       "symbol": "け",
+       "roman": "ke",
+       "hint": "A keg standing next to a barrel stand",
+       "example": {
+        "text": "けさ",
+        "roman": "kesa",
+        "gloss": "this morning"
+       }
+      },
+      {
+       "symbol": "こ",
+       "roman": "ko",
+       "hint": "Two parallel worms coiled up: 'co-'",
+       "example": {
+        "text": "ここ",
+        "roman": "koko",
+        "gloss": "here"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hira-s",
+     "title": "S-row さしすせそ",
+     "explanation": "Note し is 'shi', not 'si'.",
+     "items": [
+      {
+       "symbol": "さ",
+       "roman": "sa",
+       "hint": "A fish hook with a 'sa'ddle underneath",
+       "example": {
+        "text": "さけ",
+        "roman": "sake",
+        "gloss": "salmon / sake"
+       }
+      },
+      {
+       "symbol": "し",
+       "roman": "shi",
+       "hint": "A fishing hook: 'she' is fishing (says 'shi', not 'si')",
+       "example": {
+        "text": "しお",
+        "roman": "shio",
+        "gloss": "salt"
+       }
+      },
+      {
+       "symbol": "す",
+       "roman": "su",
+       "hint": "A swing with a loop: 'swoosh'",
+       "example": {
+        "text": "すし",
+        "roman": "sushi",
+        "gloss": "sushi"
+       }
+      },
+      {
+       "symbol": "せ",
+       "roman": "se",
+       "hint": "A mouth with a fang: 'say' cheese",
+       "example": {
+        "text": "せかい",
+        "roman": "sekai",
+        "gloss": "world"
+       }
+      },
+      {
+       "symbol": "そ",
+       "roman": "so",
+       "hint": "A zig-zag sewing thread: 'sew'",
+       "example": {
+        "text": "そら",
+        "roman": "sora",
+        "gloss": "sky"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hira-t",
+     "title": "T-row たちつてと",
+     "explanation": "Note ち = 'chi' and つ = 'tsu'.",
+     "items": [
+      {
+       "symbol": "た",
+       "roman": "ta",
+       "hint": "'t' and 'a' written next to each other",
+       "example": {
+        "text": "たこ",
+        "roman": "tako",
+        "gloss": "octopus"
+       }
+      },
+      {
+       "symbol": "ち",
+       "roman": "chi",
+       "hint": "A cheerleader number 5 (says 'chi')",
+       "example": {
+        "text": "ちず",
+        "roman": "chizu",
+        "gloss": "map"
+       }
+      },
+      {
+       "symbol": "つ",
+       "roman": "tsu",
+       "hint": "A wave rolling in: 'tsu'nami",
+       "example": {
+        "text": "つき",
+        "roman": "tsuki",
+        "gloss": "moon"
+       }
+      },
+      {
+       "symbol": "て",
+       "roman": "te",
+       "hint": "An outstretched arm: 'te' means hand",
+       "example": {
+        "text": "てがみ",
+        "roman": "tegami",
+        "gloss": "letter"
+       }
+      },
+      {
+       "symbol": "と",
+       "roman": "to",
+       "hint": "A toe with a splinter in it",
+       "example": {
+        "text": "とり",
+        "roman": "tori",
+        "gloss": "bird"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hira-n",
+     "title": "N-row なにぬねの",
+     "explanation": "Straightforward n + vowel.",
+     "items": [
+      {
+       "symbol": "な",
+       "roman": "na",
+       "hint": "A nun praying beside a cross",
+       "example": {
+        "text": "なつ",
+        "roman": "natsu",
+        "gloss": "summer"
+       }
+      },
+      {
+       "symbol": "に",
+       "roman": "ni",
+       "hint": "A knee next to two lines",
+       "example": {
+        "text": "にく",
+        "roman": "niku",
+        "gloss": "meat"
+       }
+      },
+      {
+       "symbol": "ぬ",
+       "roman": "nu",
+       "hint": "Noodles twirled on chopsticks",
+       "example": {
+        "text": "ぬの",
+        "roman": "nuno",
+        "gloss": "cloth"
+       }
+      },
+      {
+       "symbol": "ね",
+       "roman": "ne",
+       "hint": "A cat ('neko') curled up with its tail looped",
+       "example": {
+        "text": "ねこ",
+        "roman": "neko",
+        "gloss": "cat"
+       }
+      },
+      {
+       "symbol": "の",
+       "roman": "no",
+       "hint": "A 'no entry' sign, one swirl",
+       "example": {
+        "text": "のみもの",
+        "roman": "nomimono",
+        "gloss": "drink"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hira-h",
+     "title": "H-row はひふへほ",
+     "explanation": "ふ is a soft 'fu' between f and h. は and へ change sound when used as particles (wa, e).",
+     "items": [
+      {
+       "symbol": "は",
+       "roman": "ha",
+       "hint": "A 'ha'ppy face with a big laugh line; as the topic particle it's said 'wa'",
+       "example": {
+        "text": "はな",
+        "roman": "hana",
+        "gloss": "flower / nose"
+       }
+      },
+      {
+       "symbol": "ひ",
+       "roman": "hi",
+       "hint": "A grinning mouth going 'hee hee'",
+       "example": {
+        "text": "ひと",
+        "roman": "hito",
+        "gloss": "person"
+       }
+      },
+      {
+       "symbol": "ふ",
+       "roman": "fu",
+       "hint": "Mount Fuji with clouds around it (a soft 'fu', between f and h)",
+       "example": {
+        "text": "ふゆ",
+        "roman": "fuyu",
+        "gloss": "winter"
+       }
+      },
+      {
+       "symbol": "へ",
+       "roman": "he",
+       "hint": "A small hill: 'hey', climb it! As a particle ('towards') it's said 'e'",
+       "example": {
+        "text": "へや",
+        "roman": "heya",
+        "gloss": "room"
+       }
+      },
+      {
+       "symbol": "ほ",
+       "roman": "ho",
+       "hint": "A ho-ho-holy tower with a chimney",
+       "example": {
+        "text": "ほん",
+        "roman": "hon",
+        "gloss": "book"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hira-m",
+     "title": "M-row まみむめも",
+     "explanation": "M + vowel.",
+     "items": [
+      {
+       "symbol": "ま",
+       "roman": "ma",
+       "hint": "A mast with two sails: 'ma'st",
+       "example": {
+        "text": "まど",
+        "roman": "mado",
+        "gloss": "window"
+       }
+      },
+      {
+       "symbol": "み",
+       "roman": "mi",
+       "hint": "The number 21: 'me' at 21",
+       "example": {
+        "text": "みず",
+        "roman": "mizu",
+        "gloss": "water"
+       }
+      },
+      {
+       "symbol": "む",
+       "roman": "mu",
+       "hint": "A cow going 'moo' with its tail curled",
+       "example": {
+        "text": "むし",
+        "roman": "mushi",
+        "gloss": "insect"
+       }
+      },
+      {
+       "symbol": "め",
+       "roman": "me",
+       "hint": "An eye ('me' means eye) with a squiggle",
+       "example": {
+        "text": "めがね",
+        "roman": "megane",
+        "gloss": "glasses"
+       }
+      },
+      {
+       "symbol": "も",
+       "roman": "mo",
+       "hint": "A fish hook catching 'mo're' fish",
+       "example": {
+        "text": "もの",
+        "roman": "mono",
+        "gloss": "thing"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hira-y",
+     "title": "Y-row やゆよ",
+     "explanation": "Only three: や ゆ よ. Small versions (ゃゅょ) make combos like きょ (kyo); see the extras lesson.",
+     "items": [
+      {
+       "symbol": "や",
+       "roman": "ya",
+       "hint": "A yak with horns",
+       "example": {
+        "text": "やま",
+        "roman": "yama",
+        "gloss": "mountain"
+       }
+      },
+      {
+       "symbol": "ゆ",
+       "roman": "yu",
+       "hint": "A 'U'-turn sign with a fish inside",
+       "example": {
+        "text": "ゆき",
+        "roman": "yuki",
+        "gloss": "snow"
+       }
+      },
+      {
+       "symbol": "よ",
+       "roman": "yo",
+       "hint": "A yo-yo hanging from a finger",
+       "example": {
+        "text": "よる",
+        "roman": "yoru",
+        "gloss": "night"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hira-r",
+     "title": "R-row らりるれろ",
+     "explanation": "The Japanese r is a quick tap of the tongue, between English r, l and d.",
+     "items": [
+      {
+       "symbol": "ら",
+       "roman": "ra",
+       "hint": "A rabbit (ra-bbit) with one ear up",
+       "example": {
+        "text": "らいねん",
+        "roman": "rainen",
+        "gloss": "next year"
+       }
+      },
+      {
+       "symbol": "り",
+       "roman": "ri",
+       "hint": "Two reeds by a river",
+       "example": {
+        "text": "りんご",
+        "roman": "ringo",
+        "gloss": "apple"
+       }
+      },
+      {
+       "symbol": "る",
+       "roman": "ru",
+       "hint": "A loop with a curl: a 'route' that loops back",
+       "example": {
+        "text": "はる",
+        "roman": "haru",
+        "gloss": "spring"
+       }
+      },
+      {
+       "symbol": "れ",
+       "roman": "re",
+       "hint": "A man kneeling at a 'ray' of light",
+       "example": {
+        "text": "れきし",
+        "roman": "rekishi",
+        "gloss": "history"
+       }
+      },
+      {
+       "symbol": "ろ",
+       "roman": "ro",
+       "hint": "A road with a bend in it (no loop, unlike る)",
+       "example": {
+        "text": "ろく",
+        "roman": "roku",
+        "gloss": "six"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hira-w",
+     "title": "わ, を and ん",
+     "explanation": "わ (wa), the particle を (o) and ん, the only kana that is a consonant on its own.",
+     "items": [
+      {
+       "symbol": "わ",
+       "roman": "wa",
+       "hint": "A swan with its wing out: 'wa'ddle",
+       "example": {
+        "text": "わたし",
+        "roman": "watashi",
+        "gloss": "I"
+       }
+      },
+      {
+       "symbol": "を",
+       "roman": "o (wo)",
+       "hint": "Used only as the object particle; said 'o'",
+       "example": {
+        "text": "みずをのむ",
+        "roman": "mizu o nomu",
+        "gloss": "drink water"
+       }
+      },
+      {
+       "symbol": "ん",
+       "roman": "n",
+       "hint": "The only lone consonant: a lowercase 'n' with a tail",
+       "example": {
+        "text": "ほん",
+        "roman": "hon",
+        "gloss": "book"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hira-extras",
+     "title": "Dakuten, small kana and long sounds",
+     "explanation": "Two little marks (゛) voice a sound: か→が, さ→ざ, た→だ, は→ば. A circle (゜) turns は→ぱ. A small ゃゅょ fuses with the kana before it: き+ゃ = きゃ (kya). A small っ doubles the next consonant (a short pause): きって (kitte). Long vowels: おかあさん (okaasan), がっこう (gakkou). Katakana works the same way, with ー for long vowels.",
+     "items": [
+      {
+       "symbol": "が",
+       "roman": "ga",
+       "hint": "か + ゛ (voiced)",
+       "example": {
+        "text": "がっこう",
+        "roman": "gakkou",
+        "gloss": "school"
+       }
+      },
+      {
+       "symbol": "ざ",
+       "roman": "za",
+       "hint": "さ + ゛; じ = ji",
+       "example": {
+        "text": "じかん",
+        "roman": "jikan",
+        "gloss": "time"
+       }
+      },
+      {
+       "symbol": "だ",
+       "roman": "da",
+       "hint": "た + ゛",
+       "example": {
+        "text": "だいがく",
+        "roman": "daigaku",
+        "gloss": "university"
+       }
+      },
+      {
+       "symbol": "ば",
+       "roman": "ba",
+       "hint": "は + ゛",
+       "example": {
+        "text": "ばんごはん",
+        "roman": "bangohan",
+        "gloss": "dinner"
+       }
+      },
+      {
+       "symbol": "ぱ",
+       "roman": "pa",
+       "hint": "は + ゜ (little circle)",
+       "example": {
+        "text": "パン",
+        "roman": "pan",
+        "gloss": "bread"
+       }
+      },
+      {
+       "symbol": "きゃ",
+       "roman": "kya",
+       "hint": "き + small ゃ, one beat",
+       "example": {
+        "text": "きゃく",
+        "roman": "kyaku",
+        "gloss": "guest"
+       }
+      },
+      {
+       "symbol": "しゅ",
+       "roman": "shu",
+       "hint": "し + small ゅ",
+       "example": {
+        "text": "しゅくだい",
+        "roman": "shukudai",
+        "gloss": "homework"
+       }
+      },
+      {
+       "symbol": "ちょ",
+       "roman": "cho",
+       "hint": "ち + small ょ",
+       "example": {
+        "text": "ちょっと",
+        "roman": "chotto",
+        "gloss": "a little"
+       }
+      },
+      {
+       "symbol": "っ",
+       "roman": "(double)",
+       "hint": "Small つ: pause, then double the next consonant",
+       "example": {
+        "text": "きって",
+        "roman": "kitte",
+        "gloss": "stamp"
+       }
+      },
+      {
+       "symbol": "ー",
+       "roman": "(long)",
+       "hint": "Katakana long-vowel bar: hold the vowel",
+       "example": {
+        "text": "コーヒー",
+        "roman": "koohii",
+        "gloss": "coffee"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "katakana",
+   "name": "Katakana (カタカナ)",
+   "required": true,
+   "intro": "Katakana writes the same 46 sounds with angular shapes, used for loanwords (コーヒー, テレビ), foreign names and emphasis. Learn it right after hiragana: loanwords are easy vocabulary wins once you can read them.",
+   "lessons": [
+    {
+     "id": "kata-vowels",
+     "title": "Vowels アイウエオ",
+     "explanation": "Katakana are the same sounds as hiragana with angular shapes. They're used for foreign loanwords (コーヒー coffee), names, and emphasis. A long vowel in katakana is written with a dash: ー.",
+     "items": [
+      {
+       "symbol": "ア",
+       "roman": "a",
+       "hint": "An axe swinging: 'ah'",
+       "example": {
+        "text": "アメリカ",
+        "roman": "amerika",
+        "gloss": "America"
+       }
+      },
+      {
+       "symbol": "イ",
+       "roman": "i",
+       "hint": "An eagle's beak and leg: 'ee'",
+       "example": {
+        "text": "イギリス",
+        "roman": "igirisu",
+        "gloss": "the UK"
+       }
+      },
+      {
+       "symbol": "ウ",
+       "roman": "u",
+       "hint": "Like う with a hat on: 'oo'",
+       "example": {
+        "text": "ウイルス",
+        "roman": "uirusu",
+        "gloss": "virus"
+       }
+      },
+      {
+       "symbol": "エ",
+       "roman": "e",
+       "hint": "An elevator shaft: 'e'levator",
+       "example": {
+        "text": "エアコン",
+        "roman": "eakon",
+        "gloss": "air conditioner"
+       }
+      },
+      {
+       "symbol": "オ",
+       "roman": "o",
+       "hint": "An opera singer with arms out: 'oh!'",
+       "example": {
+        "text": "オレンジ",
+        "roman": "orenji",
+        "gloss": "orange"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kata-k",
+     "title": "K-row カキクケコ",
+     "explanation": "Same sounds as the hiragana K-row; angular shapes.",
+     "items": [
+      {
+       "symbol": "カ",
+       "roman": "ka",
+       "hint": "Same as か minus the spark",
+       "example": {
+        "text": "カメラ",
+        "roman": "kamera",
+        "gloss": "camera"
+       }
+      },
+      {
+       "symbol": "キ",
+       "roman": "ki",
+       "hint": "A key with two teeth (straighter than き)",
+       "example": {
+        "text": "キス",
+        "roman": "kisu",
+        "gloss": "kiss"
+       }
+      },
+      {
+       "symbol": "ク",
+       "roman": "ku",
+       "hint": "A cook's hat",
+       "example": {
+        "text": "クラス",
+        "roman": "kurasu",
+        "gloss": "class"
+       }
+      },
+      {
+       "symbol": "ケ",
+       "roman": "ke",
+       "hint": "A keg tipping over",
+       "example": {
+        "text": "ケーキ",
+        "roman": "keeki",
+        "gloss": "cake"
+       }
+      },
+      {
+       "symbol": "コ",
+       "roman": "ko",
+       "hint": "A corner of a box",
+       "example": {
+        "text": "コーヒー",
+        "roman": "koohii",
+        "gloss": "coffee"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kata-s",
+     "title": "S-row サシスセソ",
+     "explanation": "Watch シ (shi) vs ツ (tsu): シ's strokes rise from the left; ツ's fall from the top.",
+     "items": [
+      {
+       "symbol": "サ",
+       "roman": "sa",
+       "hint": "A saddle with two posts",
+       "example": {
+        "text": "サラダ",
+        "roman": "sarada",
+        "gloss": "salad"
+       }
+      },
+      {
+       "symbol": "シ",
+       "roman": "shi",
+       "hint": "A smiling face with eyes looking up: 'she' smiles (strokes go upward)",
+       "example": {
+        "text": "シャツ",
+        "roman": "shatsu",
+        "gloss": "shirt"
+       }
+      },
+      {
+       "symbol": "ス",
+       "roman": "su",
+       "hint": "A person running: 'sue' them!",
+       "example": {
+        "text": "スマホ",
+        "roman": "sumaho",
+        "gloss": "smartphone"
+       }
+      },
+      {
+       "symbol": "セ",
+       "roman": "se",
+       "hint": "Like せ: say cheese",
+       "example": {
+        "text": "セーター",
+        "roman": "seetaa",
+        "gloss": "sweater"
+       }
+      },
+      {
+       "symbol": "ソ",
+       "roman": "so",
+       "hint": "One eye and a tear sliding DOWN: so sad (strokes go downward)",
+       "example": {
+        "text": "ソファ",
+        "roman": "sofa",
+        "gloss": "sofa"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kata-t",
+     "title": "T-row タチツテト",
+     "explanation": "Same sounds as the hiragana T-row; angular shapes.",
+     "items": [
+      {
+       "symbol": "タ",
+       "roman": "ta",
+       "hint": "A tadpole with a bar",
+       "example": {
+        "text": "タクシー",
+        "roman": "takushii",
+        "gloss": "taxi"
+       }
+      },
+      {
+       "symbol": "チ",
+       "roman": "chi",
+       "hint": "A cheerleader's baton: 'chi'",
+       "example": {
+        "text": "チーズ",
+        "roman": "chiizu",
+        "gloss": "cheese"
+       }
+      },
+      {
+       "symbol": "ツ",
+       "roman": "tsu",
+       "hint": "Two eyes looking DOWN, tears falling: tsunami (strokes go downward)",
+       "example": {
+        "text": "ツアー",
+        "roman": "tsuaa",
+        "gloss": "tour"
+       }
+      },
+      {
+       "symbol": "テ",
+       "roman": "te",
+       "hint": "A telephone pole: 'te'",
+       "example": {
+        "text": "テレビ",
+        "roman": "terebi",
+        "gloss": "TV"
+       }
+      },
+      {
+       "symbol": "ト",
+       "roman": "to",
+       "hint": "A totem pole with one branch",
+       "example": {
+        "text": "トイレ",
+        "roman": "toire",
+        "gloss": "toilet"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kata-n",
+     "title": "N-row ナニヌネノ",
+     "explanation": "Same sounds as the hiragana N-row; angular shapes.",
+     "items": [
+      {
+       "symbol": "ナ",
+       "roman": "na",
+       "hint": "A knife cutting: 'na'ife",
+       "example": {
+        "text": "ナイフ",
+        "roman": "naifu",
+        "gloss": "knife"
+       }
+      },
+      {
+       "symbol": "ニ",
+       "roman": "ni",
+       "hint": "Two lines: ni = two",
+       "example": {
+        "text": "テニス",
+        "roman": "tenisu",
+        "gloss": "tennis"
+       }
+      },
+      {
+       "symbol": "ヌ",
+       "roman": "nu",
+       "hint": "Chopsticks in noodles",
+       "example": {
+        "text": "カヌー",
+        "roman": "kanuu",
+        "gloss": "canoe"
+       }
+      },
+      {
+       "symbol": "ネ",
+       "roman": "ne",
+       "hint": "A necklace on a stand",
+       "example": {
+        "text": "ネクタイ",
+        "roman": "nekutai",
+        "gloss": "necktie"
+       }
+      },
+      {
+       "symbol": "ノ",
+       "roman": "no",
+       "hint": "One slash: 'no!'",
+       "example": {
+        "text": "ノート",
+        "roman": "nooto",
+        "gloss": "notebook"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kata-h",
+     "title": "H-row ハヒフヘホ",
+     "explanation": "Same sounds as the hiragana H-row; angular shapes.",
+     "items": [
+      {
+       "symbol": "ハ",
+       "roman": "ha",
+       "hint": "A two-stroke roof: 'ha'",
+       "example": {
+        "text": "ハンバーガー",
+        "roman": "hanbaagaa",
+        "gloss": "hamburger"
+       }
+      },
+      {
+       "symbol": "ヒ",
+       "roman": "hi",
+       "hint": "A heel kicking out",
+       "example": {
+        "text": "コーヒー",
+        "roman": "koohii",
+        "gloss": "coffee"
+       }
+      },
+      {
+       "symbol": "フ",
+       "roman": "fu",
+       "hint": "A hook, like the top of ふ",
+       "example": {
+        "text": "フランス",
+        "roman": "furansu",
+        "gloss": "France"
+       }
+      },
+      {
+       "symbol": "ヘ",
+       "roman": "he",
+       "hint": "Same as へ: a hill",
+       "example": {
+        "text": "ヘリコプター",
+        "roman": "herikoputaa",
+        "gloss": "helicopter"
+       }
+      },
+      {
+       "symbol": "ホ",
+       "roman": "ho",
+       "hint": "A holy cross with legs",
+       "example": {
+        "text": "ホテル",
+        "roman": "hoteru",
+        "gloss": "hotel"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kata-m",
+     "title": "M-row マミムメモ",
+     "explanation": "Same sounds as the hiragana M-row; angular shapes.",
+     "items": [
+      {
+       "symbol": "マ",
+       "roman": "ma",
+       "hint": "A mama's apron",
+       "example": {
+        "text": "マンガ",
+        "roman": "manga",
+        "gloss": "manga"
+       }
+      },
+      {
+       "symbol": "ミ",
+       "roman": "mi",
+       "hint": "Three lines: 'mi' counting",
+       "example": {
+        "text": "ミルク",
+        "roman": "miruku",
+        "gloss": "milk"
+       }
+      },
+      {
+       "symbol": "ム",
+       "roman": "mu",
+       "hint": "A cow's horn",
+       "example": {
+        "text": "ゲーム",
+        "roman": "geemu",
+        "gloss": "game"
+       }
+      },
+      {
+       "symbol": "メ",
+       "roman": "me",
+       "hint": "An X with a hook: mark me",
+       "example": {
+        "text": "メール",
+        "roman": "meeru",
+        "gloss": "email"
+       }
+      },
+      {
+       "symbol": "モ",
+       "roman": "mo",
+       "hint": "Like も without the hook",
+       "example": {
+        "text": "モデル",
+        "roman": "moderu",
+        "gloss": "model"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kata-y",
+     "title": "Y-row ヤユヨ",
+     "explanation": "Same sounds as the hiragana Y-row; angular shapes.",
+     "items": [
+      {
+       "symbol": "ヤ",
+       "roman": "ya",
+       "hint": "A yak's horn sticking out",
+       "example": {
+        "text": "タイヤ",
+        "roman": "taiya",
+        "gloss": "tyre"
+       }
+      },
+      {
+       "symbol": "ユ",
+       "roman": "yu",
+       "hint": "A U-turn ramp",
+       "example": {
+        "text": "ユーモア",
+        "roman": "yuumoa",
+        "gloss": "humour"
+       }
+      },
+      {
+       "symbol": "ヨ",
+       "roman": "yo",
+       "hint": "A backwards E: yo!",
+       "example": {
+        "text": "ヨーロッパ",
+        "roman": "yooroppa",
+        "gloss": "Europe"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kata-r",
+     "title": "R-row ラリルレロ",
+     "explanation": "Same sounds as the hiragana R-row; angular shapes.",
+     "items": [
+      {
+       "symbol": "ラ",
+       "roman": "ra",
+       "hint": "A rabbit's ear on a box",
+       "example": {
+        "text": "ラーメン",
+        "roman": "raamen",
+        "gloss": "ramen"
+       }
+      },
+      {
+       "symbol": "リ",
+       "roman": "ri",
+       "hint": "Two reeds, straighter than り",
+       "example": {
+        "text": "リンゴ",
+        "roman": "ringo",
+        "gloss": "apple"
+       }
+      },
+      {
+       "symbol": "ル",
+       "roman": "ru",
+       "hint": "Two roots of a tree",
+       "example": {
+        "text": "ホテル",
+        "roman": "hoteru",
+        "gloss": "hotel"
+       }
+      },
+      {
+       "symbol": "レ",
+       "roman": "re",
+       "hint": "A laser bouncing: 're'",
+       "example": {
+        "text": "レストラン",
+        "roman": "resutoran",
+        "gloss": "restaurant"
+       }
+      },
+      {
+       "symbol": "ロ",
+       "roman": "ro",
+       "hint": "A square road",
+       "example": {
+        "text": "ロボット",
+        "roman": "robotto",
+        "gloss": "robot"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kata-w",
+     "title": "ワ, ヲ and ン",
+     "explanation": "ン (n) vs ソ (so): ン's long stroke sweeps up from the bottom-left; ソ's comes down from the top.",
+     "items": [
+      {
+       "symbol": "ワ",
+       "roman": "wa",
+       "hint": "A wine glass: 'wa'",
+       "example": {
+        "text": "ワイン",
+        "roman": "wain",
+        "gloss": "wine"
+       }
+      },
+      {
+       "symbol": "ヲ",
+       "roman": "o (wo)",
+       "hint": "Rare; the object particle in katakana"
+      },
+      {
+       "symbol": "ン",
+       "roman": "n",
+       "hint": "Like ソ but the long stroke sweeps UP",
+       "example": {
+        "text": "パン",
+        "roman": "pan",
+        "gloss": "bread"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kata-extras",
+     "title": "Voiced katakana, small kana and the long bar ー",
+     "explanation": "The same rules as hiragana, in angular shapes: ゛ voices a sound (カ→ガ, サ→ザ, タ→ダ, ハ→バ) and ゜ turns ハ→パ. Small ャュョ fuse with the kana before them (キャ = kya). Small ッ is a short pause before a doubled consonant (カップ = kappu). The bar ー holds the vowel before it longer (コーヒー = koohii); it is everywhere in loanwords. Katakana also adds combinations for foreign sounds, such as ファ (fa), ティ (ti) and ウィ (wi).",
+     "items": [
+      {
+       "symbol": "ガ",
+       "roman": "ga",
+       "hint": "カ + ゛ (voiced)",
+       "example": {
+        "text": "ガソリン",
+        "roman": "gasorin",
+        "gloss": "petrol"
+       }
+      },
+      {
+       "symbol": "ザ",
+       "roman": "za",
+       "hint": "サ + ゛",
+       "example": {
+        "text": "ピザ",
+        "roman": "piza",
+        "gloss": "pizza"
+       }
+      },
+      {
+       "symbol": "ダ",
+       "roman": "da",
+       "hint": "タ + ゛",
+       "example": {
+        "text": "サラダ",
+        "roman": "sarada",
+        "gloss": "salad"
+       }
+      },
+      {
+       "symbol": "バ",
+       "roman": "ba",
+       "hint": "ハ + ゛",
+       "example": {
+        "text": "バス",
+        "roman": "basu",
+        "gloss": "bus"
+       }
+      },
+      {
+       "symbol": "パ",
+       "roman": "pa",
+       "hint": "ハ + ゜ (little circle)",
+       "example": {
+        "text": "パン",
+        "roman": "pan",
+        "gloss": "bread"
+       }
+      },
+      {
+       "symbol": "キャ",
+       "roman": "kya",
+       "hint": "キ + small ャ, one beat",
+       "example": {
+        "text": "キャンプ",
+        "roman": "kyanpu",
+        "gloss": "camping"
+       }
+      },
+      {
+       "symbol": "シャ",
+       "roman": "sha",
+       "hint": "シ + small ャ",
+       "example": {
+        "text": "シャワー",
+        "roman": "shawaa",
+        "gloss": "shower"
+       }
+      },
+      {
+       "symbol": "ジョ",
+       "roman": "jo",
+       "hint": "ジ + small ョ",
+       "example": {
+        "text": "ジュース",
+        "roman": "juusu",
+        "gloss": "juice"
+       }
+      },
+      {
+       "symbol": "ッ",
+       "roman": "(double)",
+       "hint": "Small ツ: pause, then double the next consonant",
+       "example": {
+        "text": "カップ",
+        "roman": "kappu",
+        "gloss": "cup"
+       }
+      },
+      {
+       "symbol": "ー",
+       "roman": "(long)",
+       "hint": "Long-vowel bar: hold the vowel before it",
+       "example": {
+        "text": "コーヒー",
+        "roman": "koohii",
+        "gloss": "coffee"
+       }
+      },
+      {
+       "symbol": "ファ",
+       "roman": "fa",
+       "hint": "フ + small ァ (foreign sounds)",
+       "example": {
+        "text": "ソファー",
+        "roman": "sofaa",
+        "gloss": "sofa"
+       }
+      },
+      {
+       "symbol": "ティ",
+       "roman": "ti",
+       "hint": "テ + small ィ (foreign sounds)",
+       "example": {
+        "text": "パーティー",
+        "roman": "paatii",
+        "gloss": "party"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

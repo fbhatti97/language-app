@@ -1,0 +1,319 @@
+[
+ {
+  "id": "es-s01",
+  "prompt": "Say hello and introduce yourself.",
+  "target": "Hola, me llamo Faysal.",
+  "requires": [
+   "es-hola",
+   "es-llamar"
+  ],
+  "audio": {
+   "src": "audio/s/ef3822ed0728.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s02",
+  "prompt": "Say you're learning Spanish.",
+  "target": "Quiero aprender español.",
+  "requires": [
+   "es-querer",
+   "es-aprender",
+   "es-español"
+  ],
+  "audio": {
+   "src": "audio/s/e31171a776e6.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s03",
+  "prompt": "Say you don't understand.",
+  "target": "No entiendo.",
+  "requires": [
+   "es-no",
+   "es-entender"
+  ],
+  "audio": {
+   "src": "audio/s/051e73d47965.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s04",
+  "prompt": "Ask where the bathroom is.",
+  "target": "¿Dónde está el baño?",
+  "requires": [
+   "es-dónde",
+   "es-estar",
+   "es-baño"
+  ],
+  "audio": {
+   "src": "audio/s/c0f6ddf5b49d.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s05",
+  "prompt": "Say you're hungry.",
+  "target": "Tengo hambre.",
+  "requires": [
+   "es-tener",
+   "es-hambre"
+  ],
+  "audio": {
+   "src": "audio/s/85ff82a5dc35.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s06",
+  "prompt": "Order a coffee, please.",
+  "target": "Un café, por favor.",
+  "requires": [
+   "es-un",
+   "es-favor"
+  ],
+  "audio": {
+   "src": "audio/s/5d9c9af8ca29.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s07",
+  "prompt": "Ask how much it costs.",
+  "target": "¿Cuánto cuesta?",
+  "requires": [
+   "es-cuánto"
+  ],
+  "audio": {
+   "src": "audio/s/18aa5647f26e.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s08",
+  "prompt": "Say you live in Melbourne.",
+  "target": "Vivo en Melbourne.",
+  "requires": [
+   "es-vivir",
+   "es-en"
+  ],
+  "audio": {
+   "src": "audio/s/6e9764e3c47e.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s09",
+  "prompt": "Say it's very hot today.",
+  "target": "Hoy hace mucho calor.",
+  "requires": [
+   "es-hoy",
+   "es-hacer",
+   "es-mucho",
+   "es-calor"
+  ],
+  "audio": {
+   "src": "audio/s/9f1f6ef8dc63.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s10",
+  "prompt": "Say you don't have time.",
+  "target": "No tengo tiempo.",
+  "requires": [
+   "es-no",
+   "es-tener",
+   "es-tiempo"
+  ],
+  "audio": {
+   "src": "audio/s/687a019ebe3e.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s11",
+  "prompt": "Say yesterday you went to the beach.",
+  "target": "Ayer fui a la playa.",
+  "requires": [
+   "es-ayer",
+   "es-ir",
+   "es-playa"
+  ],
+  "audio": {
+   "src": "audio/s/9f3f21e99492.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s12",
+  "prompt": "Say you like music.",
+  "target": "Me gusta la música.",
+  "requires": [
+   "es-me",
+   "es-gustar"
+  ],
+  "audio": {
+   "src": "audio/s/d9178b063121.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s13",
+  "prompt": "Ask what they're doing this weekend.",
+  "target": "¿Qué haces el fin de semana?",
+  "requires": [
+   "es-qué",
+   "es-hacer",
+   "es-fin",
+   "es-semana"
+  ],
+  "audio": {
+   "src": "audio/s/9e7a508eeeb0.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s14",
+  "prompt": "Say thank you very much.",
+  "target": "Muchas gracias.",
+  "requires": [
+   "es-mucho",
+   "es-gracias"
+  ],
+  "audio": {
+   "src": "audio/s/0a330a4c51e9.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s15",
+  "prompt": "Say you're tired.",
+  "target": "Estoy cansado.",
+  "requires": [
+   "es-estar"
+  ],
+  "audio": {
+   "src": "audio/s/ad145d653cd7.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s16",
+  "prompt": "Say you're going to study tomorrow.",
+  "target": "Mañana voy a estudiar.",
+  "requires": [
+   "es-mañana",
+   "es-ir",
+   "es-estudiar"
+  ],
+  "audio": {
+   "src": "audio/s/fa37eea9fd24.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s17",
+  "prompt": "Say you have two brothers.",
+  "target": "Tengo dos hermanos.",
+  "requires": [
+   "es-tener",
+   "es-dos",
+   "es-hermano"
+  ],
+  "audio": {
+   "src": "audio/s/08b29c8b2a76.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s18",
+  "prompt": "Ask: can I pay by card?",
+  "target": "¿Puedo pagar con tarjeta?",
+  "requires": [
+   "es-poder",
+   "es-pagar",
+   "es-con"
+  ],
+  "audio": {
+   "src": "audio/s/dd1a6d4b0fc7.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s19",
+  "prompt": "Say see you later.",
+  "target": "Hasta luego.",
+  "requires": [
+   "es-hasta",
+   "es-luego"
+  ],
+  "audio": {
+   "src": "audio/s/c67a724f23ef.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s20",
+  "prompt": "Say that's a good idea.",
+  "target": "Es una buena idea.",
+  "requires": [
+   "es-ser",
+   "es-bueno",
+   "es-idea"
+  ],
+  "audio": {
+   "src": "audio/s/b6277d401e54.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s21",
+  "prompt": "Say you need help.",
+  "target": "Necesito ayuda.",
+  "requires": [
+   "es-necesitar",
+   "es-ayuda"
+  ],
+  "audio": {
+   "src": "audio/s/206a0a8d3865.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-s22",
+  "prompt": "Say you're sorry.",
+  "target": "Lo siento.",
+  "requires": [
+   "es-sentir"
+  ],
+  "audio": {
+   "src": "audio/s/7aabe3775cd8.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ }
+]

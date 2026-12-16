@@ -1,0 +1,321 @@
+[
+ {
+  "id": "tr-s01",
+  "prompt": "Say hello and introduce yourself.",
+  "target": "Merhaba! Benim adım Faysal.",
+  "requires": [
+   "tr-merhaba",
+   "tr-ben",
+   "tr-ad"
+  ],
+  "audio": {
+   "src": "audio/s/c93ceedf82f8.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s02",
+  "prompt": "Say good morning and ask how they are.",
+  "target": "Günaydın, nasılsın?",
+  "requires": [
+   "tr-günaydın",
+   "tr-nasıl"
+  ],
+  "audio": {
+   "src": "audio/s/de0fbf89793a.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s03",
+  "prompt": "Say you're learning Turkish.",
+  "target": "Türkçe öğreniyorum.",
+  "requires": [
+   "tr-Türkçe",
+   "tr-öğrenmek"
+  ],
+  "audio": {
+   "src": "audio/s/468655303687.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s04",
+  "prompt": "Say you speak a little Turkish.",
+  "target": "Biraz Türkçe konuşuyorum.",
+  "requires": [
+   "tr-biraz",
+   "tr-Türkçe",
+   "tr-konuşmak"
+  ],
+  "audio": {
+   "src": "audio/s/64bb80d9b99e.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s05",
+  "prompt": "Say you don't understand, and ask them to speak more slowly.",
+  "target": "Anlamadım. Daha yavaş konuşur musunuz?",
+  "requires": [
+   "tr-anlamak",
+   "tr-daha",
+   "tr-yavaş",
+   "tr-konuşmak"
+  ],
+  "audio": {
+   "src": "audio/s/ed827868e27b.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s06",
+  "prompt": "Order two teas, please.",
+  "target": "İki çay, lütfen.",
+  "requires": [
+   "tr-iki",
+   "tr-çay",
+   "tr-lütfen"
+  ],
+  "audio": {
+   "src": "audio/s/76999057c067.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s07",
+  "prompt": "Ask how much this is.",
+  "target": "Bu ne kadar?",
+  "requires": [
+   "tr-bu",
+   "tr-ne_kadar"
+  ],
+  "audio": {
+   "src": "audio/s/e86966eac5d7.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s08",
+  "prompt": "Ask where the toilet is.",
+  "target": "Pardon, tuvalet nerede?",
+  "requires": [
+   "tr-pardon",
+   "tr-tuvalet",
+   "tr-nerede"
+  ],
+  "audio": {
+   "src": "audio/s/da0d9c4ee4a8.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s09",
+  "prompt": "Ask for the bill.",
+  "target": "Hesap, lütfen.",
+  "requires": [
+   "tr-hesap",
+   "tr-lütfen"
+  ],
+  "audio": {
+   "src": "audio/s/8126f67fc625.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s10",
+  "prompt": "Say where you're from.",
+  "target": "Avustralya'dan geliyorum.",
+  "requires": [
+   "tr-gelmek"
+  ],
+  "audio": {
+   "src": "audio/s/b803b8741060.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s11",
+  "prompt": "Say you live in Melbourne.",
+  "target": "Melbourne'da yaşıyorum.",
+  "requires": [
+   "tr-yaşamak"
+  ],
+  "audio": {
+   "src": "audio/s/82d769eb4e79.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s12",
+  "prompt": "Say you're very tired today.",
+  "target": "Bugün çok yorgunum.",
+  "requires": [
+   "tr-bugün",
+   "tr-çok",
+   "tr-yorgun"
+  ],
+  "audio": {
+   "src": "audio/s/96c8f2839af7.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s13",
+  "prompt": "Say you're hungry.",
+  "target": "Çok açım.",
+  "requires": [
+   "tr-çok",
+   "tr-aç"
+  ],
+  "audio": {
+   "src": "audio/s/ad55e02d009f.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s14",
+  "prompt": "Say the food is very tasty.",
+  "target": "Yemek çok lezzetli.",
+  "requires": [
+   "tr-yemek",
+   "tr-çok",
+   "tr-lezzetli"
+  ],
+  "audio": {
+   "src": "audio/s/f1f6d26ff4da.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s15",
+  "prompt": "Ask if they'd like some tea.",
+  "target": "Çay içer misin?",
+  "requires": [
+   "tr-çay",
+   "tr-içmek",
+   "tr-mi"
+  ],
+  "audio": {
+   "src": "audio/s/27301a648e06.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s16",
+  "prompt": "Say you want to go to Istanbul.",
+  "target": "İstanbul'a gitmek istiyorum.",
+  "requires": [
+   "tr-gitmek",
+   "tr-istemek"
+  ],
+  "audio": {
+   "src": "audio/s/24852480b58b.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s17",
+  "prompt": "Say you went to the cinema yesterday.",
+  "target": "Dün sinemaya gittim.",
+  "requires": [
+   "tr-dün",
+   "tr-gitmek"
+  ],
+  "audio": {
+   "src": "audio/s/2a5cb65fbe69.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s18",
+  "prompt": "Say you'll call them tomorrow.",
+  "target": "Yarın seni arayacağım.",
+  "requires": [
+   "tr-yarın",
+   "tr-sen",
+   "tr-aramak"
+  ],
+  "audio": {
+   "src": "audio/s/e09ac0b438f4.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s19",
+  "prompt": "Say thank you very much.",
+  "target": "Çok teşekkürler!",
+  "requires": [
+   "tr-çok",
+   "tr-teşekkürler"
+  ],
+  "audio": {
+   "src": "audio/s/c54ae09bcc14.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s20",
+  "prompt": "Say you have a question.",
+  "target": "Bir sorum var.",
+  "requires": [
+   "tr-bir",
+   "tr-soru",
+   "tr-var"
+  ],
+  "audio": {
+   "src": "audio/s/938e31a18fae.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s21",
+  "prompt": "Ask what this word means.",
+  "target": "Bu kelime ne demek?",
+  "requires": [
+   "tr-bu",
+   "tr-kelime",
+   "tr-ne",
+   "tr-demek"
+  ],
+  "audio": {
+   "src": "audio/s/122959679fb4.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ },
+ {
+  "id": "tr-s22",
+  "prompt": "Say 'See you tomorrow!'",
+  "target": "Yarın görüşürüz!",
+  "requires": [
+   "tr-yarın",
+   "tr-görüşürüz"
+  ],
+  "audio": {
+   "src": "audio/s/2303b91c82fd.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-m1"
+  }
+ }
+]

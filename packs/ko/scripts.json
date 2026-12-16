@@ -1,0 +1,521 @@
+{
+ "scripts": [
+  {
+   "id": "hangul",
+   "name": "Hangul (한글)",
+   "required": true,
+   "intro": "Korean is written in Hangul, an alphabet of 14 basic consonants and 10 basic vowels invented in 1443. Letters stack into square syllable blocks: 한 = ㅎ + ㅏ + ㄴ. Most learners can read it in a day or two. Finish this starter before your first words.",
+   "lessons": [
+    {
+     "id": "hangul-vowels-1",
+     "title": "Basic vowels",
+     "explanation": "Vowels are written with a silent ㅇ in front when a syllable starts with a vowel: 아, 어, 오…",
+     "items": [
+      {
+       "symbol": "ㅏ",
+       "roman": "a",
+       "hint": "'a' as in father",
+       "example": {
+        "text": "아이",
+        "roman": "ai",
+        "gloss": "child"
+       }
+      },
+      {
+       "symbol": "ㅓ",
+       "roman": "eo",
+       "hint": "'u' as in cup (open 'aw')",
+       "example": {
+        "text": "어머니",
+        "roman": "eomeoni",
+        "gloss": "mother"
+       }
+      },
+      {
+       "symbol": "ㅗ",
+       "roman": "o",
+       "hint": "'o' as in go (no glide)",
+       "example": {
+        "text": "오이",
+        "roman": "oi",
+        "gloss": "cucumber"
+       }
+      },
+      {
+       "symbol": "ㅜ",
+       "roman": "u",
+       "hint": "'oo' as in food",
+       "example": {
+        "text": "우유",
+        "roman": "uyu",
+        "gloss": "milk"
+       }
+      },
+      {
+       "symbol": "ㅡ",
+       "roman": "eu",
+       "hint": "'oo' with unrounded lips",
+       "example": {
+        "text": "으",
+        "roman": "eu",
+        "gloss": "(the sound alone)"
+       }
+      },
+      {
+       "symbol": "ㅣ",
+       "roman": "i",
+       "hint": "'ee' as in see",
+       "example": {
+        "text": "이",
+        "roman": "i",
+        "gloss": "tooth; two"
+       }
+      },
+      {
+       "symbol": "ㅐ",
+       "roman": "ae",
+       "hint": "'e' as in bed",
+       "example": {
+        "text": "개",
+        "roman": "gae",
+        "gloss": "dog"
+       }
+      },
+      {
+       "symbol": "ㅔ",
+       "roman": "e",
+       "hint": "'e' as in bed (same as ㅐ today)",
+       "example": {
+        "text": "네",
+        "roman": "ne",
+        "gloss": "yes"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hangul-consonants-1",
+     "title": "Basic consonants",
+     "explanation": "Pronunciation shifts slightly with position: ㄱ is closer to 'g' between vowels and 'k' at the end.",
+     "items": [
+      {
+       "symbol": "ㄱ",
+       "roman": "g/k",
+       "hint": "'g' in go",
+       "example": {
+        "text": "가방",
+        "roman": "gabang",
+        "gloss": "bag"
+       }
+      },
+      {
+       "symbol": "ㄴ",
+       "roman": "n",
+       "hint": "'n' in no",
+       "example": {
+        "text": "나",
+        "roman": "na",
+        "gloss": "I"
+       }
+      },
+      {
+       "symbol": "ㄷ",
+       "roman": "d/t",
+       "hint": "'d' in do",
+       "example": {
+        "text": "다리",
+        "roman": "dari",
+        "gloss": "leg; bridge"
+       }
+      },
+      {
+       "symbol": "ㄹ",
+       "roman": "r/l",
+       "hint": "flap 'r' between vowels, 'l' at the end",
+       "example": {
+        "text": "라면",
+        "roman": "ramyeon",
+        "gloss": "ramen"
+       }
+      },
+      {
+       "symbol": "ㅁ",
+       "roman": "m",
+       "hint": "'m' in mum",
+       "example": {
+        "text": "물",
+        "roman": "mul",
+        "gloss": "water"
+       }
+      },
+      {
+       "symbol": "ㅂ",
+       "roman": "b/p",
+       "hint": "'b' in boy",
+       "example": {
+        "text": "바다",
+        "roman": "bada",
+        "gloss": "sea"
+       }
+      },
+      {
+       "symbol": "ㅅ",
+       "roman": "s",
+       "hint": "'s' in sun ('sh' before ㅣ)",
+       "example": {
+        "text": "사람",
+        "roman": "saram",
+        "gloss": "person"
+       }
+      },
+      {
+       "symbol": "ㅇ",
+       "roman": "silent / ng",
+       "hint": "silent at the start, 'ng' at the end",
+       "example": {
+        "text": "강",
+        "roman": "gang",
+        "gloss": "river"
+       }
+      },
+      {
+       "symbol": "ㅈ",
+       "roman": "j",
+       "hint": "'j' in jam",
+       "example": {
+        "text": "집",
+        "roman": "jip",
+        "gloss": "house"
+       }
+      },
+      {
+       "symbol": "ㅎ",
+       "roman": "h",
+       "hint": "'h' in hat",
+       "example": {
+        "text": "하나",
+        "roman": "hana",
+        "gloss": "one"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hangul-consonants-2",
+     "title": "Aspirated consonants",
+     "explanation": "These are the 'breathy' versions of ㄱㄷㅂㅈ: a puff of air follows.",
+     "items": [
+      {
+       "symbol": "ㅋ",
+       "roman": "k",
+       "hint": "strong 'k' with a puff",
+       "example": {
+        "text": "커피",
+        "roman": "keopi",
+        "gloss": "coffee"
+       }
+      },
+      {
+       "symbol": "ㅌ",
+       "roman": "t",
+       "hint": "strong 't' with a puff",
+       "example": {
+        "text": "토마토",
+        "roman": "tomato",
+        "gloss": "tomato"
+       }
+      },
+      {
+       "symbol": "ㅍ",
+       "roman": "p",
+       "hint": "strong 'p' with a puff",
+       "example": {
+        "text": "포도",
+        "roman": "podo",
+        "gloss": "grapes"
+       }
+      },
+      {
+       "symbol": "ㅊ",
+       "roman": "ch",
+       "hint": "strong 'ch' with a puff",
+       "example": {
+        "text": "친구",
+        "roman": "chingu",
+        "gloss": "friend"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hangul-consonants-3",
+     "title": "Tense (double) consonants",
+     "explanation": "Doubled letters are said tightly, with no puff of air, like the 'k' in 'sky'.",
+     "items": [
+      {
+       "symbol": "ㄲ",
+       "roman": "kk",
+       "hint": "tight 'k'",
+       "example": {
+        "text": "까치",
+        "roman": "kkachi",
+        "gloss": "magpie"
+       }
+      },
+      {
+       "symbol": "ㄸ",
+       "roman": "tt",
+       "hint": "tight 't'",
+       "example": {
+        "text": "딸",
+        "roman": "ttal",
+        "gloss": "daughter"
+       }
+      },
+      {
+       "symbol": "ㅃ",
+       "roman": "pp",
+       "hint": "tight 'p'",
+       "example": {
+        "text": "빵",
+        "roman": "ppang",
+        "gloss": "bread"
+       }
+      },
+      {
+       "symbol": "ㅆ",
+       "roman": "ss",
+       "hint": "tight 's'",
+       "example": {
+        "text": "싸다",
+        "roman": "ssada",
+        "gloss": "to be cheap"
+       }
+      },
+      {
+       "symbol": "ㅉ",
+       "roman": "jj",
+       "hint": "tight 'j'",
+       "example": {
+        "text": "짜다",
+        "roman": "jjada",
+        "gloss": "to be salty"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hangul-vowels-2",
+     "title": "Y-vowels",
+     "explanation": "An extra short stroke adds a 'y' glide.",
+     "items": [
+      {
+       "symbol": "ㅑ",
+       "roman": "ya",
+       "hint": "'ya' in yard",
+       "example": {
+        "text": "야구",
+        "roman": "yagu",
+        "gloss": "baseball"
+       }
+      },
+      {
+       "symbol": "ㅕ",
+       "roman": "yeo",
+       "hint": "'yu' in young",
+       "example": {
+        "text": "여자",
+        "roman": "yeoja",
+        "gloss": "woman"
+       }
+      },
+      {
+       "symbol": "ㅛ",
+       "roman": "yo",
+       "hint": "'yo' in yoga",
+       "example": {
+        "text": "요리",
+        "roman": "yori",
+        "gloss": "cooking"
+       }
+      },
+      {
+       "symbol": "ㅠ",
+       "roman": "yu",
+       "hint": "'you'",
+       "example": {
+        "text": "우유",
+        "roman": "uyu",
+        "gloss": "milk"
+       }
+      },
+      {
+       "symbol": "ㅒ",
+       "roman": "yae",
+       "hint": "'ye' in yes",
+       "example": {
+        "text": "얘기",
+        "roman": "yaegi",
+        "gloss": "talk, story"
+       }
+      },
+      {
+       "symbol": "ㅖ",
+       "roman": "ye",
+       "hint": "'ye' in yes",
+       "example": {
+        "text": "예",
+        "roman": "ye",
+        "gloss": "yes (formal)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hangul-vowels-3",
+     "title": "Combined vowels",
+     "explanation": "Two vowels merge into a 'w' sound (or 'ui').",
+     "items": [
+      {
+       "symbol": "ㅘ",
+       "roman": "wa",
+       "hint": "'wa' in want",
+       "example": {
+        "text": "과일",
+        "roman": "gwail",
+        "gloss": "fruit"
+       }
+      },
+      {
+       "symbol": "ㅝ",
+       "roman": "wo",
+       "hint": "'wo' in won",
+       "example": {
+        "text": "뭐",
+        "roman": "mwo",
+        "gloss": "what"
+       }
+      },
+      {
+       "symbol": "ㅙ",
+       "roman": "wae",
+       "hint": "'we' in wet",
+       "example": {
+        "text": "왜",
+        "roman": "wae",
+        "gloss": "why"
+       }
+      },
+      {
+       "symbol": "ㅞ",
+       "roman": "we",
+       "hint": "'we' in wet",
+       "example": {
+        "text": "웨이터",
+        "roman": "weiteo",
+        "gloss": "waiter"
+       }
+      },
+      {
+       "symbol": "ㅚ",
+       "roman": "oe",
+       "hint": "'we' in wet",
+       "example": {
+        "text": "회사",
+        "roman": "hoesa",
+        "gloss": "company"
+       }
+      },
+      {
+       "symbol": "ㅟ",
+       "roman": "wi",
+       "hint": "'wee'",
+       "example": {
+        "text": "귀",
+        "roman": "gwi",
+        "gloss": "ear"
+       }
+      },
+      {
+       "symbol": "ㅢ",
+       "roman": "ui",
+       "hint": "'eu' + 'ee' glide",
+       "example": {
+        "text": "의사",
+        "roman": "uisa",
+        "gloss": "doctor"
+       }
+      }
+     ]
+    },
+    {
+     "id": "hangul-blocks",
+     "title": "Syllable blocks and final consonants (받침)",
+     "explanation": "Each block = initial consonant + vowel (+ optional final consonant underneath). Finals collapse to 7 sounds: k, n, t, l, m, p, ng. When a final is followed by a vowel, it slides over: 한국어 is said 'han-gu-geo'.",
+     "items": [
+      {
+       "symbol": "한",
+       "roman": "han",
+       "hint": "ㅎ+ㅏ+ㄴ",
+       "example": {
+        "text": "한국",
+        "roman": "hanguk",
+        "gloss": "Korea"
+       }
+      },
+      {
+       "symbol": "밥",
+       "roman": "bap",
+       "hint": "ㅂ+ㅏ+ㅂ",
+       "example": {
+        "text": "밥",
+        "roman": "bap",
+        "gloss": "rice, meal"
+       }
+      },
+      {
+       "symbol": "맛",
+       "roman": "mat",
+       "hint": "final ㅅ sounds like 't'",
+       "example": {
+        "text": "맛",
+        "roman": "mat",
+        "gloss": "taste"
+       }
+      },
+      {
+       "symbol": "꽃",
+       "roman": "kkot",
+       "hint": "final ㅊ sounds like 't'",
+       "example": {
+        "text": "꽃",
+        "roman": "kkot",
+        "gloss": "flower"
+       }
+      },
+      {
+       "symbol": "앞",
+       "roman": "ap",
+       "hint": "final ㅍ sounds like 'p'",
+       "example": {
+        "text": "앞",
+        "roman": "ap",
+        "gloss": "front"
+       }
+      },
+      {
+       "symbol": "읽",
+       "roman": "ik",
+       "hint": "double finals: usually one is said",
+       "example": {
+        "text": "읽다",
+        "roman": "ikda",
+        "gloss": "to read"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

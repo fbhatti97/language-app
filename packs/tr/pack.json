@@ -1,0 +1,55 @@
+{
+ "id": "tr",
+ "name": "Turkish",
+ "nativeName": "Türkçe",
+ "flag": "🇹🇷",
+ "speechLang": "tr-TR",
+ "altSpeechLangs": [],
+ "direction": "ltr",
+ "hasRomanization": false,
+ "scriptsFirst": false,
+ "version": "1.0.0",
+ "updated": "2026-12-16",
+ "files": {
+  "words": "words.json",
+  "grammar": "grammar.json",
+  "resources": "resources.json",
+  "speaking": "speaking.json",
+  "scripts": "scripts.json",
+  "tips": "tips.json",
+  "credits": "credits.json"
+ },
+ "sources": [
+  {
+   "name": "Hermit Dave FrequencyWords (OpenSubtitles 2016, tr 50k)",
+   "url": "https://github.com/hermitdave/FrequencyWords",
+   "license": "CC BY-SA 4.0",
+   "usedFor": "word selection checks; freqRank = rank in that list (null when the word isn't a single token there)"
+  },
+  {
+   "name": "Self-written by Lingo (Faysal's language bot)",
+   "url": null,
+   "license": "Personal use",
+   "usedFor": "glosses, example sentences, grammar explanations, tips, speaking prompts, script lessons"
+  },
+  {
+   "name": "Lingua Libre recordings via Wikimedia Commons",
+   "url": "https://lingualibre.org/",
+   "license": "CC BY 4.0 / CC BY-SA 4.0 (per file, see credits.json)",
+   "usedFor": "native word audio"
+  },
+  {
+   "name": "Supertonic-3 TTS by Supertone (run locally)",
+   "url": "https://huggingface.co/Supertone/supertonic-3",
+   "license": "OpenRAIL-M (model licence)",
+   "usedFor": "audio for example sentences and words without a native recording"
+  },
+  {
+   "name": "Comprehensible-input resources verified on YouTube / Apple Podcasts / Spotify",
+   "url": null,
+   "license": "links only",
+   "usedFor": "resources.json, checked 2026-12-16"
+  }
+ ],
+ "notes": "Learning order = 'order' (survival phrases and social formulas first, then function words, verbs, nouns, adjectives). The alphabet & sounds primer is optional (Turkish is phonetic). Research: docs/research-tr.md."
+}

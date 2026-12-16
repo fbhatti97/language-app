@@ -1,0 +1,300 @@
+{
+ "scripts": [
+  {
+   "id": "turkish-alphabet",
+   "name": "Turkish alphabet & sounds",
+   "required": false,
+   "intro": "Turkish uses the Latin alphabet (29 letters, no q, w, x) and is spelled almost exactly as it sounds: once you know these few special letters, you can read anything aloud. Stress usually falls on the last syllable. This primer takes about 20 minutes.",
+   "lessons": [
+    {
+     "id": "tr-vowels",
+     "title": "The 8 vowels",
+     "explanation": "Turkish has 8 vowels in two families. Back: a ı o u. Front: e i ö ü. This split drives vowel harmony, the rule that decides every suffix. Vowels are short and pure; no English-style glides.",
+     "items": [
+      {
+       "symbol": "a",
+       "roman": "a",
+       "hint": "'a' as in father (short)",
+       "example": {
+        "text": "araba",
+        "roman": "araba",
+        "gloss": "car"
+       }
+      },
+      {
+       "symbol": "e",
+       "roman": "e",
+       "hint": "'e' as in bed",
+       "example": {
+        "text": "ev",
+        "roman": "ev",
+        "gloss": "house"
+       }
+      },
+      {
+       "symbol": "ı",
+       "roman": "ı",
+       "hint": "Dotless ı: say 'ee' then pull your lips back flat and relax the tongue, like the 'e' in 'roses' / 'o' in 'lemon'",
+       "example": {
+        "text": "ılık",
+        "roman": "ılık",
+        "gloss": "lukewarm"
+       }
+      },
+      {
+       "symbol": "i",
+       "roman": "i",
+       "hint": "Dotted i: 'ee' as in see (capital: İ)",
+       "example": {
+        "text": "iyi",
+        "roman": "iyi",
+        "gloss": "good"
+       }
+      },
+      {
+       "symbol": "o",
+       "roman": "o",
+       "hint": "'o' as in more (short, no glide)",
+       "example": {
+        "text": "okul",
+        "roman": "okul",
+        "gloss": "school"
+       }
+      },
+      {
+       "symbol": "ö",
+       "roman": "ö",
+       "hint": "Say 'e' (bed) with rounded lips; like German ö",
+       "example": {
+        "text": "göz",
+        "roman": "göz",
+        "gloss": "eye"
+       }
+      },
+      {
+       "symbol": "u",
+       "roman": "u",
+       "hint": "'oo' as in book/food",
+       "example": {
+        "text": "su",
+        "roman": "su",
+        "gloss": "water"
+       }
+      },
+      {
+       "symbol": "ü",
+       "roman": "ü",
+       "hint": "Say 'ee' with tightly rounded lips; like German ü / French u",
+       "example": {
+        "text": "üç",
+        "roman": "üç",
+        "gloss": "three"
+       }
+      }
+     ]
+    },
+    {
+     "id": "tr-consonants",
+     "title": "Special consonants",
+     "explanation": "Most consonants sound like English. These are the ones to watch. 'c' is never 'k' or 's'. 'r' is a light tap, softened at the end of words. 'h' is always pronounced.",
+     "items": [
+      {
+       "symbol": "c",
+       "roman": "j",
+       "hint": "'j' as in jam (never 'k' or 's')",
+       "example": {
+        "text": "cami",
+        "roman": "cami",
+        "gloss": "mosque"
+       }
+      },
+      {
+       "symbol": "ç",
+       "roman": "ch",
+       "hint": "'ch' as in church",
+       "example": {
+        "text": "çay",
+        "roman": "çay",
+        "gloss": "tea"
+       }
+      },
+      {
+       "symbol": "ş",
+       "roman": "sh",
+       "hint": "'sh' as in shop",
+       "example": {
+        "text": "şehir",
+        "roman": "şehir",
+        "gloss": "city"
+       }
+      },
+      {
+       "symbol": "ğ",
+       "roman": "(lengthens)",
+       "hint": "Yumuşak ge ('soft g'): never starts a word. It lengthens the vowel before it (dağ = 'daa'); between e/i it can sound like a light 'y'",
+       "example": {
+        "text": "dağ",
+        "roman": "dağ",
+        "gloss": "mountain"
+       }
+      },
+      {
+       "symbol": "j",
+       "roman": "zh",
+       "hint": "Like the 's' in measure (rare, loanwords)",
+       "example": {
+        "text": "jandarma",
+        "roman": "jandarma",
+        "gloss": "gendarmerie"
+       }
+      },
+      {
+       "symbol": "r",
+       "roman": "r",
+       "hint": "A tapped r; at the end of a word it's soft and breathy",
+       "example": {
+        "text": "bir",
+        "roman": "bir",
+        "gloss": "one"
+       }
+      },
+      {
+       "symbol": "h",
+       "roman": "h",
+       "hint": "Always pronounced, also at the end of words",
+       "example": {
+        "text": "sabah",
+        "roman": "sabah",
+        "gloss": "morning"
+       }
+      },
+      {
+       "symbol": "y",
+       "roman": "y",
+       "hint": "'y' as in yes; often glues vowels together at suffix joins (Ankara'ya)",
+       "example": {
+        "text": "yol",
+        "roman": "yol",
+        "gloss": "road"
+       }
+      }
+     ]
+    },
+    {
+     "id": "tr-harmony",
+     "title": "Vowel harmony at a glance",
+     "explanation": "Suffixes copy the 'colour' of the last vowel in the word. 2-way suffixes (like plural -ler/-lar) choose e after e i ö ü, a after a ı o u. 4-way suffixes (like -im 'my') choose i after e/i, ı after a/ı, ü after ö/ü, u after o/u. You'll meet the full rule in Grammar lesson 1; for now, just notice the patterns.",
+     "items": [
+      {
+       "symbol": "-ler",
+       "roman": "e-family",
+       "hint": "After e, i, ö, ü",
+       "example": {
+        "text": "evler",
+        "roman": "evler",
+        "gloss": "houses"
+       }
+      },
+      {
+       "symbol": "-lar",
+       "roman": "a-family",
+       "hint": "After a, ı, o, u",
+       "example": {
+        "text": "kitaplar",
+        "roman": "kitaplar",
+        "gloss": "books"
+       }
+      },
+      {
+       "symbol": "-im",
+       "roman": "after e / i",
+       "hint": "4-way: e,i → i",
+       "example": {
+        "text": "evim",
+        "roman": "evim",
+        "gloss": "my house"
+       }
+      },
+      {
+       "symbol": "-ım",
+       "roman": "after a / ı",
+       "hint": "4-way: a,ı → ı",
+       "example": {
+        "text": "kitabım",
+        "roman": "kitabım",
+        "gloss": "my book"
+       }
+      },
+      {
+       "symbol": "-üm",
+       "roman": "after ö / ü",
+       "hint": "4-way: ö,ü → ü",
+       "example": {
+        "text": "gözüm",
+        "roman": "gözüm",
+        "gloss": "my eye"
+       }
+      },
+      {
+       "symbol": "-um",
+       "roman": "after o / u",
+       "hint": "4-way: o,u → u",
+       "example": {
+        "text": "okulum",
+        "roman": "okulum",
+        "gloss": "my school"
+       }
+      }
+     ]
+    },
+    {
+     "id": "tr-stress",
+     "title": "Stress and agglutination",
+     "explanation": "Turkish glues suffixes on in a fixed order: root + plural + possessive + case (+ 'to be'). Read long words chunk by chunk. Stress normally falls on the last syllable (ar-ka-daş), but a few endings like the negative -me pull the stress before them, as do many place names (İs-TAN-bul, AN-ka-ra).",
+     "items": [
+      {
+       "symbol": "ev-ler-im-de",
+       "roman": "ev-ler-im-de",
+       "hint": "house + plural + my + in = in my houses",
+       "example": {
+        "text": "evlerimde",
+        "roman": "evlerimde",
+        "gloss": "in my houses"
+       }
+      },
+      {
+       "symbol": "gel-mi-yor-um",
+       "roman": "gel-mi-yor-um",
+       "hint": "come + not + -ing + I = I'm not coming",
+       "example": {
+        "text": "gelmiyorum",
+        "roman": "gelmiyorum",
+        "gloss": "I'm not coming"
+       }
+      },
+      {
+       "symbol": "arkadaş",
+       "roman": "ar-ka-DAŞ",
+       "hint": "Stress on the last syllable",
+       "example": {
+        "text": "arkadaş",
+        "roman": "arkadaş",
+        "gloss": "friend"
+       }
+      },
+      {
+       "symbol": "İstanbul",
+       "roman": "is-TAN-bul",
+       "hint": "Place names often stress earlier",
+       "example": {
+        "text": "İstanbul",
+        "roman": "İstanbul",
+        "gloss": "Istanbul"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

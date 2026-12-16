@@ -1,0 +1,403 @@
+[
+ {
+  "id": "es-g01",
+  "title": "Gender and articles",
+  "summary": "Every noun is masculine or feminine.",
+  "explanation": "Most nouns ending in -o are masculine (el libro), most in -a feminine (la casa). 'The' = el/la (plural los/las); 'a' = un/una. Learn each noun with its article.",
+  "pattern": "el/un + masc. · la/una + fem.",
+  "examples": [
+   {
+    "text": "El libro es nuevo.",
+    "translation": "The book is new.",
+    "audio": {
+     "src": "audio/g/15d2eff6a6ce.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "Quiero una cerveza.",
+    "translation": "I want a beer.",
+    "audio": {
+     "src": "audio/g/775b6188db49.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "es-g02",
+  "title": "Plurals and adjective agreement",
+  "summary": "Adjectives match the noun and usually go after it.",
+  "explanation": "Add -s after a vowel, -es after a consonant. Adjectives agree in gender and number: un coche rojo, unas casas rojas.",
+  "pattern": "noun + adjective (agreeing)",
+  "examples": [
+   {
+    "text": "Tengo dos perros pequeños.",
+    "translation": "I have two small dogs.",
+    "audio": {
+     "src": "audio/g/af5df5a0a747.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "La casa es bonita.",
+    "translation": "The house is pretty.",
+    "audio": {
+     "src": "audio/g/ea6283d153b9.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "es-g03",
+  "title": "Subject pronouns (and dropping them)",
+  "summary": "yo, tú, él/ella/usted, nosotros, ellos/ustedes.",
+  "explanation": "The verb ending already shows who is acting, so pronouns are usually dropped: 'Hablo español' not 'Yo hablo español' (unless for emphasis). Use usted to be polite.",
+  "pattern": "(yo) hablo · (tú) hablas · (él) habla",
+  "examples": [
+   {
+    "text": "Hablo un poco de español.",
+    "translation": "I speak a little Spanish.",
+    "audio": {
+     "src": "audio/g/994b52e31b24.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "¿Usted es de aquí?",
+    "translation": "Are you from here? (formal)",
+    "audio": {
+     "src": "audio/g/0e46f5827cfb.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "es-g04",
+  "title": "Present tense: regular -ar, -er, -ir verbs",
+  "summary": "The workhorse tense.",
+  "explanation": "Drop -ar/-er/-ir and add: -ar: o, as, a, amos, an. -er: o, es, e, emos, en. -ir: o, es, e, imos, en. Also used for near-future plans.",
+  "pattern": "hablar → hablo, hablas, habla, hablamos, hablan",
+  "examples": [
+   {
+    "text": "Vivo en Melbourne.",
+    "translation": "I live in Melbourne.",
+    "audio": {
+     "src": "audio/g/026ab0c4e043.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "¿Comes carne?",
+    "translation": "Do you eat meat?",
+    "audio": {
+     "src": "audio/g/d2e1a3ba97aa.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 4
+ },
+ {
+  "id": "es-g05",
+  "title": "ser vs estar",
+  "summary": "Two verbs for 'to be'.",
+  "explanation": "ser = what something is (identity, origin, job, traits, time): soy, eres, es, somos, son. estar = how/where it is (states, feelings, location): estoy, estás, está, estamos, están.",
+  "pattern": "ser: identity/traits · estar: state/location",
+  "examples": [
+   {
+    "text": "Soy de Australia.",
+    "translation": "I'm from Australia.",
+    "audio": {
+     "src": "audio/g/7dc10485ca2c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "Estoy cansado.",
+    "translation": "I'm tired.",
+    "audio": {
+     "src": "audio/g/a5e56df10c7d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "¿Dónde está el baño?",
+    "translation": "Where is the bathroom?",
+    "audio": {
+     "src": "audio/g/6fffc8a0e868.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 5
+ },
+ {
+  "id": "es-g06",
+  "title": "tener and its expressions",
+  "summary": "'to have', plus age, hunger, fear…",
+  "explanation": "tengo, tienes, tiene, tenemos, tienen. Spanish 'has' many feelings: tener hambre (be hungry), tener frío (be cold), tener miedo (be scared), tener X años (be X years old). tener que + infinitive = have to.",
+  "pattern": "tener + noun · tener que + infinitive",
+  "examples": [
+   {
+    "text": "Tengo hambre.",
+    "translation": "I'm hungry.",
+    "audio": {
+     "src": "audio/g/8ae8ab715529.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "Tengo que trabajar.",
+    "translation": "I have to work.",
+    "audio": {
+     "src": "audio/g/38344ded4e51.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 6
+ },
+ {
+  "id": "es-g07",
+  "title": "Future with ir a + infinitive",
+  "summary": "'going to' do something.",
+  "explanation": "voy, vas, va, vamos, van + a + infinitive. Vamos a… also means 'let's…'.",
+  "pattern": "ir (conjugated) + a + infinitive",
+  "examples": [
+   {
+    "text": "Voy a estudiar.",
+    "translation": "I'm going to study.",
+    "audio": {
+     "src": "audio/g/b3fb7036d3a3.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "Vamos a comer.",
+    "translation": "Let's eat.",
+    "audio": {
+     "src": "audio/g/d495dd6d8ae5.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 7
+ },
+ {
+  "id": "es-g08",
+  "title": "Negation and questions",
+  "summary": "Put no before the verb; questions just change tone.",
+  "explanation": "no goes right before the verb. Double negatives are normal: No tengo nada. Yes/no questions are statements with rising intonation, written with ¿…?. Question words carry accents: qué, quién, dónde, cuándo, cómo, cuánto, por qué.",
+  "pattern": "no + verb · ¿question word + verb…?",
+  "examples": [
+   {
+    "text": "No entiendo nada.",
+    "translation": "I don't understand anything.",
+    "audio": {
+     "src": "audio/g/dc2366a9b633.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "¿Dónde vives?",
+    "translation": "Where do you live?",
+    "audio": {
+     "src": "audio/g/0afd8c0b72df.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 8
+ },
+ {
+  "id": "es-g09",
+  "title": "gustar: 'I like'",
+  "summary": "Literally 'it pleases me'.",
+  "explanation": "me/te/le/nos/les + gusta (one thing or a verb) / gustan (plural things). Me gusta el café. Me gustan los perros. Me gusta leer.",
+  "pattern": "me/te/le + gusta(n) + thing",
+  "examples": [
+   {
+    "text": "Me gusta la música.",
+    "translation": "I like music.",
+    "audio": {
+     "src": "audio/g/a474e84f66ef.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "¿Te gustan los gatos?",
+    "translation": "Do you like cats?",
+    "audio": {
+     "src": "audio/g/540e3b7dcdac.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 9
+ },
+ {
+  "id": "es-g10",
+  "title": "Key irregular verbs",
+  "summary": "hacer, poder, querer, ir, decir.",
+  "explanation": "The most common verbs are irregular. Learn the yo/tú/él forms first: hago/haces/hace, puedo/puedes/puede, quiero/quieres/quiere, voy/vas/va, digo/dices/dice. poder and querer are followed by an infinitive.",
+  "pattern": "puedo / quiero + infinitive",
+  "examples": [
+   {
+    "text": "¿Puedo pagar con tarjeta?",
+    "translation": "Can I pay by card?",
+    "audio": {
+     "src": "audio/g/844be429d071.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "Quiero aprender español.",
+    "translation": "I want to learn Spanish.",
+    "audio": {
+     "src": "audio/g/1c5698e39a67.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 10
+ },
+ {
+  "id": "es-g11",
+  "title": "Past tense (preterite) basics",
+  "summary": "Completed actions.",
+  "explanation": "-ar: é, aste, ó, amos, aron. -er/-ir: í, iste, ió, imos, ieron. Common irregulars: fui (I went/was), hice (I did), tuve (I had).",
+  "pattern": "hablé · comí · fui",
+  "examples": [
+   {
+    "text": "Ayer comí paella.",
+    "translation": "Yesterday I ate paella.",
+    "audio": {
+     "src": "audio/g/3b3dbfe9cca3.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "Fui al cine.",
+    "translation": "I went to the cinema.",
+    "audio": {
+     "src": "audio/g/c58325f1cd4e.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 11
+ },
+ {
+  "id": "es-g12",
+  "title": "Object pronouns: me, te, lo, la, le",
+  "summary": "Replace the object; they go before the verb.",
+  "explanation": "Direct: me, te, lo/la, nos, los/las. Indirect: me, te, le, nos, les. Place before a conjugated verb (Lo quiero) or attach to an infinitive or command (Quiero verlo, Dímelo).",
+  "pattern": "pronoun + verb · infinitive + pronoun",
+  "examples": [
+   {
+    "text": "Te quiero.",
+    "translation": "I love you.",
+    "audio": {
+     "src": "audio/g/e53aa9c7f13c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "Lo compro.",
+    "translation": "I'll buy it.",
+    "audio": {
+     "src": "audio/g/8580468d6c53.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 12
+ },
+ {
+  "id": "es-g13",
+  "title": "Possessives",
+  "summary": "my, your, his/her, our.",
+  "explanation": "mi(s), tu(s), su(s), nuestro/a(s). su can mean his, her, their or your (formal); context decides.",
+  "pattern": "mi/tu/su + noun",
+  "examples": [
+   {
+    "text": "Mi casa es tu casa.",
+    "translation": "My house is your house.",
+    "audio": {
+     "src": "audio/g/c2f3deb8aa63.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "Nuestros amigos son de México.",
+    "translation": "Our friends are from Mexico.",
+    "audio": {
+     "src": "audio/g/b68e1b337858.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 13
+ },
+ {
+  "id": "es-g14",
+  "title": "hay: there is / there are",
+  "summary": "One word for both.",
+  "explanation": "hay (from haber) works for singular and plural. Question: ¿Hay…? Negative: No hay… Hay que + infinitive = one must.",
+  "pattern": "hay + noun",
+  "examples": [
+   {
+    "text": "Hay un problema.",
+    "translation": "There's a problem.",
+    "audio": {
+     "src": "audio/g/20a4afc9d84d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "¿Hay un banco cerca?",
+    "translation": "Is there a bank nearby?",
+    "audio": {
+     "src": "audio/g/2db3b0ccff5f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 14
+ }
+]

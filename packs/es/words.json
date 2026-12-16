@@ -1,0 +1,7512 @@
+[
+ {
+  "id": "es-de",
+  "order": 1,
+  "word": "de",
+  "gloss": "of, from",
+  "pos": "preposition",
+  "freqRank": 1,
+  "example": {
+   "text": "Soy de Australia.",
+   "translation": "I'm from Australia.",
+   "audio": {
+    "src": "audio/x/82b2101f004e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/05aab76fbf13.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-de.wav"
+  }
+ },
+ {
+  "id": "es-que",
+  "order": 2,
+  "word": "que",
+  "gloss": "that, which; than",
+  "pos": "conjunction",
+  "freqRank": 2,
+  "example": {
+   "text": "Creo que es verdad.",
+   "translation": "I think that it's true.",
+   "audio": {
+    "src": "audio/x/97949a954ea5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/46db74796344.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-que.wav"
+  }
+ },
+ {
+  "id": "es-no",
+  "order": 3,
+  "word": "no",
+  "gloss": "no, not",
+  "pos": "adverb",
+  "freqRank": 3,
+  "example": {
+   "text": "No entiendo.",
+   "translation": "I don't understand.",
+   "audio": {
+    "src": "audio/x/7e0402bc9cb8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b58dbe80bca4.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-no.wav"
+  }
+ },
+ {
+  "id": "es-a",
+  "order": 4,
+  "word": "a",
+  "gloss": "to, at",
+  "pos": "preposition",
+  "freqRank": 4,
+  "example": {
+   "text": "Voy a la playa.",
+   "translation": "I'm going to the beach.",
+   "audio": {
+    "src": "audio/x/3260ad73095a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ace52b4693bd.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-a.wav"
+  }
+ },
+ {
+  "id": "es-el",
+  "order": 5,
+  "word": "el",
+  "gloss": "the (masculine)",
+  "pos": "article",
+  "freqRank": 6,
+  "example": {
+   "text": "El café está caliente.",
+   "translation": "The coffee is hot.",
+   "audio": {
+    "src": "audio/x/9dda14d588c0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/cb9187c00341.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-el.wav"
+  }
+ },
+ {
+  "id": "es-la",
+  "order": 6,
+  "word": "la",
+  "gloss": "the (feminine)",
+  "pos": "article",
+  "freqRank": 5,
+  "example": {
+   "text": "La casa es grande.",
+   "translation": "The house is big.",
+   "audio": {
+    "src": "audio/x/ab1b62c6e460.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/453b541d267f.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-la.wav"
+  }
+ },
+ {
+  "id": "es-y",
+  "order": 7,
+  "word": "y",
+  "gloss": "and",
+  "pos": "conjunction",
+  "freqRank": 7,
+  "example": {
+   "text": "Tengo un perro y un gato.",
+   "translation": "I have a dog and a cat.",
+   "audio": {
+    "src": "audio/x/c5d0fb08e151.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/057f030a13dc.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-y.wav"
+  }
+ },
+ {
+  "id": "es-ser",
+  "order": 8,
+  "word": "ser",
+  "gloss": "to be (identity, traits)",
+  "pos": "verb",
+  "freqRank": 63,
+  "example": {
+   "text": "Soy estudiante.",
+   "translation": "I'm a student.",
+   "audio": {
+    "src": "audio/x/ee2d459649ca.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/563082bb309e.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ser.wav"
+  }
+ },
+ {
+  "id": "es-en",
+  "order": 9,
+  "word": "en",
+  "gloss": "in, on, at",
+  "pos": "preposition",
+  "freqRank": 9,
+  "example": {
+   "text": "Vivo en Melbourne.",
+   "translation": "I live in Melbourne.",
+   "audio": {
+    "src": "audio/x/16db1feffeba.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/8ff3f7092d17.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-en.wav"
+  }
+ },
+ {
+  "id": "es-un",
+  "order": 10,
+  "word": "un",
+  "gloss": "a, an (masculine)",
+  "pos": "article",
+  "freqRank": 11,
+  "example": {
+   "text": "Tengo un hermano.",
+   "translation": "I have a brother.",
+   "audio": {
+    "src": "audio/x/21239d3ef34b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2362049f9182.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-un.wav"
+  }
+ },
+ {
+  "id": "es-una",
+  "order": 11,
+  "word": "una",
+  "gloss": "a, an (feminine)",
+  "pos": "article",
+  "freqRank": 15,
+  "example": {
+   "text": "Quiero una cerveza.",
+   "translation": "I want a beer.",
+   "audio": {
+    "src": "audio/x/1ad27e96abca.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/dd25060dc99a.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-una.wav"
+  }
+ },
+ {
+  "id": "es-por",
+  "order": 12,
+  "word": "por",
+  "gloss": "for, by, through, because of",
+  "pos": "preposition",
+  "freqRank": 12,
+  "example": {
+   "text": "Gracias por todo.",
+   "translation": "Thanks for everything.",
+   "audio": {
+    "src": "audio/x/80e38480655d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/c7708b9d4d68.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-por.wav"
+  }
+ },
+ {
+  "id": "es-qué",
+  "order": 13,
+  "word": "qué",
+  "gloss": "what",
+  "pos": "pronoun",
+  "freqRank": 13,
+  "example": {
+   "text": "¿Qué es esto?",
+   "translation": "What is this?",
+   "audio": {
+    "src": "audio/x/2f93084f4455.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/f838ec69c78e.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-qu%C3%A9.wav"
+  }
+ },
+ {
+  "id": "es-me",
+  "order": 14,
+  "word": "me",
+  "gloss": "me, myself",
+  "pos": "pronoun",
+  "freqRank": 14,
+  "example": {
+   "text": "Me gusta el chocolate.",
+   "translation": "I like chocolate.",
+   "audio": {
+    "src": "audio/x/8ba220c975bd.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/c3d47171a568.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-me.wav"
+  }
+ },
+ {
+  "id": "es-se",
+  "order": 15,
+  "word": "se",
+  "gloss": "himself, herself, itself (reflexive)",
+  "pos": "pronoun",
+  "freqRank": 17,
+  "example": {
+   "text": "Se llama Ana.",
+   "translation": "Her name is Ana.",
+   "audio": {
+    "src": "audio/x/0fa6883b19b2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5df26fb43326.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-se.wav"
+  }
+ },
+ {
+  "id": "es-te",
+  "order": 16,
+  "word": "te",
+  "gloss": "you, yourself (informal)",
+  "pos": "pronoun",
+  "freqRank": 18,
+  "example": {
+   "text": "Te quiero.",
+   "translation": "I love you.",
+   "audio": {
+    "src": "audio/x/0d7dd7cebee0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/4f745876da75.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-te.wav"
+  }
+ },
+ {
+  "id": "es-con",
+  "order": 17,
+  "word": "con",
+  "gloss": "with",
+  "pos": "preposition",
+  "freqRank": 19,
+  "example": {
+   "text": "Vivo con mis padres.",
+   "translation": "I live with my parents.",
+   "audio": {
+    "src": "audio/x/c7e8affe4629.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/496dad3f28be.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-con.wav"
+  }
+ },
+ {
+  "id": "es-para",
+  "order": 18,
+  "word": "para",
+  "gloss": "for, in order to",
+  "pos": "preposition",
+  "freqRank": 20,
+  "example": {
+   "text": "Es para ti.",
+   "translation": "It's for you.",
+   "audio": {
+    "src": "audio/x/d52fe0ad738f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/3d52a0f36a7c.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-para.wav"
+  }
+ },
+ {
+  "id": "es-estar",
+  "order": 19,
+  "word": "estar",
+  "gloss": "to be (state, location)",
+  "pos": "verb",
+  "freqRank": 131,
+  "example": {
+   "text": "Estoy cansado.",
+   "translation": "I'm tired.",
+   "audio": {
+    "src": "audio/x/7715aba4ac9f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/149f9e4d0f95.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-estar.wav"
+  }
+ },
+ {
+  "id": "es-mi",
+  "order": 20,
+  "word": "mi",
+  "gloss": "my",
+  "pos": "determiner",
+  "freqRank": 22,
+  "example": {
+   "text": "Mi casa es tu casa.",
+   "translation": "My house is your house.",
+   "audio": {
+    "src": "audio/x/b7f6388f4d6c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/c8b5c98f98a7.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mi.wav"
+  }
+ },
+ {
+  "id": "es-pero",
+  "order": 21,
+  "word": "pero",
+  "gloss": "but",
+  "pos": "conjunction",
+  "freqRank": 23,
+  "example": {
+   "text": "Es caro, pero es bueno.",
+   "translation": "It's expensive, but it's good.",
+   "audio": {
+    "src": "audio/x/97fb2dfb4bd5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/6b48c7cc33ab.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-pero.wav"
+  }
+ },
+ {
+  "id": "es-sí",
+  "order": 22,
+  "word": "sí",
+  "gloss": "yes",
+  "pos": "adverb",
+  "freqRank": 24,
+  "example": {
+   "text": "Sí, claro.",
+   "translation": "Yes, of course.",
+   "audio": {
+    "src": "audio/x/2c11a3a50348.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/8f4f207aa212.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-s%C3%AD.wav"
+  }
+ },
+ {
+  "id": "es-si",
+  "order": 23,
+  "word": "si",
+  "gloss": "if",
+  "pos": "conjunction",
+  "freqRank": 25,
+  "example": {
+   "text": "Si llueve, no voy.",
+   "translation": "If it rains, I'm not going.",
+   "audio": {
+    "src": "audio/x/c4a5f5c8b906.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b09dc34e1f3b.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-si.wav"
+  }
+ },
+ {
+  "id": "es-bien",
+  "order": 24,
+  "word": "bien",
+  "gloss": "well, fine",
+  "pos": "adverb",
+  "freqRank": 26,
+  "example": {
+   "text": "Estoy bien, gracias.",
+   "translation": "I'm fine, thanks.",
+   "audio": {
+    "src": "audio/x/b3b80f8a3008.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/790372e64e98.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-bien.wav"
+  }
+ },
+ {
+  "id": "es-eso",
+  "order": 25,
+  "word": "eso",
+  "gloss": "that (neuter)",
+  "pos": "pronoun",
+  "freqRank": 27,
+  "example": {
+   "text": "Eso es verdad.",
+   "translation": "That's true.",
+   "audio": {
+    "src": "audio/x/3bf31aa2d453.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/33908cafe61a.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-eso.wav"
+  }
+ },
+ {
+  "id": "es-su",
+  "order": 26,
+  "word": "su",
+  "gloss": "his, her, their, your (formal)",
+  "pos": "determiner",
+  "freqRank": 28,
+  "example": {
+   "text": "Su casa es bonita.",
+   "translation": "Her house is pretty.",
+   "audio": {
+    "src": "audio/x/c39116eee8e6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/c2c98afa5bf0.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-su.wav"
+  }
+ },
+ {
+  "id": "es-yo",
+  "order": 27,
+  "word": "yo",
+  "gloss": "I",
+  "pos": "pronoun",
+  "freqRank": 30,
+  "example": {
+   "text": "Yo soy Faysal.",
+   "translation": "I'm Faysal.",
+   "audio": {
+    "src": "audio/x/e14c2a8678c3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/867555636a36.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-yo.wav"
+  }
+ },
+ {
+  "id": "es-como",
+  "order": 28,
+  "word": "como",
+  "gloss": "like, as; I eat",
+  "pos": "adverb",
+  "freqRank": 32,
+  "example": {
+   "text": "Habla como un niño.",
+   "translation": "He talks like a child.",
+   "audio": {
+    "src": "audio/x/ee593d0bb2ae.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7551dbf5c789.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-como.wav"
+  }
+ },
+ {
+  "id": "es-aquí",
+  "order": 29,
+  "word": "aquí",
+  "gloss": "here",
+  "pos": "adverb",
+  "freqRank": 33,
+  "example": {
+   "text": "Vivo aquí.",
+   "translation": "I live here.",
+   "audio": {
+    "src": "audio/x/781f4ba843b2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0399c2d50482.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-aqu%C3%AD.wav"
+  }
+ },
+ {
+  "id": "es-tu",
+  "order": 30,
+  "word": "tu",
+  "gloss": "your (informal)",
+  "pos": "determiner",
+  "freqRank": 34,
+  "example": {
+   "text": "¿Cuál es tu nombre?",
+   "translation": "What's your name?",
+   "audio": {
+    "src": "audio/x/2a0d0b999fb2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/564f00948352.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-tu.wav"
+  }
+ },
+ {
+  "id": "es-más",
+  "order": 31,
+  "word": "más",
+  "gloss": "more",
+  "pos": "adverb",
+  "freqRank": 36,
+  "example": {
+   "text": "Quiero más agua.",
+   "translation": "I want more water.",
+   "audio": {
+    "src": "audio/x/510ed722b4fb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/05c2fc06e8d9.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-m%C3%A1s.wav"
+  }
+ },
+ {
+  "id": "es-le",
+  "order": 32,
+  "word": "le",
+  "gloss": "(to) him, her, you (formal)",
+  "pos": "pronoun",
+  "freqRank": 37,
+  "example": {
+   "text": "Le doy el libro.",
+   "translation": "I give him the book.",
+   "audio": {
+    "src": "audio/x/45dfca860f67.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e929b673b77d.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-le.wav"
+  }
+ },
+ {
+  "id": "es-esto",
+  "order": 33,
+  "word": "esto",
+  "gloss": "this (neuter)",
+  "pos": "pronoun",
+  "freqRank": 38,
+  "example": {
+   "text": "¿Qué es esto?",
+   "translation": "What's this?",
+   "audio": {
+    "src": "audio/x/b3aca23aa3b0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/94927b2abd9c.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-esto.wav"
+  }
+ },
+ {
+  "id": "es-todo",
+  "order": 34,
+  "word": "todo",
+  "gloss": "all, everything",
+  "pos": "pronoun",
+  "freqRank": 39,
+  "example": {
+   "text": "Todo está bien.",
+   "translation": "Everything is fine.",
+   "audio": {
+    "src": "audio/x/0cb251994131.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/448c50fbf0f3.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-todo.wav"
+  }
+ },
+ {
+  "id": "es-ya",
+  "order": 35,
+  "word": "ya",
+  "gloss": "already, now",
+  "pos": "adverb",
+  "freqRank": 40,
+  "example": {
+   "text": "Ya comí.",
+   "translation": "I already ate.",
+   "audio": {
+    "src": "audio/x/8ba423156476.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/891d39097a7f.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ya.wav"
+  }
+ },
+ {
+  "id": "es-ahora",
+  "order": 36,
+  "word": "ahora",
+  "gloss": "now",
+  "pos": "adverb",
+  "freqRank": 42,
+  "example": {
+   "text": "Ahora no puedo.",
+   "translation": "I can't right now.",
+   "audio": {
+    "src": "audio/x/c2109d7ce739.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/60281b47c3b3.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ahora.wav"
+  }
+ },
+ {
+  "id": "es-muy",
+  "order": 37,
+  "word": "muy",
+  "gloss": "very",
+  "pos": "adverb",
+  "freqRank": 43,
+  "example": {
+   "text": "Es muy fácil.",
+   "translation": "It's very easy.",
+   "audio": {
+    "src": "audio/x/8389520f7be3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/00741417e1fe.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-muy.wav"
+  }
+ },
+ {
+  "id": "es-haber",
+  "order": 38,
+  "word": "haber",
+  "gloss": "to have (auxiliary); hay = there is/are",
+  "pos": "verb",
+  "freqRank": 210,
+  "example": {
+   "text": "Hay un problema.",
+   "translation": "There's a problem.",
+   "audio": {
+    "src": "audio/x/55f58ac77049.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/abb6b5d234c5.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-haber.wav"
+  }
+ },
+ {
+  "id": "es-este",
+  "order": 39,
+  "word": "este",
+  "gloss": "this (masculine)",
+  "pos": "determiner",
+  "freqRank": 60,
+  "example": {
+   "text": "Este libro es bueno.",
+   "translation": "This book is good.",
+   "audio": {
+    "src": "audio/x/5fd800822ccb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/335ce29cb84c.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-este.wav"
+  }
+ },
+ {
+  "id": "es-así",
+  "order": 40,
+  "word": "así",
+  "gloss": "like this, like that",
+  "pos": "adverb",
+  "freqRank": 46,
+  "example": {
+   "text": "Hazlo así.",
+   "translation": "Do it like this.",
+   "audio": {
+    "src": "audio/x/6bd448b498ae.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/501f64166194.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-as%C3%AD.wav"
+  }
+ },
+ {
+  "id": "es-ir",
+  "order": 41,
+  "word": "ir",
+  "gloss": "to go",
+  "pos": "verb",
+  "freqRank": 128,
+  "example": {
+   "text": "Vamos a la playa.",
+   "translation": "Let's go to the beach.",
+   "audio": {
+    "src": "audio/x/d8eb4edde0d3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0c74281343ec.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-ir.wav"
+  }
+ },
+ {
+  "id": "es-algo",
+  "order": 42,
+  "word": "algo",
+  "gloss": "something",
+  "pos": "pronoun",
+  "freqRank": 48,
+  "example": {
+   "text": "¿Quieres algo?",
+   "translation": "Do you want something?",
+   "audio": {
+    "src": "audio/x/8a807f1de084.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/50bfbf551689.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-algo.wav"
+  }
+ },
+ {
+  "id": "es-bueno",
+  "order": 43,
+  "word": "bueno",
+  "gloss": "good; well...",
+  "pos": "adjective",
+  "freqRank": 50,
+  "example": {
+   "text": "Es un buen día.",
+   "translation": "It's a good day.",
+   "audio": {
+    "src": "audio/x/00d41303d8e6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/80556a182c14.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-bueno.wav"
+  }
+ },
+ {
+  "id": "es-tener",
+  "order": 44,
+  "word": "tener",
+  "gloss": "to have",
+  "pos": "verb",
+  "freqRank": 169,
+  "example": {
+   "text": "Tengo dos hermanas.",
+   "translation": "I have two sisters.",
+   "audio": {
+    "src": "audio/x/e588b378c89f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2acb5ea6f971.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tener.wav"
+  }
+ },
+ {
+  "id": "es-él",
+  "order": 45,
+  "word": "él",
+  "gloss": "he",
+  "pos": "pronoun",
+  "freqRank": 52,
+  "example": {
+   "text": "Él es mi amigo.",
+   "translation": "He's my friend.",
+   "audio": {
+    "src": "audio/x/a65398d1d429.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/9701bdd1f311.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-%C3%A9l.wav"
+  }
+ },
+ {
+  "id": "es-cuando",
+  "order": 46,
+  "word": "cuando",
+  "gloss": "when",
+  "pos": "conjunction",
+  "freqRank": 53,
+  "example": {
+   "text": "Cuando llego a casa, como.",
+   "translation": "When I get home, I eat.",
+   "audio": {
+    "src": "audio/x/69e2d576da41.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d1f0f3cc4220.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cuando.wav"
+  }
+ },
+ {
+  "id": "es-saber",
+  "order": 47,
+  "word": "saber",
+  "gloss": "to know (facts)",
+  "pos": "verb",
+  "freqRank": 236,
+  "example": {
+   "text": "No sé.",
+   "translation": "I don't know.",
+   "audio": {
+    "src": "audio/x/7360bfde57d6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e2cf03b2024b.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-saber.wav"
+  }
+ },
+ {
+  "id": "es-tú",
+  "order": 48,
+  "word": "tú",
+  "gloss": "you (informal)",
+  "pos": "pronoun",
+  "freqRank": 56,
+  "example": {
+   "text": "¿Tú eres de aquí?",
+   "translation": "Are you from here?",
+   "audio": {
+    "src": "audio/x/69dd0e54b5d4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/c3243588d78a.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-t%C3%BA.wav"
+  }
+ },
+ {
+  "id": "es-nos",
+  "order": 49,
+  "word": "nos",
+  "gloss": "us, ourselves",
+  "pos": "pronoun",
+  "freqRank": 57,
+  "example": {
+   "text": "Nos vemos mañana.",
+   "translation": "See you tomorrow.",
+   "audio": {
+    "src": "audio/x/6eff299fd399.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/bd76ae36373a.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-nos.wav"
+  }
+ },
+ {
+  "id": "es-nada",
+  "order": 50,
+  "word": "nada",
+  "gloss": "nothing",
+  "pos": "pronoun",
+  "freqRank": 58,
+  "example": {
+   "text": "No pasa nada.",
+   "translation": "It's no big deal.",
+   "audio": {
+    "src": "audio/x/68eef3034c38.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/767ec318ae24.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-nada.wav"
+  }
+ },
+ {
+  "id": "es-cómo",
+  "order": 51,
+  "word": "cómo",
+  "gloss": "how",
+  "pos": "adverb",
+  "freqRank": 59,
+  "example": {
+   "text": "¿Cómo estás?",
+   "translation": "How are you?",
+   "audio": {
+    "src": "audio/x/ebfe876dd3e8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/474575decdc7.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-c%C3%B3mo.wav"
+  }
+ },
+ {
+  "id": "es-o",
+  "order": 52,
+  "word": "o",
+  "gloss": "or",
+  "pos": "conjunction",
+  "freqRank": 61,
+  "example": {
+   "text": "¿Café o té?",
+   "translation": "Coffee or tea?",
+   "audio": {
+    "src": "audio/x/0bf47e0a6e94.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a6efed91770b.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-o.wav"
+  }
+ },
+ {
+  "id": "es-poder",
+  "order": 53,
+  "word": "poder",
+  "gloss": "to be able to, can",
+  "pos": "verb",
+  "freqRank": 362,
+  "example": {
+   "text": "¿Puedo entrar?",
+   "translation": "Can I come in?",
+   "audio": {
+    "src": "audio/x/4ef9d5550f9e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d80f3f0bd3c9.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-poder.wav"
+  }
+ },
+ {
+  "id": "es-ella",
+  "order": 54,
+  "word": "ella",
+  "gloss": "she",
+  "pos": "pronoun",
+  "freqRank": 66,
+  "example": {
+   "text": "Ella es doctora.",
+   "translation": "She's a doctor.",
+   "audio": {
+    "src": "audio/x/f65a482ded03.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/acba01f8e350.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ella.wav"
+  }
+ },
+ {
+  "id": "es-querer",
+  "order": 55,
+  "word": "querer",
+  "gloss": "to want, to love",
+  "pos": "verb",
+  "freqRank": 1557,
+  "example": {
+   "text": "Quiero aprender español.",
+   "translation": "I want to learn Spanish.",
+   "audio": {
+    "src": "audio/x/5df43c64e248.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/528c4c48f823.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-querer.wav"
+  }
+ },
+ {
+  "id": "es-hacer",
+  "order": 56,
+  "word": "hacer",
+  "gloss": "to do, to make",
+  "pos": "verb",
+  "freqRank": 68,
+  "example": {
+   "text": "¿Qué haces?",
+   "translation": "What are you doing?",
+   "audio": {
+    "src": "audio/x/95a07f70d4a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/c2dd814138a7.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-hacer.wav"
+  }
+ },
+ {
+  "id": "es-gracias",
+  "order": 57,
+  "word": "gracias",
+  "gloss": "thank you",
+  "pos": "interjection",
+  "freqRank": 70,
+  "example": {
+   "text": "Muchas gracias.",
+   "translation": "Thank you very much.",
+   "audio": {
+    "src": "audio/x/2a33e6984009.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/73c2771605d3.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-gracias.wav"
+  }
+ },
+ {
+  "id": "es-vez",
+  "order": 58,
+  "word": "vez",
+  "gloss": "time, occasion",
+  "pos": "noun",
+  "freqRank": 71,
+  "example": {
+   "text": "Otra vez, por favor.",
+   "translation": "Again, please.",
+   "audio": {
+    "src": "audio/x/0b4314aac4eb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/419fbe9c5b4a.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-vez.wav"
+  }
+ },
+ {
+  "id": "es-sólo",
+  "order": 59,
+  "word": "sólo",
+  "gloss": "only, just",
+  "pos": "adverb",
+  "freqRank": 74,
+  "example": {
+   "text": "Solo quiero un café.",
+   "translation": "I just want a coffee.",
+   "audio": {
+    "src": "audio/x/9f8090a2dcc4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/22422f160b05.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-s%C3%B3lo.wav"
+  }
+ },
+ {
+  "id": "es-todos",
+  "order": 60,
+  "word": "todos",
+  "gloss": "everyone, all",
+  "pos": "pronoun",
+  "freqRank": 75,
+  "example": {
+   "text": "Todos están aquí.",
+   "translation": "Everyone is here.",
+   "audio": {
+    "src": "audio/x/b657bcac8866.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ab6850d26a0b.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-todos.wav"
+  }
+ },
+ {
+  "id": "es-porque",
+  "order": 61,
+  "word": "porque",
+  "gloss": "because",
+  "pos": "conjunction",
+  "freqRank": 76,
+  "example": {
+   "text": "Como porque tengo hambre.",
+   "translation": "I'm eating because I'm hungry.",
+   "audio": {
+    "src": "audio/x/240a58bcd1a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/73df8ca877c4.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-porque.wav"
+  }
+ },
+ {
+  "id": "es-creer",
+  "order": 62,
+  "word": "creer",
+  "gloss": "to believe, to think",
+  "pos": "verb",
+  "freqRank": 497,
+  "example": {
+   "text": "Creo que sí.",
+   "translation": "I think so.",
+   "audio": {
+    "src": "audio/x/54436a0f03ef.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ab1c10dc03c7.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-creer.wav"
+  }
+ },
+ {
+  "id": "es-ese",
+  "order": 63,
+  "word": "ese",
+  "gloss": "that (masculine)",
+  "pos": "determiner",
+  "freqRank": 85,
+  "example": {
+   "text": "Ese coche es rojo.",
+   "translation": "That car is red.",
+   "audio": {
+    "src": "audio/x/54bff7d82fad.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/be67a048e7a8.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ese.wav"
+  }
+ },
+ {
+  "id": "es-usted",
+  "order": 64,
+  "word": "usted",
+  "gloss": "you (formal)",
+  "pos": "pronoun",
+  "freqRank": 86,
+  "example": {
+   "text": "¿Usted habla inglés?",
+   "translation": "Do you speak English?",
+   "audio": {
+    "src": "audio/x/33cf88ae3441.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d9de4a8206a9.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-usted.wav"
+  }
+ },
+ {
+  "id": "es-entonces",
+  "order": 65,
+  "word": "entonces",
+  "gloss": "then, so",
+  "pos": "adverb",
+  "freqRank": 87,
+  "example": {
+   "text": "Entonces, ¿vamos?",
+   "translation": "So, shall we go?",
+   "audio": {
+    "src": "audio/x/237b150ab3ce.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/58109f1c689e.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-entonces.wav"
+  }
+ },
+ {
+  "id": "es-hola",
+  "order": 66,
+  "word": "hola",
+  "gloss": "hello",
+  "pos": "interjection",
+  "freqRank": 88,
+  "example": {
+   "text": "Hola, ¿qué tal?",
+   "translation": "Hi, how's it going?",
+   "audio": {
+    "src": "audio/x/c8413b28bb28.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/1066497e0999.mp3",
+   "kind": "native",
+   "credit": "ll-nicolas-lopez-de-silanes-wmfr-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Nicolas_Lopez_de_Silanes_WMFr-hola.wav"
+  }
+ },
+ {
+  "id": "es-verdad",
+  "order": 67,
+  "word": "verdad",
+  "gloss": "truth; right?",
+  "pos": "noun",
+  "freqRank": 90,
+  "example": {
+   "text": "Es verdad.",
+   "translation": "It's true.",
+   "audio": {
+    "src": "audio/x/878a3267793c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/15beba177a87.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-verdad.wav"
+  }
+ },
+ {
+  "id": "es-casa",
+  "order": 68,
+  "word": "casa",
+  "gloss": "house, home",
+  "pos": "noun",
+  "freqRank": 91,
+  "example": {
+   "text": "Estoy en casa.",
+   "translation": "I'm at home.",
+   "audio": {
+    "src": "audio/x/562ac175dbf9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/bc0e71c2a382.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-casa.wav"
+  }
+ },
+ {
+  "id": "es-tan",
+  "order": 69,
+  "word": "tan",
+  "gloss": "so, as",
+  "pos": "adverb",
+  "freqRank": 92,
+  "example": {
+   "text": "Eres tan amable.",
+   "translation": "You're so kind.",
+   "audio": {
+    "src": "audio/x/88375643001d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/aa02d6a262a2.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tan.wav"
+  }
+ },
+ {
+  "id": "es-quién",
+  "order": 70,
+  "word": "quién",
+  "gloss": "who",
+  "pos": "pronoun",
+  "freqRank": 93,
+  "example": {
+   "text": "¿Quién es ella?",
+   "translation": "Who is she?",
+   "audio": {
+    "src": "audio/x/73ead6d7d7ca.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/eb0920397608.mp3",
+   "kind": "native",
+   "credit": "ll-rodelar-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodelar-qui%C3%A9n.wav"
+  }
+ },
+ {
+  "id": "es-tiempo",
+  "order": 71,
+  "word": "tiempo",
+  "gloss": "time; weather",
+  "pos": "noun",
+  "freqRank": 95,
+  "example": {
+   "text": "No tengo tiempo.",
+   "translation": "I don't have time.",
+   "audio": {
+    "src": "audio/x/9386800f718d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0556dff38be5.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tiempo.wav"
+  }
+ },
+ {
+  "id": "es-dos",
+  "order": 72,
+  "word": "dos",
+  "gloss": "two",
+  "pos": "number",
+  "freqRank": 96,
+  "example": {
+   "text": "Tengo dos gatos.",
+   "translation": "I have two cats.",
+   "audio": {
+    "src": "audio/x/7b4602922e63.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/54ba19048ed8.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-dos.wav"
+  }
+ },
+ {
+  "id": "es-nunca",
+  "order": 73,
+  "word": "nunca",
+  "gloss": "never",
+  "pos": "adverb",
+  "freqRank": 98,
+  "example": {
+   "text": "Nunca como carne.",
+   "translation": "I never eat meat.",
+   "audio": {
+    "src": "audio/x/5448b4f6d597.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/914d6999a786.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-nunca.wav"
+  }
+ },
+ {
+  "id": "es-dónde",
+  "order": 74,
+  "word": "dónde",
+  "gloss": "where",
+  "pos": "adverb",
+  "freqRank": 99,
+  "example": {
+   "text": "¿Dónde está el baño?",
+   "translation": "Where is the bathroom?",
+   "audio": {
+    "src": "audio/x/de21acb900b1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e81be37e0a48.mp3",
+   "kind": "native",
+   "credit": "ll-rodelar-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodelar-d%C3%B3nde.wav"
+  }
+ },
+ {
+  "id": "es-favor",
+  "order": 75,
+  "word": "favor",
+  "gloss": "favour (por favor = please)",
+  "pos": "noun",
+  "freqRank": 102,
+  "example": {
+   "text": "Un café, por favor.",
+   "translation": "A coffee, please.",
+   "audio": {
+    "src": "audio/x/06bd3d58503a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/3618994ecae7.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-favor.wav"
+  }
+ },
+ {
+  "id": "es-mucho",
+  "order": 76,
+  "word": "mucho",
+  "gloss": "a lot, much",
+  "pos": "adverb",
+  "freqRank": 103,
+  "example": {
+   "text": "Te quiero mucho.",
+   "translation": "I love you a lot.",
+   "audio": {
+    "src": "audio/x/bdceb04832d5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/8eb69ac00f42.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mucho.wav"
+  }
+ },
+ {
+  "id": "es-sentir",
+  "order": 77,
+  "word": "sentir",
+  "gloss": "to feel; lo siento = I'm sorry",
+  "pos": "verb",
+  "freqRank": 798,
+  "example": {
+   "text": "Lo siento mucho.",
+   "translation": "I'm very sorry.",
+   "audio": {
+    "src": "audio/x/50a961345828.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e675fe1b4982.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-sentir.wav"
+  }
+ },
+ {
+  "id": "es-señor",
+  "order": 78,
+  "word": "señor",
+  "gloss": "sir, Mr, gentleman",
+  "pos": "noun",
+  "freqRank": 107,
+  "example": {
+   "text": "Buenos días, señor.",
+   "translation": "Good morning, sir.",
+   "audio": {
+    "src": "audio/x/45247ac626fa.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d62b63f1d32b.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-se%C3%B1or.wav"
+  }
+ },
+ {
+  "id": "es-mejor",
+  "order": 79,
+  "word": "mejor",
+  "gloss": "better, best",
+  "pos": "adjective",
+  "freqRank": 108,
+  "example": {
+   "text": "Es mejor así.",
+   "translation": "It's better this way.",
+   "audio": {
+    "src": "audio/x/051c28250481.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/f2c449ac364e.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mejor.wav"
+  }
+ },
+ {
+  "id": "es-decir",
+  "order": 80,
+  "word": "decir",
+  "gloss": "to say, to tell",
+  "pos": "verb",
+  "freqRank": 111,
+  "example": {
+   "text": "¿Qué dices?",
+   "translation": "What are you saying?",
+   "audio": {
+    "src": "audio/x/325c25af8cb2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/46c7ad1e365c.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-decir.wav"
+  }
+ },
+ {
+  "id": "es-también",
+  "order": 81,
+  "word": "también",
+  "gloss": "also, too",
+  "pos": "adverb",
+  "freqRank": 112,
+  "example": {
+   "text": "Yo también.",
+   "translation": "Me too.",
+   "audio": {
+    "src": "audio/x/03555cbef5e6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b3a97b0342f9.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tambi%C3%A9n.wav"
+  }
+ },
+ {
+  "id": "es-sobre",
+  "order": 82,
+  "word": "sobre",
+  "gloss": "about, on",
+  "pos": "preposition",
+  "freqRank": 113,
+  "example": {
+   "text": "Es un libro sobre historia.",
+   "translation": "It's a book about history.",
+   "audio": {
+    "src": "audio/x/1f6d9fa725a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7c1aa8d04021.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-sobre.wav"
+  }
+ },
+ {
+  "id": "es-sin",
+  "order": 83,
+  "word": "sin",
+  "gloss": "without",
+  "pos": "preposition",
+  "freqRank": 115,
+  "example": {
+   "text": "Café sin azúcar, por favor.",
+   "translation": "Coffee without sugar, please.",
+   "audio": {
+    "src": "audio/x/e2ffad614c04.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a4c28ac4ccb1.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-sin.wav"
+  }
+ },
+ {
+  "id": "es-ver",
+  "order": 84,
+  "word": "ver",
+  "gloss": "to see, to watch",
+  "pos": "verb",
+  "freqRank": 120,
+  "example": {
+   "text": "Vamos a ver una película.",
+   "translation": "Let's watch a movie.",
+   "audio": {
+    "src": "audio/x/b204cdd3e498.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5ef2f89eadf0.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ver.wav"
+  }
+ },
+ {
+  "id": "es-hombre",
+  "order": 85,
+  "word": "hombre",
+  "gloss": "man",
+  "pos": "noun",
+  "freqRank": 121,
+  "example": {
+   "text": "Ese hombre es mi padre.",
+   "translation": "That man is my father.",
+   "audio": {
+    "src": "audio/x/77e62177824e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a0439a069bab.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-hombre.wav"
+  }
+ },
+ {
+  "id": "es-vida",
+  "order": 86,
+  "word": "vida",
+  "gloss": "life",
+  "pos": "noun",
+  "freqRank": 122,
+  "example": {
+   "text": "La vida es bella.",
+   "translation": "Life is beautiful.",
+   "audio": {
+    "src": "audio/x/5361c0601025.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/c2f27a488c99.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-vida.wav"
+  }
+ },
+ {
+  "id": "es-alguien",
+  "order": 87,
+  "word": "alguien",
+  "gloss": "someone",
+  "pos": "pronoun",
+  "freqRank": 123,
+  "example": {
+   "text": "¿Hay alguien aquí?",
+   "translation": "Is anyone here?",
+   "audio": {
+    "src": "audio/x/62004b8c4996.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e314a602b51a.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-alguien.wav"
+  }
+ },
+ {
+  "id": "es-cosa",
+  "order": 88,
+  "word": "cosa",
+  "gloss": "thing",
+  "pos": "noun",
+  "freqRank": 187,
+  "example": {
+   "text": "Tengo muchas cosas que hacer.",
+   "translation": "I have lots of things to do.",
+   "audio": {
+    "src": "audio/x/a82eeabb2c43.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b5c3c0e8f9a8.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-cosa.wav"
+  }
+ },
+ {
+  "id": "es-siempre",
+  "order": 89,
+  "word": "siempre",
+  "gloss": "always",
+  "pos": "adverb",
+  "freqRank": 125,
+  "example": {
+   "text": "Siempre llego tarde.",
+   "translation": "I'm always late.",
+   "audio": {
+    "src": "audio/x/9c9b5447a479.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2dc5346c9632.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-siempre.wav"
+  }
+ },
+ {
+  "id": "es-hasta",
+  "order": 90,
+  "word": "hasta",
+  "gloss": "until; even",
+  "pos": "preposition",
+  "freqRank": 126,
+  "example": {
+   "text": "Hasta mañana.",
+   "translation": "See you tomorrow.",
+   "audio": {
+    "src": "audio/x/d31b52764985.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a3b44815ba00.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-hasta.wav"
+  }
+ },
+ {
+  "id": "es-ahí",
+  "order": 91,
+  "word": "ahí",
+  "gloss": "there",
+  "pos": "adverb",
+  "freqRank": 127,
+  "example": {
+   "text": "Ahí está el autobús.",
+   "translation": "There's the bus.",
+   "audio": {
+    "src": "audio/x/870bae8c5d5f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/91e940d7b45a.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-ah%C3%AD.wav"
+  }
+ },
+ {
+  "id": "es-año",
+  "order": 92,
+  "word": "año",
+  "gloss": "year",
+  "pos": "noun",
+  "freqRank": 331,
+  "example": {
+   "text": "Tengo treinta años.",
+   "translation": "I'm thirty years old.",
+   "audio": {
+    "src": "audio/x/6432a62fd307.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/89a52bdd8784.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-a%C3%B1o.wav"
+  }
+ },
+ {
+  "id": "es-antes",
+  "order": 93,
+  "word": "antes",
+  "gloss": "before",
+  "pos": "adverb",
+  "freqRank": 130,
+  "example": {
+   "text": "Antes vivía en Sídney.",
+   "translation": "I used to live in Sydney.",
+   "audio": {
+    "src": "audio/x/dc0edc60d5c0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/98ace39cbff1.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-antes.wav"
+  }
+ },
+ {
+  "id": "es-ni",
+  "order": 94,
+  "word": "ni",
+  "gloss": "nor, not even",
+  "pos": "conjunction",
+  "freqRank": 132,
+  "example": {
+   "text": "No tengo ni idea.",
+   "translation": "I have no idea.",
+   "audio": {
+    "src": "audio/x/e24a86f0f8a1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ed88a163c5ec.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ni.wav"
+  }
+ },
+ {
+  "id": "es-poco",
+  "order": 95,
+  "word": "poco",
+  "gloss": "little, a bit",
+  "pos": "adverb",
+  "freqRank": 133,
+  "example": {
+   "text": "Hablo un poco de español.",
+   "translation": "I speak a little Spanish.",
+   "audio": {
+    "src": "audio/x/4b8bead04dc7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/48c1bd7f3871.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-poco.wav"
+  }
+ },
+ {
+  "id": "es-día",
+  "order": 96,
+  "word": "día",
+  "gloss": "day",
+  "pos": "noun",
+  "freqRank": 134,
+  "example": {
+   "text": "Buenos días.",
+   "translation": "Good morning.",
+   "audio": {
+    "src": "audio/x/8af9b7e41150.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a71f53d2f9c1.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-d%C3%ADa.wav"
+  }
+ },
+ {
+  "id": "es-uno",
+  "order": 97,
+  "word": "uno",
+  "gloss": "one",
+  "pos": "number",
+  "freqRank": 135,
+  "example": {
+   "text": "Solo uno, por favor.",
+   "translation": "Just one, please.",
+   "audio": {
+    "src": "audio/x/8d3177b9804a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7f1a0aaaeea8.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-uno.wav"
+  }
+ },
+ {
+  "id": "es-noche",
+  "order": 98,
+  "word": "noche",
+  "gloss": "night",
+  "pos": "noun",
+  "freqRank": 136,
+  "example": {
+   "text": "Buenas noches.",
+   "translation": "Good night.",
+   "audio": {
+    "src": "audio/x/8f7c2b3195aa.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/cf3fdff976a1.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-noche.wav"
+  }
+ },
+ {
+  "id": "es-otro",
+  "order": 99,
+  "word": "otro",
+  "gloss": "other, another",
+  "pos": "adjective",
+  "freqRank": 171,
+  "example": {
+   "text": "Quiero otro café.",
+   "translation": "I want another coffee.",
+   "audio": {
+    "src": "audio/x/8c5164ce7db3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/4aa2ef566b4c.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-otro.wav"
+  }
+ },
+ {
+  "id": "es-acuerdo",
+  "order": 100,
+  "word": "acuerdo",
+  "gloss": "agreement (de acuerdo = OK)",
+  "pos": "noun",
+  "freqRank": 141,
+  "example": {
+   "text": "De acuerdo.",
+   "translation": "Agreed. / OK.",
+   "audio": {
+    "src": "audio/x/505b4f90e3ae.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/36ec46b9c02e.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-acuerdo.wav"
+  }
+ },
+ {
+  "id": "es-trabajo",
+  "order": 101,
+  "word": "trabajo",
+  "gloss": "work, job",
+  "pos": "noun",
+  "freqRank": 142,
+  "example": {
+   "text": "Voy al trabajo.",
+   "translation": "I'm going to work.",
+   "audio": {
+    "src": "audio/x/3cbea97cb9ab.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/51aaf756237e.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-trabajo.wav"
+  }
+ },
+ {
+  "id": "es-nosotros",
+  "order": 102,
+  "word": "nosotros",
+  "gloss": "we",
+  "pos": "pronoun",
+  "freqRank": 143,
+  "example": {
+   "text": "Nosotros somos amigos.",
+   "translation": "We are friends.",
+   "audio": {
+    "src": "audio/x/742e1339dbd4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/730dc92c4116.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-nosotros.wav"
+  }
+ },
+ {
+  "id": "es-parecer",
+  "order": 103,
+  "word": "parecer",
+  "gloss": "to seem",
+  "pos": "verb",
+  "freqRank": 1211,
+  "example": {
+   "text": "Parece fácil.",
+   "translation": "It seems easy.",
+   "audio": {
+    "src": "audio/x/6c3cfc8ca1fd.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/1d5074f2d8be.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-parecer.wav"
+  }
+ },
+ {
+  "id": "es-gente",
+  "order": 104,
+  "word": "gente",
+  "gloss": "people",
+  "pos": "noun",
+  "freqRank": 145,
+  "example": {
+   "text": "Hay mucha gente aquí.",
+   "translation": "There are a lot of people here.",
+   "audio": {
+    "src": "audio/x/23415f59bbe1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/14293da31755.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-gente.wav"
+  }
+ },
+ {
+  "id": "es-padre",
+  "order": 105,
+  "word": "padre",
+  "gloss": "father",
+  "pos": "noun",
+  "freqRank": 147,
+  "example": {
+   "text": "Mi padre trabaja mucho.",
+   "translation": "My father works a lot.",
+   "audio": {
+    "src": "audio/x/fbc9344d8499.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ee2ad98bcc6d.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-padre.wav"
+  }
+ },
+ {
+  "id": "es-mirar",
+  "order": 106,
+  "word": "mirar",
+  "gloss": "to look (at)",
+  "pos": "verb",
+  "freqRank": 1065,
+  "example": {
+   "text": "¡Mira!",
+   "translation": "Look!",
+   "audio": {
+    "src": "audio/x/bb32b0a2c4b0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e26838630513.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-mirar.wav"
+  }
+ },
+ {
+  "id": "es-mismo",
+  "order": 107,
+  "word": "mismo",
+  "gloss": "same; self",
+  "pos": "adjective",
+  "freqRank": 149,
+  "example": {
+   "text": "Tenemos el mismo coche.",
+   "translation": "We have the same car.",
+   "audio": {
+    "src": "audio/x/357f69eed7ba.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/13e50be2e941.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mismo.wav"
+  }
+ },
+ {
+  "id": "es-nadie",
+  "order": 108,
+  "word": "nadie",
+  "gloss": "nobody",
+  "pos": "pronoun",
+  "freqRank": 151,
+  "example": {
+   "text": "No hay nadie.",
+   "translation": "There's nobody here.",
+   "audio": {
+    "src": "audio/x/e14ce21c26b1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/95abc246e11a.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-nadie.wav"
+  }
+ },
+ {
+  "id": "es-hablar",
+  "order": 109,
+  "word": "hablar",
+  "gloss": "to speak, to talk",
+  "pos": "verb",
+  "freqRank": 154,
+  "example": {
+   "text": "¿Hablas español?",
+   "translation": "Do you speak Spanish?",
+   "audio": {
+    "src": "audio/x/ff3ea1a59759.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/838e112ee4d4.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-hablar.wav"
+  }
+ },
+ {
+  "id": "es-ellos",
+  "order": 110,
+  "word": "ellos",
+  "gloss": "they",
+  "pos": "pronoun",
+  "freqRank": 156,
+  "example": {
+   "text": "Ellos viven en México.",
+   "translation": "They live in Mexico.",
+   "audio": {
+    "src": "audio/x/992b9640eb66.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/be37bcf0f117.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ellos.wav"
+  }
+ },
+ {
+  "id": "es-pasar",
+  "order": 111,
+  "word": "pasar",
+  "gloss": "to happen, to pass, to spend (time)",
+  "pos": "verb",
+  "freqRank": 323,
+  "example": {
+   "text": "¿Qué pasa?",
+   "translation": "What's happening?",
+   "audio": {
+    "src": "audio/x/1846fd889900.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7690c30ea43f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-pasar.wav"
+  }
+ },
+ {
+  "id": "es-fuera",
+  "order": 112,
+  "word": "fuera",
+  "gloss": "outside",
+  "pos": "adverb",
+  "freqRank": 160,
+  "example": {
+   "text": "Está fuera.",
+   "translation": "He's outside.",
+   "audio": {
+    "src": "audio/x/dab1c15cecd1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5e85db3de0c2.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-fuera.wav"
+  }
+ },
+ {
+  "id": "es-después",
+  "order": 113,
+  "word": "después",
+  "gloss": "after, later",
+  "pos": "adverb",
+  "freqRank": 161,
+  "example": {
+   "text": "Te llamo después.",
+   "translation": "I'll call you later.",
+   "audio": {
+    "src": "audio/x/fb8a3cbcd2e7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0b057aa552ed.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-despu%C3%A9s.wav"
+  }
+ },
+ {
+  "id": "es-desde",
+  "order": 114,
+  "word": "desde",
+  "gloss": "since, from",
+  "pos": "preposition",
+  "freqRank": 163,
+  "example": {
+   "text": "Vivo aquí desde 2020.",
+   "translation": "I've lived here since 2020.",
+   "audio": {
+    "src": "audio/x/3f49d1dc9cc7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/f59f5cbec9d6.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-desde.wav"
+  }
+ },
+ {
+  "id": "es-dinero",
+  "order": 115,
+  "word": "dinero",
+  "gloss": "money",
+  "pos": "noun",
+  "freqRank": 164,
+  "example": {
+   "text": "No tengo dinero.",
+   "translation": "I don't have money.",
+   "audio": {
+    "src": "audio/x/d0fcdfa42b4c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/fc08b109fb0b.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-dinero.wav"
+  }
+ },
+ {
+  "id": "es-mundo",
+  "order": 116,
+  "word": "mundo",
+  "gloss": "world",
+  "pos": "noun",
+  "freqRank": 165,
+  "example": {
+   "text": "Quiero viajar por el mundo.",
+   "translation": "I want to travel the world.",
+   "audio": {
+    "src": "audio/x/f9b4f9f4ba56.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ffbf98e9128e.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mundo.wav"
+  }
+ },
+ {
+  "id": "es-claro",
+  "order": 117,
+  "word": "claro",
+  "gloss": "of course; clear",
+  "pos": "adverb",
+  "freqRank": 166,
+  "example": {
+   "text": "¡Claro que sí!",
+   "translation": "Of course!",
+   "audio": {
+    "src": "audio/x/3fbeedd264f1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/adb41764c528.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-claro.wav"
+  }
+ },
+ {
+  "id": "es-momento",
+  "order": 118,
+  "word": "momento",
+  "gloss": "moment",
+  "pos": "noun",
+  "freqRank": 167,
+  "example": {
+   "text": "Un momento, por favor.",
+   "translation": "One moment, please.",
+   "audio": {
+    "src": "audio/x/e6126c9c5a45.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/baa6ca491dff.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-momento.wav"
+  }
+ },
+ {
+  "id": "es-mañana",
+  "order": 119,
+  "word": "mañana",
+  "gloss": "tomorrow; morning",
+  "pos": "noun",
+  "freqRank": 173,
+  "example": {
+   "text": "Nos vemos mañana.",
+   "translation": "See you tomorrow.",
+   "audio": {
+    "src": "audio/x/2dc5b50bff67.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/69bba599f4c8.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-ma%C3%B1ana.wav"
+  }
+ },
+ {
+  "id": "es-madre",
+  "order": 120,
+  "word": "madre",
+  "gloss": "mother",
+  "pos": "noun",
+  "freqRank": 175,
+  "example": {
+   "text": "Mi madre cocina muy bien.",
+   "translation": "My mother cooks very well.",
+   "audio": {
+    "src": "audio/x/868c2f672b3a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/caf8e7408df9.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-madre.wav"
+  }
+ },
+ {
+  "id": "es-lugar",
+  "order": 121,
+  "word": "lugar",
+  "gloss": "place",
+  "pos": "noun",
+  "freqRank": 177,
+  "example": {
+   "text": "Es un lugar bonito.",
+   "translation": "It's a beautiful place.",
+   "audio": {
+    "src": "audio/x/2558dd7b7f03.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a53596a77a62.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-lugar.wav"
+  }
+ },
+ {
+  "id": "es-donde",
+  "order": 122,
+  "word": "donde",
+  "gloss": "where (relative)",
+  "pos": "adverb",
+  "freqRank": 179,
+  "example": {
+   "text": "Esta es la casa donde vivo.",
+   "translation": "This is the house where I live.",
+   "audio": {
+    "src": "audio/x/43d1e4426b8d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/bbb6baff47a4.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-donde.wav"
+  }
+ },
+ {
+  "id": "es-seguro",
+  "order": 123,
+  "word": "seguro",
+  "gloss": "sure, safe",
+  "pos": "adjective",
+  "freqRank": 180,
+  "example": {
+   "text": "¿Estás seguro?",
+   "translation": "Are you sure?",
+   "audio": {
+    "src": "audio/x/c7bb68f5f63a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ab91d05d1042.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-seguro.wav"
+  }
+ },
+ {
+  "id": "es-esperar",
+  "order": 124,
+  "word": "esperar",
+  "gloss": "to wait, to hope",
+  "pos": "verb",
+  "freqRank": 522,
+  "example": {
+   "text": "Espera un momento.",
+   "translation": "Wait a moment.",
+   "audio": {
+    "src": "audio/x/a491d5819025.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/da12be96b046.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-nuevo",
+  "order": 125,
+  "word": "nuevo",
+  "gloss": "new",
+  "pos": "adjective",
+  "freqRank": 185,
+  "example": {
+   "text": "Tengo un teléfono nuevo.",
+   "translation": "I have a new phone.",
+   "audio": {
+    "src": "audio/x/a675ebbea7e5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a97043f5bac7.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-nuevo.wav"
+  }
+ },
+ {
+  "id": "es-hijo",
+  "order": 126,
+  "word": "hijo",
+  "gloss": "son, child",
+  "pos": "noun",
+  "freqRank": 188,
+  "example": {
+   "text": "Mi hijo tiene cinco años.",
+   "translation": "My son is five years old.",
+   "audio": {
+    "src": "audio/x/91e2b83c541f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0fb928968dc7.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hijo.wav"
+  }
+ },
+ {
+  "id": "es-allí",
+  "order": 127,
+  "word": "allí",
+  "gloss": "there (over there)",
+  "pos": "adverb",
+  "freqRank": 189,
+  "example": {
+   "text": "Allí está mi casa.",
+   "translation": "My house is over there.",
+   "audio": {
+    "src": "audio/x/c6392f4a4209.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b5b9b461ffbf.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-all%C3%AD.wav"
+  }
+ },
+ {
+  "id": "es-menos",
+  "order": 128,
+  "word": "menos",
+  "gloss": "less, fewer",
+  "pos": "adverb",
+  "freqRank": 190,
+  "example": {
+   "text": "Quiero menos azúcar.",
+   "translation": "I want less sugar.",
+   "audio": {
+    "src": "audio/x/91c865bff9a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b43ac3cf5f38.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-menos.wav"
+  }
+ },
+ {
+  "id": "es-amigo",
+  "order": 129,
+  "word": "amigo",
+  "gloss": "friend",
+  "pos": "noun",
+  "freqRank": 192,
+  "example": {
+   "text": "Él es mi mejor amigo.",
+   "translation": "He's my best friend.",
+   "audio": {
+    "src": "audio/x/7191eb001594.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/636173499e11.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-amigo.wav"
+  }
+ },
+ {
+  "id": "es-gran",
+  "order": 130,
+  "word": "gran",
+  "gloss": "great, big",
+  "pos": "adjective",
+  "freqRank": 193,
+  "example": {
+   "text": "Es una gran idea.",
+   "translation": "It's a great idea.",
+   "audio": {
+    "src": "audio/x/b5da541122e5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/03209d3067f2.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-gran.wav"
+  }
+ },
+ {
+  "id": "es-nuestro",
+  "order": 131,
+  "word": "nuestro",
+  "gloss": "our",
+  "pos": "determiner",
+  "freqRank": 194,
+  "example": {
+   "text": "Nuestro perro es pequeño.",
+   "translation": "Our dog is small.",
+   "audio": {
+    "src": "audio/x/aff3604ea1d8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/23c22c1a3a18.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-nuestro.wav"
+  }
+ },
+ {
+  "id": "es-mujer",
+  "order": 132,
+  "word": "mujer",
+  "gloss": "woman; wife",
+  "pos": "noun",
+  "freqRank": 195,
+  "example": {
+   "text": "Esa mujer es mi profesora.",
+   "translation": "That woman is my teacher.",
+   "audio": {
+    "src": "audio/x/c1987f3d7305.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/fee3801ee59c.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mujer.wav"
+  }
+ },
+ {
+  "id": "es-mamá",
+  "order": 133,
+  "word": "mamá",
+  "gloss": "mum",
+  "pos": "noun",
+  "freqRank": 196,
+  "example": {
+   "text": "Te quiero, mamá.",
+   "translation": "I love you, Mum.",
+   "audio": {
+    "src": "audio/x/12ccfffd71f0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d9bf027445f6.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-mam%C3%A1.wav"
+  }
+ },
+ {
+  "id": "es-luego",
+  "order": 134,
+  "word": "luego",
+  "gloss": "later, then",
+  "pos": "adverb",
+  "freqRank": 197,
+  "example": {
+   "text": "Hasta luego.",
+   "translation": "See you later.",
+   "audio": {
+    "src": "audio/x/180436e9b7b2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/dc076b0079bc.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-luego.wav"
+  }
+ },
+ {
+  "id": "es-papá",
+  "order": 135,
+  "word": "papá",
+  "gloss": "dad",
+  "pos": "noun",
+  "freqRank": 198,
+  "example": {
+   "text": "Mi papá es alto.",
+   "translation": "My dad is tall.",
+   "audio": {
+    "src": "audio/x/759d791fdc19.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/94a4f016b06e.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pap%C3%A1.wav"
+  }
+ },
+ {
+  "id": "es-hoy",
+  "order": 136,
+  "word": "hoy",
+  "gloss": "today",
+  "pos": "adverb",
+  "freqRank": 201,
+  "example": {
+   "text": "Hoy hace calor.",
+   "translation": "It's hot today.",
+   "audio": {
+    "src": "audio/x/52099cf47e8e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/9e8ee28f8295.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-hoy.wav"
+  }
+ },
+ {
+  "id": "es-tres",
+  "order": 137,
+  "word": "tres",
+  "gloss": "three",
+  "pos": "number",
+  "freqRank": 202,
+  "example": {
+   "text": "Son las tres.",
+   "translation": "It's three o'clock.",
+   "audio": {
+    "src": "audio/x/a3ca027b3c0a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/9f1b8ac7d5e4.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tres.wav"
+  }
+ },
+ {
+  "id": "es-necesitar",
+  "order": 138,
+  "word": "necesitar",
+  "gloss": "to need",
+  "pos": "verb",
+  "freqRank": 1692,
+  "example": {
+   "text": "Necesito ayuda.",
+   "translation": "I need help.",
+   "audio": {
+    "src": "audio/x/2e34698ca9fc.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5d43536208ea.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-necesitar.wav"
+  }
+ },
+ {
+  "id": "es-oír",
+  "order": 139,
+  "word": "oír",
+  "gloss": "to hear; oye = hey/listen",
+  "pos": "verb",
+  "freqRank": 1079,
+  "example": {
+   "text": "¿Me oyes?",
+   "translation": "Can you hear me?",
+   "audio": {
+    "src": "audio/x/653f91ffa3cf.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ed323927b3ac.mp3",
+   "kind": "native",
+   "credit": "ll-rodelar-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodelar-o%C3%ADr.wav"
+  }
+ },
+ {
+  "id": "es-gustar",
+  "order": 140,
+  "word": "gustar",
+  "gloss": "to please (me gusta = I like)",
+  "pos": "verb",
+  "freqRank": 4220,
+  "example": {
+   "text": "Me gusta la música.",
+   "translation": "I like music.",
+   "audio": {
+    "src": "audio/x/84bb8e378b54.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/983f1109d24c.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-gustar.wav"
+  }
+ },
+ {
+  "id": "es-parte",
+  "order": 141,
+  "word": "parte",
+  "gloss": "part",
+  "pos": "noun",
+  "freqRank": 211,
+  "example": {
+   "text": "Es parte del plan.",
+   "translation": "It's part of the plan.",
+   "audio": {
+    "src": "audio/x/5f2d1fe51bd0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/bae373192217.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-parte.wav"
+  }
+ },
+ {
+  "id": "es-nombre",
+  "order": 142,
+  "word": "nombre",
+  "gloss": "name",
+  "pos": "noun",
+  "freqRank": 216,
+  "example": {
+   "text": "Mi nombre es Faysal.",
+   "translation": "My name is Faysal.",
+   "audio": {
+    "src": "audio/x/e505e203adb2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/de2995348792.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-nombre.wav"
+  }
+ },
+ {
+  "id": "es-mal",
+  "order": 143,
+  "word": "mal",
+  "gloss": "badly, bad",
+  "pos": "adverb",
+  "freqRank": 219,
+  "example": {
+   "text": "Me siento mal.",
+   "translation": "I feel bad.",
+   "audio": {
+    "src": "audio/x/d5cec2036a92.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/81e41f2a8644.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-mal.wav"
+  }
+ },
+ {
+  "id": "es-deber",
+  "order": 144,
+  "word": "deber",
+  "gloss": "must, should; to owe",
+  "pos": "verb",
+  "freqRank": 1969,
+  "example": {
+   "text": "Debes descansar.",
+   "translation": "You should rest.",
+   "audio": {
+    "src": "audio/x/125bbb3f4ac6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b237475d69b0.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-deber.wav"
+  }
+ },
+ {
+  "id": "es-realmente",
+  "order": 145,
+  "word": "realmente",
+  "gloss": "really",
+  "pos": "adverb",
+  "freqRank": 221,
+  "example": {
+   "text": "Es realmente bueno.",
+   "translation": "It's really good.",
+   "audio": {
+    "src": "audio/x/59a909f795ff.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/75facae54a10.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-aún",
+  "order": 146,
+  "word": "aún",
+  "gloss": "still, yet",
+  "pos": "adverb",
+  "freqRank": 223,
+  "example": {
+   "text": "Aún no he comido.",
+   "translation": "I still haven't eaten.",
+   "audio": {
+    "src": "audio/x/5e20fbab4069.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/03808e3356c5.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-a%C3%BAn.wav"
+  }
+ },
+ {
+  "id": "es-cada",
+  "order": 147,
+  "word": "cada",
+  "gloss": "each, every",
+  "pos": "determiner",
+  "freqRank": 227,
+  "example": {
+   "text": "Estudio cada día.",
+   "translation": "I study every day.",
+   "audio": {
+    "src": "audio/x/41450c008b3a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/8d989b04af09.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cada.wav"
+  }
+ },
+ {
+  "id": "es-importar",
+  "order": 148,
+  "word": "importar",
+  "gloss": "to matter",
+  "pos": "verb",
+  "freqRank": 3519,
+  "example": {
+   "text": "No importa.",
+   "translation": "It doesn't matter.",
+   "audio": {
+    "src": "audio/x/bac05baee641.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/6ec4fcde909d.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-importar.wav"
+  }
+ },
+ {
+  "id": "es-conmigo",
+  "order": 149,
+  "word": "conmigo",
+  "gloss": "with me",
+  "pos": "pronoun",
+  "freqRank": 215,
+  "example": {
+   "text": "¿Vienes conmigo?",
+   "translation": "Are you coming with me?",
+   "audio": {
+    "src": "audio/x/d06d39c05cb1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0d6a630aaba9.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-conmigo.wav"
+  }
+ },
+ {
+  "id": "es-contigo",
+  "order": 150,
+  "word": "contigo",
+  "gloss": "with you",
+  "pos": "pronoun",
+  "freqRank": 230,
+  "example": {
+   "text": "Voy contigo.",
+   "translation": "I'll go with you.",
+   "audio": {
+    "src": "audio/x/dce4c3b90fa6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/f3bfe72fab96.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-contigo.wav"
+  }
+ },
+ {
+  "id": "es-razón",
+  "order": 151,
+  "word": "razón",
+  "gloss": "reason (tener razón = be right)",
+  "pos": "noun",
+  "freqRank": 233,
+  "example": {
+   "text": "Tienes razón.",
+   "translation": "You're right.",
+   "audio": {
+    "src": "audio/x/6e702fc28b0c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d807620e4581.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-raz%C3%B3n.wav"
+  }
+ },
+ {
+  "id": "es-tanto",
+  "order": 152,
+  "word": "tanto",
+  "gloss": "so much",
+  "pos": "adverb",
+  "freqRank": 235,
+  "example": {
+   "text": "Gracias por tanto.",
+   "translation": "Thanks for so much.",
+   "audio": {
+    "src": "audio/x/a8958d3f8eff.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/25b0b6a88945.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-tanto.wav"
+  }
+ },
+ {
+  "id": "es-idea",
+  "order": 153,
+  "word": "idea",
+  "gloss": "idea",
+  "pos": "noun",
+  "freqRank": 241,
+  "example": {
+   "text": "¡Buena idea!",
+   "translation": "Good idea!",
+   "audio": {
+    "src": "audio/x/73f36ce01e98.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ad624e63f4b2.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-idea.wav"
+  }
+ },
+ {
+  "id": "es-tarde",
+  "order": 154,
+  "word": "tarde",
+  "gloss": "late; afternoon",
+  "pos": "adverb",
+  "freqRank": 243,
+  "example": {
+   "text": "Es tarde.",
+   "translation": "It's late.",
+   "audio": {
+    "src": "audio/x/d31072bd415a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/582613ab7502.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-tarde.wav"
+  }
+ },
+ {
+  "id": "es-problema",
+  "order": 155,
+  "word": "problema",
+  "gloss": "problem",
+  "pos": "noun",
+  "freqRank": 244,
+  "example": {
+   "text": "No hay problema.",
+   "translation": "No problem.",
+   "audio": {
+    "src": "audio/x/acd67d747065.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/f5000ea23bc4.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-problema.wav"
+  }
+ },
+ {
+  "id": "es-hora",
+  "order": 156,
+  "word": "hora",
+  "gloss": "hour; time",
+  "pos": "noun",
+  "freqRank": 245,
+  "example": {
+   "text": "¿Qué hora es?",
+   "translation": "What time is it?",
+   "audio": {
+    "src": "audio/x/df4ffaaba831.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/284387d63aa4.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hora.wav"
+  }
+ },
+ {
+  "id": "es-cierto",
+  "order": 157,
+  "word": "cierto",
+  "gloss": "true, certain",
+  "pos": "adjective",
+  "freqRank": 246,
+  "example": {
+   "text": "Es cierto.",
+   "translation": "It's true.",
+   "audio": {
+    "src": "audio/x/a1b4683bef6c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/153f34dc484c.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cierto.wav"
+  }
+ },
+ {
+  "id": "es-demasiado",
+  "order": 158,
+  "word": "demasiado",
+  "gloss": "too (much)",
+  "pos": "adverb",
+  "freqRank": 249,
+  "example": {
+   "text": "Es demasiado caro.",
+   "translation": "It's too expensive.",
+   "audio": {
+    "src": "audio/x/ca9ba6af8e6e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/9e4db2bfcf37.mp3",
+   "kind": "native",
+   "credit": "ll-glyphenjoyer-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-GlyphEnjoyer-demasiado.wav"
+  }
+ },
+ {
+  "id": "es-amor",
+  "order": 159,
+  "word": "amor",
+  "gloss": "love",
+  "pos": "noun",
+  "freqRank": 250,
+  "example": {
+   "text": "El amor es importante.",
+   "translation": "Love is important.",
+   "audio": {
+    "src": "audio/x/651f2a6a3689.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/db7fb20a8b7c.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-entre",
+  "order": 160,
+  "word": "entre",
+  "gloss": "between, among",
+  "pos": "preposition",
+  "freqRank": 251,
+  "example": {
+   "text": "Está entre el banco y el café.",
+   "translation": "It's between the bank and the café.",
+   "audio": {
+    "src": "audio/x/b7196c5159d7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/acb65ed63323.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-entre.wav"
+  }
+ },
+ {
+  "id": "es-familia",
+  "order": 161,
+  "word": "familia",
+  "gloss": "family",
+  "pos": "noun",
+  "freqRank": 254,
+  "example": {
+   "text": "Mi familia es grande.",
+   "translation": "My family is big.",
+   "audio": {
+    "src": "audio/x/1f0a1b5ad0a0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/1553e6a13277.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-familia.wav"
+  }
+ },
+ {
+  "id": "es-ustedes",
+  "order": 162,
+  "word": "ustedes",
+  "gloss": "you (plural)",
+  "pos": "pronoun",
+  "freqRank": 258,
+  "example": {
+   "text": "¿Ustedes son de aquí?",
+   "translation": "Are you all from here?",
+   "audio": {
+    "src": "audio/x/129db0cc28b2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b098a22729b8.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-ustedes.wav"
+  }
+ },
+ {
+  "id": "es-chica",
+  "order": 163,
+  "word": "chica",
+  "gloss": "girl",
+  "pos": "noun",
+  "freqRank": 259,
+  "example": {
+   "text": "La chica lee un libro.",
+   "translation": "The girl is reading a book.",
+   "audio": {
+    "src": "audio/x/cf43d117ac95.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ebfe73d890ee.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-chica.wav"
+  }
+ },
+ {
+  "id": "es-chico",
+  "order": 164,
+  "word": "chico",
+  "gloss": "boy, guy",
+  "pos": "noun",
+  "freqRank": 293,
+  "example": {
+   "text": "El chico juega al fútbol.",
+   "translation": "The boy plays soccer.",
+   "audio": {
+    "src": "audio/x/09b9ed141ecd.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/199c7f2f3867.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-chico.wav"
+  }
+ },
+ {
+  "id": "es-cuenta",
+  "order": 165,
+  "word": "cuenta",
+  "gloss": "bill, account",
+  "pos": "noun",
+  "freqRank": 262,
+  "example": {
+   "text": "La cuenta, por favor.",
+   "translation": "The bill, please.",
+   "audio": {
+    "src": "audio/x/2e53b8396c10.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/74555bb72e64.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cuenta.wav"
+  }
+ },
+ {
+  "id": "es-salir",
+  "order": 166,
+  "word": "salir",
+  "gloss": "to go out, to leave",
+  "pos": "verb",
+  "freqRank": 265,
+  "example": {
+   "text": "Salgo a las cinco.",
+   "translation": "I leave at five.",
+   "audio": {
+    "src": "audio/x/d737d6c64c30.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e6d16e35fbff.mp3",
+   "kind": "native",
+   "credit": "ll-glyphenjoyer-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-GlyphEnjoyer-salir.wav"
+  }
+ },
+ {
+  "id": "es-todavía",
+  "order": 167,
+  "word": "todavía",
+  "gloss": "still, yet",
+  "pos": "adverb",
+  "freqRank": 264,
+  "example": {
+   "text": "Todavía estoy aquí.",
+   "translation": "I'm still here.",
+   "audio": {
+    "src": "audio/x/a1096af87f7a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/cea2eefa481a.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-todav%C3%ADa.wav"
+  }
+ },
+ {
+  "id": "es-hermano",
+  "order": 168,
+  "word": "hermano",
+  "gloss": "brother",
+  "pos": "noun",
+  "freqRank": 271,
+  "example": {
+   "text": "Mi hermano vive en Perth.",
+   "translation": "My brother lives in Perth.",
+   "audio": {
+    "src": "audio/x/285a68249769.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0f9a77d0fb1c.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hermano.wav"
+  }
+ },
+ {
+  "id": "es-pensar",
+  "order": 169,
+  "word": "pensar",
+  "gloss": "to think",
+  "pos": "verb",
+  "freqRank": 423,
+  "example": {
+   "text": "Pienso en ti.",
+   "translation": "I think about you.",
+   "audio": {
+    "src": "audio/x/5750beeffb8c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/3686a49752ed.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-pensar.wav"
+  }
+ },
+ {
+  "id": "es-cabeza",
+  "order": 170,
+  "word": "cabeza",
+  "gloss": "head",
+  "pos": "noun",
+  "freqRank": 274,
+  "example": {
+   "text": "Me duele la cabeza.",
+   "translation": "I have a headache.",
+   "audio": {
+    "src": "audio/x/c0d0403975d6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/4ff5df8531f7.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-cabeza.wav"
+  }
+ },
+ {
+  "id": "es-cariño",
+  "order": 171,
+  "word": "cariño",
+  "gloss": "darling, affection",
+  "pos": "noun",
+  "freqRank": 276,
+  "example": {
+   "text": "Hola, cariño.",
+   "translation": "Hi, darling.",
+   "audio": {
+    "src": "audio/x/7142d167a128.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5fb7e232244b.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-buenas",
+  "order": 172,
+  "word": "buenas",
+  "gloss": "good (buenas tardes = good afternoon)",
+  "pos": "adjective",
+  "freqRank": 280,
+  "example": {
+   "text": "Buenas tardes.",
+   "translation": "Good afternoon.",
+   "audio": {
+    "src": "audio/x/63ce200672b5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a8a548066ae3.mp3",
+   "kind": "native",
+   "credit": "ll-emanuelps27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-buenas.wav"
+  }
+ },
+ {
+  "id": "es-cualquier",
+  "order": 173,
+  "word": "cualquier",
+  "gloss": "any",
+  "pos": "determiner",
+  "freqRank": 282,
+  "example": {
+   "text": "Llámame a cualquier hora.",
+   "translation": "Call me any time.",
+   "audio": {
+    "src": "audio/x/ce4d61a3c332.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/42f96a707d3c.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cualquier.wav"
+  }
+ },
+ {
+  "id": "es-forma",
+  "order": 174,
+  "word": "forma",
+  "gloss": "form, way",
+  "pos": "noun",
+  "freqRank": 283,
+  "example": {
+   "text": "Es una forma fácil.",
+   "translation": "It's an easy way.",
+   "audio": {
+    "src": "audio/x/d8b75baefae5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/65907811132a.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-forma.wav"
+  }
+ },
+ {
+  "id": "es-mientras",
+  "order": 175,
+  "word": "mientras",
+  "gloss": "while",
+  "pos": "conjunction",
+  "freqRank": 284,
+  "example": {
+   "text": "Escucho música mientras cocino.",
+   "translation": "I listen to music while I cook.",
+   "audio": {
+    "src": "audio/x/d134e7ff903b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/329df5830619.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mientras.wav"
+  }
+ },
+ {
+  "id": "es-lado",
+  "order": 176,
+  "word": "lado",
+  "gloss": "side",
+  "pos": "noun",
+  "freqRank": 285,
+  "example": {
+   "text": "Está al lado del banco.",
+   "translation": "It's next to the bank.",
+   "audio": {
+    "src": "audio/x/de7f562e3f2c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/fa846a5fe1bc.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-lado.wav"
+  }
+ },
+ {
+  "id": "es-caso",
+  "order": 177,
+  "word": "caso",
+  "gloss": "case",
+  "pos": "noun",
+  "freqRank": 288,
+  "example": {
+   "text": "En ese caso, vamos.",
+   "translation": "In that case, let's go.",
+   "audio": {
+    "src": "audio/x/c6f95bc05016.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d8464294b116.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-caso.wav"
+  }
+ },
+ {
+  "id": "es-primero",
+  "order": 178,
+  "word": "primero",
+  "gloss": "first",
+  "pos": "adjective",
+  "freqRank": 324,
+  "example": {
+   "text": "Es mi primer día.",
+   "translation": "It's my first day.",
+   "audio": {
+    "src": "audio/x/f6c44e63cb09.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5489dcbf94a3.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-primero.wav"
+  }
+ },
+ {
+  "id": "es-genial",
+  "order": 179,
+  "word": "genial",
+  "gloss": "great, awesome",
+  "pos": "adjective",
+  "freqRank": 292,
+  "example": {
+   "text": "¡Qué genial!",
+   "translation": "How awesome!",
+   "audio": {
+    "src": "audio/x/5e2ef56ec9e7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/65ba3b0fa35c.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-genial.wav"
+  }
+ },
+ {
+  "id": "es-supuesto",
+  "order": 180,
+  "word": "supuesto",
+  "gloss": "supposed (por supuesto = of course)",
+  "pos": "adjective",
+  "freqRank": 294,
+  "example": {
+   "text": "Por supuesto.",
+   "translation": "Of course.",
+   "audio": {
+    "src": "audio/x/7efc67358842.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/20f1d2cfe0bc.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-pues",
+  "order": 181,
+  "word": "pues",
+  "gloss": "well, then",
+  "pos": "conjunction",
+  "freqRank": 296,
+  "example": {
+   "text": "Pues, no sé.",
+   "translation": "Well, I don't know.",
+   "audio": {
+    "src": "audio/x/17d20c9554c8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0af650181f7c.mp3",
+   "kind": "native",
+   "credit": "ll-glyphenjoyer-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-GlyphEnjoyer-pues.wav"
+  }
+ },
+ {
+  "id": "es-adiós",
+  "order": 182,
+  "word": "adiós",
+  "gloss": "goodbye",
+  "pos": "interjection",
+  "freqRank": 297,
+  "example": {
+   "text": "Adiós, hasta luego.",
+   "translation": "Goodbye, see you later.",
+   "audio": {
+    "src": "audio/x/9659c6a405bf.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ca4675edf683.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-persona",
+  "order": 183,
+  "word": "persona",
+  "gloss": "person",
+  "pos": "noun",
+  "freqRank": 310,
+  "example": {
+   "text": "Es una buena persona.",
+   "translation": "She's a good person.",
+   "audio": {
+    "src": "audio/x/684d84b2c525.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/48516964eb65.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-persona.wav"
+  }
+ },
+ {
+  "id": "es-señora",
+  "order": 184,
+  "word": "señora",
+  "gloss": "madam, Mrs, lady",
+  "pos": "noun",
+  "freqRank": 300,
+  "example": {
+   "text": "Gracias, señora.",
+   "translation": "Thank you, madam.",
+   "audio": {
+    "src": "audio/x/8ea6e7758876.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/33ae798e7384.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-se%C3%B1ora.wav"
+  }
+ },
+ {
+  "id": "es-volver",
+  "order": 185,
+  "word": "volver",
+  "gloss": "to return, to come back",
+  "pos": "verb",
+  "freqRank": 301,
+  "example": {
+   "text": "Vuelvo a las seis.",
+   "translation": "I'm back at six.",
+   "audio": {
+    "src": "audio/x/b68189b9774e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/990c72ad10cb.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-volver.wav"
+  }
+ },
+ {
+  "id": "es-quizá",
+  "order": 186,
+  "word": "quizá",
+  "gloss": "maybe",
+  "pos": "adverb",
+  "freqRank": 303,
+  "example": {
+   "text": "Quizá mañana.",
+   "translation": "Maybe tomorrow.",
+   "audio": {
+    "src": "audio/x/1e2e6d8a3ac2.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/09f91c8ef380.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-quiz%C3%A1.wav"
+  }
+ },
+ {
+  "id": "es-contra",
+  "order": 187,
+  "word": "contra",
+  "gloss": "against",
+  "pos": "preposition",
+  "freqRank": 304,
+  "example": {
+   "text": "Estoy contra la idea.",
+   "translation": "I'm against the idea.",
+   "audio": {
+    "src": "audio/x/d65fdeaa4a43.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/947698862fd0.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-contra.wav"
+  }
+ },
+ {
+  "id": "es-camino",
+  "order": 188,
+  "word": "camino",
+  "gloss": "way, path, road",
+  "pos": "noun",
+  "freqRank": 305,
+  "example": {
+   "text": "Estoy en camino.",
+   "translation": "I'm on my way.",
+   "audio": {
+    "src": "audio/x/ecf3b2ebdefa.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/20055ff39458.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-camino.wav"
+  }
+ },
+ {
+  "id": "es-durante",
+  "order": 189,
+  "word": "durante",
+  "gloss": "during",
+  "pos": "preposition",
+  "freqRank": 306,
+  "example": {
+   "text": "Duermo durante el viaje.",
+   "translation": "I sleep during the trip.",
+   "audio": {
+    "src": "audio/x/8a13b4087ce7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e46792c6a359.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-durante.wav"
+  }
+ },
+ {
+  "id": "es-manera",
+  "order": 190,
+  "word": "manera",
+  "gloss": "way, manner",
+  "pos": "noun",
+  "freqRank": 308,
+  "example": {
+   "text": "De ninguna manera.",
+   "translation": "No way.",
+   "audio": {
+    "src": "audio/x/016da561e261.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/84addaf60801.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-manera.wav"
+  }
+ },
+ {
+  "id": "es-muerto",
+  "order": 191,
+  "word": "muerto",
+  "gloss": "dead",
+  "pos": "adjective",
+  "freqRank": 309,
+  "example": {
+   "text": "La planta está muerta.",
+   "translation": "The plant is dead.",
+   "audio": {
+    "src": "audio/x/97b9b3744469.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5aff94dbc08e.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-muerto.wav"
+  }
+ },
+ {
+  "id": "es-rápido",
+  "order": 192,
+  "word": "rápido",
+  "gloss": "fast, quickly",
+  "pos": "adjective",
+  "freqRank": 311,
+  "example": {
+   "text": "Habla muy rápido.",
+   "translation": "He talks very fast.",
+   "audio": {
+    "src": "audio/x/ea3a359d53a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d16501db11cf.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-r%C3%A1pido.wav"
+  }
+ },
+ {
+  "id": "es-cuál",
+  "order": 193,
+  "word": "cuál",
+  "gloss": "which, what",
+  "pos": "pronoun",
+  "freqRank": 312,
+  "example": {
+   "text": "¿Cuál prefieres?",
+   "translation": "Which one do you prefer?",
+   "audio": {
+    "src": "audio/x/477f83bf4082.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5fb8f6840402.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cu%C3%A1l.wav"
+  }
+ },
+ {
+  "id": "es-ayuda",
+  "order": 194,
+  "word": "ayuda",
+  "gloss": "help",
+  "pos": "noun",
+  "freqRank": 313,
+  "example": {
+   "text": "Gracias por tu ayuda.",
+   "translation": "Thanks for your help.",
+   "audio": {
+    "src": "audio/x/d1505d8f7128.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0ef78fa3965a.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ayuda.wav"
+  }
+ },
+ {
+  "id": "es-historia",
+  "order": 195,
+  "word": "historia",
+  "gloss": "history, story",
+  "pos": "noun",
+  "freqRank": 314,
+  "example": {
+   "text": "Es una historia interesante.",
+   "translation": "It's an interesting story.",
+   "audio": {
+    "src": "audio/x/943877854ef4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/fc34f959c63f.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-historia.wav"
+  }
+ },
+ {
+  "id": "es-suponer",
+  "order": 196,
+  "word": "suponer",
+  "gloss": "to suppose",
+  "pos": "verb",
+  "freqRank": 7765,
+  "example": {
+   "text": "Supongo que sí.",
+   "translation": "I suppose so.",
+   "audio": {
+    "src": "audio/x/c69ec0919b1d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/3bed0239774f.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-suponer.wav"
+  }
+ },
+ {
+  "id": "es-entender",
+  "order": 197,
+  "word": "entender",
+  "gloss": "to understand",
+  "pos": "verb",
+  "freqRank": 1064,
+  "example": {
+   "text": "No entiendo.",
+   "translation": "I don't understand.",
+   "audio": {
+    "src": "audio/x/4fe9a01fe6f6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/98b7467b857f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-entender.wav"
+  }
+ },
+ {
+  "id": "es-dentro",
+  "order": 198,
+  "word": "dentro",
+  "gloss": "inside",
+  "pos": "adverb",
+  "freqRank": 319,
+  "example": {
+   "text": "Está dentro de la caja.",
+   "translation": "It's inside the box.",
+   "audio": {
+    "src": "audio/x/b2a98b479be5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0e8ef4fe01a0.mp3",
+   "kind": "native",
+   "credit": "ll-glyphenjoyer-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-GlyphEnjoyer-dentro.wav"
+  }
+ },
+ {
+  "id": "es-casi",
+  "order": 199,
+  "word": "casi",
+  "gloss": "almost",
+  "pos": "adverb",
+  "freqRank": 320,
+  "example": {
+   "text": "Casi son las ocho.",
+   "translation": "It's almost eight.",
+   "audio": {
+    "src": "audio/x/d32ea026d127.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/1cd8a3408a97.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-casi.wav"
+  }
+ },
+ {
+  "id": "es-puerta",
+  "order": 200,
+  "word": "puerta",
+  "gloss": "door",
+  "pos": "noun",
+  "freqRank": 321,
+  "example": {
+   "text": "Cierra la puerta, por favor.",
+   "translation": "Close the door, please.",
+   "audio": {
+    "src": "audio/x/08cf3d2b3e79.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/94d0bd507b49.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-puerta.wav"
+  }
+ },
+ {
+  "id": "es-significar",
+  "order": 201,
+  "word": "significar",
+  "gloss": "to mean",
+  "pos": "verb",
+  "freqRank": 7183,
+  "example": {
+   "text": "¿Qué significa esto?",
+   "translation": "What does this mean?",
+   "audio": {
+    "src": "audio/x/ae3ba727f523.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5caeb783cf62.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-significar.wav"
+  }
+ },
+ {
+  "id": "es-semana",
+  "order": 202,
+  "word": "semana",
+  "gloss": "week",
+  "pos": "noun",
+  "freqRank": 326,
+  "example": {
+   "text": "Trabajo cinco días a la semana.",
+   "translation": "I work five days a week.",
+   "audio": {
+    "src": "audio/x/ccd2f0230260.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/903f59a67777.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-semana.wav"
+  }
+ },
+ {
+  "id": "es-hacia",
+  "order": 203,
+  "word": "hacia",
+  "gloss": "towards",
+  "pos": "preposition",
+  "freqRank": 327,
+  "example": {
+   "text": "Camino hacia el parque.",
+   "translation": "I'm walking towards the park.",
+   "audio": {
+    "src": "audio/x/45ab38fa3a6d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/854ed69f79d2.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-hacia.wav"
+  }
+ },
+ {
+  "id": "es-juntos",
+  "order": 204,
+  "word": "juntos",
+  "gloss": "together",
+  "pos": "adverb",
+  "freqRank": 330,
+  "example": {
+   "text": "Vamos juntos.",
+   "translation": "Let's go together.",
+   "audio": {
+    "src": "audio/x/9c922fec0aab.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/8cc7ab7288e0.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-niño",
+  "order": 205,
+  "word": "niño",
+  "gloss": "child, boy",
+  "pos": "noun",
+  "freqRank": 375,
+  "example": {
+   "text": "El niño está jugando.",
+   "translation": "The boy is playing.",
+   "audio": {
+    "src": "audio/x/d6dcf65e4fa6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e12b0bebe68d.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-ni%C3%B1o.wav"
+  }
+ },
+ {
+  "id": "es-pronto",
+  "order": 206,
+  "word": "pronto",
+  "gloss": "soon",
+  "pos": "adverb",
+  "freqRank": 333,
+  "example": {
+   "text": "Hasta pronto.",
+   "translation": "See you soon.",
+   "audio": {
+    "src": "audio/x/50ad1d4cef7c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/00cc8e3655a1.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pronto.wav"
+  }
+ },
+ {
+  "id": "es-tío",
+  "order": 207,
+  "word": "tío",
+  "gloss": "uncle; guy (Spain)",
+  "pos": "noun",
+  "freqRank": 334,
+  "example": {
+   "text": "Mi tío vive en Madrid.",
+   "translation": "My uncle lives in Madrid.",
+   "audio": {
+    "src": "audio/x/79b57acb3da4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/776edae19045.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-t%C3%ADo.wav"
+  }
+ },
+ {
+  "id": "es-suerte",
+  "order": 208,
+  "word": "suerte",
+  "gloss": "luck",
+  "pos": "noun",
+  "freqRank": 335,
+  "example": {
+   "text": "¡Buena suerte!",
+   "translation": "Good luck!",
+   "audio": {
+    "src": "audio/x/37d30267db31.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/683e73cf3d2c.mp3",
+   "kind": "native",
+   "credit": "ll-eavqwiki-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-suerte.wav"
+  }
+ },
+ {
+  "id": "es-ciudad",
+  "order": 209,
+  "word": "ciudad",
+  "gloss": "city",
+  "pos": "noun",
+  "freqRank": 336,
+  "example": {
+   "text": "Melbourne es una ciudad bonita.",
+   "translation": "Melbourne is a beautiful city.",
+   "audio": {
+    "src": "audio/x/99fb1256556a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b83916bd5e2e.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-ciudad.wav"
+  }
+ },
+ {
+  "id": "es-feliz",
+  "order": 210,
+  "word": "feliz",
+  "gloss": "happy",
+  "pos": "adjective",
+  "freqRank": 338,
+  "example": {
+   "text": "Estoy muy feliz.",
+   "translation": "I'm very happy.",
+   "audio": {
+    "src": "audio/x/bbcbc68d7e9b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/f0124dcad155.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-feliz.wav"
+  }
+ },
+ {
+  "id": "es-venir",
+  "order": 211,
+  "word": "venir",
+  "gloss": "to come",
+  "pos": "verb",
+  "freqRank": 339,
+  "example": {
+   "text": "¿Vienes a la fiesta?",
+   "translation": "Are you coming to the party?",
+   "audio": {
+    "src": "audio/x/2d9d6f1e03cc.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/14c3c899c44d.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-venir.wav"
+  }
+ },
+ {
+  "id": "es-hija",
+  "order": 212,
+  "word": "hija",
+  "gloss": "daughter",
+  "pos": "noun",
+  "freqRank": 340,
+  "example": {
+   "text": "Mi hija tiene diez años.",
+   "translation": "My daughter is ten.",
+   "audio": {
+    "src": "audio/x/e6c5e650c439.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b5f121bb3a37.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hija.wav"
+  }
+ },
+ {
+  "id": "es-minuto",
+  "order": 213,
+  "word": "minuto",
+  "gloss": "minute",
+  "pos": "noun",
+  "freqRank": 579,
+  "example": {
+   "text": "Espera cinco minutos.",
+   "translation": "Wait five minutes.",
+   "audio": {
+    "src": "audio/x/0a0961282bb5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/872d5b259f21.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-minuto.wav"
+  }
+ },
+ {
+  "id": "es-cuánto",
+  "order": 214,
+  "word": "cuánto",
+  "gloss": "how much, how many",
+  "pos": "adverb",
+  "freqRank": 343,
+  "example": {
+   "text": "¿Cuánto cuesta?",
+   "translation": "How much does it cost?",
+   "audio": {
+    "src": "audio/x/0644f988b387.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/eafe6ddf4df4.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cu%C3%A1nto.wav"
+  }
+ },
+ {
+  "id": "es-muerte",
+  "order": 215,
+  "word": "muerte",
+  "gloss": "death",
+  "pos": "noun",
+  "freqRank": 346,
+  "example": {
+   "text": "La muerte es parte de la vida.",
+   "translation": "Death is part of life.",
+   "audio": {
+    "src": "audio/x/01813a911f78.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/c403d7fb0d30.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-muerte.wav"
+  }
+ },
+ {
+  "id": "es-dejar",
+  "order": 216,
+  "word": "dejar",
+  "gloss": "to leave, to let",
+  "pos": "verb",
+  "freqRank": 347,
+  "example": {
+   "text": "Déjame ver.",
+   "translation": "Let me see.",
+   "audio": {
+    "src": "audio/x/9d4637ea2485.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a4a66cce727c.mp3",
+   "kind": "native",
+   "credit": "ll-glyphenjoyer-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-GlyphEnjoyer-dejar.wav"
+  }
+ },
+ {
+  "id": "es-realidad",
+  "order": 217,
+  "word": "realidad",
+  "gloss": "reality",
+  "pos": "noun",
+  "freqRank": 348,
+  "example": {
+   "text": "En realidad, no sé.",
+   "translation": "Actually, I don't know.",
+   "audio": {
+    "src": "audio/x/4bfca606b4ce.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5340d2d19375.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-realidad.wav"
+  }
+ },
+ {
+  "id": "es-dar",
+  "order": 218,
+  "word": "dar",
+  "gloss": "to give",
+  "pos": "verb",
+  "freqRank": 453,
+  "example": {
+   "text": "Te doy mi número.",
+   "translation": "I'll give you my number.",
+   "audio": {
+    "src": "audio/x/0114c54cc167.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/9f8a2ccb227c.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-dar.wav"
+  }
+ },
+ {
+  "id": "es-importante",
+  "order": 219,
+  "word": "importante",
+  "gloss": "important",
+  "pos": "adjective",
+  "freqRank": 353,
+  "example": {
+   "text": "Es muy importante.",
+   "translation": "It's very important.",
+   "audio": {
+    "src": "audio/x/e0c7304145f7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ce3f3bf8e4cc.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-importante.wav"
+  }
+ },
+ {
+  "id": "es-corazón",
+  "order": 220,
+  "word": "corazón",
+  "gloss": "heart",
+  "pos": "noun",
+  "freqRank": 355,
+  "example": {
+   "text": "Tiene un buen corazón.",
+   "translation": "She has a good heart.",
+   "audio": {
+    "src": "audio/x/510f0afeff15.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/4ff6a0568dde.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-coraz%C3%B3n.wav"
+  }
+ },
+ {
+  "id": "es-miedo",
+  "order": 221,
+  "word": "miedo",
+  "gloss": "fear",
+  "pos": "noun",
+  "freqRank": 356,
+  "example": {
+   "text": "Tengo miedo.",
+   "translation": "I'm scared.",
+   "audio": {
+    "src": "audio/x/5f28a0fafccc.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d3540c5a5eec.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-miedo.wav"
+  }
+ },
+ {
+  "id": "es-jefe",
+  "order": 222,
+  "word": "jefe",
+  "gloss": "boss",
+  "pos": "noun",
+  "freqRank": 357,
+  "example": {
+   "text": "Mi jefe es simpático.",
+   "translation": "My boss is nice.",
+   "audio": {
+    "src": "audio/x/0d97c5af7ff5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7e6234423083.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-jefe.wav"
+  }
+ },
+ {
+  "id": "es-agua",
+  "order": 223,
+  "word": "agua",
+  "gloss": "water",
+  "pos": "noun",
+  "freqRank": 358,
+  "example": {
+   "text": "Un vaso de agua, por favor.",
+   "translation": "A glass of water, please.",
+   "audio": {
+    "src": "audio/x/2207ae312070.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a447790cf1d9.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-agua.wav"
+  }
+ },
+ {
+  "id": "es-justo",
+  "order": 224,
+  "word": "justo",
+  "gloss": "fair; just, exactly",
+  "pos": "adjective",
+  "freqRank": 360,
+  "example": {
+   "text": "No es justo.",
+   "translation": "It's not fair.",
+   "audio": {
+    "src": "audio/x/2e8f6c2684e6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/9534440a447e.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-justo.wav"
+  }
+ },
+ {
+  "id": "es-esposa",
+  "order": 225,
+  "word": "esposa",
+  "gloss": "wife",
+  "pos": "noun",
+  "freqRank": 364,
+  "example": {
+   "text": "Mi esposa es profesora.",
+   "translation": "My wife is a teacher.",
+   "audio": {
+    "src": "audio/x/1f9690c3a513.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d5896ad45595.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-esposa.wav"
+  }
+ },
+ {
+  "id": "es-mano",
+  "order": 226,
+  "word": "mano",
+  "gloss": "hand",
+  "pos": "noun",
+  "freqRank": 373,
+  "example": {
+   "text": "Lávate las manos.",
+   "translation": "Wash your hands.",
+   "audio": {
+    "src": "audio/x/81059c9c8de0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/726d1958d8c3.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-mano.wav"
+  }
+ },
+ {
+  "id": "es-ojo",
+  "order": 227,
+  "word": "ojo",
+  "gloss": "eye",
+  "pos": "noun",
+  "freqRank": 1240,
+  "example": {
+   "text": "Tiene los ojos azules.",
+   "translation": "She has blue eyes.",
+   "audio": {
+    "src": "audio/x/d5452beb46a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/42759fd4ade4.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-ojo.wav"
+  }
+ },
+ {
+  "id": "es-cinco",
+  "order": 228,
+  "word": "cinco",
+  "gloss": "five",
+  "pos": "number",
+  "freqRank": 374,
+  "example": {
+   "text": "Tengo cinco euros.",
+   "translation": "I have five euros.",
+   "audio": {
+    "src": "audio/x/5387626af7c9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d56b1292c87e.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cinco.wav"
+  }
+ },
+ {
+  "id": "es-adelante",
+  "order": 229,
+  "word": "adelante",
+  "gloss": "forward; come in",
+  "pos": "adverb",
+  "freqRank": 371,
+  "example": {
+   "text": "¡Adelante!",
+   "translation": "Come in! / Go ahead!",
+   "audio": {
+    "src": "audio/x/608f1a09b890.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7ee4ea9da120.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-adelante.wav"
+  }
+ },
+ {
+  "id": "es-encontrar",
+  "order": 230,
+  "word": "encontrar",
+  "gloss": "to find",
+  "pos": "verb",
+  "freqRank": 372,
+  "example": {
+   "text": "No encuentro mis llaves.",
+   "translation": "I can't find my keys.",
+   "audio": {
+    "src": "audio/x/751c5c95a451.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/4adeef746611.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-encontrar.wav"
+  }
+ },
+ {
+  "id": "es-ninguno",
+  "order": 231,
+  "word": "ninguno",
+  "gloss": "none, no",
+  "pos": "determiner",
+  "freqRank": 985,
+  "example": {
+   "text": "No tengo ninguna pregunta.",
+   "translation": "I don't have any questions.",
+   "audio": {
+    "src": "audio/x/2a5b83109d65.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/9fb6d8c40583.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ninguno.wav"
+  }
+ },
+ {
+  "id": "es-cara",
+  "order": 232,
+  "word": "cara",
+  "gloss": "face",
+  "pos": "noun",
+  "freqRank": 378,
+  "example": {
+   "text": "Lávate la cara.",
+   "translation": "Wash your face.",
+   "audio": {
+    "src": "audio/x/461150d1d53f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a957c869cef4.mp3",
+   "kind": "native",
+   "credit": "ll-eavqwiki-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-cara.wav"
+  }
+ },
+ {
+  "id": "es-cuidado",
+  "order": 233,
+  "word": "cuidado",
+  "gloss": "care (¡cuidado! = careful!)",
+  "pos": "noun",
+  "freqRank": 379,
+  "example": {
+   "text": "¡Ten cuidado!",
+   "translation": "Be careful!",
+   "audio": {
+    "src": "audio/x/f53139742560.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/848377ea2414.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cuidado.wav"
+  }
+ },
+ {
+  "id": "es-bajo",
+  "order": 234,
+  "word": "bajo",
+  "gloss": "short, low; under",
+  "pos": "adjective",
+  "freqRank": 380,
+  "example": {
+   "text": "Mi hermano es bajo.",
+   "translation": "My brother is short.",
+   "audio": {
+    "src": "audio/x/083f98d4ec51.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0a7706ff7677.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-bajo.wav"
+  }
+ },
+ {
+  "id": "es-cerca",
+  "order": 235,
+  "word": "cerca",
+  "gloss": "near, close",
+  "pos": "adverb",
+  "freqRank": 381,
+  "example": {
+   "text": "El banco está cerca.",
+   "translation": "The bank is close.",
+   "audio": {
+    "src": "audio/x/899487967f09.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/f46c712bf49d.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cerca.wav"
+  }
+ },
+ {
+  "id": "es-viejo",
+  "order": 236,
+  "word": "viejo",
+  "gloss": "old",
+  "pos": "adjective",
+  "freqRank": 382,
+  "example": {
+   "text": "Mi coche es viejo.",
+   "translation": "My car is old.",
+   "audio": {
+    "src": "audio/x/bb7fcc81a43d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/aa23ed61c6c2.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-viejo.wav"
+  }
+ },
+ {
+  "id": "es-bastante",
+  "order": 237,
+  "word": "bastante",
+  "gloss": "quite, enough",
+  "pos": "adverb",
+  "freqRank": 385,
+  "example": {
+   "text": "Es bastante caro.",
+   "translation": "It's quite expensive.",
+   "audio": {
+    "src": "audio/x/6086916d3d47.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/aa9f4f69c311.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-bastante.wav"
+  }
+ },
+ {
+  "id": "es-fin",
+  "order": 238,
+  "word": "fin",
+  "gloss": "end (fin de semana = weekend)",
+  "pos": "noun",
+  "freqRank": 386,
+  "example": {
+   "text": "¿Qué haces el fin de semana?",
+   "translation": "What are you doing on the weekend?",
+   "audio": {
+    "src": "audio/x/eb5eb85817cf.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/925e2af87207.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-fin.wav"
+  }
+ },
+ {
+  "id": "es-tomar",
+  "order": 239,
+  "word": "tomar",
+  "gloss": "to take, to drink",
+  "pos": "verb",
+  "freqRank": 387,
+  "example": {
+   "text": "Tomo café por la mañana.",
+   "translation": "I drink coffee in the morning.",
+   "audio": {
+    "src": "audio/x/13bc032d66f3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/15e8756e4101.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-tomar.wav"
+  }
+ },
+ {
+  "id": "es-escuchar",
+  "order": 240,
+  "word": "escuchar",
+  "gloss": "to listen",
+  "pos": "verb",
+  "freqRank": 888,
+  "example": {
+   "text": "Escucho música.",
+   "translation": "I listen to music.",
+   "audio": {
+    "src": "audio/x/33c3c8e39449.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/63b9264f689a.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-escuchar.wav"
+  }
+ },
+ {
+  "id": "es-suficiente",
+  "order": 241,
+  "word": "suficiente",
+  "gloss": "enough",
+  "pos": "adjective",
+  "freqRank": 392,
+  "example": {
+   "text": "Es suficiente.",
+   "translation": "That's enough.",
+   "audio": {
+    "src": "audio/x/5a8ad6bf5f09.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/214355632358.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-suficiente.wav"
+  }
+ },
+ {
+  "id": "es-equipo",
+  "order": 242,
+  "word": "equipo",
+  "gloss": "team, equipment",
+  "pos": "noun",
+  "freqRank": 397,
+  "example": {
+   "text": "Mi equipo ganó.",
+   "translation": "My team won.",
+   "audio": {
+    "src": "audio/x/9cd08e72b783.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2f0a49642060.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-equipo.wav"
+  }
+ },
+ {
+  "id": "es-grande",
+  "order": 243,
+  "word": "grande",
+  "gloss": "big",
+  "pos": "adjective",
+  "freqRank": 398,
+  "example": {
+   "text": "La casa es grande.",
+   "translation": "The house is big.",
+   "audio": {
+    "src": "audio/x/dbfe184d627b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/060cb6732c21.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-grande.wav"
+  }
+ },
+ {
+  "id": "es-llegar",
+  "order": 244,
+  "word": "llegar",
+  "gloss": "to arrive",
+  "pos": "verb",
+  "freqRank": 400,
+  "example": {
+   "text": "Llego a las ocho.",
+   "translation": "I arrive at eight.",
+   "audio": {
+    "src": "audio/x/1e428471c32d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2f850bec6254.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-llegar.wav"
+  }
+ },
+ {
+  "id": "es-incluso",
+  "order": 245,
+  "word": "incluso",
+  "gloss": "even",
+  "pos": "adverb",
+  "freqRank": 401,
+  "example": {
+   "text": "Incluso los niños lo saben.",
+   "translation": "Even the kids know it.",
+   "audio": {
+    "src": "audio/x/399084eb1559.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/6adfdc4352cc.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-incluso.wav"
+  }
+ },
+ {
+  "id": "es-algunos",
+  "order": 246,
+  "word": "algunos",
+  "gloss": "some",
+  "pos": "determiner",
+  "freqRank": 402,
+  "example": {
+   "text": "Tengo algunos amigos aquí.",
+   "translation": "I have some friends here.",
+   "audio": {
+    "src": "audio/x/40ce55a3b4c8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d9e40a40c2ba.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-algunos.wav"
+  }
+ },
+ {
+  "id": "es-doctor",
+  "order": 247,
+  "word": "doctor",
+  "gloss": "doctor",
+  "pos": "noun",
+  "freqRank": 403,
+  "example": {
+   "text": "Necesito un doctor.",
+   "translation": "I need a doctor.",
+   "audio": {
+    "src": "audio/x/9b81457dd72e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/1d955f32fc1f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-doctor.wav"
+  }
+ },
+ {
+  "id": "es-difícil",
+  "order": 248,
+  "word": "difícil",
+  "gloss": "difficult",
+  "pos": "adjective",
+  "freqRank": 404,
+  "example": {
+   "text": "El español no es difícil.",
+   "translation": "Spanish isn't difficult.",
+   "audio": {
+    "src": "audio/x/22c97c6b8262.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2c568a6f1b9e.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-dif%C3%ADcil.wav"
+  }
+ },
+ {
+  "id": "es-aunque",
+  "order": 249,
+  "word": "aunque",
+  "gloss": "although, even if",
+  "pos": "conjunction",
+  "freqRank": 405,
+  "example": {
+   "text": "Voy, aunque llueva.",
+   "translation": "I'm going, even if it rains.",
+   "audio": {
+    "src": "audio/x/6368f615c6fb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d2984e631ace.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-aunque.wav"
+  }
+ },
+ {
+  "id": "es-coche",
+  "order": 250,
+  "word": "coche",
+  "gloss": "car",
+  "pos": "noun",
+  "freqRank": 408,
+  "example": {
+   "text": "Mi coche es azul.",
+   "translation": "My car is blue.",
+   "audio": {
+    "src": "audio/x/746507c4a9d1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/edce940849e3.mp3",
+   "kind": "native",
+   "credit": "ll-eavqwiki-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-coche.wav"
+  }
+ },
+ {
+  "id": "es-clase",
+  "order": 251,
+  "word": "clase",
+  "gloss": "class",
+  "pos": "noun",
+  "freqRank": 410,
+  "example": {
+   "text": "Tengo clase a las nueve.",
+   "translation": "I have class at nine.",
+   "audio": {
+    "src": "audio/x/6e11d7037b64.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e186abd07c0f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-clase.wav"
+  }
+ },
+ {
+  "id": "es-cuatro",
+  "order": 252,
+  "word": "cuatro",
+  "gloss": "four",
+  "pos": "number",
+  "freqRank": 411,
+  "example": {
+   "text": "Somos cuatro.",
+   "translation": "There are four of us.",
+   "audio": {
+    "src": "audio/x/f9c219b283e5.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b2751fedb62f.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-cuatro.wav"
+  }
+ },
+ {
+  "id": "es-pequeño",
+  "order": 253,
+  "word": "pequeño",
+  "gloss": "small",
+  "pos": "adjective",
+  "freqRank": 414,
+  "example": {
+   "text": "Es un perro pequeño.",
+   "translation": "It's a small dog.",
+   "audio": {
+    "src": "audio/x/84445bc79b73.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/170789f404da.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-peque%C3%B1o.wav"
+  }
+ },
+ {
+  "id": "es-llamar",
+  "order": 254,
+  "word": "llamar",
+  "gloss": "to call; llamarse = to be named",
+  "pos": "verb",
+  "freqRank": 581,
+  "example": {
+   "text": "Me llamo Faysal.",
+   "translation": "My name is Faysal.",
+   "audio": {
+    "src": "audio/x/437c817bcdcd.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2418084f2f44.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-llamar.wav"
+  }
+ },
+ {
+  "id": "es-allá",
+  "order": 255,
+  "word": "allá",
+  "gloss": "over there",
+  "pos": "adverb",
+  "freqRank": 418,
+  "example": {
+   "text": "Ven acá, no allá.",
+   "translation": "Come here, not over there.",
+   "audio": {
+    "src": "audio/x/dc59223ab873.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0578ea0341c1.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-all%C3%A1.wav"
+  }
+ },
+ {
+  "id": "es-último",
+  "order": 256,
+  "word": "último",
+  "gloss": "last",
+  "pos": "adjective",
+  "freqRank": 542,
+  "example": {
+   "text": "Es la última vez.",
+   "translation": "It's the last time.",
+   "audio": {
+    "src": "audio/x/911b1014c9b8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2d2a57ee0d73.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-%C3%BAltimo.wav"
+  }
+ },
+ {
+  "id": "es-arriba",
+  "order": 257,
+  "word": "arriba",
+  "gloss": "up, upstairs",
+  "pos": "adverb",
+  "freqRank": 420,
+  "example": {
+   "text": "Mi cuarto está arriba.",
+   "translation": "My room is upstairs.",
+   "audio": {
+    "src": "audio/x/16bd7c3f592d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/11bcbeda85ef.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-arriba.wav"
+  }
+ },
+ {
+  "id": "es-tierra",
+  "order": 258,
+  "word": "tierra",
+  "gloss": "land, earth",
+  "pos": "noun",
+  "freqRank": 421,
+  "example": {
+   "text": "La tierra es redonda.",
+   "translation": "The earth is round.",
+   "audio": {
+    "src": "audio/x/e8bc62cc6fa7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/f74e6a31a3a9.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-tierra.wav"
+  }
+ },
+ {
+  "id": "es-guerra",
+  "order": 259,
+  "word": "guerra",
+  "gloss": "war",
+  "pos": "noun",
+  "freqRank": 422,
+  "example": {
+   "text": "No queremos la guerra.",
+   "translation": "We don't want war.",
+   "audio": {
+    "src": "audio/x/181eb18c9152.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2a3b3a3efd03.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-guerra.wav"
+  }
+ },
+ {
+  "id": "es-igual",
+  "order": 260,
+  "word": "igual",
+  "gloss": "same, equal",
+  "pos": "adjective",
+  "freqRank": 425,
+  "example": {
+   "text": "Es igual.",
+   "translation": "It's all the same.",
+   "audio": {
+    "src": "audio/x/ef86ccdab0dc.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/33fef04f2309.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-igual.wav"
+  }
+ },
+ {
+  "id": "es-loco",
+  "order": 261,
+  "word": "loco",
+  "gloss": "crazy",
+  "pos": "adjective",
+  "freqRank": 426,
+  "example": {
+   "text": "¿Estás loco?",
+   "translation": "Are you crazy?",
+   "audio": {
+    "src": "audio/x/edd5acda6c58.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/22ba755b580a.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-loco.wav"
+  }
+ },
+ {
+  "id": "es-trabajar",
+  "order": 262,
+  "word": "trabajar",
+  "gloss": "to work",
+  "pos": "verb",
+  "freqRank": 431,
+  "example": {
+   "text": "Trabajo en una oficina.",
+   "translation": "I work in an office.",
+   "audio": {
+    "src": "audio/x/25719fac359b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/359a9e33b550.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-trabajar.wav"
+  }
+ },
+ {
+  "id": "es-juego",
+  "order": 263,
+  "word": "juego",
+  "gloss": "game",
+  "pos": "noun",
+  "freqRank": 433,
+  "example": {
+   "text": "Es un juego divertido.",
+   "translation": "It's a fun game.",
+   "audio": {
+    "src": "audio/x/8faf69dcc88a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e129e573b172.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-juego.wav"
+  }
+ },
+ {
+  "id": "es-cuerpo",
+  "order": 264,
+  "word": "cuerpo",
+  "gloss": "body",
+  "pos": "noun",
+  "freqRank": 435,
+  "example": {
+   "text": "El cuerpo necesita agua.",
+   "translation": "The body needs water.",
+   "audio": {
+    "src": "audio/x/5f8ddb43f8a9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/3799bb6ea127.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-cuerpo.wav"
+  }
+ },
+ {
+  "id": "es-entrar",
+  "order": 265,
+  "word": "entrar",
+  "gloss": "to enter, to go in",
+  "pos": "verb",
+  "freqRank": 438,
+  "example": {
+   "text": "¿Puedo entrar?",
+   "translation": "May I come in?",
+   "audio": {
+    "src": "audio/x/5299cb00481e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/12dbfc910fa9.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-entrar.wav"
+  }
+ },
+ {
+  "id": "es-oportunidad",
+  "order": 266,
+  "word": "oportunidad",
+  "gloss": "opportunity",
+  "pos": "noun",
+  "freqRank": 442,
+  "example": {
+   "text": "Es una gran oportunidad.",
+   "translation": "It's a great opportunity.",
+   "audio": {
+    "src": "audio/x/e76c1c21dd81.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/61901be31cfb.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-oportunidad.wav"
+  }
+ },
+ {
+  "id": "es-teléfono",
+  "order": 267,
+  "word": "teléfono",
+  "gloss": "phone",
+  "pos": "noun",
+  "freqRank": 443,
+  "example": {
+   "text": "¿Cuál es tu número de teléfono?",
+   "translation": "What's your phone number?",
+   "audio": {
+    "src": "audio/x/db2168d8732f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/034446066968.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-tel%C3%A9fono.wav"
+  }
+ },
+ {
+  "id": "es-final",
+  "order": 268,
+  "word": "final",
+  "gloss": "end, final",
+  "pos": "noun",
+  "freqRank": 445,
+  "example": {
+   "text": "Me gusta el final.",
+   "translation": "I like the ending.",
+   "audio": {
+    "src": "audio/x/377610e1f812.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/59fd5205d388.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-final.wav"
+  }
+ },
+ {
+  "id": "es-listo",
+  "order": 269,
+  "word": "listo",
+  "gloss": "ready; clever",
+  "pos": "adjective",
+  "freqRank": 446,
+  "example": {
+   "text": "¿Estás listo?",
+   "translation": "Are you ready?",
+   "audio": {
+    "src": "audio/x/1bf1fb5cadf1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/4b2aeef06a53.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-listo.wav"
+  }
+ },
+ {
+  "id": "es-fiesta",
+  "order": 270,
+  "word": "fiesta",
+  "gloss": "party",
+  "pos": "noun",
+  "freqRank": 447,
+  "example": {
+   "text": "Hay una fiesta esta noche.",
+   "translation": "There's a party tonight.",
+   "audio": {
+    "src": "audio/x/c4fecd28e805.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/c18ca51eec15.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-fiesta.wav"
+  }
+ },
+ {
+  "id": "es-vivir",
+  "order": 271,
+  "word": "vivir",
+  "gloss": "to live",
+  "pos": "verb",
+  "freqRank": 454,
+  "example": {
+   "text": "Vivo en Australia.",
+   "translation": "I live in Australia.",
+   "audio": {
+    "src": "audio/x/25507591dd60.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/91218a902708.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-vivir.wav"
+  }
+ },
+ {
+  "id": "es-posible",
+  "order": 272,
+  "word": "posible",
+  "gloss": "possible",
+  "pos": "adjective",
+  "freqRank": 455,
+  "example": {
+   "text": "Todo es posible.",
+   "translation": "Everything is possible.",
+   "audio": {
+    "src": "audio/x/8dc710dd626f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/de31443f9910.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-posible.wav"
+  }
+ },
+ {
+  "id": "es-hermana",
+  "order": 273,
+  "word": "hermana",
+  "gloss": "sister",
+  "pos": "noun",
+  "freqRank": 457,
+  "example": {
+   "text": "Mi hermana es médica.",
+   "translation": "My sister is a doctor.",
+   "audio": {
+    "src": "audio/x/60accc18b415.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/4bd073c2554f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hermana.wav"
+  }
+ },
+ {
+  "id": "es-número",
+  "order": 274,
+  "word": "número",
+  "gloss": "number",
+  "pos": "noun",
+  "freqRank": 458,
+  "example": {
+   "text": "Dame tu número.",
+   "translation": "Give me your number.",
+   "audio": {
+    "src": "audio/x/ee245ff1324c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d1a599803ce3.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-n%C3%BAmero.wav"
+  }
+ },
+ {
+  "id": "es-mes",
+  "order": 275,
+  "word": "mes",
+  "gloss": "month",
+  "pos": "noun",
+  "freqRank": 822,
+  "example": {
+   "text": "Voy a México el próximo mes.",
+   "translation": "I'm going to Mexico next month.",
+   "audio": {
+    "src": "audio/x/895dbe85f060.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/93b04b6ab3fb.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-mes.wav"
+  }
+ },
+ {
+  "id": "es-exactamente",
+  "order": 276,
+  "word": "exactamente",
+  "gloss": "exactly",
+  "pos": "adverb",
+  "freqRank": 460,
+  "example": {
+   "text": "Exactamente.",
+   "translation": "Exactly.",
+   "audio": {
+    "src": "audio/x/249625fd563c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7492d707a92a.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-exactamente.wav"
+  }
+ },
+ {
+  "id": "es-culpa",
+  "order": 277,
+  "word": "culpa",
+  "gloss": "fault, blame",
+  "pos": "noun",
+  "freqRank": 461,
+  "example": {
+   "text": "No es tu culpa.",
+   "translation": "It's not your fault.",
+   "audio": {
+    "src": "audio/x/28d5b085f325.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ef750ec1d73b.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-culpa.wav"
+  }
+ },
+ {
+  "id": "es-abajo",
+  "order": 278,
+  "word": "abajo",
+  "gloss": "down, downstairs",
+  "pos": "adverb",
+  "freqRank": 462,
+  "example": {
+   "text": "La cocina está abajo.",
+   "translation": "The kitchen is downstairs.",
+   "audio": {
+    "src": "audio/x/16ea36bdb3d3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/bee90418be1f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-abajo.wav"
+  }
+ },
+ {
+  "id": "es-escuela",
+  "order": 279,
+  "word": "escuela",
+  "gloss": "school",
+  "pos": "noun",
+  "freqRank": 463,
+  "example": {
+   "text": "Los niños van a la escuela.",
+   "translation": "The kids go to school.",
+   "audio": {
+    "src": "audio/x/40a962a19cf1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/fd280acaab91.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-escuela.wav"
+  }
+ },
+ {
+  "id": "es-fuerte",
+  "order": 280,
+  "word": "fuerte",
+  "gloss": "strong",
+  "pos": "adjective",
+  "freqRank": 465,
+  "example": {
+   "text": "Eres muy fuerte.",
+   "translation": "You're very strong.",
+   "audio": {
+    "src": "audio/x/c6925464e1ab.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/1fe4063fd27e.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-fuerte.wav"
+  }
+ },
+ {
+  "id": "es-pregunta",
+  "order": 281,
+  "word": "pregunta",
+  "gloss": "question",
+  "pos": "noun",
+  "freqRank": 470,
+  "example": {
+   "text": "Tengo una pregunta.",
+   "translation": "I have a question.",
+   "audio": {
+    "src": "audio/x/e7d7036f5f43.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/ebe8910669a8.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-pregunta.wav"
+  }
+ },
+ {
+  "id": "es-atrás",
+  "order": 282,
+  "word": "atrás",
+  "gloss": "behind, back",
+  "pos": "adverb",
+  "freqRank": 475,
+  "example": {
+   "text": "Está atrás.",
+   "translation": "It's at the back.",
+   "audio": {
+    "src": "audio/x/23cb815e0a24.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/06ee0fd0fb7c.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-atr%C3%A1s.wav"
+  }
+ },
+ {
+  "id": "es-malo",
+  "order": 283,
+  "word": "malo",
+  "gloss": "bad",
+  "pos": "adjective",
+  "freqRank": 476,
+  "example": {
+   "text": "Es una mala idea.",
+   "translation": "It's a bad idea.",
+   "audio": {
+    "src": "audio/x/7578531c37fe.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5882c3288e56.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-malo.wav"
+  }
+ },
+ {
+  "id": "es-bebé",
+  "order": 284,
+  "word": "bebé",
+  "gloss": "baby",
+  "pos": "noun",
+  "freqRank": 479,
+  "example": {
+   "text": "El bebé duerme.",
+   "translation": "The baby is sleeping.",
+   "audio": {
+    "src": "audio/x/6c35fb663324.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/54e8eaacdca2.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-beb%C3%A9.wav"
+  }
+ },
+ {
+  "id": "es-segundo",
+  "order": 285,
+  "word": "segundo",
+  "gloss": "second",
+  "pos": "adjective",
+  "freqRank": 480,
+  "example": {
+   "text": "Es mi segundo año aquí.",
+   "translation": "It's my second year here.",
+   "audio": {
+    "src": "audio/x/fd611359b2c7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/841f203ee422.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-segundo.wav"
+  }
+ },
+ {
+  "id": "es-mayor",
+  "order": 286,
+  "word": "mayor",
+  "gloss": "older, bigger",
+  "pos": "adjective",
+  "freqRank": 482,
+  "example": {
+   "text": "Es mi hermano mayor.",
+   "translation": "He's my older brother.",
+   "audio": {
+    "src": "audio/x/ac9218bd85eb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e4a80a3aed84.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-mayor.wav"
+  }
+ },
+ {
+  "id": "es-comida",
+  "order": 287,
+  "word": "comida",
+  "gloss": "food, meal",
+  "pos": "noun",
+  "freqRank": 483,
+  "example": {
+   "text": "La comida está lista.",
+   "translation": "The food is ready.",
+   "audio": {
+    "src": "audio/x/c837bd57b532.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/859100c51e3e.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-comida.wav"
+  }
+ },
+ {
+  "id": "es-morir",
+  "order": 288,
+  "word": "morir",
+  "gloss": "to die",
+  "pos": "verb",
+  "freqRank": 484,
+  "example": {
+   "text": "Me muero de hambre.",
+   "translation": "I'm starving.",
+   "audio": {
+    "src": "audio/x/2389796d7322.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0764e408e7d5.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-morir.wav"
+  }
+ },
+ {
+  "id": "es-conocer",
+  "order": 289,
+  "word": "conocer",
+  "gloss": "to know (people, places)",
+  "pos": "verb",
+  "freqRank": 1039,
+  "example": {
+   "text": "¿Conoces a Ana?",
+   "translation": "Do you know Ana?",
+   "audio": {
+    "src": "audio/x/a6cd70a69bc4.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/95a487287b2b.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-conocer.wav"
+  }
+ },
+ {
+  "id": "es-fácil",
+  "order": 290,
+  "word": "fácil",
+  "gloss": "easy",
+  "pos": "adjective",
+  "freqRank": 487,
+  "example": {
+   "text": "Es muy fácil.",
+   "translation": "It's very easy.",
+   "audio": {
+    "src": "audio/x/dafa7409709b.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/141346ed97e8.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-f%C3%A1cil.wav"
+  }
+ },
+ {
+  "id": "es-comer",
+  "order": 291,
+  "word": "comer",
+  "gloss": "to eat",
+  "pos": "verb",
+  "freqRank": 488,
+  "example": {
+   "text": "¿Quieres comer algo?",
+   "translation": "Do you want to eat something?",
+   "audio": {
+    "src": "audio/x/8d6b8ff38c6c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e25b39c2e18f.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-comer.wav"
+  }
+ },
+ {
+  "id": "es-vino",
+  "order": 292,
+  "word": "vino",
+  "gloss": "wine",
+  "pos": "noun",
+  "freqRank": 489,
+  "example": {
+   "text": "Una copa de vino, por favor.",
+   "translation": "A glass of wine, please.",
+   "audio": {
+    "src": "audio/x/ace044e58845.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/de2b52e5e698.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-vino.wav"
+  }
+ },
+ {
+  "id": "es-probablemente",
+  "order": 293,
+  "word": "probablemente",
+  "gloss": "probably",
+  "pos": "adverb",
+  "freqRank": 494,
+  "example": {
+   "text": "Probablemente llueva.",
+   "translation": "It'll probably rain.",
+   "audio": {
+    "src": "audio/x/ca32d7a74099.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/8a1b23c95161.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-probablemente.wav"
+  }
+ },
+ {
+  "id": "es-padres",
+  "order": 294,
+  "word": "padres",
+  "gloss": "parents",
+  "pos": "noun",
+  "freqRank": 495,
+  "example": {
+   "text": "Mis padres viven en Melbourne.",
+   "translation": "My parents live in Melbourne.",
+   "audio": {
+    "src": "audio/x/16129181b450.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7f6f5dfa9c50.mp3",
+   "kind": "native",
+   "credit": "ll-marreromarco-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-padres.wav"
+  }
+ },
+ {
+  "id": "es-habitación",
+  "order": 295,
+  "word": "habitación",
+  "gloss": "room",
+  "pos": "noun",
+  "freqRank": 496,
+  "example": {
+   "text": "Mi habitación es pequeña.",
+   "translation": "My room is small.",
+   "audio": {
+    "src": "audio/x/6c9bdb9680a1.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/5d1f72c18c17.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-habitaci%C3%B3n.wav"
+  }
+ },
+ {
+  "id": "es-buscar",
+  "order": 296,
+  "word": "buscar",
+  "gloss": "to look for",
+  "pos": "verb",
+  "freqRank": 635,
+  "example": {
+   "text": "Busco un hotel.",
+   "translation": "I'm looking for a hotel.",
+   "audio": {
+    "src": "audio/x/35b787bf9a1c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/00197b094456.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-perro",
+  "order": 297,
+  "word": "perro",
+  "gloss": "dog",
+  "pos": "noun",
+  "freqRank": 622,
+  "example": {
+   "text": "Tengo un perro.",
+   "translation": "I have a dog.",
+   "audio": {
+    "src": "audio/x/0ed9a35fdbf7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/f0385ac9e1ea.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-perro.wav"
+  }
+ },
+ {
+  "id": "es-gato",
+  "order": 298,
+  "word": "gato",
+  "gloss": "cat",
+  "pos": "noun",
+  "freqRank": 1531,
+  "example": {
+   "text": "El gato duerme mucho.",
+   "translation": "The cat sleeps a lot.",
+   "audio": {
+    "src": "audio/x/28a18b9cc2d8.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/123b8675838a.mp3",
+   "kind": "native",
+   "credit": "ll-eavqwiki-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-gato.wav"
+  }
+ },
+ {
+  "id": "es-libro",
+  "order": 299,
+  "word": "libro",
+  "gloss": "book",
+  "pos": "noun",
+  "freqRank": 612,
+  "example": {
+   "text": "Estoy leyendo un libro.",
+   "translation": "I'm reading a book.",
+   "audio": {
+    "src": "audio/x/94e2c233217c.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/06d9e6309852.mp3",
+   "kind": "native",
+   "credit": "ll-eavqwiki-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Eavqwiki-libro.wav"
+  }
+ },
+ {
+  "id": "es-leer",
+  "order": 300,
+  "word": "leer",
+  "gloss": "to read",
+  "pos": "verb",
+  "freqRank": 1171,
+  "example": {
+   "text": "Me gusta leer.",
+   "translation": "I like reading.",
+   "audio": {
+    "src": "audio/x/246748867152.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/cafa4e488e27.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-leer.wav"
+  }
+ },
+ {
+  "id": "es-escribir",
+  "order": 301,
+  "word": "escribir",
+  "gloss": "to write",
+  "pos": "verb",
+  "freqRank": 1178,
+  "example": {
+   "text": "Escribe tu nombre aquí.",
+   "translation": "Write your name here.",
+   "audio": {
+    "src": "audio/x/ba36de129180.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/a8c883c4c97f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-escribir.wav"
+  }
+ },
+ {
+  "id": "es-aprender",
+  "order": 302,
+  "word": "aprender",
+  "gloss": "to learn",
+  "pos": "verb",
+  "freqRank": 1229,
+  "example": {
+   "text": "Quiero aprender español.",
+   "translation": "I want to learn Spanish.",
+   "audio": {
+    "src": "audio/x/7f98c7f3de75.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d0d0e5a3ae58.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-aprender.wav"
+  }
+ },
+ {
+  "id": "es-estudiar",
+  "order": 303,
+  "word": "estudiar",
+  "gloss": "to study",
+  "pos": "verb",
+  "freqRank": 2477,
+  "example": {
+   "text": "Estudio todos los días.",
+   "translation": "I study every day.",
+   "audio": {
+    "src": "audio/x/3e683fb3402d.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/98ea8a7140f5.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-estudiar.wav"
+  }
+ },
+ {
+  "id": "es-español",
+  "order": 304,
+  "word": "español",
+  "gloss": "Spanish",
+  "pos": "noun",
+  "freqRank": 3233,
+  "example": {
+   "text": "Hablo un poco de español.",
+   "translation": "I speak a little Spanish.",
+   "audio": {
+    "src": "audio/x/f0e0cdba08ad.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0ce7cb2e4406.mp3",
+   "kind": "native",
+   "credit": "ll-precision27-cc-by-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Precision27-espa%C3%B1ol.wav"
+  }
+ },
+ {
+  "id": "es-inglés",
+  "order": 305,
+  "word": "inglés",
+  "gloss": "English",
+  "pos": "noun",
+  "freqRank": 1432,
+  "example": {
+   "text": "¿Hablas inglés?",
+   "translation": "Do you speak English?",
+   "audio": {
+    "src": "audio/x/02b7c449f2c3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/80ff32d80e5a.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-ingl%C3%A9s.wav"
+  }
+ },
+ {
+  "id": "es-beber",
+  "order": 306,
+  "word": "beber",
+  "gloss": "to drink",
+  "pos": "verb",
+  "freqRank": 1053,
+  "example": {
+   "text": "Bebo mucha agua.",
+   "translation": "I drink a lot of water.",
+   "audio": {
+    "src": "audio/x/75c49244a8ae.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2cfdefc3e684.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-beber.wav"
+  }
+ },
+ {
+  "id": "es-dormir",
+  "order": 307,
+  "word": "dormir",
+  "gloss": "to sleep",
+  "pos": "verb",
+  "freqRank": 557,
+  "example": {
+   "text": "Duermo ocho horas.",
+   "translation": "I sleep eight hours.",
+   "audio": {
+    "src": "audio/x/c0fcf81c63a3.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/7fde94230869.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-dormir.wav"
+  }
+ },
+ {
+  "id": "es-comprar",
+  "order": 308,
+  "word": "comprar",
+  "gloss": "to buy",
+  "pos": "verb",
+  "freqRank": 818,
+  "example": {
+   "text": "Voy a comprar pan.",
+   "translation": "I'm going to buy bread.",
+   "audio": {
+    "src": "audio/x/598dc56d3f2a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/94b059db0395.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-comprar.wav"
+  }
+ },
+ {
+  "id": "es-pagar",
+  "order": 309,
+  "word": "pagar",
+  "gloss": "to pay",
+  "pos": "verb",
+  "freqRank": 775,
+  "example": {
+   "text": "¿Puedo pagar con tarjeta?",
+   "translation": "Can I pay by card?",
+   "audio": {
+    "src": "audio/x/0e02fd7a881e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0d9d18240dba.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-cerrar",
+  "order": 310,
+  "word": "cerrar",
+  "gloss": "to close",
+  "pos": "verb",
+  "freqRank": 1798,
+  "example": {
+   "text": "La tienda cierra a las nueve.",
+   "translation": "The shop closes at nine.",
+   "audio": {
+    "src": "audio/x/099b6477d7b7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/2bc23c97263b.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-cerrar.wav"
+  }
+ },
+ {
+  "id": "es-abrir",
+  "order": 311,
+  "word": "abrir",
+  "gloss": "to open",
+  "pos": "verb",
+  "freqRank": 1261,
+  "example": {
+   "text": "Abre la ventana, por favor.",
+   "translation": "Open the window, please.",
+   "audio": {
+    "src": "audio/x/dde317b38841.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0c02c6ca152f.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-abrir.wav"
+  }
+ },
+ {
+  "id": "es-empezar",
+  "order": 312,
+  "word": "empezar",
+  "gloss": "to start",
+  "pos": "verb",
+  "freqRank": 619,
+  "example": {
+   "text": "La clase empieza a las diez.",
+   "translation": "Class starts at ten.",
+   "audio": {
+    "src": "audio/x/241223454905.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/66fe2d69457f.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-empezar.wav"
+  }
+ },
+ {
+  "id": "es-terminar",
+  "order": 313,
+  "word": "terminar",
+  "gloss": "to finish",
+  "pos": "verb",
+  "freqRank": 909,
+  "example": {
+   "text": "Ya terminé.",
+   "translation": "I've already finished.",
+   "audio": {
+    "src": "audio/x/41ce1f6baec9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/1f960d7eb361.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-ayer",
+  "order": 314,
+  "word": "ayer",
+  "gloss": "yesterday",
+  "pos": "adverb",
+  "freqRank": 670,
+  "example": {
+   "text": "Ayer fui al cine.",
+   "translation": "Yesterday I went to the cinema.",
+   "audio": {
+    "src": "audio/x/102786ae9b54.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/b0d31ba82463.mp3",
+   "kind": "tts",
+   "credit": "tts-supertonic3-f1"
+  }
+ },
+ {
+  "id": "es-calor",
+  "order": 315,
+  "word": "calor",
+  "gloss": "heat (hace calor = it's hot)",
+  "pos": "noun",
+  "freqRank": 1369,
+  "example": {
+   "text": "Hace mucho calor.",
+   "translation": "It's very hot.",
+   "audio": {
+    "src": "audio/x/89c2934ac08a.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/469fe8db81df.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-calor.wav"
+  }
+ },
+ {
+  "id": "es-frío",
+  "order": 316,
+  "word": "frío",
+  "gloss": "cold",
+  "pos": "noun",
+  "freqRank": 1044,
+  "example": {
+   "text": "Tengo frío.",
+   "translation": "I'm cold.",
+   "audio": {
+    "src": "audio/x/8d4038635e9f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/660d853dc63b.mp3",
+   "kind": "native",
+   "credit": "ll-anonym-t-kvardek-du-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Anonym%C3%A2t_(Kvardek_du)-fr%C3%ADo.wav"
+  }
+ },
+ {
+  "id": "es-hambre",
+  "order": 317,
+  "word": "hambre",
+  "gloss": "hunger (tener hambre = be hungry)",
+  "pos": "noun",
+  "freqRank": 826,
+  "example": {
+   "text": "Tengo hambre.",
+   "translation": "I'm hungry.",
+   "audio": {
+    "src": "audio/x/4d2770307113.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/9a955e83c846.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-hambre.wav"
+  }
+ },
+ {
+  "id": "es-caro",
+  "order": 318,
+  "word": "caro",
+  "gloss": "expensive",
+  "pos": "adjective",
+  "freqRank": 3034,
+  "example": {
+   "text": "Este hotel es caro.",
+   "translation": "This hotel is expensive.",
+   "audio": {
+    "src": "audio/x/a280e0f09a96.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/161660b583ba.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-caro.wav"
+  }
+ },
+ {
+  "id": "es-barato",
+  "order": 319,
+  "word": "barato",
+  "gloss": "cheap",
+  "pos": "adjective",
+  "freqRank": 3627,
+  "example": {
+   "text": "La comida es barata.",
+   "translation": "The food is cheap.",
+   "audio": {
+    "src": "audio/x/d592e09b1ec0.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0152eb02a534.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-barato.wav"
+  }
+ },
+ {
+  "id": "es-baño",
+  "order": 320,
+  "word": "baño",
+  "gloss": "bathroom",
+  "pos": "noun",
+  "freqRank": 715,
+  "example": {
+   "text": "¿Dónde está el baño?",
+   "translation": "Where's the bathroom?",
+   "audio": {
+    "src": "audio/x/538e079985b7.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/8b4dbf91d6d6.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-ba%C3%B1o.wav"
+  }
+ },
+ {
+  "id": "es-calle",
+  "order": 321,
+  "word": "calle",
+  "gloss": "street",
+  "pos": "noun",
+  "freqRank": 607,
+  "example": {
+   "text": "Vivo en esta calle.",
+   "translation": "I live on this street.",
+   "audio": {
+    "src": "audio/x/25fb22a77d7f.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/4b25db671183.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-calle.wav"
+  }
+ },
+ {
+  "id": "es-tienda",
+  "order": 322,
+  "word": "tienda",
+  "gloss": "shop",
+  "pos": "noun",
+  "freqRank": 817,
+  "example": {
+   "text": "La tienda está cerrada.",
+   "translation": "The shop is closed.",
+   "audio": {
+    "src": "audio/x/5073aea98056.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/63d89e64cd98.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-tienda.wav"
+  }
+ },
+ {
+  "id": "es-viajar",
+  "order": 323,
+  "word": "viajar",
+  "gloss": "to travel",
+  "pos": "verb",
+  "freqRank": 2530,
+  "example": {
+   "text": "Me encanta viajar.",
+   "translation": "I love travelling.",
+   "audio": {
+    "src": "audio/x/3d0cbd74978e.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/d007d20c95ad.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-viajar.wav"
+  }
+ },
+ {
+  "id": "es-playa",
+  "order": 324,
+  "word": "playa",
+  "gloss": "beach",
+  "pos": "noun",
+  "freqRank": 1619,
+  "example": {
+   "text": "Vamos a la playa.",
+   "translation": "Let's go to the beach.",
+   "audio": {
+    "src": "audio/x/cbda1d262467.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/bf9e798db814.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-playa.wav"
+  }
+ },
+ {
+  "id": "es-diez",
+  "order": 325,
+  "word": "diez",
+  "gloss": "ten",
+  "pos": "number",
+  "freqRank": 594,
+  "example": {
+   "text": "Son las diez.",
+   "translation": "It's ten o'clock.",
+   "audio": {
+    "src": "audio/x/cfa6c33130d6.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/352b24e30fe5.mp3",
+   "kind": "native",
+   "credit": "ll-rodrigo5260-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-diez.wav"
+  }
+ },
+ {
+  "id": "es-cien",
+  "order": 326,
+  "word": "cien",
+  "gloss": "one hundred",
+  "pos": "number",
+  "freqRank": 1899,
+  "example": {
+   "text": "Cuesta cien pesos.",
+   "translation": "It costs a hundred pesos.",
+   "audio": {
+    "src": "audio/x/421cfb90d9d9.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/0a58123b3a25.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-cien.wav"
+  }
+ },
+ {
+  "id": "es-mil",
+  "order": 327,
+  "word": "mil",
+  "gloss": "thousand",
+  "pos": "number",
+  "freqRank": 716,
+  "example": {
+   "text": "Mil gracias.",
+   "translation": "Thanks a million.",
+   "audio": {
+    "src": "audio/x/974fc7a4a2bb.mp3",
+    "kind": "tts",
+    "credit": "tts-supertonic3-f1"
+   }
+  },
+  "audio": {
+   "src": "audio/w/e36de52feec6.mp3",
+   "kind": "native",
+   "credit": "ll-adrianabdulbaha-cc-by-sa-4-0",
+   "source": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-AdrianAbdulBaha-mil.wav"
+  }
+ }
+]

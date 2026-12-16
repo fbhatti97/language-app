@@ -1,0 +1,787 @@
+[
+ {
+  "id": "ja-g01",
+  "title": "AはBです: 'A is B' (polite)",
+  "summary": "です is the polite 'is/am/are'; it comes at the end.",
+  "explanation": "Japanese puts the verb (or です) at the end. は (written ha, said 'wa') marks the topic: 'as for A…'. Drop the topic when it's obvious; Japanese does this constantly. The casual version of です is だ (or nothing at all).",
+  "pattern": "[topic] は [noun] です。",
+  "examples": [
+   {
+    "text": "私は学生です。",
+    "translation": "I'm a student.",
+    "reading": "わたしはがくせいです。",
+    "roman": "watashi wa gakusei desu.",
+    "audio": {
+     "src": "audio/g/fdfa6dc2ff13.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "これは水です。",
+    "translation": "This is water.",
+    "reading": "これはみずです。",
+    "roman": "kore wa mizu desu.",
+    "audio": {
+     "src": "audio/g/5aa39212dfca.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "田中さんは先生です。",
+    "translation": "Mr Tanaka is a teacher.",
+    "reading": "たなかさんはせんせいです。",
+    "roman": "tanakasan wa sensei desu.",
+    "audio": {
+     "src": "audio/g/6c5546cbf777.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "ja-g02",
+  "title": "Questions with か",
+  "summary": "Add か to the end to make a yes/no question.",
+  "explanation": "No word-order change: just put か at the end of a polite sentence (rising intonation optional). Question words (何 what, どこ where, だれ who, いつ when) sit where the answer would go.",
+  "pattern": "[sentence] か。",
+  "examples": [
+   {
+    "text": "学生ですか。",
+    "translation": "Are you a student?",
+    "reading": "がくせいですか。",
+    "roman": "gakusei desu ka.",
+    "audio": {
+     "src": "audio/g/8134ad96e872.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "トイレはどこですか。",
+    "translation": "Where is the toilet?",
+    "reading": "トイレはどこですか。",
+    "roman": "toire wa doko desu ka.",
+    "audio": {
+     "src": "audio/g/10b63554efc8.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "これは何ですか。",
+    "translation": "What is this?",
+    "reading": "これはなんですか。",
+    "roman": "kore wa nan desu ka.",
+    "audio": {
+     "src": "audio/g/cdc622aefd04.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "ja-g03",
+  "title": "じゃないです / じゃありません: 'is not'",
+  "summary": "Negative of です.",
+  "explanation": "Noun/な-adjective + じゃないです (everyday polite) or じゃありません (a bit more formal). Past: でした (was), じゃなかったです (wasn't).",
+  "pattern": "[noun] じゃないです。",
+  "examples": [
+   {
+    "text": "私は先生じゃないです。",
+    "translation": "I'm not a teacher.",
+    "reading": "わたしはせんせいじゃないです。",
+    "roman": "watashi wa sensei ja nai desu.",
+    "audio": {
+     "src": "audio/g/4ec5c9ba93aa.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "今日は休みでした。",
+    "translation": "Today was a day off.",
+    "reading": "きょうはやすみでした。",
+    "roman": "kyou wa yasumi deshita.",
+    "audio": {
+     "src": "audio/g/866bfc33f562.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "それは私のじゃありません。",
+    "translation": "That isn't mine.",
+    "reading": "それはわたしのじゃありません。",
+    "roman": "sore wa watashi no ja arimasen.",
+    "audio": {
+     "src": "audio/g/40d12c7432c2.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "ja-g04",
+  "title": "の: possession and linking nouns",
+  "summary": "の links two nouns: 'A's B' or 'B of A'.",
+  "explanation": "私の本 = my book. 日本の車 = a Japanese car. The owner/describer comes first. の can also stand alone for 'the one': 私のです = it's mine.",
+  "pattern": "[noun A] の [noun B]",
+  "examples": [
+   {
+    "text": "私の名前はフェイサルです。",
+    "translation": "My name is Faysal.",
+    "reading": "わたしのなまえはフェイサルです。",
+    "roman": "watashi no namae wa feisaru desu.",
+    "audio": {
+     "src": "audio/g/4b0a3ac19937.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "日本の料理が好きです。",
+    "translation": "I like Japanese food.",
+    "reading": "にほんのりょうりがすきです。",
+    "roman": "nihon no ryouri ga suki desu.",
+    "audio": {
+     "src": "audio/g/cd34acab823a.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "これは友達の車です。",
+    "translation": "This is my friend's car.",
+    "reading": "これはともだちのくるまです。",
+    "roman": "kore wa tomodachi no kuruma desu.",
+    "audio": {
+     "src": "audio/g/27bebeb4bdfb.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 4
+ },
+ {
+  "id": "ja-g05",
+  "title": "こそあど: this / that / that over there / which",
+  "summary": "Four-way demonstratives: こ (near me), そ (near you), あ (far from both), ど (question).",
+  "explanation": "これ/それ/あれ/どれ = this one/that one/that one over there/which one. この/その/あの/どの + noun. ここ/そこ/あそこ/どこ = here/there/over there/where.",
+  "pattern": "これ・この〇〇・ここ",
+  "examples": [
+   {
+    "text": "これをください。",
+    "translation": "This one, please.",
+    "reading": "これをください。",
+    "roman": "kore o kudasai.",
+    "audio": {
+     "src": "audio/g/6b00147a4f71.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "あの人はだれですか。",
+    "translation": "Who is that person?",
+    "reading": "あのひとはだれですか。",
+    "roman": "ano hito wa dare desu ka.",
+    "audio": {
+     "src": "audio/g/71589377f968.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "駅はどこですか。",
+    "translation": "Where is the station?",
+    "reading": "えきはどこですか。",
+    "roman": "eki wa doko desu ka.",
+    "audio": {
+     "src": "audio/g/5a5fd6f9bc23.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 5
+ },
+ {
+  "id": "ja-g06",
+  "title": "ます verbs: polite present and future",
+  "summary": "Verbs end in ます in polite speech; the same form covers 'do' and 'will do'.",
+  "explanation": "Dictionary form 食べる → 食べます. Negative ません, past ました, past negative ませんでした. Learn every verb as its ます form first; it's what you'll hear and use most with strangers.",
+  "pattern": "[verb stem] ます / ません / ました / ませんでした",
+  "examples": [
+   {
+    "text": "毎日日本語を勉強します。",
+    "translation": "I study Japanese every day.",
+    "reading": "まいにちにほんごをべんきょうします。",
+    "roman": "mainichi nihongo o benkyou shimasu.",
+    "audio": {
+     "src": "audio/g/51878d4a7b88.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "肉は食べません。",
+    "translation": "I don't eat meat.",
+    "reading": "にくはたべません。",
+    "roman": "niku wa tabemasen.",
+    "audio": {
+     "src": "audio/g/97c29ea48fd8.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "昨日映画を見ました。",
+    "translation": "I watched a movie yesterday.",
+    "reading": "きのうえいがをみました。",
+    "roman": "kinou eiga o mimashita.",
+    "audio": {
+     "src": "audio/g/a6b7baefe3ec.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 6
+ },
+ {
+  "id": "ja-g07",
+  "title": "を: the object marker",
+  "summary": "を (said 'o') marks what the verb acts on.",
+  "explanation": "Object + を + verb. In casual speech を is often dropped.",
+  "pattern": "[object] を [verb]",
+  "examples": [
+   {
+    "text": "水を飲みます。",
+    "translation": "I drink water.",
+    "reading": "みずをのみます。",
+    "roman": "mizu o nomimasu.",
+    "audio": {
+     "src": "audio/g/83c5f7dde496.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "本を読みました。",
+    "translation": "I read a book.",
+    "reading": "ほんをよみました。",
+    "roman": "hon o yomimashita.",
+    "audio": {
+     "src": "audio/g/6cd2a4a4852f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "何を買いますか。",
+    "translation": "What will you buy?",
+    "reading": "なにをかいますか。",
+    "roman": "nani o kaimasu ka.",
+    "audio": {
+     "src": "audio/g/f3495f9b2a94.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 7
+ },
+ {
+  "id": "ja-g08",
+  "title": "に・へ・で: time, destination, place of action",
+  "summary": "に = point in time / destination / where something exists; へ = towards; で = where an action happens, or 'by means of'.",
+  "explanation": "3時に (at 3), 学校に行く (go to school), 東京に住んでいる (live in Tokyo). で marks the place where you DO something: 家で食べる (eat at home), and tools/means: バスで (by bus).",
+  "pattern": "[time] に / [place] に・へ 行く / [place] で [action]",
+  "examples": [
+   {
+    "text": "7時に起きます。",
+    "translation": "I get up at seven.",
+    "reading": "7じにおきます。",
+    "roman": "7 ji ni okimasu.",
+    "audio": {
+     "src": "audio/g/13cbba54257c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "学校へ行きます。",
+    "translation": "I go to school.",
+    "reading": "がっこうへいきます。",
+    "roman": "gakkou e ikimasu.",
+    "audio": {
+     "src": "audio/g/7eba03afd347.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "家で晩ご飯を食べます。",
+    "translation": "I eat dinner at home.",
+    "reading": "いえでばんごはんをたべます。",
+    "roman": "ie de bangohan o tabemasu.",
+    "audio": {
+     "src": "audio/g/cb9473c07a9c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "電車で行きます。",
+    "translation": "I'll go by train.",
+    "reading": "でんしゃでいきます。",
+    "roman": "densha de ikimasu.",
+    "audio": {
+     "src": "audio/g/c8c9a2973601.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 8
+ },
+ {
+  "id": "ja-g09",
+  "title": "は vs が",
+  "summary": "は = topic ('as for…', contrast); が = the subject, new information, or with likes/abilities/existence.",
+  "explanation": "Answering a question word uses が: だれが来ましたか → 田中さんが来ました. Likes, wants, abilities and 'there is' use が: 猫が好きです, 日本語ができます, 時間があります. When in doubt use は for what you're talking about, が for what's being identified.",
+  "pattern": "[topic] は… / [subject] が 好き・ある・できる",
+  "examples": [
+   {
+    "text": "私は猫が好きです。",
+    "translation": "I like cats.",
+    "reading": "わたしはねこがすきです。",
+    "roman": "watashi wa neko ga suki desu.",
+    "audio": {
+     "src": "audio/g/eb1ab886b4b3.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "だれが来ましたか。",
+    "translation": "Who came?",
+    "reading": "だれがきましたか。",
+    "roman": "dare ga kimashita ka.",
+    "audio": {
+     "src": "audio/g/ec5cd066fd19.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "時間がありません。",
+    "translation": "I don't have time.",
+    "reading": "じかんがありません。",
+    "roman": "jikan ga arimasen.",
+    "audio": {
+     "src": "audio/g/a1616976386d.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 9
+ },
+ {
+  "id": "ja-g10",
+  "title": "あります / います: there is, to have",
+  "summary": "ある for things, いる for people and animals.",
+  "explanation": "[place] に [thing] が あります / [person] が います. Also 'to have': お金がある. Negatives: ない / いない (polite: ありません / いません).",
+  "pattern": "[place] に [thing] が あります。",
+  "examples": [
+   {
+    "text": "机の上に本があります。",
+    "translation": "There's a book on the desk.",
+    "reading": "つくえのうえにほんがあります。",
+    "roman": "tsukue no ue ni hon ga arimasu.",
+    "audio": {
+     "src": "audio/g/90c8b22856f7.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "猫がいます。",
+    "translation": "There's a cat.",
+    "reading": "ねこがいます。",
+    "roman": "neko ga imasu.",
+    "audio": {
+     "src": "audio/g/b62eb3e2653a.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "兄弟がいますか。",
+    "translation": "Do you have siblings?",
+    "reading": "きょうだいがいますか。",
+    "roman": "kyoudai ga imasu ka.",
+    "audio": {
+     "src": "audio/g/22d467c956ba.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 10
+ },
+ {
+  "id": "ja-g11",
+  "title": "Adjectives: い and な",
+  "summary": "い-adjectives conjugate themselves; な-adjectives use な before nouns and です/だ to end.",
+  "explanation": "高い本, この本は高いです. Negative: 高くないです, past: 高かったです. いい is irregular: よくない, よかった. な-adjectives: 静かな町, 町は静かです, 静かじゃないです.",
+  "pattern": "[い-adj] + noun / [な-adj] な + noun",
+  "examples": [
+   {
+    "text": "この本は高いです。",
+    "translation": "This book is expensive.",
+    "reading": "このほんはたかいです。",
+    "roman": "kono hon wa takai desu.",
+    "audio": {
+     "src": "audio/g/3607da2b1a12.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "暑くないです。",
+    "translation": "It isn't hot.",
+    "reading": "あつくないです。",
+    "roman": "atsuku nai desu.",
+    "audio": {
+     "src": "audio/g/c29e31e56bf2.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "静かな町が好きです。",
+    "translation": "I like quiet towns.",
+    "reading": "しずかなまちがすきです。",
+    "roman": "shizukana machi ga suki desu.",
+    "audio": {
+     "src": "audio/g/c0be321453ad.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 11
+ },
+ {
+  "id": "ja-g12",
+  "title": "Verb groups and the dictionary (plain) form",
+  "summary": "Verbs come in three groups; the plain form is the base for casual speech and most grammar.",
+  "explanation": "Ru-verbs (食べる, 見る) drop る: 食べます. U-verbs (飲む, 行く) change u→i: 飲みます. Irregular: する→します, 来る→きます. Casual speech uses the plain form: 食べる, 食べない, 食べた, 食べなかった.",
+  "pattern": "[plain form] (casual) = [ます form] (polite)",
+  "examples": [
+   {
+    "text": "明日行く？",
+    "translation": "Are you going tomorrow? (casual)",
+    "reading": "あしたいく？",
+    "roman": "ashita iku?",
+    "audio": {
+     "src": "audio/g/fbeba0e3d6ab.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "うん、行く。",
+    "translation": "Yeah, I'm going.",
+    "reading": "うん、いく。",
+    "roman": "un, iku.",
+    "audio": {
+     "src": "audio/g/f9518338c514.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "まだ食べてない。",
+    "translation": "I haven't eaten yet. (casual)",
+    "reading": "まだたべてない。",
+    "roman": "mada tabetenai.",
+    "audio": {
+     "src": "audio/g/a8db6bc1491e.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 12
+ },
+ {
+  "id": "ja-g13",
+  "title": "て-form: ください, linking, ている",
+  "summary": "The て-form connects actions, makes requests, and builds 'is doing'.",
+  "explanation": "Ru-verbs: 食べる→食べて. U-verbs by ending: う/つ/る→って, む/ぶ/ぬ→んで, く→いて (行く→行って), ぐ→いで, す→して. する→して, 来る→きて. Uses: 〜てください (please do), A て B (do A and then B), 〜ている (is doing / a resulting state: 住んでいる = live).",
+  "pattern": "[て-form] ください / ています",
+  "examples": [
+   {
+    "text": "ちょっと待ってください。",
+    "translation": "Please wait a moment.",
+    "reading": "ちょっとまってください。",
+    "roman": "chotto matte kudasai.",
+    "audio": {
+     "src": "audio/g/b90673a9c254.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "今、本を読んでいます。",
+    "translation": "I'm reading a book now.",
+    "reading": "いま、ほんをよんでいます。",
+    "roman": "ima, hon o yonde imasu.",
+    "audio": {
+     "src": "audio/g/e0c3ca8e0edf.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "東京に住んでいます。",
+    "translation": "I live in Tokyo.",
+    "reading": "とうきょうにすんでいます。",
+    "roman": "toukyou ni sunde imasu.",
+    "audio": {
+     "src": "audio/g/2c9c2ede4710.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 13
+ },
+ {
+  "id": "ja-g14",
+  "title": "〜たい: want to do",
+  "summary": "Verb stem + たい = want to. It conjugates like an い-adjective.",
+  "explanation": "行きます → 行きたい(です). Negative: 行きたくない. For wanting a thing use が欲しい: 水が欲しいです.",
+  "pattern": "[verb stem] たいです",
+  "examples": [
+   {
+    "text": "日本に行きたいです。",
+    "translation": "I want to go to Japan.",
+    "reading": "にほんにいきたいです。",
+    "roman": "nihon ni ikitai desu.",
+    "audio": {
+     "src": "audio/g/cb3a7a4af403.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "今日は何も食べたくないです。",
+    "translation": "I don't want to eat anything today.",
+    "reading": "きょうはなにもたべたくないです。",
+    "roman": "kyou wa nani mo tabetaku nai desu.",
+    "audio": {
+     "src": "audio/g/34fc103674d1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "新しいスマホが欲しいです。",
+    "translation": "I want a new phone.",
+    "reading": "あたらしいスマホがほしいです。",
+    "roman": "atarashii sumaho ga hoshii desu.",
+    "audio": {
+     "src": "audio/g/c4eec6639331.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 14
+ },
+ {
+  "id": "ja-g15",
+  "title": "Inviting: 〜ましょう and 〜ませんか",
+  "summary": "ましょう = let's; ませんか = won't you…? (a polite invitation).",
+  "explanation": "Swap ます for ましょう (let's) or ませんか (would you like to). Casual 'let's' is the volitional form: 行こう, 食べよう.",
+  "pattern": "[verb stem] ましょう / ませんか",
+  "examples": [
+   {
+    "text": "一緒に行きませんか。",
+    "translation": "Would you like to go together?",
+    "reading": "いっしょにいきませんか。",
+    "roman": "issho ni ikimasen ka.",
+    "audio": {
+     "src": "audio/g/beccc6b68b07.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "食べましょう！",
+    "translation": "Let's eat!",
+    "reading": "たべましょう！",
+    "roman": "tabemashou!",
+    "audio": {
+     "src": "audio/g/0487e3684edc.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "また会いましょう。",
+    "translation": "Let's meet again.",
+    "reading": "またあいましょう。",
+    "roman": "mata aimashou.",
+    "audio": {
+     "src": "audio/g/c21936898693.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 15
+ },
+ {
+  "id": "ja-g16",
+  "title": "〜てもいいですか / 〜てはいけません: permission",
+  "summary": "Asking permission and saying something isn't allowed.",
+  "explanation": "て-form + もいいですか = may I? て-form + はいけません = you must not. Casual: 〜ていい？/ 〜ちゃだめ.",
+  "pattern": "[て-form] もいいですか。",
+  "examples": [
+   {
+    "text": "写真を撮ってもいいですか。",
+    "translation": "May I take a photo?",
+    "reading": "しゃしんをとってもいいですか。",
+    "roman": "shashin o totte mo ii desu ka.",
+    "audio": {
+     "src": "audio/g/5e4b33686c84.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "ここに座ってもいいですか。",
+    "translation": "May I sit here?",
+    "reading": "ここにすわってもいいですか。",
+    "roman": "koko ni suwatte mo ii desu ka.",
+    "audio": {
+     "src": "audio/g/2d688aaa9476.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "ここでタバコを吸ってはいけません。",
+    "translation": "You must not smoke here.",
+    "reading": "ここでタバコをすってはいけません。",
+    "roman": "koko de tabako o sutte wa ikemasen.",
+    "audio": {
+     "src": "audio/g/64d16ce2fce1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 16
+ },
+ {
+  "id": "ja-g17",
+  "title": "Numbers and counters",
+  "summary": "Japanese counts things with a counter suffix after the number.",
+  "explanation": "General things: ひとつ, ふたつ, みっつ… (up to とお). People: ひとり, ふたり, 三人 (さんにん). Times: 〜時 (o'clock), 〜分 (minutes). Money: 〜円. Long thin things 〜本, flat things 〜枚. Start with つ, 人, 時, 円.",
+  "pattern": "[noun] を [number+counter] ください",
+  "examples": [
+   {
+    "text": "りんごを二つください。",
+    "translation": "Two apples, please.",
+    "reading": "りんごをふたつください。",
+    "roman": "ringo o futatsu kudasai.",
+    "audio": {
+     "src": "audio/g/9fc740a21f5c.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "三人です。",
+    "translation": "Three people. (at a restaurant)",
+    "reading": "さんにんです。",
+    "roman": "sannin desu.",
+    "audio": {
+     "src": "audio/g/d7877761e3af.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "今、二時十分です。",
+    "translation": "It's 2:10 now.",
+    "reading": "いま、にじじゅうぶんです。",
+    "roman": "ima, ni ji juubun desu.",
+    "audio": {
+     "src": "audio/g/7c61b94ca675.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 17
+ },
+ {
+  "id": "ja-g18",
+  "title": "から / けど: because, but",
+  "summary": "Join two clauses with から (so, because) and けど (but).",
+  "explanation": "[reason] から [result]. [A] けど [B]. Both work after polite or plain forms. でも starts a new sentence with 'but'.",
+  "pattern": "[reason] から、[result]。",
+  "examples": [
+   {
+    "text": "疲れたから、帰ります。",
+    "translation": "I'm tired, so I'm going home.",
+    "reading": "つかれたから、かえります。",
+    "roman": "tsukareta kara, kaerimasu.",
+    "audio": {
+     "src": "audio/g/4b3c6a5ed68f.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "高いけど、おいしいです。",
+    "translation": "It's expensive but tasty.",
+    "reading": "たかいけど、おいしいです。",
+    "roman": "takai kedo, oishii desu.",
+    "audio": {
+     "src": "audio/g/3201a738d58b.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   },
+   {
+    "text": "雨だから、家にいます。",
+    "translation": "It's raining, so I'm staying home.",
+    "reading": "あめだから、いえにいます。",
+    "roman": "ame da kara, ie ni imasu.",
+    "audio": {
+     "src": "audio/g/01b83a8c8ad1.mp3",
+     "kind": "tts",
+     "credit": "tts-supertonic3-f1"
+    }
+   }
+  ],
+  "order": 18
+ }
+]
