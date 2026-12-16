@@ -2,34 +2,14 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { usePack } from '../state';
 import { href } from '../router';
 import { AudioCredit, ListenButton, PitchAccent, ReadingLine, Roman, StepBadge, TargetText, usePlayAudio, WordText } from '../components/ui';
-import { newCard, planSession, previewIntervals, schedule, type Grade } from '../lib/srs';
+import { newCard, planSession, schedule } from '../lib/srs';
 import { wordsLocked } from '../lib/stats';
 import { emptyDayLog } from '../lib/progress';
 import type { Word } from '../lib/types';
+import { ReviewQuiz, type QuizOutcome } from '../components/ReviewQuiz';
 
 type Item = { id: string; kind: 'new' | 'review' };
 
-const GRADE_UI: { g: Grade; label: string; key: string }[] = [
-  { g: 'again', label: 'Again', key: '1' },
-  { g: 'hard', label: 'Hard', key: '2' },
-  { g: 'good', label: 'Good', key: '3' },
-  { g: 'easy', label: 'Easy', key: '4' },
-];
-
-function fmtInterval(days: number) {
-  if (days <= 0) return 'today';
-  if (days < 30) return `${days}d`;
-  if (days < 365) return `${Math.round(days / 30)}mo`;
-  return `${(days / 365).toFixed(1)}y`;
-}
-
-/** Deterministic per-card/day coin flip for "mixed" direction. */
-function isReverse(direction: string, id: string, day: string) {
-  if (direction !== 'mixed') return direction === 'reverse';
-  let h = 0;
-  for (const ch of id + day) h = (h * 31 + ch.charCodeAt(0)) | 0;
-  return (h & 1) === 1;
-}
 
 function Example({ word }: { word: Word }) {
   return (
@@ -52,9 +32,9 @@ export function Study() {
   const locked = wordsLocked(pack, progress);
 
   const [queue, setQueue] = useState<Item[] | null>(null);
-  const [revealed, setRevealed] = useState(false);
+  const [attempts, setAttempts] = useState<Record<string, number>>({});
   const [showRoman, setShowRoman] = useState(false);
-  const [stats, setStats] = useState({ newWords: 0, reviews: 0, again: 0 });
+  const [stats, setStats] = useState({ newWords: 0, reviews: 0, again: 0, quizzed: 0, correct: 0 });
 
   // Build the session once per mount.
   useEffect(() => {
@@ -67,14 +47,12 @@ export function Study() {
   const item = queue?.[0];
   const word = item ? words.get(item.id) : undefined;
   const card = item ? progress.cards[item.id] : undefined;
-  const reverse = item ? isReverse(settings.direction, item.id, today) : false;
 
   // Auto-play: new cards when they appear, reviews on reveal (from the tap).
   const playItem = usePlayAudio();
   const autoPlay = useCallback((w: Word | undefined) => {
     if (w && settings.autoPlayAudio) void playItem({ text: w.word, audio: w.audio, auto: true });
   }, [settings.autoPlayAudio, playItem]);
-  const reveal = useCallback(() => { setRevealed(true); autoPlay(word); }, [autoPlay, word]);
   const autoKey = item && item.kind === 'new' ? item.id : null;
   useEffect(() => {
     if (autoKey) autoPlay(words.get(autoKey));
@@ -83,7 +61,6 @@ export function Study() {
 
   const advance = useCallback((requeue?: Item) => {
     setQueue((q) => (q ? [...q.slice(1), ...(requeue ? [requeue] : [])] : q));
-    setRevealed(false);
     setShowRoman(false);
   }, []);
 
@@ -94,10 +71,13 @@ export function Study() {
     advance({ id: item.id, kind: 'review' }); // test it at the end of the session
   }, [item, update, today, advance]);
 
-  const grade = useCallback((g: Grade) => {
+  // Auto-graded quiz result -> SRS grade.
+  const grade = useCallback((o: QuizOutcome) => {
     if (!item || !card) return;
+    const g = o.grade;
     update((p) => ({ ...p, cards: { ...p.cards, [item.id]: schedule(p.cards[item.id] ?? card, g, today) } }), { studied: true, log: { reviews: 1 } });
-    setStats((s) => ({ ...s, reviews: s.reviews + 1, again: s.again + (g === 'again' ? 1 : 0) }));
+    setStats((s) => ({ ...s, reviews: s.reviews + 1, again: s.again + (g === 'again' ? 1 : 0), quizzed: s.quizzed + 1, correct: s.correct + (o.correct ? 1 : 0) }));
+    if (g === 'again') setAttempts((a) => ({ ...a, [item.id]: (a[item.id] ?? 0) + 1 }));
     advance(g === 'again' ? { id: item.id, kind: 'review' } : undefined);
   }, [item, card, update, today, advance]);
 
@@ -106,13 +86,10 @@ export function Study() {
     const onKey = (e: KeyboardEvent) => {
       if (!item || (e.target as HTMLElement)?.tagName === 'INPUT') return;
       if (item.kind === 'new' && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); learnNew(); return; }
-      if (item.kind === 'review' && !revealed && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); reveal(); return; }
-      const gu = GRADE_UI.find((x) => x.key === e.key);
-      if (gu && revealed && item.kind === 'review') grade(gu.g);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [item, revealed, learnNew, grade, reveal]);
+  }, [item, learnNew]);
 
   if (locked) {
     return (
@@ -135,7 +112,7 @@ export function Study() {
           <ul className="summary">
             <li><b>{stats.newWords}</b> new words</li>
             <li><b>{stats.reviews}</b> reviews</li>
-            <li><b>{stats.reviews ? Math.round(((stats.reviews - stats.again) / stats.reviews) * 100) : 100}%</b> remembered</li>
+            <li><b>{stats.quizzed ? Math.round((stats.correct / stats.quizzed) * 100) : 100}%</b> quiz accuracy ({stats.correct}/{stats.quizzed})</li>
           </ul>
         ) : (
           <p className="muted">You've done today's reviews and new words. Come back tomorrow — or move on to steps 2 and 3.</p>
@@ -148,7 +125,6 @@ export function Study() {
   }
 
   const remaining = queue.length;
-  const preview = card ? previewIntervals(card, today) : null;
 
   return (
     <div className="stack study">
@@ -173,43 +149,19 @@ export function Study() {
           <p className="muted small center">You'll be quizzed on it at the end of this session.</p>
         </div>
       ) : (
-        <div className="card flash">
-          <div className="tag">{card?.status === 'review' ? 'Review' : 'Learning'}{reverse ? ' · meaning → word' : ''}</div>
-          {reverse ? (
-            <div className="gloss big">{word.gloss}</div>
-          ) : (
-            <>
-              <WordHead word={word} />
-              {word.roman && !revealed && (showRoman ? <Roman text={word.roman} force /> : (
-                <button type="button" className="link-btn" onClick={() => setShowRoman(true)}>Show romanisation</button>
-              ))}
-            </>
-          )}
-          {!revealed ? (
-            <button type="button" className="btn primary block reveal" onClick={reveal}>Tap to reveal</button>
-          ) : (
-            <>
-              <hr />
-              {reverse ? (
-                <WordHead word={word} />
-              ) : (
-                <div className="gloss">{word.gloss}</div>
-              )}
-              <Roman text={word.roman} />
-              <PitchAccent pitch={word.pitch} />
-              <Example word={word} />
-              <div className="grades" role="group" aria-label="How well did you remember?">
-                {GRADE_UI.map(({ g, label }) => (
-                  <button key={g} type="button" className={`btn grade ${g}`} onClick={() => grade(g)}>
-                    {label}
-                    {preview && <small>{fmtInterval(preview[g])}</small>}
-                  </button>
-                ))}
-              </div>
-              <AudioCredit audio={word.audio} />
-            </>
-          )}
-        </div>
+        <ReviewQuiz
+          key={item.id + ':' + (attempts[item.id] ?? 0)}
+          word={word}
+          card={card}
+          pool={pack.words}
+          direction={settings.direction}
+          day={today}
+          attempt={attempts[item.id] ?? 0}
+          speechLang={pack.manifest.speechLang}
+          autoPlayAudio={settings.autoPlayAudio}
+          showRoman={settings.showRoman}
+          onDone={grade}
+        />
       )}
       <div className="row-between small study-links">
         <a className="muted" href={href('words')}>Browse words</a>

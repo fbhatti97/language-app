@@ -113,16 +113,20 @@ try {
   check((await text()).includes('15 left'), 'session has 15 new words (default quota)');
   await snap('study-new');
   for (let i = 0; i < 15; i++) { await click('Got it'); await sleep(30); }
-  await waitFor(`document.body.innerText.includes('Tap to reveal')`);
-  await click('Tap to reveal');
+  await waitFor(`!!document.querySelector('.rq')`);
+  check(!(await text()).includes('Tap to reveal'), 'review is an auto-graded quiz, not tap-to-reveal');
+  check(await evaluate(`document.querySelectorAll('.rq .choice').length === 4`), 'first review quiz is multiple choice with 4 options');
+  await evaluate(`document.querySelector('.rq .choice[data-correct="1"]').click()`);
   await sleep(50);
+  check((await text()).includes('Correct!'), 'quiz grades the right answer automatically');
   await snap('study-review');
-  for (let i = 0; i < 15; i++) {
-    await click('Tap to reveal'); await sleep(20);
-    await evaluate(`document.querySelector('.grade.good')?.click()`); await sleep(20);
+  await click('Next'); await sleep(30);
+  for (let i = 0; i < 14; i++) {
+    await evaluate(`document.querySelector('.rq .choice[data-correct="1"]')?.click()`); await sleep(20);
+    await evaluate(`document.querySelector('.rq-next')?.click()`); await sleep(20);
   }
   await waitFor(`document.body.innerText.includes('Session complete')`);
-  check(true, 'study session completes');
+  check((await text()).includes('quiz accuracy'), 'study session completes with quiz accuracy');
   await snap('study-done');
 
   await go('#/');

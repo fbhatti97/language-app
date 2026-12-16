@@ -331,3 +331,31 @@ rt { font-size: 0.45em; font-weight: 500; color: var(--muted); letter-spacing: 0
 /* Offline audio */
 .offline-row + .offline-row { border-top: 1px solid var(--border); padding-top: 12px; }
 .credit a, .study-links a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Review quiz (auto-graded active recall) */
+.rq { gap: 12px; }
+.rq-prompt { font-weight: 600; margin: 0; }
+.rq-cue { min-height: 72px; display: flex; align-items: center; justify-content: center; text-align: center; }
+.rq-play { min-height: 64px; min-width: 180px; font-size: 1.15rem; border-radius: 16px; }
+.rq-choices { grid-template-columns: 1fr; }
+.rq-choices .choice { min-height: 56px; justify-content: flex-start; text-align: left; padding: 10px 14px; gap: 10px; position: relative; }
+.rq-choices.target .choice { font-size: 1.3rem; }
+.rq-num { color: var(--muted); font-size: 0.8rem; min-width: 1.2em; }
+.choice.dim { opacity: 0.55; }
+.rq-choices .choice:disabled { cursor: default; opacity: 1; }
+.rq-choices .choice.dim:disabled { opacity: 0.55; }
+.rq-typed { display: flex; gap: 8px; align-items: stretch; }
+.rq-input { flex: 1 1 auto; min-width: 0; min-height: 52px; font-size: 1.2rem; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.rq-input.right { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, var(--surface)); }
+.rq-input.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 12%, var(--surface)); }
+.rq-typed .btn { min-height: 52px; }
+.rq-feedback:empty { display: none; }
+.rq-feedback { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--border); padding-top: 10px; }
+.rq-verdict { font-size: 1.2rem; font-weight: 700; margin: 0; }
+.rq-verdict.ok { color: var(--ok); }
+.rq-verdict.bad { color: var(--bad); }
+.rq-verdict.almost { color: var(--warn, #b7791f); }
+.rq-answer { display: flex; flex-direction: column; gap: 4px; }
+.rq-grade { margin: 0; }
+.rq-override { align-self: flex-start; }
+.rq-next { min-height: 52px; }
