@@ -51,7 +51,7 @@ scripts/
   smoke.mjs            ← optional headless-Chrome smoke test
 public/                ← manifest, icons, config.json, .nojekyll (public/packs/ is generated, git-ignored)
 supabase/              ← schema.sql + setup guide for the optional cloud sync
-.github/workflows/     ← deploy.yml: test, build, deploy to GitHub Pages
+ci/github-pages-deploy.yml ← optional Actions workflow (see Deploy)
 src/
   lib/                 ← pure logic: srs.ts, dates.ts, stats.ts, progress.ts, packs.ts, speech.ts, similarity.ts, quiz.ts, types.ts,
                          sync.ts (merge), syncEngine.ts (pull/merge/push), supabase.ts (adapter), cloudConfig.ts, authUrl.ts
@@ -192,25 +192,33 @@ the service worker registered as `./sw.js` with scope `./`. The same `dist/` wor
 deep-linking and reloading offline. No 404.html or server rewrites are needed. `dist/.nojekyll` is included for
 branch-based publishing; the Actions deploy doesn't run Jekyll anyway.
 
-`.github/workflows/deploy.yml` runs on every push to `main` (and manually via *Run workflow*): `npm ci` → `npm test` →
-`npm run build` → `actions/upload-pages-artifact` (`dist/`) → `actions/deploy-pages`.
-
-One-time setup (needs the [GitHub CLI](https://cli.github.com/), logged in as `fbhatti97`):
+**Current setup: branch-based publishing.** `npm run deploy` (= `scripts/deploy-gh-pages.sh`) runs the tests, builds,
+and force-pushes `dist/` to the `gh-pages` branch; Pages serves that branch. Live at <https://fbhatti97.github.io/language-app/>.
 
 ```bash
-# from this folder, on branch main
-gh repo create fbhatti97/language-app --public --source . --push
-
-# enable Pages, built by GitHub Actions
-gh api -X POST repos/fbhatti97/language-app/pages -f build_type=workflow
-
-# the push above ran before Pages existed, so start a deploy and watch it
-gh workflow run deploy.yml
-gh run watch $(gh run list --workflow deploy.yml --limit 1 --json databaseId -q '.[0].databaseId')
-# or: gh run list --workflow deploy.yml   /   gh run view --log-failed
+npm run deploy        # test + build + publish to gh-pages
 ```
 
-Then open <https://fbhatti97.github.io/language-app/>. Every later `git push` to `main` redeploys.
+One-time setup that was used (GitHub CLI logged in as `fbhatti97`):
+
+```bash
+gh repo create fbhatti97/language-app --public --source . --remote origin
+git push -u origin main
+npm run deploy
+gh api -X PUT repos/fbhatti97/language-app/pages -f build_type=legacy -f 'source[branch]=gh-pages' -f 'source[path]=/'
+```
+
+**Optional: switch to GitHub Actions.** A ready workflow is in `ci/github-pages-deploy.yml` (`npm ci` → `npm test` →
+`npm run build` → `upload-pages-artifact` → `deploy-pages`). Pushing workflow files needs a token with the `workflow`
+scope, so:
+
+```bash
+gh auth refresh -h github.com -s workflow          # interactive, once
+mkdir -p .github/workflows && git mv ci/github-pages-deploy.yml .github/workflows/deploy.yml
+git commit -m "Deploy via GitHub Actions" && git push
+gh api -X PUT repos/fbhatti97/language-app/pages -f build_type=workflow
+gh run watch $(gh run list --workflow deploy.yml --limit 1 --json databaseId -q '.[0].databaseId')
+```
 
 ## Sync (optional login)
 

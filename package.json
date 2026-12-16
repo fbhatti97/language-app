@@ -16,7 +16,8 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "smoke": "node scripts/smoke.mjs",
-    "smoke:sync": "node scripts/smoke.mjs --dummy-config"
+    "smoke:sync": "node scripts/smoke.mjs --dummy-config",
+    "deploy": "bash scripts/deploy-gh-pages.sh"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.1",
