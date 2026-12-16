@@ -430,7 +430,7 @@ function AccountSection() {
           <form className="row-gap code-row" onSubmit={(e) => { e.preventDefault(); void verify(); }}>
             <input
               className="code-input" type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]*"
-              maxLength={CODE_LENGTH} aria-label="6-digit code" placeholder="123456" autoFocus
+              maxLength={16} aria-label="6-digit code" placeholder="123456" autoFocus
               value={code} onChange={(e) => onCodeChange(e.target.value)}
             />
             <button type="submit" className="btn primary" disabled={busy || !isCompleteCode(code)}>Verify</button>
