@@ -257,7 +257,7 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 1rem 0; }
 .sync-badge.syncing .sync-badge-state { display: inline-block; animation: lingo-spin 1s linear infinite; }
 @keyframes lingo-spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .sync-badge.syncing .sync-badge-state { animation: none; } }
-.field input[type='email'], .field input[type='text'] { min-height: 44px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; }
+.field input[type='email'], .field input[type='text'], .field input[type='password'] { min-height: 44px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; }
 .divider-or { text-align: center; color: var(--muted); font-size: 0.85rem; }
 .code-box { border: 2px dashed var(--border, #d9d7f5); border-radius: 14px; padding: 12px; background: var(--surface-2, rgba(99, 91, 255, 0.05)); }
 .code-row { align-items: stretch; }
