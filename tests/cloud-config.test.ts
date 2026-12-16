@@ -10,10 +10,11 @@ const ANON = jwt({ iss: 'supabase', ref: 'abcdefgh', role: 'anon', iat: 1, exp: 
 const SERVICE = jwt({ iss: 'supabase', ref: 'abcdefgh', role: 'service_role', iat: 1, exp: 2 });
 
 describe('config.json checks', () => {
-  it('the committed config is valid and empty (local-only)', () => {
+  it('the committed config is valid (empty = local-only, or URL + publishable/anon key)', () => {
     const cfg = JSON.parse(readFileSync('public/config.json', 'utf8'));
     expect(checkCloudConfig(cfg)).toEqual([]);
-    expect(parseCloudConfig(cfg)).toBeNull();
+    const parsed = parseCloudConfig(cfg);
+    if (parsed !== null) expect(parsed.supabaseUrl).toMatch(/^https:\/\//);
   });
 
   it('decodes JWT payloads', () => {
