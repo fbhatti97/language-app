@@ -195,8 +195,8 @@ function formatTime(ms: number | null): string {
 function AccountSection() {
   const sync = useSync();
   const [email, setEmail] = useState('');
-  const [code, setCode] = useState('');
-  const [sent, setSent] = useState(false);
+  const [password, setPassword] = useState('');
+  const canPw = !!email.trim() && password.length >= 6;
   const [busy, setBusy] = useState(false);
   const run = async (fn: () => Promise<unknown>) => { setBusy(true); try { await fn(); } finally { setBusy(false); } };
 
@@ -223,24 +223,30 @@ function AccountSection() {
       ) : (
         <>
           <p className="muted small">Optional: sign in to sync progress between your devices. Everything keeps working offline without an account.</p>
-          <form className="stack-sm" onSubmit={(e) => { e.preventDefault(); if (email.trim()) void run(async () => { setSent(await sync.sendMagicLink(email)); }); }}>
+          <form className="stack-sm" onSubmit={(e) => { e.preventDefault(); if (canPw) void run(() => sync.signInWithPassword(email, password)); }}>
             <label className="field">
               <span>Email</span>
               <input type="email" autoComplete="email" inputMode="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" />
             </label>
-            <button type="submit" className="btn primary block" disabled={busy || !email.trim()}>Send magic link</button>
+            <label className="field">
+              <span>Password <small className="muted">(at least 6 characters)</small></span>
+              <input type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} placeholder="••••••••" />
+            </label>
+            <div className="row-gap">
+              <button type="submit" className="btn primary" disabled={busy || !canPw}>Sign in</button>
+              <button type="button" className="btn" disabled={busy || !canPw} onClick={() => void run(() => sync.signUpWithPassword(email, password))}>Create account</button>
+            </div>
+            <p className="muted small">New here? Tap <b>Create account</b>, confirm with the link in the email (it may open in Safari, that's fine), then come back here and tap <b>Sign in</b>. Email + password works everywhere, including the iPhone Home Screen app.</p>
           </form>
-          {sent && (
-            <form className="stack-sm" onSubmit={(e) => { e.preventDefault(); if (code.trim()) void run(() => sync.verifyCode(email, code)); }}>
-              <label className="field">
-                <span>Or enter the code from the email <small className="muted">(handy for the installed app on iPhone)</small></span>
-                <input type="text" inputMode="numeric" autoComplete="one-time-code" value={code} onChange={(e) => setCode(e.target.value)} placeholder="123456" />
-              </label>
-              <button type="submit" className="btn block" disabled={busy || !code.trim()}>Verify code</button>
-            </form>
-          )}
           <p className="divider-or">or</p>
-          <button type="button" className="btn block" disabled={busy} onClick={() => void run(sync.signInWithGoogle)}>Continue with Google</button>
+          <button type="button" className="btn block" disabled={busy || !email.trim()} onClick={() => void run(() => sync.sendMagicLink(email))}>Send magic link to this email</button>
+          <p className="muted small">The magic link signs you in only in the browser that opens it.</p>
+          {sync.googleEnabled && (
+            <>
+              <p className="divider-or">or</p>
+              <button type="button" className="btn block" disabled={busy} onClick={() => void run(sync.signInWithGoogle)}>Continue with Google</button>
+            </>
+          )}
         </>
       )}
     </section>

@@ -229,8 +229,7 @@ Without configuration the app is **local-only** and shows no sign-in UI. To sync
 2. Put the **Project URL and anon/public key** in `public/config.json` and push. Only the anon key belongs there.
    The build fails on a `service_role` JWT or `sb_secret_…` key.
 
-Then **Settings → Account & sync** offers *Send magic link* (plus a 6-digit code field, which is handy in the installed iPhone app because
-links open in Safari) and *Continue with Google* (works only after Google is enabled in Supabase). When signed in, it shows
+Then **Settings → Account & sync** offers **email + password** (*Sign in* / *Create account*; works in the installed iPhone app, because no link needs to open inside it), *Send magic link*, and *Continue with Google* (hidden unless `"google": true` is set in `public/config.json`, and only works once Google is enabled in Supabase). When signed in, it shows
 your email, the last sync time, **Sync now** and **Sign out** (local progress stays). A small ☁︎ badge in the header shows
 ✓ synced / ⟳ syncing / ⚡ offline / ! error.
 

@@ -4,7 +4,7 @@
 
 import { checkCloudConfig } from '../../scripts/config-check.mjs';
 
-export interface CloudConfig { supabaseUrl: string; supabaseAnonKey: string }
+export interface CloudConfig { supabaseUrl: string; supabaseAnonKey: string; google: boolean }
 
 /** A usable config, or null for local-only mode. */
 export function parseCloudConfig(raw: unknown): CloudConfig | null {
@@ -18,7 +18,8 @@ export function parseCloudConfig(raw: unknown): CloudConfig | null {
     console.warn(`[lingo] cloud sync disabled: ${problems.join('; ')}`);
     return null;
   }
-  return { supabaseUrl: supabaseUrl.replace(/\/+$/, ''), supabaseAnonKey };
+  // "google": true in config.json shows the Google sign-in button (only once Google is enabled in Supabase).
+  return { supabaseUrl: supabaseUrl.replace(/\/+$/, ''), supabaseAnonKey, google: o.google === true };
 }
 
 type FetchLike = (url: string, init?: RequestInit) => Promise<{ ok: boolean; json(): Promise<unknown> }>;

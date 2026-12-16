@@ -16,6 +16,10 @@ const shotsIdx = process.argv.indexOf('--shots');
 const SHOTS = shotsIdx > 0 ? resolve(process.argv[shotsIdx + 1]) : null;
 const CHROME = process.env.CHROME ?? 'google-chrome';
 const DUMMY = process.argv.includes('--dummy-config');
+// The built config.json may be configured (cloud sync on): detect it so the checks match.
+const BUILT_CONFIG = await readFile(join(DIST, 'config.json'), 'utf8').then(JSON.parse).catch(() => ({}));
+const SYNC_ON = DUMMY || !!(BUILT_CONFIG.supabaseUrl && BUILT_CONFIG.supabaseAnonKey);
+const GOOGLE_ON = !DUMMY && SYNC_ON && BUILT_CONFIG.google === true;
 const fakeJwt = (p) => [{ alg: 'HS256', typ: 'JWT' }, p].map((o) => Buffer.from(JSON.stringify(o)).toString('base64url')).join('.') + '.c2ln';
 const DUMMY_CONFIG = JSON.stringify({ supabaseUrl: 'https://example.supabase.co', supabaseAnonKey: fakeJwt({ iss: 'supabase', ref: 'example', role: 'anon' }) });
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' };
@@ -157,7 +161,7 @@ try {
   await go('#/settings');
   await waitFor(`document.body.innerText.includes('Export progress')`);
   check((await text()).includes('@busterlanguages'), 'about credits @busterlanguages');
-  if (!DUMMY) {
+  if (!SYNC_ON) {
     await sleep(500);
     t = await text();
     check(!t.includes('Account') && !t.includes('magic link') && !t.includes('Google'), 'empty config.json: no sign-in UI');
@@ -165,16 +169,24 @@ try {
   } else {
     await waitFor(`document.body.innerText.includes('Send magic link')`);
     t = await text();
-    check(t.includes('Account & sync') && t.includes('Continue with Google'), 'dummy config: Account section renders');
-    await evaluate(`(() => { const i = document.querySelector('input[type=email]'); const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set; set.call(i, 'test@example.com'); i.dispatchEvent(new Event('input', { bubbles: true })); })()`);
-    await click('Send magic link');
-    await waitFor(`document.body.innerText.includes('Could not send the link')`, 15000);
-    check(true, 'dummy config: failed magic-link request shows an error, no crash');
+    check(t.includes('Account & sync') && t.includes('Send magic link'), 'cloud config: Account section renders');
+    check(t.includes('Sign in') && t.includes('Create account') && /Home Screen/.test(t), 'cloud config: email + password sign-in/sign-up + iPhone hint shown');
+    check(!t.includes('Verify code'), 'cloud config: no 6-digit code box');
+    check(t.includes('Continue with Google') === GOOGLE_ON, GOOGLE_ON ? 'cloud config: Google button shown (google: true)' : 'cloud config: Google button hidden (google not true)');
+    if (DUMMY) {
+      await evaluate(`(() => { const i = document.querySelector('input[type=email]'); const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set; set.call(i, 'test@example.com'); i.dispatchEvent(new Event('input', { bubbles: true })); })()`);
+      await click('Send magic link');
+      await waitFor(`document.body.innerText.includes('Could not send the link')`, 15000);
+      if (DUMMY) check(true, 'dummy config: failed magic-link request shows an error, no crash');
+      else check(!(await text()).includes('Could not send'), 'configured project: magic-link request did not show a send error');
+    }
     await snap('settings-account');
     // PKCE callback: ?code= is consumed and stripped; failure is reported, hash routing intact.
+    if (!DUMMY) { await go('#/settings'); await sleep(300); } else {
     await send('Page.navigate', { url: BASE + '?code=not-a-real-code#/settings' });
     await waitFor(`document.body.innerText.includes('Sign-in failed')`, 15000);
     check(await evaluate(`location.search === '' && location.hash === '#/settings'`), 'auth callback ?code= stripped from the URL, route kept');
+    }
   }
   await snap('settings');
 

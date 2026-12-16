@@ -43,10 +43,18 @@ describe('config.json checks', () => {
   });
 
   it('parseCloudConfig enables sync only for a complete, safe config', () => {
-    expect(parseCloudConfig({ supabaseUrl: 'https://example.supabase.co/', supabaseAnonKey: ANON })).toEqual({ supabaseUrl: 'https://example.supabase.co', supabaseAnonKey: ANON });
+    expect(parseCloudConfig({ supabaseUrl: 'https://example.supabase.co/', supabaseAnonKey: ANON })).toEqual({ google: false, supabaseUrl: 'https://example.supabase.co', supabaseAnonKey: ANON });
     expect(parseCloudConfig(null)).toBeNull();
     expect(parseCloudConfig({})).toBeNull();
     expect(parseCloudConfig([])).toBeNull();
+  });
+
+  it('google sign-in is opt-in via "google": true', () => {
+    const base = { supabaseUrl: 'https://example.supabase.co', supabaseAnonKey: ANON };
+    expect(parseCloudConfig(base)?.google).toBe(false);
+    expect(parseCloudConfig({ ...base, google: false })?.google).toBe(false);
+    expect(parseCloudConfig({ ...base, google: 'true' })?.google).toBe(false);
+    expect(parseCloudConfig({ ...base, google: true })?.google).toBe(true);
   });
 });
 

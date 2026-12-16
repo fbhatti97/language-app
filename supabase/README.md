@@ -35,15 +35,11 @@ the hash router.
 built-in email sender is rate-limited (a few emails per hour), which is fine for personal use.
 
 *Recommended for the installed iPhone app:* a magic link opens in Safari, not in the home-screen app
-(they have separate storage), and PKCE links only work in the browser that requested them. To sign in
-inside the installed app, use the **6-digit code** instead. Under **Authentication → Emails → Magic Link**,
-add the code to the template, e.g.:
+(they have separate storage), and PKCE links only work in the browser that requested them. Use
+**email + password** instead: *Create account*, confirm with the link in the email (the account is
+confirmed on Supabase's side wherever the link opens), then *Sign in* with the password in the app.
+(Editing email templates to add a 6-digit code needs custom SMTP, so the code field was removed.)
 
-```html
-<h2>Sign in to Lingo</h2>
-<p><a href="{{ .ConfirmationURL }}">Sign in</a></p>
-<p>Or enter this code in the app: <b>{{ .Token }}</b></p>
-```
 
 ## 4. Google sign-in (optional)
 

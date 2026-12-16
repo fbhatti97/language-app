@@ -18,6 +18,7 @@ const FOCUS_THROTTLE_MS = 15_000;
 export interface SyncCtx {
   /** null while config.json is loading; false = local-only */
   enabled: boolean | null;
+  googleEnabled: boolean;
   ready: boolean;
   email: string | null;
   state: SyncState;
@@ -25,6 +26,8 @@ export interface SyncCtx {
   sendMagicLink(email: string): Promise<boolean>;
   verifyCode(email: string, code: string): Promise<boolean>;
   signInWithGoogle(): Promise<void>;
+  signInWithPassword(email: string, password: string): Promise<boolean>;
+  signUpWithPassword(email: string, password: string): Promise<boolean>;
   signOut(): Promise<void>;
   syncNow(): Promise<void>;
   /** After a local "replace" (import/reset): overwrite the cloud copy too. */
@@ -53,6 +56,7 @@ const isOnline = () => typeof navigator === 'undefined' || navigator.onLine !== 
 export function SyncProvider({ children }: { children: ReactNode }) {
   const { reloadFromStorage } = useApp();
   const [enabled, setEnabled] = useState<boolean | null>(null);
+  const [googleEnabled, setGoogleEnabled] = useState(false);
   const [ready, setReady] = useState(false);
   const [client, setClient] = useState<SupabaseClient | null>(null);
   const [email, setEmail] = useState<string | null>(null);
@@ -72,6 +76,7 @@ export function SyncProvider({ children }: { children: ReactNode }) {
       if (!alive) return;
       if (!cfg) { setEnabled(false); return; }
       setEnabled(true);
+      setGoogleEnabled(cfg.google);
       try {
         const { createSupabase } = await import('./lib/supabase');
         const c = await createSupabase(cfg);
@@ -84,7 +89,7 @@ export function SyncProvider({ children }: { children: ReactNode }) {
             const why = /verifier/i.test(error.message)
               ? 'this link was opened in a different browser or app than the one that requested it.'
               : error.message;
-            setAuthMessage({ ok: false, text: `Sign-in failed: ${why} Request a new link here, or use the 6-digit code from the email.` });
+            setAuthMessage({ ok: false, text: `Sign-in failed: ${why} If you just confirmed a new account, you're confirmed: sign in with your email and password. Otherwise request a new link.` });
           }
           else setAuthMessage({ ok: true, text: 'Signed in.' });
         }
@@ -176,7 +181,7 @@ export function SyncProvider({ children }: { children: ReactNode }) {
     setAuthMessage(null);
     const { error } = await client.auth.signInWithOtp({ email: addr.trim(), options: { emailRedirectTo: redirect(), shouldCreateUser: true } });
     if (error) { setAuthMessage({ ok: false, text: `Could not send the link: ${error.message}` }); return false; }
-    setAuthMessage({ ok: true, text: `Check ${addr.trim()} for a sign-in link (or 6-digit code).` });
+    setAuthMessage({ ok: true, text: `Check ${addr.trim()} for a sign-in link.` });
     return true;
   }, [client]);
 
@@ -185,6 +190,36 @@ export function SyncProvider({ children }: { children: ReactNode }) {
     const { error } = await client.auth.verifyOtp({ email: addr.trim(), token: code.trim(), type: 'email' });
     if (error) { setAuthMessage({ ok: false, text: `Code not accepted: ${error.message}` }); return false; }
     setAuthMessage({ ok: true, text: 'Signed in.' });
+    return true;
+  }, [client]);
+
+  const signInWithPassword = useCallback(async (addr: string, password: string) => {
+    if (!client) return false;
+    setAuthMessage(null);
+    const { error } = await client.auth.signInWithPassword({ email: addr.trim(), password });
+    if (error) {
+      const m = /not confirmed/i.test(error.message)
+        ? 'Email not confirmed yet. Open the confirmation link in your inbox (it can open in Safari), then sign in here.'
+        : error.message;
+      setAuthMessage({ ok: false, text: 'Could not sign in: ' + m });
+      return false;
+    }
+    setAuthMessage({ ok: true, text: 'Signed in.' });
+    return true;
+  }, [client]);
+
+  const signUpWithPassword = useCallback(async (addr: string, password: string) => {
+    if (!client) return false;
+    setAuthMessage(null);
+    const { data, error } = await client.auth.signUp({ email: addr.trim(), password, options: { emailRedirectTo: redirect() } });
+    if (error) { setAuthMessage({ ok: false, text: 'Could not create the account: ' + error.message }); return false; }
+    if (data.session) { setAuthMessage({ ok: true, text: 'Account created and signed in.' }); return true; }
+    // Supabase returns an obfuscated user with no identities when the email is already registered.
+    if (data.user && Array.isArray(data.user.identities) && data.user.identities.length === 0) {
+      setAuthMessage({ ok: false, text: 'This email already has an account. Tap Sign in, or use a magic link.' });
+      return false;
+    }
+    setAuthMessage({ ok: true, text: 'Account created. Open the confirmation email sent to ' + addr.trim() + ' (it can open in Safari), then come back and tap Sign in.' });
     return true;
   }, [client]);
 
@@ -217,8 +252,8 @@ export function SyncProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const value = useMemo<SyncCtx>(() => ({
-    enabled, ready, email, state, authMessage, sendMagicLink, verifyCode, signInWithGoogle, signOut, syncNow, replaceRemote, mergeIn,
-  }), [enabled, ready, email, state, authMessage, sendMagicLink, verifyCode, signInWithGoogle, signOut, syncNow, replaceRemote, mergeIn]);
+    enabled, googleEnabled, ready, email, state, authMessage, sendMagicLink, verifyCode, signInWithGoogle, signInWithPassword, signUpWithPassword, signOut, syncNow, replaceRemote, mergeIn,
+  }), [enabled, googleEnabled, ready, email, state, authMessage, sendMagicLink, verifyCode, signInWithGoogle, signInWithPassword, signUpWithPassword, signOut, syncNow, replaceRemote, mergeIn]);
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
