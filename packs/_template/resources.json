@@ -1,0 +1,11 @@
+[
+  {
+    "id": "example-ci-channel",
+    "title": "Example comprehensible-input channel",
+    "type": "youtube",
+    "level": "superbeginner",
+    "description": "Replace with a real channel. Types: youtube | podcast | course. Levels: superbeginner | beginner | intermediate | advanced.",
+    "links": [{ "label": "YouTube", "url": "https://www.youtube.com/results?search_query=comprehensible+input" }],
+    "verified": "2026-12-16"
+  }
+]

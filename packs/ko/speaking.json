@@ -1,0 +1,235 @@
+[
+ {
+  "id": "ko-s01",
+  "prompt": "Say hello and introduce yourself.",
+  "target": "안녕하세요! 저는 페이살이에요.",
+  "requires": [
+   "ko-안녕하다",
+   "ko-저"
+  ],
+  "roman": "annyeonghaseyo! jeoneun peisarieyo."
+ },
+ {
+  "id": "ko-s02",
+  "prompt": "Say you're learning Korean.",
+  "target": "저는 한국어를 배워요.",
+  "requires": [
+   "ko-저",
+   "ko-한국어",
+   "ko-배우다"
+  ],
+  "roman": "jeoneun hangugeoreul baewoyo."
+ },
+ {
+  "id": "ko-s03",
+  "prompt": "Say you don't understand well; ask them to speak slowly.",
+  "target": "잘 모르겠어요. 천천히 말해 주세요.",
+  "requires": [
+   "ko-잘",
+   "ko-모르다",
+   "ko-천천히",
+   "ko-말하다"
+  ],
+  "roman": "jal moreugesseoyo. cheoncheonhi malhae juseyo."
+ },
+ {
+  "id": "ko-s04",
+  "prompt": "Ask where the bathroom is.",
+  "target": "화장실이 어디예요?",
+  "requires": [
+   "ko-화장실",
+   "ko-어디"
+  ],
+  "roman": "hwajangsiri eodiyeyo?"
+ },
+ {
+  "id": "ko-s05",
+  "prompt": "Say you're hungry and want to eat.",
+  "target": "배고파요. 밥 먹고 싶어요.",
+  "requires": [
+   "ko-배고프다",
+   "ko-밥",
+   "ko-먹다",
+   "ko-싶다"
+  ],
+  "roman": "baegopayo. bap meokgo sipeoyo."
+ },
+ {
+  "id": "ko-s06",
+  "prompt": "Order one coffee.",
+  "target": "커피 한 잔 주세요.",
+  "requires": [
+   "ko-커피",
+   "ko-주다"
+  ],
+  "roman": "keopi han jan juseyo."
+ },
+ {
+  "id": "ko-s07",
+  "prompt": "Ask how much this is.",
+  "target": "이거 얼마예요?",
+  "requires": [
+   "ko-이것",
+   "ko-얼마"
+  ],
+  "roman": "igeo eolmayeyo?"
+ },
+ {
+  "id": "ko-s08",
+  "prompt": "Say you live in Melbourne.",
+  "target": "저는 멜버른에 살아요.",
+  "requires": [
+   "ko-저",
+   "ko-살다"
+  ],
+  "roman": "jeoneun melbeoreune sarayo."
+ },
+ {
+  "id": "ko-s09",
+  "prompt": "Say the weather is nice today.",
+  "target": "오늘 날씨가 좋아요.",
+  "requires": [
+   "ko-오늘",
+   "ko-날씨",
+   "ko-좋다"
+  ],
+  "roman": "oneul nalssiga joayo."
+ },
+ {
+  "id": "ko-s10",
+  "prompt": "Say you're busy these days.",
+  "target": "요즘 바빠요.",
+  "requires": [
+   "ko-요즘",
+   "ko-바쁘다"
+  ],
+  "roman": "yojeum bappayo."
+ },
+ {
+  "id": "ko-s11",
+  "prompt": "Say you met a friend yesterday.",
+  "target": "어제 친구를 만났어요.",
+  "requires": [
+   "ko-어제",
+   "ko-친구",
+   "ko-만나다"
+  ],
+  "roman": "eoje chingureul mannasseoyo."
+ },
+ {
+  "id": "ko-s12",
+  "prompt": "Say you like Korean food.",
+  "target": "한국 음식을 좋아해요.",
+  "requires": [
+   "ko-음식",
+   "ko-좋아하다"
+  ],
+  "roman": "hanguk eumsigeul joahaeyo."
+ },
+ {
+  "id": "ko-s13",
+  "prompt": "Ask what they are doing on the weekend.",
+  "target": "주말에 뭐 해요?",
+  "requires": [
+   "ko-주말",
+   "ko-뭐",
+   "ko-하다"
+  ],
+  "roman": "jumare mwo haeyo?"
+ },
+ {
+  "id": "ko-s14",
+  "prompt": "Say you have no time today.",
+  "target": "오늘은 시간이 없어요.",
+  "requires": [
+   "ko-오늘",
+   "ko-시간",
+   "ko-없다"
+  ],
+  "roman": "oneureun sigani eopseoyo."
+ },
+ {
+  "id": "ko-s15",
+  "prompt": "Say thank you very much.",
+  "target": "정말 감사합니다.",
+  "requires": [
+   "ko-정말",
+   "ko-감사하다"
+  ],
+  "roman": "jeongmal gamsahamnida."
+ },
+ {
+  "id": "ko-s16",
+  "prompt": "Say you want to go to Korea.",
+  "target": "한국에 가고 싶어요.",
+  "requires": [
+   "ko-가다",
+   "ko-싶다"
+  ],
+  "roman": "hanguge gago sipeoyo."
+ },
+ {
+  "id": "ko-s17",
+  "prompt": "Say it's very cold today.",
+  "target": "오늘 너무 추워요.",
+  "requires": [
+   "ko-오늘",
+   "ko-너무",
+   "ko-춥다"
+  ],
+  "roman": "oneul neomu chuwoyo."
+ },
+ {
+  "id": "ko-s18",
+  "prompt": "Say you'll call later.",
+  "target": "나중에 전화할게요.",
+  "requires": [
+   "ko-나중",
+   "ko-전화"
+  ],
+  "roman": "najunge jeonhwahalgeyo."
+ },
+ {
+  "id": "ko-s19",
+  "prompt": "Say you watched a movie at home.",
+  "target": "집에서 영화를 봤어요.",
+  "requires": [
+   "ko-집",
+   "ko-영화",
+   "ko-보다"
+  ],
+  "roman": "jibeseo yeonghwareul bwasseoyo."
+ },
+ {
+  "id": "ko-s20",
+  "prompt": "Say sorry, you can't go today.",
+  "target": "미안해요. 오늘은 못 가요.",
+  "requires": [
+   "ko-미안하다",
+   "ko-오늘",
+   "ko-못",
+   "ko-가다"
+  ],
+  "roman": "mianhaeyo. oneureun mot gayo."
+ },
+ {
+  "id": "ko-s21",
+  "prompt": "Say your family is four people.",
+  "target": "우리 가족은 네 명이에요.",
+  "requires": [
+   "ko-우리",
+   "ko-가족",
+   "ko-명"
+  ],
+  "roman": "uri gajogeun ne myeongieyo."
+ },
+ {
+  "id": "ko-s22",
+  "prompt": "Ask: are you okay?",
+  "target": "괜찮아요?",
+  "requires": [
+   "ko-괜찮다"
+  ],
+  "roman": "gwaenchanayo?"
+ }
+]

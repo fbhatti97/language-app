@@ -1,0 +1,280 @@
+[
+ {
+  "id": "ttmik-yt",
+  "title": "Talk To Me In Korean",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "The biggest Korean-learning channel: grammar lessons, slow conversations and 'Korean in Korean' videos.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@TalkToMeInKorean"
+   },
+   {
+    "label": "Website",
+    "url": "https://talktomeinkorean.com"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "taewoong-ci",
+  "title": "태웅쌤 - Comprehensible Input Korean",
+  "type": "youtube",
+  "level": "superbeginner",
+  "description": "100% comprehensible-input videos from absolute zero ([Lv.A0] playlist), then easy game playthroughs.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@ComprehensibleInputKorean"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "dive-korean",
+  "title": "Dive Korean - Comprehensible Input",
+  "type": "youtube",
+  "level": "superbeginner",
+  "description": "Story-based CI with strong Absolute Beginner and Beginner playlists.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@divekorean"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "kiwi",
+  "title": "KIWI - Korean Input With Images",
+  "type": "youtube",
+  "level": "superbeginner",
+  "description": "Short, clear picture-based input; start with the Korean 101 playlist.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@kiwi-koreaninputwithimages"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "delicious-korean",
+  "title": "Delicious Korean",
+  "type": "youtube",
+  "level": "superbeginner",
+  "description": "Start with the A0 basics playlist; the beginner playlist is a step up.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@delicious_korean"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "breeze-korean",
+  "title": "Breeze Korean",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "High-quality complete-beginner to low-intermediate CI videos.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@BreezeKorean"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "pronounce-korean",
+  "title": "Pronounce Korean",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Short themed sentences, very repetitive and clear; works as audio too.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@Pronounce-Korean"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "jaerim",
+  "title": "Daily Korean with Jaerim",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Simple vlog-style beginner input: groceries, travel, daily routine.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@DailyKoreanwithJaerim"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "morip",
+  "title": "몰입한국어 Immersion in Korean",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Super-beginner and beginner short-story playlists.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@morip.korean"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "ria-korea",
+  "title": "Ria Korea 리아 코리아",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Vlog-style beginner videos with lots of everyday vocabulary (try the EASY playlist).",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@RiaKoreaOfficial"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "go-billy",
+  "title": "GO! Billy Korean",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "Clear English-language explanations of grammar and culture; good companion to CI.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@GoBillyKorean"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "korean-unnie",
+  "title": "Korean Unnie 한국언니",
+  "type": "youtube",
+  "level": "intermediate",
+  "description": "Natural everyday Korean, vocabulary and conversation videos.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@KoreanUnnie"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "learn-korean-in-korean",
+  "title": "Learn Korean in Korean",
+  "type": "youtube",
+  "level": "intermediate",
+  "description": "Graded all-Korean lessons (some content is paid).",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@learnkoreaninkorean"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "peppa-ko",
+  "title": "Peppa Pig in Korean (페파피그 공식)",
+  "type": "youtube",
+  "level": "beginner",
+  "description": "The classic for learners: simple dubbed kids' episodes.",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@PeppaPigKoreanOfficial"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "julia-pod",
+  "title": "Easy Korean Listening with Julia",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Short, slow beginner listening practice.",
+  "links": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/show/36p6YTtAxcWorGRscZyhyn"
+   },
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/easy-korean-listening-with-julia/id1855367131"
+   },
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@EasyKoreanJulia"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "yeoni-pod",
+  "title": "Easy Korean with Yeoni Ssaem",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Easy Korean listening podcast for learners.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/easy-korean-with-yeoni-ssaem/id1674920378"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "ttmik-pod",
+  "title": "Talk To Me In Korean (podcast)",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "TTMIK lessons and talks in audio form.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/talk-to-me-in-korean/id351065142"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "iyagi",
+  "title": "IYAGI - Natural Korean Conversations For Learners",
+  "type": "podcast",
+  "level": "intermediate",
+  "description": "TTMIK's natural all-Korean conversations.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/iyagi-natural-korean-conversations-for-learners/id1313678234"
+   }
+  ],
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "kc101-pod",
+  "title": "Learn Korean | KoreanClass101.com",
+  "type": "podcast",
+  "level": "beginner",
+  "description": "Short structured audio lessons.",
+  "links": [
+   {
+    "label": "Apple Podcasts",
+    "url": "https://podcasts.apple.com/us/podcast/learn-korean-koreanclass101-com/id262223371"
+   }
+  ],
+  "verified": "2026-12-16"
+ }
+]

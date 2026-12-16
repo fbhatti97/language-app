@@ -1,0 +1,13 @@
+[
+  {
+    "id": "xx-g01",
+    "order": 1,
+    "title": "Polite request: ～をください",
+    "summary": "Ask for something politely.",
+    "explanation": "Put the thing you want, then を (object particle), then ください (please give).",
+    "pattern": "[thing] + を + ください",
+    "examples": [
+      { "text": "水をください。", "translation": "Water, please.", "roman": "mizu o kudasai." }
+    ]
+  }
+]

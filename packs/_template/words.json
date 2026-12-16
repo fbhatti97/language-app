@@ -1,0 +1,22 @@
+[
+  {
+    "id": "xx-hello",
+    "order": 1,
+    "word": "こんにちは",
+    "gloss": "hello",
+    "pos": "interjection",
+    "roman": "konnichiwa",
+    "freqRank": 120,
+    "example": { "text": "こんにちは、田中さん。", "translation": "Hello, Mr Tanaka.", "roman": "konnichiwa, tanaka-san." }
+  },
+  {
+    "id": "xx-water",
+    "order": 2,
+    "word": "水",
+    "gloss": "water",
+    "pos": "noun",
+    "roman": "mizu",
+    "freqRank": null,
+    "example": { "text": "水をください。", "translation": "Water, please.", "roman": "mizu o kudasai." }
+  }
+]

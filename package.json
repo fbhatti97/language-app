@@ -1,0 +1,32 @@
+{
+  "name": "lingo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Lingo: a personal, offline-first language-learning PWA built around the @busterlanguages 3-step method.",
+  "scripts": {
+    "packs": "node scripts/gen-pack-index.mjs",
+    "icons": "node scripts/gen-icons.mjs",
+    "predev": "npm run packs",
+    "dev": "vite",
+    "prebuild": "npm run packs",
+    "build": "tsc --noEmit && vite build && node scripts/verify-dist.mjs",
+    "preview": "vite preview",
+    "pretest": "npm run packs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "~5.9",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

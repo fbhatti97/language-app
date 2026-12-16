@@ -1,0 +1,30 @@
+{
+  "id": "xx",
+  "name": "Example",
+  "nativeName": "Example",
+  "flag": "🏳️",
+  "speechLang": "xx-XX",
+  "altSpeechLangs": [],
+  "direction": "ltr",
+  "hasRomanization": true,
+  "romanizationName": "Name of the romanisation system",
+  "scriptsFirst": true,
+  "version": "0.1.0",
+  "updated": "2026-12-16",
+  "files": {
+    "words": "words.json",
+    "grammar": "grammar.json",
+    "resources": "resources.json",
+    "speaking": "speaking.json",
+    "scripts": "scripts.json"
+  },
+  "sources": [
+    {
+      "name": "Where the word list came from",
+      "url": "https://example.org/frequency-list",
+      "license": "CC BY-SA 4.0",
+      "usedFor": "word selection and freqRank"
+    }
+  ],
+  "notes": "Copy this folder to packs/<id>/ (e.g. packs/ja/), set id to the folder name and replace the content."
+}

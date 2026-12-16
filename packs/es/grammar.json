@@ -1,0 +1,258 @@
+[
+ {
+  "id": "es-g01",
+  "title": "Gender and articles",
+  "summary": "Every noun is masculine or feminine.",
+  "explanation": "Most nouns ending in -o are masculine (el libro), most in -a feminine (la casa). 'The' = el/la (plural los/las); 'a' = un/una. Learn each noun with its article.",
+  "pattern": "el/un + masc. · la/una + fem.",
+  "examples": [
+   {
+    "text": "El libro es nuevo.",
+    "translation": "The book is new."
+   },
+   {
+    "text": "Quiero una cerveza.",
+    "translation": "I want a beer."
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "es-g02",
+  "title": "Plurals and adjective agreement",
+  "summary": "Adjectives match the noun and usually go after it.",
+  "explanation": "Add -s after a vowel, -es after a consonant. Adjectives agree in gender and number: un coche rojo, unas casas rojas.",
+  "pattern": "noun + adjective (agreeing)",
+  "examples": [
+   {
+    "text": "Tengo dos perros pequeños.",
+    "translation": "I have two small dogs."
+   },
+   {
+    "text": "La casa es bonita.",
+    "translation": "The house is pretty."
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "es-g03",
+  "title": "Subject pronouns (and dropping them)",
+  "summary": "yo, tú, él/ella/usted, nosotros, ellos/ustedes.",
+  "explanation": "The verb ending already shows who is acting, so pronouns are usually dropped: 'Hablo español' not 'Yo hablo español' (unless for emphasis). Use usted to be polite.",
+  "pattern": "(yo) hablo · (tú) hablas · (él) habla",
+  "examples": [
+   {
+    "text": "Hablo un poco de español.",
+    "translation": "I speak a little Spanish."
+   },
+   {
+    "text": "¿Usted es de aquí?",
+    "translation": "Are you from here? (formal)"
+   }
+  ],
+  "order": 3
+ },
+ {
+  "id": "es-g04",
+  "title": "Present tense: regular -ar, -er, -ir verbs",
+  "summary": "The workhorse tense.",
+  "explanation": "Drop -ar/-er/-ir and add: -ar: o, as, a, amos, an. -er: o, es, e, emos, en. -ir: o, es, e, imos, en. Also used for near-future plans.",
+  "pattern": "hablar → hablo, hablas, habla, hablamos, hablan",
+  "examples": [
+   {
+    "text": "Vivo en Melbourne.",
+    "translation": "I live in Melbourne."
+   },
+   {
+    "text": "¿Comes carne?",
+    "translation": "Do you eat meat?"
+   }
+  ],
+  "order": 4
+ },
+ {
+  "id": "es-g05",
+  "title": "ser vs estar",
+  "summary": "Two verbs for 'to be'.",
+  "explanation": "ser = what something is (identity, origin, job, traits, time): soy, eres, es, somos, son. estar = how/where it is (states, feelings, location): estoy, estás, está, estamos, están.",
+  "pattern": "ser: identity/traits · estar: state/location",
+  "examples": [
+   {
+    "text": "Soy de Australia.",
+    "translation": "I'm from Australia."
+   },
+   {
+    "text": "Estoy cansado.",
+    "translation": "I'm tired."
+   },
+   {
+    "text": "¿Dónde está el baño?",
+    "translation": "Where is the bathroom?"
+   }
+  ],
+  "order": 5
+ },
+ {
+  "id": "es-g06",
+  "title": "tener and its expressions",
+  "summary": "'to have', plus age, hunger, fear…",
+  "explanation": "tengo, tienes, tiene, tenemos, tienen. Spanish 'has' many feelings: tener hambre (be hungry), tener frío (be cold), tener miedo (be scared), tener X años (be X years old). tener que + infinitive = have to.",
+  "pattern": "tener + noun · tener que + infinitive",
+  "examples": [
+   {
+    "text": "Tengo hambre.",
+    "translation": "I'm hungry."
+   },
+   {
+    "text": "Tengo que trabajar.",
+    "translation": "I have to work."
+   }
+  ],
+  "order": 6
+ },
+ {
+  "id": "es-g07",
+  "title": "Future with ir a + infinitive",
+  "summary": "'going to' do something.",
+  "explanation": "voy, vas, va, vamos, van + a + infinitive. Vamos a… also means 'let's…'.",
+  "pattern": "ir (conjugated) + a + infinitive",
+  "examples": [
+   {
+    "text": "Voy a estudiar.",
+    "translation": "I'm going to study."
+   },
+   {
+    "text": "Vamos a comer.",
+    "translation": "Let's eat."
+   }
+  ],
+  "order": 7
+ },
+ {
+  "id": "es-g08",
+  "title": "Negation and questions",
+  "summary": "Put no before the verb; questions just change tone.",
+  "explanation": "no goes right before the verb. Double negatives are normal: No tengo nada. Yes/no questions are statements with rising intonation, written with ¿…?. Question words carry accents: qué, quién, dónde, cuándo, cómo, cuánto, por qué.",
+  "pattern": "no + verb · ¿question word + verb…?",
+  "examples": [
+   {
+    "text": "No entiendo nada.",
+    "translation": "I don't understand anything."
+   },
+   {
+    "text": "¿Dónde vives?",
+    "translation": "Where do you live?"
+   }
+  ],
+  "order": 8
+ },
+ {
+  "id": "es-g09",
+  "title": "gustar: 'I like'",
+  "summary": "Literally 'it pleases me'.",
+  "explanation": "me/te/le/nos/les + gusta (one thing or a verb) / gustan (plural things). Me gusta el café. Me gustan los perros. Me gusta leer.",
+  "pattern": "me/te/le + gusta(n) + thing",
+  "examples": [
+   {
+    "text": "Me gusta la música.",
+    "translation": "I like music."
+   },
+   {
+    "text": "¿Te gustan los gatos?",
+    "translation": "Do you like cats?"
+   }
+  ],
+  "order": 9
+ },
+ {
+  "id": "es-g10",
+  "title": "Key irregular verbs",
+  "summary": "hacer, poder, querer, ir, decir.",
+  "explanation": "The most common verbs are irregular. Learn the yo/tú/él forms first: hago/haces/hace, puedo/puedes/puede, quiero/quieres/quiere, voy/vas/va, digo/dices/dice. poder and querer are followed by an infinitive.",
+  "pattern": "puedo / quiero + infinitive",
+  "examples": [
+   {
+    "text": "¿Puedo pagar con tarjeta?",
+    "translation": "Can I pay by card?"
+   },
+   {
+    "text": "Quiero aprender español.",
+    "translation": "I want to learn Spanish."
+   }
+  ],
+  "order": 10
+ },
+ {
+  "id": "es-g11",
+  "title": "Past tense (preterite) basics",
+  "summary": "Completed actions.",
+  "explanation": "-ar: é, aste, ó, amos, aron. -er/-ir: í, iste, ió, imos, ieron. Common irregulars: fui (I went/was), hice (I did), tuve (I had).",
+  "pattern": "hablé · comí · fui",
+  "examples": [
+   {
+    "text": "Ayer comí paella.",
+    "translation": "Yesterday I ate paella."
+   },
+   {
+    "text": "Fui al cine.",
+    "translation": "I went to the cinema."
+   }
+  ],
+  "order": 11
+ },
+ {
+  "id": "es-g12",
+  "title": "Object pronouns: me, te, lo, la, le",
+  "summary": "Replace the object; they go before the verb.",
+  "explanation": "Direct: me, te, lo/la, nos, los/las. Indirect: me, te, le, nos, les. Place before a conjugated verb (Lo quiero) or attach to an infinitive or command (Quiero verlo, Dímelo).",
+  "pattern": "pronoun + verb · infinitive + pronoun",
+  "examples": [
+   {
+    "text": "Te quiero.",
+    "translation": "I love you."
+   },
+   {
+    "text": "Lo compro.",
+    "translation": "I'll buy it."
+   }
+  ],
+  "order": 12
+ },
+ {
+  "id": "es-g13",
+  "title": "Possessives",
+  "summary": "my, your, his/her, our.",
+  "explanation": "mi(s), tu(s), su(s), nuestro/a(s). su can mean his, her, their or your (formal); context decides.",
+  "pattern": "mi/tu/su + noun",
+  "examples": [
+   {
+    "text": "Mi casa es tu casa.",
+    "translation": "My house is your house."
+   },
+   {
+    "text": "Nuestros amigos son de México.",
+    "translation": "Our friends are from Mexico."
+   }
+  ],
+  "order": 13
+ },
+ {
+  "id": "es-g14",
+  "title": "hay: there is / there are",
+  "summary": "One word for both.",
+  "explanation": "hay (from haber) works for singular and plural. Question: ¿Hay…? Negative: No hay… Hay que + infinitive = one must.",
+  "pattern": "hay + noun",
+  "examples": [
+   {
+    "text": "Hay un problema.",
+    "translation": "There's a problem."
+   },
+   {
+    "text": "¿Hay un banco cerca?",
+    "translation": "Is there a bank nearby?"
+   }
+  ],
+  "order": 14
+ }
+]

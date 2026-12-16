@@ -1,0 +1,3926 @@
+[
+ {
+  "id": "es-de",
+  "order": 1,
+  "word": "de",
+  "gloss": "of, from",
+  "pos": "preposition",
+  "freqRank": 1,
+  "example": {
+   "text": "Soy de Australia.",
+   "translation": "I'm from Australia."
+  }
+ },
+ {
+  "id": "es-que",
+  "order": 2,
+  "word": "que",
+  "gloss": "that, which; than",
+  "pos": "conjunction",
+  "freqRank": 2,
+  "example": {
+   "text": "Creo que es verdad.",
+   "translation": "I think that it's true."
+  }
+ },
+ {
+  "id": "es-no",
+  "order": 3,
+  "word": "no",
+  "gloss": "no, not",
+  "pos": "adverb",
+  "freqRank": 3,
+  "example": {
+   "text": "No entiendo.",
+   "translation": "I don't understand."
+  }
+ },
+ {
+  "id": "es-a",
+  "order": 4,
+  "word": "a",
+  "gloss": "to, at",
+  "pos": "preposition",
+  "freqRank": 4,
+  "example": {
+   "text": "Voy a la playa.",
+   "translation": "I'm going to the beach."
+  }
+ },
+ {
+  "id": "es-el",
+  "order": 5,
+  "word": "el",
+  "gloss": "the (masculine)",
+  "pos": "article",
+  "freqRank": 6,
+  "example": {
+   "text": "El café está caliente.",
+   "translation": "The coffee is hot."
+  }
+ },
+ {
+  "id": "es-la",
+  "order": 6,
+  "word": "la",
+  "gloss": "the (feminine)",
+  "pos": "article",
+  "freqRank": 5,
+  "example": {
+   "text": "La casa es grande.",
+   "translation": "The house is big."
+  }
+ },
+ {
+  "id": "es-y",
+  "order": 7,
+  "word": "y",
+  "gloss": "and",
+  "pos": "conjunction",
+  "freqRank": 7,
+  "example": {
+   "text": "Tengo un perro y un gato.",
+   "translation": "I have a dog and a cat."
+  }
+ },
+ {
+  "id": "es-ser",
+  "order": 8,
+  "word": "ser",
+  "gloss": "to be (identity, traits)",
+  "pos": "verb",
+  "freqRank": 63,
+  "example": {
+   "text": "Soy estudiante.",
+   "translation": "I'm a student."
+  }
+ },
+ {
+  "id": "es-en",
+  "order": 9,
+  "word": "en",
+  "gloss": "in, on, at",
+  "pos": "preposition",
+  "freqRank": 9,
+  "example": {
+   "text": "Vivo en Melbourne.",
+   "translation": "I live in Melbourne."
+  }
+ },
+ {
+  "id": "es-un",
+  "order": 10,
+  "word": "un",
+  "gloss": "a, an (masculine)",
+  "pos": "article",
+  "freqRank": 11,
+  "example": {
+   "text": "Tengo un hermano.",
+   "translation": "I have a brother."
+  }
+ },
+ {
+  "id": "es-una",
+  "order": 11,
+  "word": "una",
+  "gloss": "a, an (feminine)",
+  "pos": "article",
+  "freqRank": 15,
+  "example": {
+   "text": "Quiero una cerveza.",
+   "translation": "I want a beer."
+  }
+ },
+ {
+  "id": "es-por",
+  "order": 12,
+  "word": "por",
+  "gloss": "for, by, through, because of",
+  "pos": "preposition",
+  "freqRank": 12,
+  "example": {
+   "text": "Gracias por todo.",
+   "translation": "Thanks for everything."
+  }
+ },
+ {
+  "id": "es-qué",
+  "order": 13,
+  "word": "qué",
+  "gloss": "what",
+  "pos": "pronoun",
+  "freqRank": 13,
+  "example": {
+   "text": "¿Qué es esto?",
+   "translation": "What is this?"
+  }
+ },
+ {
+  "id": "es-me",
+  "order": 14,
+  "word": "me",
+  "gloss": "me, myself",
+  "pos": "pronoun",
+  "freqRank": 14,
+  "example": {
+   "text": "Me gusta el chocolate.",
+   "translation": "I like chocolate."
+  }
+ },
+ {
+  "id": "es-se",
+  "order": 15,
+  "word": "se",
+  "gloss": "himself, herself, itself (reflexive)",
+  "pos": "pronoun",
+  "freqRank": 17,
+  "example": {
+   "text": "Se llama Ana.",
+   "translation": "Her name is Ana."
+  }
+ },
+ {
+  "id": "es-te",
+  "order": 16,
+  "word": "te",
+  "gloss": "you, yourself (informal)",
+  "pos": "pronoun",
+  "freqRank": 18,
+  "example": {
+   "text": "Te quiero.",
+   "translation": "I love you."
+  }
+ },
+ {
+  "id": "es-con",
+  "order": 17,
+  "word": "con",
+  "gloss": "with",
+  "pos": "preposition",
+  "freqRank": 19,
+  "example": {
+   "text": "Vivo con mis padres.",
+   "translation": "I live with my parents."
+  }
+ },
+ {
+  "id": "es-para",
+  "order": 18,
+  "word": "para",
+  "gloss": "for, in order to",
+  "pos": "preposition",
+  "freqRank": 20,
+  "example": {
+   "text": "Es para ti.",
+   "translation": "It's for you."
+  }
+ },
+ {
+  "id": "es-estar",
+  "order": 19,
+  "word": "estar",
+  "gloss": "to be (state, location)",
+  "pos": "verb",
+  "freqRank": 131,
+  "example": {
+   "text": "Estoy cansado.",
+   "translation": "I'm tired."
+  }
+ },
+ {
+  "id": "es-mi",
+  "order": 20,
+  "word": "mi",
+  "gloss": "my",
+  "pos": "determiner",
+  "freqRank": 22,
+  "example": {
+   "text": "Mi casa es tu casa.",
+   "translation": "My house is your house."
+  }
+ },
+ {
+  "id": "es-pero",
+  "order": 21,
+  "word": "pero",
+  "gloss": "but",
+  "pos": "conjunction",
+  "freqRank": 23,
+  "example": {
+   "text": "Es caro, pero es bueno.",
+   "translation": "It's expensive, but it's good."
+  }
+ },
+ {
+  "id": "es-sí",
+  "order": 22,
+  "word": "sí",
+  "gloss": "yes",
+  "pos": "adverb",
+  "freqRank": 24,
+  "example": {
+   "text": "Sí, claro.",
+   "translation": "Yes, of course."
+  }
+ },
+ {
+  "id": "es-si",
+  "order": 23,
+  "word": "si",
+  "gloss": "if",
+  "pos": "conjunction",
+  "freqRank": 25,
+  "example": {
+   "text": "Si llueve, no voy.",
+   "translation": "If it rains, I'm not going."
+  }
+ },
+ {
+  "id": "es-bien",
+  "order": 24,
+  "word": "bien",
+  "gloss": "well, fine",
+  "pos": "adverb",
+  "freqRank": 26,
+  "example": {
+   "text": "Estoy bien, gracias.",
+   "translation": "I'm fine, thanks."
+  }
+ },
+ {
+  "id": "es-eso",
+  "order": 25,
+  "word": "eso",
+  "gloss": "that (neuter)",
+  "pos": "pronoun",
+  "freqRank": 27,
+  "example": {
+   "text": "Eso es verdad.",
+   "translation": "That's true."
+  }
+ },
+ {
+  "id": "es-su",
+  "order": 26,
+  "word": "su",
+  "gloss": "his, her, their, your (formal)",
+  "pos": "determiner",
+  "freqRank": 28,
+  "example": {
+   "text": "Su casa es bonita.",
+   "translation": "Her house is pretty."
+  }
+ },
+ {
+  "id": "es-yo",
+  "order": 27,
+  "word": "yo",
+  "gloss": "I",
+  "pos": "pronoun",
+  "freqRank": 30,
+  "example": {
+   "text": "Yo soy Faysal.",
+   "translation": "I'm Faysal."
+  }
+ },
+ {
+  "id": "es-como",
+  "order": 28,
+  "word": "como",
+  "gloss": "like, as; I eat",
+  "pos": "adverb",
+  "freqRank": 32,
+  "example": {
+   "text": "Habla como un niño.",
+   "translation": "He talks like a child."
+  }
+ },
+ {
+  "id": "es-aquí",
+  "order": 29,
+  "word": "aquí",
+  "gloss": "here",
+  "pos": "adverb",
+  "freqRank": 33,
+  "example": {
+   "text": "Vivo aquí.",
+   "translation": "I live here."
+  }
+ },
+ {
+  "id": "es-tu",
+  "order": 30,
+  "word": "tu",
+  "gloss": "your (informal)",
+  "pos": "determiner",
+  "freqRank": 34,
+  "example": {
+   "text": "¿Cuál es tu nombre?",
+   "translation": "What's your name?"
+  }
+ },
+ {
+  "id": "es-más",
+  "order": 31,
+  "word": "más",
+  "gloss": "more",
+  "pos": "adverb",
+  "freqRank": 36,
+  "example": {
+   "text": "Quiero más agua.",
+   "translation": "I want more water."
+  }
+ },
+ {
+  "id": "es-le",
+  "order": 32,
+  "word": "le",
+  "gloss": "(to) him, her, you (formal)",
+  "pos": "pronoun",
+  "freqRank": 37,
+  "example": {
+   "text": "Le doy el libro.",
+   "translation": "I give him the book."
+  }
+ },
+ {
+  "id": "es-esto",
+  "order": 33,
+  "word": "esto",
+  "gloss": "this (neuter)",
+  "pos": "pronoun",
+  "freqRank": 38,
+  "example": {
+   "text": "¿Qué es esto?",
+   "translation": "What's this?"
+  }
+ },
+ {
+  "id": "es-todo",
+  "order": 34,
+  "word": "todo",
+  "gloss": "all, everything",
+  "pos": "pronoun",
+  "freqRank": 39,
+  "example": {
+   "text": "Todo está bien.",
+   "translation": "Everything is fine."
+  }
+ },
+ {
+  "id": "es-ya",
+  "order": 35,
+  "word": "ya",
+  "gloss": "already, now",
+  "pos": "adverb",
+  "freqRank": 40,
+  "example": {
+   "text": "Ya comí.",
+   "translation": "I already ate."
+  }
+ },
+ {
+  "id": "es-ahora",
+  "order": 36,
+  "word": "ahora",
+  "gloss": "now",
+  "pos": "adverb",
+  "freqRank": 42,
+  "example": {
+   "text": "Ahora no puedo.",
+   "translation": "I can't right now."
+  }
+ },
+ {
+  "id": "es-muy",
+  "order": 37,
+  "word": "muy",
+  "gloss": "very",
+  "pos": "adverb",
+  "freqRank": 43,
+  "example": {
+   "text": "Es muy fácil.",
+   "translation": "It's very easy."
+  }
+ },
+ {
+  "id": "es-haber",
+  "order": 38,
+  "word": "haber",
+  "gloss": "to have (auxiliary); hay = there is/are",
+  "pos": "verb",
+  "freqRank": 210,
+  "example": {
+   "text": "Hay un problema.",
+   "translation": "There's a problem."
+  }
+ },
+ {
+  "id": "es-este",
+  "order": 39,
+  "word": "este",
+  "gloss": "this (masculine)",
+  "pos": "determiner",
+  "freqRank": 60,
+  "example": {
+   "text": "Este libro es bueno.",
+   "translation": "This book is good."
+  }
+ },
+ {
+  "id": "es-así",
+  "order": 40,
+  "word": "así",
+  "gloss": "like this, like that",
+  "pos": "adverb",
+  "freqRank": 46,
+  "example": {
+   "text": "Hazlo así.",
+   "translation": "Do it like this."
+  }
+ },
+ {
+  "id": "es-ir",
+  "order": 41,
+  "word": "ir",
+  "gloss": "to go",
+  "pos": "verb",
+  "freqRank": 128,
+  "example": {
+   "text": "Vamos a la playa.",
+   "translation": "Let's go to the beach."
+  }
+ },
+ {
+  "id": "es-algo",
+  "order": 42,
+  "word": "algo",
+  "gloss": "something",
+  "pos": "pronoun",
+  "freqRank": 48,
+  "example": {
+   "text": "¿Quieres algo?",
+   "translation": "Do you want something?"
+  }
+ },
+ {
+  "id": "es-bueno",
+  "order": 43,
+  "word": "bueno",
+  "gloss": "good; well...",
+  "pos": "adjective",
+  "freqRank": 50,
+  "example": {
+   "text": "Es un buen día.",
+   "translation": "It's a good day."
+  }
+ },
+ {
+  "id": "es-tener",
+  "order": 44,
+  "word": "tener",
+  "gloss": "to have",
+  "pos": "verb",
+  "freqRank": 169,
+  "example": {
+   "text": "Tengo dos hermanas.",
+   "translation": "I have two sisters."
+  }
+ },
+ {
+  "id": "es-él",
+  "order": 45,
+  "word": "él",
+  "gloss": "he",
+  "pos": "pronoun",
+  "freqRank": 52,
+  "example": {
+   "text": "Él es mi amigo.",
+   "translation": "He's my friend."
+  }
+ },
+ {
+  "id": "es-cuando",
+  "order": 46,
+  "word": "cuando",
+  "gloss": "when",
+  "pos": "conjunction",
+  "freqRank": 53,
+  "example": {
+   "text": "Cuando llego a casa, como.",
+   "translation": "When I get home, I eat."
+  }
+ },
+ {
+  "id": "es-saber",
+  "order": 47,
+  "word": "saber",
+  "gloss": "to know (facts)",
+  "pos": "verb",
+  "freqRank": 236,
+  "example": {
+   "text": "No sé.",
+   "translation": "I don't know."
+  }
+ },
+ {
+  "id": "es-tú",
+  "order": 48,
+  "word": "tú",
+  "gloss": "you (informal)",
+  "pos": "pronoun",
+  "freqRank": 56,
+  "example": {
+   "text": "¿Tú eres de aquí?",
+   "translation": "Are you from here?"
+  }
+ },
+ {
+  "id": "es-nos",
+  "order": 49,
+  "word": "nos",
+  "gloss": "us, ourselves",
+  "pos": "pronoun",
+  "freqRank": 57,
+  "example": {
+   "text": "Nos vemos mañana.",
+   "translation": "See you tomorrow."
+  }
+ },
+ {
+  "id": "es-nada",
+  "order": 50,
+  "word": "nada",
+  "gloss": "nothing",
+  "pos": "pronoun",
+  "freqRank": 58,
+  "example": {
+   "text": "No pasa nada.",
+   "translation": "It's no big deal."
+  }
+ },
+ {
+  "id": "es-cómo",
+  "order": 51,
+  "word": "cómo",
+  "gloss": "how",
+  "pos": "adverb",
+  "freqRank": 59,
+  "example": {
+   "text": "¿Cómo estás?",
+   "translation": "How are you?"
+  }
+ },
+ {
+  "id": "es-o",
+  "order": 52,
+  "word": "o",
+  "gloss": "or",
+  "pos": "conjunction",
+  "freqRank": 61,
+  "example": {
+   "text": "¿Café o té?",
+   "translation": "Coffee or tea?"
+  }
+ },
+ {
+  "id": "es-poder",
+  "order": 53,
+  "word": "poder",
+  "gloss": "to be able to, can",
+  "pos": "verb",
+  "freqRank": 362,
+  "example": {
+   "text": "¿Puedo entrar?",
+   "translation": "Can I come in?"
+  }
+ },
+ {
+  "id": "es-ella",
+  "order": 54,
+  "word": "ella",
+  "gloss": "she",
+  "pos": "pronoun",
+  "freqRank": 66,
+  "example": {
+   "text": "Ella es doctora.",
+   "translation": "She's a doctor."
+  }
+ },
+ {
+  "id": "es-querer",
+  "order": 55,
+  "word": "querer",
+  "gloss": "to want, to love",
+  "pos": "verb",
+  "freqRank": 1557,
+  "example": {
+   "text": "Quiero aprender español.",
+   "translation": "I want to learn Spanish."
+  }
+ },
+ {
+  "id": "es-hacer",
+  "order": 56,
+  "word": "hacer",
+  "gloss": "to do, to make",
+  "pos": "verb",
+  "freqRank": 68,
+  "example": {
+   "text": "¿Qué haces?",
+   "translation": "What are you doing?"
+  }
+ },
+ {
+  "id": "es-gracias",
+  "order": 57,
+  "word": "gracias",
+  "gloss": "thank you",
+  "pos": "interjection",
+  "freqRank": 70,
+  "example": {
+   "text": "Muchas gracias.",
+   "translation": "Thank you very much."
+  }
+ },
+ {
+  "id": "es-vez",
+  "order": 58,
+  "word": "vez",
+  "gloss": "time, occasion",
+  "pos": "noun",
+  "freqRank": 71,
+  "example": {
+   "text": "Otra vez, por favor.",
+   "translation": "Again, please."
+  }
+ },
+ {
+  "id": "es-sólo",
+  "order": 59,
+  "word": "sólo",
+  "gloss": "only, just",
+  "pos": "adverb",
+  "freqRank": 74,
+  "example": {
+   "text": "Solo quiero un café.",
+   "translation": "I just want a coffee."
+  }
+ },
+ {
+  "id": "es-todos",
+  "order": 60,
+  "word": "todos",
+  "gloss": "everyone, all",
+  "pos": "pronoun",
+  "freqRank": 75,
+  "example": {
+   "text": "Todos están aquí.",
+   "translation": "Everyone is here."
+  }
+ },
+ {
+  "id": "es-porque",
+  "order": 61,
+  "word": "porque",
+  "gloss": "because",
+  "pos": "conjunction",
+  "freqRank": 76,
+  "example": {
+   "text": "Como porque tengo hambre.",
+   "translation": "I'm eating because I'm hungry."
+  }
+ },
+ {
+  "id": "es-creer",
+  "order": 62,
+  "word": "creer",
+  "gloss": "to believe, to think",
+  "pos": "verb",
+  "freqRank": 497,
+  "example": {
+   "text": "Creo que sí.",
+   "translation": "I think so."
+  }
+ },
+ {
+  "id": "es-ese",
+  "order": 63,
+  "word": "ese",
+  "gloss": "that (masculine)",
+  "pos": "determiner",
+  "freqRank": 85,
+  "example": {
+   "text": "Ese coche es rojo.",
+   "translation": "That car is red."
+  }
+ },
+ {
+  "id": "es-usted",
+  "order": 64,
+  "word": "usted",
+  "gloss": "you (formal)",
+  "pos": "pronoun",
+  "freqRank": 86,
+  "example": {
+   "text": "¿Usted habla inglés?",
+   "translation": "Do you speak English?"
+  }
+ },
+ {
+  "id": "es-entonces",
+  "order": 65,
+  "word": "entonces",
+  "gloss": "then, so",
+  "pos": "adverb",
+  "freqRank": 87,
+  "example": {
+   "text": "Entonces, ¿vamos?",
+   "translation": "So, shall we go?"
+  }
+ },
+ {
+  "id": "es-hola",
+  "order": 66,
+  "word": "hola",
+  "gloss": "hello",
+  "pos": "interjection",
+  "freqRank": 88,
+  "example": {
+   "text": "Hola, ¿qué tal?",
+   "translation": "Hi, how's it going?"
+  }
+ },
+ {
+  "id": "es-verdad",
+  "order": 67,
+  "word": "verdad",
+  "gloss": "truth; right?",
+  "pos": "noun",
+  "freqRank": 90,
+  "example": {
+   "text": "Es verdad.",
+   "translation": "It's true."
+  }
+ },
+ {
+  "id": "es-casa",
+  "order": 68,
+  "word": "casa",
+  "gloss": "house, home",
+  "pos": "noun",
+  "freqRank": 91,
+  "example": {
+   "text": "Estoy en casa.",
+   "translation": "I'm at home."
+  }
+ },
+ {
+  "id": "es-tan",
+  "order": 69,
+  "word": "tan",
+  "gloss": "so, as",
+  "pos": "adverb",
+  "freqRank": 92,
+  "example": {
+   "text": "Eres tan amable.",
+   "translation": "You're so kind."
+  }
+ },
+ {
+  "id": "es-quién",
+  "order": 70,
+  "word": "quién",
+  "gloss": "who",
+  "pos": "pronoun",
+  "freqRank": 93,
+  "example": {
+   "text": "¿Quién es ella?",
+   "translation": "Who is she?"
+  }
+ },
+ {
+  "id": "es-tiempo",
+  "order": 71,
+  "word": "tiempo",
+  "gloss": "time; weather",
+  "pos": "noun",
+  "freqRank": 95,
+  "example": {
+   "text": "No tengo tiempo.",
+   "translation": "I don't have time."
+  }
+ },
+ {
+  "id": "es-dos",
+  "order": 72,
+  "word": "dos",
+  "gloss": "two",
+  "pos": "number",
+  "freqRank": 96,
+  "example": {
+   "text": "Tengo dos gatos.",
+   "translation": "I have two cats."
+  }
+ },
+ {
+  "id": "es-nunca",
+  "order": 73,
+  "word": "nunca",
+  "gloss": "never",
+  "pos": "adverb",
+  "freqRank": 98,
+  "example": {
+   "text": "Nunca como carne.",
+   "translation": "I never eat meat."
+  }
+ },
+ {
+  "id": "es-dónde",
+  "order": 74,
+  "word": "dónde",
+  "gloss": "where",
+  "pos": "adverb",
+  "freqRank": 99,
+  "example": {
+   "text": "¿Dónde está el baño?",
+   "translation": "Where is the bathroom?"
+  }
+ },
+ {
+  "id": "es-favor",
+  "order": 75,
+  "word": "favor",
+  "gloss": "favour (por favor = please)",
+  "pos": "noun",
+  "freqRank": 102,
+  "example": {
+   "text": "Un café, por favor.",
+   "translation": "A coffee, please."
+  }
+ },
+ {
+  "id": "es-mucho",
+  "order": 76,
+  "word": "mucho",
+  "gloss": "a lot, much",
+  "pos": "adverb",
+  "freqRank": 103,
+  "example": {
+   "text": "Te quiero mucho.",
+   "translation": "I love you a lot."
+  }
+ },
+ {
+  "id": "es-sentir",
+  "order": 77,
+  "word": "sentir",
+  "gloss": "to feel; lo siento = I'm sorry",
+  "pos": "verb",
+  "freqRank": 798,
+  "example": {
+   "text": "Lo siento mucho.",
+   "translation": "I'm very sorry."
+  }
+ },
+ {
+  "id": "es-señor",
+  "order": 78,
+  "word": "señor",
+  "gloss": "sir, Mr, gentleman",
+  "pos": "noun",
+  "freqRank": 107,
+  "example": {
+   "text": "Buenos días, señor.",
+   "translation": "Good morning, sir."
+  }
+ },
+ {
+  "id": "es-mejor",
+  "order": 79,
+  "word": "mejor",
+  "gloss": "better, best",
+  "pos": "adjective",
+  "freqRank": 108,
+  "example": {
+   "text": "Es mejor así.",
+   "translation": "It's better this way."
+  }
+ },
+ {
+  "id": "es-decir",
+  "order": 80,
+  "word": "decir",
+  "gloss": "to say, to tell",
+  "pos": "verb",
+  "freqRank": 111,
+  "example": {
+   "text": "¿Qué dices?",
+   "translation": "What are you saying?"
+  }
+ },
+ {
+  "id": "es-también",
+  "order": 81,
+  "word": "también",
+  "gloss": "also, too",
+  "pos": "adverb",
+  "freqRank": 112,
+  "example": {
+   "text": "Yo también.",
+   "translation": "Me too."
+  }
+ },
+ {
+  "id": "es-sobre",
+  "order": 82,
+  "word": "sobre",
+  "gloss": "about, on",
+  "pos": "preposition",
+  "freqRank": 113,
+  "example": {
+   "text": "Es un libro sobre historia.",
+   "translation": "It's a book about history."
+  }
+ },
+ {
+  "id": "es-sin",
+  "order": 83,
+  "word": "sin",
+  "gloss": "without",
+  "pos": "preposition",
+  "freqRank": 115,
+  "example": {
+   "text": "Café sin azúcar, por favor.",
+   "translation": "Coffee without sugar, please."
+  }
+ },
+ {
+  "id": "es-ver",
+  "order": 84,
+  "word": "ver",
+  "gloss": "to see, to watch",
+  "pos": "verb",
+  "freqRank": 120,
+  "example": {
+   "text": "Vamos a ver una película.",
+   "translation": "Let's watch a movie."
+  }
+ },
+ {
+  "id": "es-hombre",
+  "order": 85,
+  "word": "hombre",
+  "gloss": "man",
+  "pos": "noun",
+  "freqRank": 121,
+  "example": {
+   "text": "Ese hombre es mi padre.",
+   "translation": "That man is my father."
+  }
+ },
+ {
+  "id": "es-vida",
+  "order": 86,
+  "word": "vida",
+  "gloss": "life",
+  "pos": "noun",
+  "freqRank": 122,
+  "example": {
+   "text": "La vida es bella.",
+   "translation": "Life is beautiful."
+  }
+ },
+ {
+  "id": "es-alguien",
+  "order": 87,
+  "word": "alguien",
+  "gloss": "someone",
+  "pos": "pronoun",
+  "freqRank": 123,
+  "example": {
+   "text": "¿Hay alguien aquí?",
+   "translation": "Is anyone here?"
+  }
+ },
+ {
+  "id": "es-cosa",
+  "order": 88,
+  "word": "cosa",
+  "gloss": "thing",
+  "pos": "noun",
+  "freqRank": 187,
+  "example": {
+   "text": "Tengo muchas cosas que hacer.",
+   "translation": "I have lots of things to do."
+  }
+ },
+ {
+  "id": "es-siempre",
+  "order": 89,
+  "word": "siempre",
+  "gloss": "always",
+  "pos": "adverb",
+  "freqRank": 125,
+  "example": {
+   "text": "Siempre llego tarde.",
+   "translation": "I'm always late."
+  }
+ },
+ {
+  "id": "es-hasta",
+  "order": 90,
+  "word": "hasta",
+  "gloss": "until; even",
+  "pos": "preposition",
+  "freqRank": 126,
+  "example": {
+   "text": "Hasta mañana.",
+   "translation": "See you tomorrow."
+  }
+ },
+ {
+  "id": "es-ahí",
+  "order": 91,
+  "word": "ahí",
+  "gloss": "there",
+  "pos": "adverb",
+  "freqRank": 127,
+  "example": {
+   "text": "Ahí está el autobús.",
+   "translation": "There's the bus."
+  }
+ },
+ {
+  "id": "es-año",
+  "order": 92,
+  "word": "año",
+  "gloss": "year",
+  "pos": "noun",
+  "freqRank": 331,
+  "example": {
+   "text": "Tengo treinta años.",
+   "translation": "I'm thirty years old."
+  }
+ },
+ {
+  "id": "es-antes",
+  "order": 93,
+  "word": "antes",
+  "gloss": "before",
+  "pos": "adverb",
+  "freqRank": 130,
+  "example": {
+   "text": "Antes vivía en Sídney.",
+   "translation": "I used to live in Sydney."
+  }
+ },
+ {
+  "id": "es-ni",
+  "order": 94,
+  "word": "ni",
+  "gloss": "nor, not even",
+  "pos": "conjunction",
+  "freqRank": 132,
+  "example": {
+   "text": "No tengo ni idea.",
+   "translation": "I have no idea."
+  }
+ },
+ {
+  "id": "es-poco",
+  "order": 95,
+  "word": "poco",
+  "gloss": "little, a bit",
+  "pos": "adverb",
+  "freqRank": 133,
+  "example": {
+   "text": "Hablo un poco de español.",
+   "translation": "I speak a little Spanish."
+  }
+ },
+ {
+  "id": "es-día",
+  "order": 96,
+  "word": "día",
+  "gloss": "day",
+  "pos": "noun",
+  "freqRank": 134,
+  "example": {
+   "text": "Buenos días.",
+   "translation": "Good morning."
+  }
+ },
+ {
+  "id": "es-uno",
+  "order": 97,
+  "word": "uno",
+  "gloss": "one",
+  "pos": "number",
+  "freqRank": 135,
+  "example": {
+   "text": "Solo uno, por favor.",
+   "translation": "Just one, please."
+  }
+ },
+ {
+  "id": "es-noche",
+  "order": 98,
+  "word": "noche",
+  "gloss": "night",
+  "pos": "noun",
+  "freqRank": 136,
+  "example": {
+   "text": "Buenas noches.",
+   "translation": "Good night."
+  }
+ },
+ {
+  "id": "es-otro",
+  "order": 99,
+  "word": "otro",
+  "gloss": "other, another",
+  "pos": "adjective",
+  "freqRank": 171,
+  "example": {
+   "text": "Quiero otro café.",
+   "translation": "I want another coffee."
+  }
+ },
+ {
+  "id": "es-acuerdo",
+  "order": 100,
+  "word": "acuerdo",
+  "gloss": "agreement (de acuerdo = OK)",
+  "pos": "noun",
+  "freqRank": 141,
+  "example": {
+   "text": "De acuerdo.",
+   "translation": "Agreed. / OK."
+  }
+ },
+ {
+  "id": "es-trabajo",
+  "order": 101,
+  "word": "trabajo",
+  "gloss": "work, job",
+  "pos": "noun",
+  "freqRank": 142,
+  "example": {
+   "text": "Voy al trabajo.",
+   "translation": "I'm going to work."
+  }
+ },
+ {
+  "id": "es-nosotros",
+  "order": 102,
+  "word": "nosotros",
+  "gloss": "we",
+  "pos": "pronoun",
+  "freqRank": 143,
+  "example": {
+   "text": "Nosotros somos amigos.",
+   "translation": "We are friends."
+  }
+ },
+ {
+  "id": "es-parecer",
+  "order": 103,
+  "word": "parecer",
+  "gloss": "to seem",
+  "pos": "verb",
+  "freqRank": 1211,
+  "example": {
+   "text": "Parece fácil.",
+   "translation": "It seems easy."
+  }
+ },
+ {
+  "id": "es-gente",
+  "order": 104,
+  "word": "gente",
+  "gloss": "people",
+  "pos": "noun",
+  "freqRank": 145,
+  "example": {
+   "text": "Hay mucha gente aquí.",
+   "translation": "There are a lot of people here."
+  }
+ },
+ {
+  "id": "es-padre",
+  "order": 105,
+  "word": "padre",
+  "gloss": "father",
+  "pos": "noun",
+  "freqRank": 147,
+  "example": {
+   "text": "Mi padre trabaja mucho.",
+   "translation": "My father works a lot."
+  }
+ },
+ {
+  "id": "es-mirar",
+  "order": 106,
+  "word": "mirar",
+  "gloss": "to look (at)",
+  "pos": "verb",
+  "freqRank": 1065,
+  "example": {
+   "text": "¡Mira!",
+   "translation": "Look!"
+  }
+ },
+ {
+  "id": "es-mismo",
+  "order": 107,
+  "word": "mismo",
+  "gloss": "same; self",
+  "pos": "adjective",
+  "freqRank": 149,
+  "example": {
+   "text": "Tenemos el mismo coche.",
+   "translation": "We have the same car."
+  }
+ },
+ {
+  "id": "es-nadie",
+  "order": 108,
+  "word": "nadie",
+  "gloss": "nobody",
+  "pos": "pronoun",
+  "freqRank": 151,
+  "example": {
+   "text": "No hay nadie.",
+   "translation": "There's nobody here."
+  }
+ },
+ {
+  "id": "es-hablar",
+  "order": 109,
+  "word": "hablar",
+  "gloss": "to speak, to talk",
+  "pos": "verb",
+  "freqRank": 154,
+  "example": {
+   "text": "¿Hablas español?",
+   "translation": "Do you speak Spanish?"
+  }
+ },
+ {
+  "id": "es-ellos",
+  "order": 110,
+  "word": "ellos",
+  "gloss": "they",
+  "pos": "pronoun",
+  "freqRank": 156,
+  "example": {
+   "text": "Ellos viven en México.",
+   "translation": "They live in Mexico."
+  }
+ },
+ {
+  "id": "es-pasar",
+  "order": 111,
+  "word": "pasar",
+  "gloss": "to happen, to pass, to spend (time)",
+  "pos": "verb",
+  "freqRank": 323,
+  "example": {
+   "text": "¿Qué pasa?",
+   "translation": "What's happening?"
+  }
+ },
+ {
+  "id": "es-fuera",
+  "order": 112,
+  "word": "fuera",
+  "gloss": "outside",
+  "pos": "adverb",
+  "freqRank": 160,
+  "example": {
+   "text": "Está fuera.",
+   "translation": "He's outside."
+  }
+ },
+ {
+  "id": "es-después",
+  "order": 113,
+  "word": "después",
+  "gloss": "after, later",
+  "pos": "adverb",
+  "freqRank": 161,
+  "example": {
+   "text": "Te llamo después.",
+   "translation": "I'll call you later."
+  }
+ },
+ {
+  "id": "es-desde",
+  "order": 114,
+  "word": "desde",
+  "gloss": "since, from",
+  "pos": "preposition",
+  "freqRank": 163,
+  "example": {
+   "text": "Vivo aquí desde 2020.",
+   "translation": "I've lived here since 2020."
+  }
+ },
+ {
+  "id": "es-dinero",
+  "order": 115,
+  "word": "dinero",
+  "gloss": "money",
+  "pos": "noun",
+  "freqRank": 164,
+  "example": {
+   "text": "No tengo dinero.",
+   "translation": "I don't have money."
+  }
+ },
+ {
+  "id": "es-mundo",
+  "order": 116,
+  "word": "mundo",
+  "gloss": "world",
+  "pos": "noun",
+  "freqRank": 165,
+  "example": {
+   "text": "Quiero viajar por el mundo.",
+   "translation": "I want to travel the world."
+  }
+ },
+ {
+  "id": "es-claro",
+  "order": 117,
+  "word": "claro",
+  "gloss": "of course; clear",
+  "pos": "adverb",
+  "freqRank": 166,
+  "example": {
+   "text": "¡Claro que sí!",
+   "translation": "Of course!"
+  }
+ },
+ {
+  "id": "es-momento",
+  "order": 118,
+  "word": "momento",
+  "gloss": "moment",
+  "pos": "noun",
+  "freqRank": 167,
+  "example": {
+   "text": "Un momento, por favor.",
+   "translation": "One moment, please."
+  }
+ },
+ {
+  "id": "es-mañana",
+  "order": 119,
+  "word": "mañana",
+  "gloss": "tomorrow; morning",
+  "pos": "noun",
+  "freqRank": 173,
+  "example": {
+   "text": "Nos vemos mañana.",
+   "translation": "See you tomorrow."
+  }
+ },
+ {
+  "id": "es-madre",
+  "order": 120,
+  "word": "madre",
+  "gloss": "mother",
+  "pos": "noun",
+  "freqRank": 175,
+  "example": {
+   "text": "Mi madre cocina muy bien.",
+   "translation": "My mother cooks very well."
+  }
+ },
+ {
+  "id": "es-lugar",
+  "order": 121,
+  "word": "lugar",
+  "gloss": "place",
+  "pos": "noun",
+  "freqRank": 177,
+  "example": {
+   "text": "Es un lugar bonito.",
+   "translation": "It's a beautiful place."
+  }
+ },
+ {
+  "id": "es-donde",
+  "order": 122,
+  "word": "donde",
+  "gloss": "where (relative)",
+  "pos": "adverb",
+  "freqRank": 179,
+  "example": {
+   "text": "Esta es la casa donde vivo.",
+   "translation": "This is the house where I live."
+  }
+ },
+ {
+  "id": "es-seguro",
+  "order": 123,
+  "word": "seguro",
+  "gloss": "sure, safe",
+  "pos": "adjective",
+  "freqRank": 180,
+  "example": {
+   "text": "¿Estás seguro?",
+   "translation": "Are you sure?"
+  }
+ },
+ {
+  "id": "es-esperar",
+  "order": 124,
+  "word": "esperar",
+  "gloss": "to wait, to hope",
+  "pos": "verb",
+  "freqRank": 522,
+  "example": {
+   "text": "Espera un momento.",
+   "translation": "Wait a moment."
+  }
+ },
+ {
+  "id": "es-nuevo",
+  "order": 125,
+  "word": "nuevo",
+  "gloss": "new",
+  "pos": "adjective",
+  "freqRank": 185,
+  "example": {
+   "text": "Tengo un teléfono nuevo.",
+   "translation": "I have a new phone."
+  }
+ },
+ {
+  "id": "es-hijo",
+  "order": 126,
+  "word": "hijo",
+  "gloss": "son, child",
+  "pos": "noun",
+  "freqRank": 188,
+  "example": {
+   "text": "Mi hijo tiene cinco años.",
+   "translation": "My son is five years old."
+  }
+ },
+ {
+  "id": "es-allí",
+  "order": 127,
+  "word": "allí",
+  "gloss": "there (over there)",
+  "pos": "adverb",
+  "freqRank": 189,
+  "example": {
+   "text": "Allí está mi casa.",
+   "translation": "My house is over there."
+  }
+ },
+ {
+  "id": "es-menos",
+  "order": 128,
+  "word": "menos",
+  "gloss": "less, fewer",
+  "pos": "adverb",
+  "freqRank": 190,
+  "example": {
+   "text": "Quiero menos azúcar.",
+   "translation": "I want less sugar."
+  }
+ },
+ {
+  "id": "es-amigo",
+  "order": 129,
+  "word": "amigo",
+  "gloss": "friend",
+  "pos": "noun",
+  "freqRank": 192,
+  "example": {
+   "text": "Él es mi mejor amigo.",
+   "translation": "He's my best friend."
+  }
+ },
+ {
+  "id": "es-gran",
+  "order": 130,
+  "word": "gran",
+  "gloss": "great, big",
+  "pos": "adjective",
+  "freqRank": 193,
+  "example": {
+   "text": "Es una gran idea.",
+   "translation": "It's a great idea."
+  }
+ },
+ {
+  "id": "es-nuestro",
+  "order": 131,
+  "word": "nuestro",
+  "gloss": "our",
+  "pos": "determiner",
+  "freqRank": 194,
+  "example": {
+   "text": "Nuestro perro es pequeño.",
+   "translation": "Our dog is small."
+  }
+ },
+ {
+  "id": "es-mujer",
+  "order": 132,
+  "word": "mujer",
+  "gloss": "woman; wife",
+  "pos": "noun",
+  "freqRank": 195,
+  "example": {
+   "text": "Esa mujer es mi profesora.",
+   "translation": "That woman is my teacher."
+  }
+ },
+ {
+  "id": "es-mamá",
+  "order": 133,
+  "word": "mamá",
+  "gloss": "mum",
+  "pos": "noun",
+  "freqRank": 196,
+  "example": {
+   "text": "Te quiero, mamá.",
+   "translation": "I love you, Mum."
+  }
+ },
+ {
+  "id": "es-luego",
+  "order": 134,
+  "word": "luego",
+  "gloss": "later, then",
+  "pos": "adverb",
+  "freqRank": 197,
+  "example": {
+   "text": "Hasta luego.",
+   "translation": "See you later."
+  }
+ },
+ {
+  "id": "es-papá",
+  "order": 135,
+  "word": "papá",
+  "gloss": "dad",
+  "pos": "noun",
+  "freqRank": 198,
+  "example": {
+   "text": "Mi papá es alto.",
+   "translation": "My dad is tall."
+  }
+ },
+ {
+  "id": "es-hoy",
+  "order": 136,
+  "word": "hoy",
+  "gloss": "today",
+  "pos": "adverb",
+  "freqRank": 201,
+  "example": {
+   "text": "Hoy hace calor.",
+   "translation": "It's hot today."
+  }
+ },
+ {
+  "id": "es-tres",
+  "order": 137,
+  "word": "tres",
+  "gloss": "three",
+  "pos": "number",
+  "freqRank": 202,
+  "example": {
+   "text": "Son las tres.",
+   "translation": "It's three o'clock."
+  }
+ },
+ {
+  "id": "es-necesitar",
+  "order": 138,
+  "word": "necesitar",
+  "gloss": "to need",
+  "pos": "verb",
+  "freqRank": 1692,
+  "example": {
+   "text": "Necesito ayuda.",
+   "translation": "I need help."
+  }
+ },
+ {
+  "id": "es-oír",
+  "order": 139,
+  "word": "oír",
+  "gloss": "to hear; oye = hey/listen",
+  "pos": "verb",
+  "freqRank": 1079,
+  "example": {
+   "text": "¿Me oyes?",
+   "translation": "Can you hear me?"
+  }
+ },
+ {
+  "id": "es-gustar",
+  "order": 140,
+  "word": "gustar",
+  "gloss": "to please (me gusta = I like)",
+  "pos": "verb",
+  "freqRank": 4220,
+  "example": {
+   "text": "Me gusta la música.",
+   "translation": "I like music."
+  }
+ },
+ {
+  "id": "es-parte",
+  "order": 141,
+  "word": "parte",
+  "gloss": "part",
+  "pos": "noun",
+  "freqRank": 211,
+  "example": {
+   "text": "Es parte del plan.",
+   "translation": "It's part of the plan."
+  }
+ },
+ {
+  "id": "es-nombre",
+  "order": 142,
+  "word": "nombre",
+  "gloss": "name",
+  "pos": "noun",
+  "freqRank": 216,
+  "example": {
+   "text": "Mi nombre es Faysal.",
+   "translation": "My name is Faysal."
+  }
+ },
+ {
+  "id": "es-mal",
+  "order": 143,
+  "word": "mal",
+  "gloss": "badly, bad",
+  "pos": "adverb",
+  "freqRank": 219,
+  "example": {
+   "text": "Me siento mal.",
+   "translation": "I feel bad."
+  }
+ },
+ {
+  "id": "es-deber",
+  "order": 144,
+  "word": "deber",
+  "gloss": "must, should; to owe",
+  "pos": "verb",
+  "freqRank": 1969,
+  "example": {
+   "text": "Debes descansar.",
+   "translation": "You should rest."
+  }
+ },
+ {
+  "id": "es-realmente",
+  "order": 145,
+  "word": "realmente",
+  "gloss": "really",
+  "pos": "adverb",
+  "freqRank": 221,
+  "example": {
+   "text": "Es realmente bueno.",
+   "translation": "It's really good."
+  }
+ },
+ {
+  "id": "es-aún",
+  "order": 146,
+  "word": "aún",
+  "gloss": "still, yet",
+  "pos": "adverb",
+  "freqRank": 223,
+  "example": {
+   "text": "Aún no he comido.",
+   "translation": "I still haven't eaten."
+  }
+ },
+ {
+  "id": "es-cada",
+  "order": 147,
+  "word": "cada",
+  "gloss": "each, every",
+  "pos": "determiner",
+  "freqRank": 227,
+  "example": {
+   "text": "Estudio cada día.",
+   "translation": "I study every day."
+  }
+ },
+ {
+  "id": "es-importar",
+  "order": 148,
+  "word": "importar",
+  "gloss": "to matter",
+  "pos": "verb",
+  "freqRank": 3519,
+  "example": {
+   "text": "No importa.",
+   "translation": "It doesn't matter."
+  }
+ },
+ {
+  "id": "es-conmigo",
+  "order": 149,
+  "word": "conmigo",
+  "gloss": "with me",
+  "pos": "pronoun",
+  "freqRank": 215,
+  "example": {
+   "text": "¿Vienes conmigo?",
+   "translation": "Are you coming with me?"
+  }
+ },
+ {
+  "id": "es-contigo",
+  "order": 150,
+  "word": "contigo",
+  "gloss": "with you",
+  "pos": "pronoun",
+  "freqRank": 230,
+  "example": {
+   "text": "Voy contigo.",
+   "translation": "I'll go with you."
+  }
+ },
+ {
+  "id": "es-razón",
+  "order": 151,
+  "word": "razón",
+  "gloss": "reason (tener razón = be right)",
+  "pos": "noun",
+  "freqRank": 233,
+  "example": {
+   "text": "Tienes razón.",
+   "translation": "You're right."
+  }
+ },
+ {
+  "id": "es-tanto",
+  "order": 152,
+  "word": "tanto",
+  "gloss": "so much",
+  "pos": "adverb",
+  "freqRank": 235,
+  "example": {
+   "text": "Gracias por tanto.",
+   "translation": "Thanks for so much."
+  }
+ },
+ {
+  "id": "es-idea",
+  "order": 153,
+  "word": "idea",
+  "gloss": "idea",
+  "pos": "noun",
+  "freqRank": 241,
+  "example": {
+   "text": "¡Buena idea!",
+   "translation": "Good idea!"
+  }
+ },
+ {
+  "id": "es-tarde",
+  "order": 154,
+  "word": "tarde",
+  "gloss": "late; afternoon",
+  "pos": "adverb",
+  "freqRank": 243,
+  "example": {
+   "text": "Es tarde.",
+   "translation": "It's late."
+  }
+ },
+ {
+  "id": "es-problema",
+  "order": 155,
+  "word": "problema",
+  "gloss": "problem",
+  "pos": "noun",
+  "freqRank": 244,
+  "example": {
+   "text": "No hay problema.",
+   "translation": "No problem."
+  }
+ },
+ {
+  "id": "es-hora",
+  "order": 156,
+  "word": "hora",
+  "gloss": "hour; time",
+  "pos": "noun",
+  "freqRank": 245,
+  "example": {
+   "text": "¿Qué hora es?",
+   "translation": "What time is it?"
+  }
+ },
+ {
+  "id": "es-cierto",
+  "order": 157,
+  "word": "cierto",
+  "gloss": "true, certain",
+  "pos": "adjective",
+  "freqRank": 246,
+  "example": {
+   "text": "Es cierto.",
+   "translation": "It's true."
+  }
+ },
+ {
+  "id": "es-demasiado",
+  "order": 158,
+  "word": "demasiado",
+  "gloss": "too (much)",
+  "pos": "adverb",
+  "freqRank": 249,
+  "example": {
+   "text": "Es demasiado caro.",
+   "translation": "It's too expensive."
+  }
+ },
+ {
+  "id": "es-amor",
+  "order": 159,
+  "word": "amor",
+  "gloss": "love",
+  "pos": "noun",
+  "freqRank": 250,
+  "example": {
+   "text": "El amor es importante.",
+   "translation": "Love is important."
+  }
+ },
+ {
+  "id": "es-entre",
+  "order": 160,
+  "word": "entre",
+  "gloss": "between, among",
+  "pos": "preposition",
+  "freqRank": 251,
+  "example": {
+   "text": "Está entre el banco y el café.",
+   "translation": "It's between the bank and the café."
+  }
+ },
+ {
+  "id": "es-familia",
+  "order": 161,
+  "word": "familia",
+  "gloss": "family",
+  "pos": "noun",
+  "freqRank": 254,
+  "example": {
+   "text": "Mi familia es grande.",
+   "translation": "My family is big."
+  }
+ },
+ {
+  "id": "es-ustedes",
+  "order": 162,
+  "word": "ustedes",
+  "gloss": "you (plural)",
+  "pos": "pronoun",
+  "freqRank": 258,
+  "example": {
+   "text": "¿Ustedes son de aquí?",
+   "translation": "Are you all from here?"
+  }
+ },
+ {
+  "id": "es-chica",
+  "order": 163,
+  "word": "chica",
+  "gloss": "girl",
+  "pos": "noun",
+  "freqRank": 259,
+  "example": {
+   "text": "La chica lee un libro.",
+   "translation": "The girl is reading a book."
+  }
+ },
+ {
+  "id": "es-chico",
+  "order": 164,
+  "word": "chico",
+  "gloss": "boy, guy",
+  "pos": "noun",
+  "freqRank": 293,
+  "example": {
+   "text": "El chico juega al fútbol.",
+   "translation": "The boy plays soccer."
+  }
+ },
+ {
+  "id": "es-cuenta",
+  "order": 165,
+  "word": "cuenta",
+  "gloss": "bill, account",
+  "pos": "noun",
+  "freqRank": 262,
+  "example": {
+   "text": "La cuenta, por favor.",
+   "translation": "The bill, please."
+  }
+ },
+ {
+  "id": "es-salir",
+  "order": 166,
+  "word": "salir",
+  "gloss": "to go out, to leave",
+  "pos": "verb",
+  "freqRank": 265,
+  "example": {
+   "text": "Salgo a las cinco.",
+   "translation": "I leave at five."
+  }
+ },
+ {
+  "id": "es-todavía",
+  "order": 167,
+  "word": "todavía",
+  "gloss": "still, yet",
+  "pos": "adverb",
+  "freqRank": 264,
+  "example": {
+   "text": "Todavía estoy aquí.",
+   "translation": "I'm still here."
+  }
+ },
+ {
+  "id": "es-hermano",
+  "order": 168,
+  "word": "hermano",
+  "gloss": "brother",
+  "pos": "noun",
+  "freqRank": 271,
+  "example": {
+   "text": "Mi hermano vive en Perth.",
+   "translation": "My brother lives in Perth."
+  }
+ },
+ {
+  "id": "es-pensar",
+  "order": 169,
+  "word": "pensar",
+  "gloss": "to think",
+  "pos": "verb",
+  "freqRank": 423,
+  "example": {
+   "text": "Pienso en ti.",
+   "translation": "I think about you."
+  }
+ },
+ {
+  "id": "es-cabeza",
+  "order": 170,
+  "word": "cabeza",
+  "gloss": "head",
+  "pos": "noun",
+  "freqRank": 274,
+  "example": {
+   "text": "Me duele la cabeza.",
+   "translation": "I have a headache."
+  }
+ },
+ {
+  "id": "es-cariño",
+  "order": 171,
+  "word": "cariño",
+  "gloss": "darling, affection",
+  "pos": "noun",
+  "freqRank": 276,
+  "example": {
+   "text": "Hola, cariño.",
+   "translation": "Hi, darling."
+  }
+ },
+ {
+  "id": "es-buenas",
+  "order": 172,
+  "word": "buenas",
+  "gloss": "good (buenas tardes = good afternoon)",
+  "pos": "adjective",
+  "freqRank": 280,
+  "example": {
+   "text": "Buenas tardes.",
+   "translation": "Good afternoon."
+  }
+ },
+ {
+  "id": "es-cualquier",
+  "order": 173,
+  "word": "cualquier",
+  "gloss": "any",
+  "pos": "determiner",
+  "freqRank": 282,
+  "example": {
+   "text": "Llámame a cualquier hora.",
+   "translation": "Call me any time."
+  }
+ },
+ {
+  "id": "es-forma",
+  "order": 174,
+  "word": "forma",
+  "gloss": "form, way",
+  "pos": "noun",
+  "freqRank": 283,
+  "example": {
+   "text": "Es una forma fácil.",
+   "translation": "It's an easy way."
+  }
+ },
+ {
+  "id": "es-mientras",
+  "order": 175,
+  "word": "mientras",
+  "gloss": "while",
+  "pos": "conjunction",
+  "freqRank": 284,
+  "example": {
+   "text": "Escucho música mientras cocino.",
+   "translation": "I listen to music while I cook."
+  }
+ },
+ {
+  "id": "es-lado",
+  "order": 176,
+  "word": "lado",
+  "gloss": "side",
+  "pos": "noun",
+  "freqRank": 285,
+  "example": {
+   "text": "Está al lado del banco.",
+   "translation": "It's next to the bank."
+  }
+ },
+ {
+  "id": "es-caso",
+  "order": 177,
+  "word": "caso",
+  "gloss": "case",
+  "pos": "noun",
+  "freqRank": 288,
+  "example": {
+   "text": "En ese caso, vamos.",
+   "translation": "In that case, let's go."
+  }
+ },
+ {
+  "id": "es-primero",
+  "order": 178,
+  "word": "primero",
+  "gloss": "first",
+  "pos": "adjective",
+  "freqRank": 324,
+  "example": {
+   "text": "Es mi primer día.",
+   "translation": "It's my first day."
+  }
+ },
+ {
+  "id": "es-genial",
+  "order": 179,
+  "word": "genial",
+  "gloss": "great, awesome",
+  "pos": "adjective",
+  "freqRank": 292,
+  "example": {
+   "text": "¡Qué genial!",
+   "translation": "How awesome!"
+  }
+ },
+ {
+  "id": "es-supuesto",
+  "order": 180,
+  "word": "supuesto",
+  "gloss": "supposed (por supuesto = of course)",
+  "pos": "adjective",
+  "freqRank": 294,
+  "example": {
+   "text": "Por supuesto.",
+   "translation": "Of course."
+  }
+ },
+ {
+  "id": "es-pues",
+  "order": 181,
+  "word": "pues",
+  "gloss": "well, then",
+  "pos": "conjunction",
+  "freqRank": 296,
+  "example": {
+   "text": "Pues, no sé.",
+   "translation": "Well, I don't know."
+  }
+ },
+ {
+  "id": "es-adiós",
+  "order": 182,
+  "word": "adiós",
+  "gloss": "goodbye",
+  "pos": "interjection",
+  "freqRank": 297,
+  "example": {
+   "text": "Adiós, hasta luego.",
+   "translation": "Goodbye, see you later."
+  }
+ },
+ {
+  "id": "es-persona",
+  "order": 183,
+  "word": "persona",
+  "gloss": "person",
+  "pos": "noun",
+  "freqRank": 310,
+  "example": {
+   "text": "Es una buena persona.",
+   "translation": "She's a good person."
+  }
+ },
+ {
+  "id": "es-señora",
+  "order": 184,
+  "word": "señora",
+  "gloss": "madam, Mrs, lady",
+  "pos": "noun",
+  "freqRank": 300,
+  "example": {
+   "text": "Gracias, señora.",
+   "translation": "Thank you, madam."
+  }
+ },
+ {
+  "id": "es-volver",
+  "order": 185,
+  "word": "volver",
+  "gloss": "to return, to come back",
+  "pos": "verb",
+  "freqRank": 301,
+  "example": {
+   "text": "Vuelvo a las seis.",
+   "translation": "I'm back at six."
+  }
+ },
+ {
+  "id": "es-quizá",
+  "order": 186,
+  "word": "quizá",
+  "gloss": "maybe",
+  "pos": "adverb",
+  "freqRank": 303,
+  "example": {
+   "text": "Quizá mañana.",
+   "translation": "Maybe tomorrow."
+  }
+ },
+ {
+  "id": "es-contra",
+  "order": 187,
+  "word": "contra",
+  "gloss": "against",
+  "pos": "preposition",
+  "freqRank": 304,
+  "example": {
+   "text": "Estoy contra la idea.",
+   "translation": "I'm against the idea."
+  }
+ },
+ {
+  "id": "es-camino",
+  "order": 188,
+  "word": "camino",
+  "gloss": "way, path, road",
+  "pos": "noun",
+  "freqRank": 305,
+  "example": {
+   "text": "Estoy en camino.",
+   "translation": "I'm on my way."
+  }
+ },
+ {
+  "id": "es-durante",
+  "order": 189,
+  "word": "durante",
+  "gloss": "during",
+  "pos": "preposition",
+  "freqRank": 306,
+  "example": {
+   "text": "Duermo durante el viaje.",
+   "translation": "I sleep during the trip."
+  }
+ },
+ {
+  "id": "es-manera",
+  "order": 190,
+  "word": "manera",
+  "gloss": "way, manner",
+  "pos": "noun",
+  "freqRank": 308,
+  "example": {
+   "text": "De ninguna manera.",
+   "translation": "No way."
+  }
+ },
+ {
+  "id": "es-muerto",
+  "order": 191,
+  "word": "muerto",
+  "gloss": "dead",
+  "pos": "adjective",
+  "freqRank": 309,
+  "example": {
+   "text": "La planta está muerta.",
+   "translation": "The plant is dead."
+  }
+ },
+ {
+  "id": "es-rápido",
+  "order": 192,
+  "word": "rápido",
+  "gloss": "fast, quickly",
+  "pos": "adjective",
+  "freqRank": 311,
+  "example": {
+   "text": "Habla muy rápido.",
+   "translation": "He talks very fast."
+  }
+ },
+ {
+  "id": "es-cuál",
+  "order": 193,
+  "word": "cuál",
+  "gloss": "which, what",
+  "pos": "pronoun",
+  "freqRank": 312,
+  "example": {
+   "text": "¿Cuál prefieres?",
+   "translation": "Which one do you prefer?"
+  }
+ },
+ {
+  "id": "es-ayuda",
+  "order": 194,
+  "word": "ayuda",
+  "gloss": "help",
+  "pos": "noun",
+  "freqRank": 313,
+  "example": {
+   "text": "Gracias por tu ayuda.",
+   "translation": "Thanks for your help."
+  }
+ },
+ {
+  "id": "es-historia",
+  "order": 195,
+  "word": "historia",
+  "gloss": "history, story",
+  "pos": "noun",
+  "freqRank": 314,
+  "example": {
+   "text": "Es una historia interesante.",
+   "translation": "It's an interesting story."
+  }
+ },
+ {
+  "id": "es-suponer",
+  "order": 196,
+  "word": "suponer",
+  "gloss": "to suppose",
+  "pos": "verb",
+  "freqRank": 7765,
+  "example": {
+   "text": "Supongo que sí.",
+   "translation": "I suppose so."
+  }
+ },
+ {
+  "id": "es-entender",
+  "order": 197,
+  "word": "entender",
+  "gloss": "to understand",
+  "pos": "verb",
+  "freqRank": 1064,
+  "example": {
+   "text": "No entiendo.",
+   "translation": "I don't understand."
+  }
+ },
+ {
+  "id": "es-dentro",
+  "order": 198,
+  "word": "dentro",
+  "gloss": "inside",
+  "pos": "adverb",
+  "freqRank": 319,
+  "example": {
+   "text": "Está dentro de la caja.",
+   "translation": "It's inside the box."
+  }
+ },
+ {
+  "id": "es-casi",
+  "order": 199,
+  "word": "casi",
+  "gloss": "almost",
+  "pos": "adverb",
+  "freqRank": 320,
+  "example": {
+   "text": "Casi son las ocho.",
+   "translation": "It's almost eight."
+  }
+ },
+ {
+  "id": "es-puerta",
+  "order": 200,
+  "word": "puerta",
+  "gloss": "door",
+  "pos": "noun",
+  "freqRank": 321,
+  "example": {
+   "text": "Cierra la puerta, por favor.",
+   "translation": "Close the door, please."
+  }
+ },
+ {
+  "id": "es-significar",
+  "order": 201,
+  "word": "significar",
+  "gloss": "to mean",
+  "pos": "verb",
+  "freqRank": 7183,
+  "example": {
+   "text": "¿Qué significa esto?",
+   "translation": "What does this mean?"
+  }
+ },
+ {
+  "id": "es-semana",
+  "order": 202,
+  "word": "semana",
+  "gloss": "week",
+  "pos": "noun",
+  "freqRank": 326,
+  "example": {
+   "text": "Trabajo cinco días a la semana.",
+   "translation": "I work five days a week."
+  }
+ },
+ {
+  "id": "es-hacia",
+  "order": 203,
+  "word": "hacia",
+  "gloss": "towards",
+  "pos": "preposition",
+  "freqRank": 327,
+  "example": {
+   "text": "Camino hacia el parque.",
+   "translation": "I'm walking towards the park."
+  }
+ },
+ {
+  "id": "es-juntos",
+  "order": 204,
+  "word": "juntos",
+  "gloss": "together",
+  "pos": "adverb",
+  "freqRank": 330,
+  "example": {
+   "text": "Vamos juntos.",
+   "translation": "Let's go together."
+  }
+ },
+ {
+  "id": "es-niño",
+  "order": 205,
+  "word": "niño",
+  "gloss": "child, boy",
+  "pos": "noun",
+  "freqRank": 375,
+  "example": {
+   "text": "El niño está jugando.",
+   "translation": "The boy is playing."
+  }
+ },
+ {
+  "id": "es-pronto",
+  "order": 206,
+  "word": "pronto",
+  "gloss": "soon",
+  "pos": "adverb",
+  "freqRank": 333,
+  "example": {
+   "text": "Hasta pronto.",
+   "translation": "See you soon."
+  }
+ },
+ {
+  "id": "es-tío",
+  "order": 207,
+  "word": "tío",
+  "gloss": "uncle; guy (Spain)",
+  "pos": "noun",
+  "freqRank": 334,
+  "example": {
+   "text": "Mi tío vive en Madrid.",
+   "translation": "My uncle lives in Madrid."
+  }
+ },
+ {
+  "id": "es-suerte",
+  "order": 208,
+  "word": "suerte",
+  "gloss": "luck",
+  "pos": "noun",
+  "freqRank": 335,
+  "example": {
+   "text": "¡Buena suerte!",
+   "translation": "Good luck!"
+  }
+ },
+ {
+  "id": "es-ciudad",
+  "order": 209,
+  "word": "ciudad",
+  "gloss": "city",
+  "pos": "noun",
+  "freqRank": 336,
+  "example": {
+   "text": "Melbourne es una ciudad bonita.",
+   "translation": "Melbourne is a beautiful city."
+  }
+ },
+ {
+  "id": "es-feliz",
+  "order": 210,
+  "word": "feliz",
+  "gloss": "happy",
+  "pos": "adjective",
+  "freqRank": 338,
+  "example": {
+   "text": "Estoy muy feliz.",
+   "translation": "I'm very happy."
+  }
+ },
+ {
+  "id": "es-venir",
+  "order": 211,
+  "word": "venir",
+  "gloss": "to come",
+  "pos": "verb",
+  "freqRank": 339,
+  "example": {
+   "text": "¿Vienes a la fiesta?",
+   "translation": "Are you coming to the party?"
+  }
+ },
+ {
+  "id": "es-hija",
+  "order": 212,
+  "word": "hija",
+  "gloss": "daughter",
+  "pos": "noun",
+  "freqRank": 340,
+  "example": {
+   "text": "Mi hija tiene diez años.",
+   "translation": "My daughter is ten."
+  }
+ },
+ {
+  "id": "es-minuto",
+  "order": 213,
+  "word": "minuto",
+  "gloss": "minute",
+  "pos": "noun",
+  "freqRank": 579,
+  "example": {
+   "text": "Espera cinco minutos.",
+   "translation": "Wait five minutes."
+  }
+ },
+ {
+  "id": "es-cuánto",
+  "order": 214,
+  "word": "cuánto",
+  "gloss": "how much, how many",
+  "pos": "adverb",
+  "freqRank": 343,
+  "example": {
+   "text": "¿Cuánto cuesta?",
+   "translation": "How much does it cost?"
+  }
+ },
+ {
+  "id": "es-muerte",
+  "order": 215,
+  "word": "muerte",
+  "gloss": "death",
+  "pos": "noun",
+  "freqRank": 346,
+  "example": {
+   "text": "La muerte es parte de la vida.",
+   "translation": "Death is part of life."
+  }
+ },
+ {
+  "id": "es-dejar",
+  "order": 216,
+  "word": "dejar",
+  "gloss": "to leave, to let",
+  "pos": "verb",
+  "freqRank": 347,
+  "example": {
+   "text": "Déjame ver.",
+   "translation": "Let me see."
+  }
+ },
+ {
+  "id": "es-realidad",
+  "order": 217,
+  "word": "realidad",
+  "gloss": "reality",
+  "pos": "noun",
+  "freqRank": 348,
+  "example": {
+   "text": "En realidad, no sé.",
+   "translation": "Actually, I don't know."
+  }
+ },
+ {
+  "id": "es-dar",
+  "order": 218,
+  "word": "dar",
+  "gloss": "to give",
+  "pos": "verb",
+  "freqRank": 453,
+  "example": {
+   "text": "Te doy mi número.",
+   "translation": "I'll give you my number."
+  }
+ },
+ {
+  "id": "es-importante",
+  "order": 219,
+  "word": "importante",
+  "gloss": "important",
+  "pos": "adjective",
+  "freqRank": 353,
+  "example": {
+   "text": "Es muy importante.",
+   "translation": "It's very important."
+  }
+ },
+ {
+  "id": "es-corazón",
+  "order": 220,
+  "word": "corazón",
+  "gloss": "heart",
+  "pos": "noun",
+  "freqRank": 355,
+  "example": {
+   "text": "Tiene un buen corazón.",
+   "translation": "She has a good heart."
+  }
+ },
+ {
+  "id": "es-miedo",
+  "order": 221,
+  "word": "miedo",
+  "gloss": "fear",
+  "pos": "noun",
+  "freqRank": 356,
+  "example": {
+   "text": "Tengo miedo.",
+   "translation": "I'm scared."
+  }
+ },
+ {
+  "id": "es-jefe",
+  "order": 222,
+  "word": "jefe",
+  "gloss": "boss",
+  "pos": "noun",
+  "freqRank": 357,
+  "example": {
+   "text": "Mi jefe es simpático.",
+   "translation": "My boss is nice."
+  }
+ },
+ {
+  "id": "es-agua",
+  "order": 223,
+  "word": "agua",
+  "gloss": "water",
+  "pos": "noun",
+  "freqRank": 358,
+  "example": {
+   "text": "Un vaso de agua, por favor.",
+   "translation": "A glass of water, please."
+  }
+ },
+ {
+  "id": "es-justo",
+  "order": 224,
+  "word": "justo",
+  "gloss": "fair; just, exactly",
+  "pos": "adjective",
+  "freqRank": 360,
+  "example": {
+   "text": "No es justo.",
+   "translation": "It's not fair."
+  }
+ },
+ {
+  "id": "es-esposa",
+  "order": 225,
+  "word": "esposa",
+  "gloss": "wife",
+  "pos": "noun",
+  "freqRank": 364,
+  "example": {
+   "text": "Mi esposa es profesora.",
+   "translation": "My wife is a teacher."
+  }
+ },
+ {
+  "id": "es-mano",
+  "order": 226,
+  "word": "mano",
+  "gloss": "hand",
+  "pos": "noun",
+  "freqRank": 373,
+  "example": {
+   "text": "Lávate las manos.",
+   "translation": "Wash your hands."
+  }
+ },
+ {
+  "id": "es-ojo",
+  "order": 227,
+  "word": "ojo",
+  "gloss": "eye",
+  "pos": "noun",
+  "freqRank": 1240,
+  "example": {
+   "text": "Tiene los ojos azules.",
+   "translation": "She has blue eyes."
+  }
+ },
+ {
+  "id": "es-cinco",
+  "order": 228,
+  "word": "cinco",
+  "gloss": "five",
+  "pos": "number",
+  "freqRank": 374,
+  "example": {
+   "text": "Tengo cinco euros.",
+   "translation": "I have five euros."
+  }
+ },
+ {
+  "id": "es-adelante",
+  "order": 229,
+  "word": "adelante",
+  "gloss": "forward; come in",
+  "pos": "adverb",
+  "freqRank": 371,
+  "example": {
+   "text": "¡Adelante!",
+   "translation": "Come in! / Go ahead!"
+  }
+ },
+ {
+  "id": "es-encontrar",
+  "order": 230,
+  "word": "encontrar",
+  "gloss": "to find",
+  "pos": "verb",
+  "freqRank": 372,
+  "example": {
+   "text": "No encuentro mis llaves.",
+   "translation": "I can't find my keys."
+  }
+ },
+ {
+  "id": "es-ninguno",
+  "order": 231,
+  "word": "ninguno",
+  "gloss": "none, no",
+  "pos": "determiner",
+  "freqRank": 985,
+  "example": {
+   "text": "No tengo ninguna pregunta.",
+   "translation": "I don't have any questions."
+  }
+ },
+ {
+  "id": "es-cara",
+  "order": 232,
+  "word": "cara",
+  "gloss": "face",
+  "pos": "noun",
+  "freqRank": 378,
+  "example": {
+   "text": "Lávate la cara.",
+   "translation": "Wash your face."
+  }
+ },
+ {
+  "id": "es-cuidado",
+  "order": 233,
+  "word": "cuidado",
+  "gloss": "care (¡cuidado! = careful!)",
+  "pos": "noun",
+  "freqRank": 379,
+  "example": {
+   "text": "¡Ten cuidado!",
+   "translation": "Be careful!"
+  }
+ },
+ {
+  "id": "es-bajo",
+  "order": 234,
+  "word": "bajo",
+  "gloss": "short, low; under",
+  "pos": "adjective",
+  "freqRank": 380,
+  "example": {
+   "text": "Mi hermano es bajo.",
+   "translation": "My brother is short."
+  }
+ },
+ {
+  "id": "es-cerca",
+  "order": 235,
+  "word": "cerca",
+  "gloss": "near, close",
+  "pos": "adverb",
+  "freqRank": 381,
+  "example": {
+   "text": "El banco está cerca.",
+   "translation": "The bank is close."
+  }
+ },
+ {
+  "id": "es-viejo",
+  "order": 236,
+  "word": "viejo",
+  "gloss": "old",
+  "pos": "adjective",
+  "freqRank": 382,
+  "example": {
+   "text": "Mi coche es viejo.",
+   "translation": "My car is old."
+  }
+ },
+ {
+  "id": "es-bastante",
+  "order": 237,
+  "word": "bastante",
+  "gloss": "quite, enough",
+  "pos": "adverb",
+  "freqRank": 385,
+  "example": {
+   "text": "Es bastante caro.",
+   "translation": "It's quite expensive."
+  }
+ },
+ {
+  "id": "es-fin",
+  "order": 238,
+  "word": "fin",
+  "gloss": "end (fin de semana = weekend)",
+  "pos": "noun",
+  "freqRank": 386,
+  "example": {
+   "text": "¿Qué haces el fin de semana?",
+   "translation": "What are you doing on the weekend?"
+  }
+ },
+ {
+  "id": "es-tomar",
+  "order": 239,
+  "word": "tomar",
+  "gloss": "to take, to drink",
+  "pos": "verb",
+  "freqRank": 387,
+  "example": {
+   "text": "Tomo café por la mañana.",
+   "translation": "I drink coffee in the morning."
+  }
+ },
+ {
+  "id": "es-escuchar",
+  "order": 240,
+  "word": "escuchar",
+  "gloss": "to listen",
+  "pos": "verb",
+  "freqRank": 888,
+  "example": {
+   "text": "Escucho música.",
+   "translation": "I listen to music."
+  }
+ },
+ {
+  "id": "es-suficiente",
+  "order": 241,
+  "word": "suficiente",
+  "gloss": "enough",
+  "pos": "adjective",
+  "freqRank": 392,
+  "example": {
+   "text": "Es suficiente.",
+   "translation": "That's enough."
+  }
+ },
+ {
+  "id": "es-equipo",
+  "order": 242,
+  "word": "equipo",
+  "gloss": "team, equipment",
+  "pos": "noun",
+  "freqRank": 397,
+  "example": {
+   "text": "Mi equipo ganó.",
+   "translation": "My team won."
+  }
+ },
+ {
+  "id": "es-grande",
+  "order": 243,
+  "word": "grande",
+  "gloss": "big",
+  "pos": "adjective",
+  "freqRank": 398,
+  "example": {
+   "text": "La casa es grande.",
+   "translation": "The house is big."
+  }
+ },
+ {
+  "id": "es-llegar",
+  "order": 244,
+  "word": "llegar",
+  "gloss": "to arrive",
+  "pos": "verb",
+  "freqRank": 400,
+  "example": {
+   "text": "Llego a las ocho.",
+   "translation": "I arrive at eight."
+  }
+ },
+ {
+  "id": "es-incluso",
+  "order": 245,
+  "word": "incluso",
+  "gloss": "even",
+  "pos": "adverb",
+  "freqRank": 401,
+  "example": {
+   "text": "Incluso los niños lo saben.",
+   "translation": "Even the kids know it."
+  }
+ },
+ {
+  "id": "es-algunos",
+  "order": 246,
+  "word": "algunos",
+  "gloss": "some",
+  "pos": "determiner",
+  "freqRank": 402,
+  "example": {
+   "text": "Tengo algunos amigos aquí.",
+   "translation": "I have some friends here."
+  }
+ },
+ {
+  "id": "es-doctor",
+  "order": 247,
+  "word": "doctor",
+  "gloss": "doctor",
+  "pos": "noun",
+  "freqRank": 403,
+  "example": {
+   "text": "Necesito un doctor.",
+   "translation": "I need a doctor."
+  }
+ },
+ {
+  "id": "es-difícil",
+  "order": 248,
+  "word": "difícil",
+  "gloss": "difficult",
+  "pos": "adjective",
+  "freqRank": 404,
+  "example": {
+   "text": "El español no es difícil.",
+   "translation": "Spanish isn't difficult."
+  }
+ },
+ {
+  "id": "es-aunque",
+  "order": 249,
+  "word": "aunque",
+  "gloss": "although, even if",
+  "pos": "conjunction",
+  "freqRank": 405,
+  "example": {
+   "text": "Voy, aunque llueva.",
+   "translation": "I'm going, even if it rains."
+  }
+ },
+ {
+  "id": "es-coche",
+  "order": 250,
+  "word": "coche",
+  "gloss": "car",
+  "pos": "noun",
+  "freqRank": 408,
+  "example": {
+   "text": "Mi coche es azul.",
+   "translation": "My car is blue."
+  }
+ },
+ {
+  "id": "es-clase",
+  "order": 251,
+  "word": "clase",
+  "gloss": "class",
+  "pos": "noun",
+  "freqRank": 410,
+  "example": {
+   "text": "Tengo clase a las nueve.",
+   "translation": "I have class at nine."
+  }
+ },
+ {
+  "id": "es-cuatro",
+  "order": 252,
+  "word": "cuatro",
+  "gloss": "four",
+  "pos": "number",
+  "freqRank": 411,
+  "example": {
+   "text": "Somos cuatro.",
+   "translation": "There are four of us."
+  }
+ },
+ {
+  "id": "es-pequeño",
+  "order": 253,
+  "word": "pequeño",
+  "gloss": "small",
+  "pos": "adjective",
+  "freqRank": 414,
+  "example": {
+   "text": "Es un perro pequeño.",
+   "translation": "It's a small dog."
+  }
+ },
+ {
+  "id": "es-llamar",
+  "order": 254,
+  "word": "llamar",
+  "gloss": "to call; llamarse = to be named",
+  "pos": "verb",
+  "freqRank": 581,
+  "example": {
+   "text": "Me llamo Faysal.",
+   "translation": "My name is Faysal."
+  }
+ },
+ {
+  "id": "es-allá",
+  "order": 255,
+  "word": "allá",
+  "gloss": "over there",
+  "pos": "adverb",
+  "freqRank": 418,
+  "example": {
+   "text": "Ven acá, no allá.",
+   "translation": "Come here, not over there."
+  }
+ },
+ {
+  "id": "es-último",
+  "order": 256,
+  "word": "último",
+  "gloss": "last",
+  "pos": "adjective",
+  "freqRank": 542,
+  "example": {
+   "text": "Es la última vez.",
+   "translation": "It's the last time."
+  }
+ },
+ {
+  "id": "es-arriba",
+  "order": 257,
+  "word": "arriba",
+  "gloss": "up, upstairs",
+  "pos": "adverb",
+  "freqRank": 420,
+  "example": {
+   "text": "Mi cuarto está arriba.",
+   "translation": "My room is upstairs."
+  }
+ },
+ {
+  "id": "es-tierra",
+  "order": 258,
+  "word": "tierra",
+  "gloss": "land, earth",
+  "pos": "noun",
+  "freqRank": 421,
+  "example": {
+   "text": "La tierra es redonda.",
+   "translation": "The earth is round."
+  }
+ },
+ {
+  "id": "es-guerra",
+  "order": 259,
+  "word": "guerra",
+  "gloss": "war",
+  "pos": "noun",
+  "freqRank": 422,
+  "example": {
+   "text": "No queremos la guerra.",
+   "translation": "We don't want war."
+  }
+ },
+ {
+  "id": "es-igual",
+  "order": 260,
+  "word": "igual",
+  "gloss": "same, equal",
+  "pos": "adjective",
+  "freqRank": 425,
+  "example": {
+   "text": "Es igual.",
+   "translation": "It's all the same."
+  }
+ },
+ {
+  "id": "es-loco",
+  "order": 261,
+  "word": "loco",
+  "gloss": "crazy",
+  "pos": "adjective",
+  "freqRank": 426,
+  "example": {
+   "text": "¿Estás loco?",
+   "translation": "Are you crazy?"
+  }
+ },
+ {
+  "id": "es-trabajar",
+  "order": 262,
+  "word": "trabajar",
+  "gloss": "to work",
+  "pos": "verb",
+  "freqRank": 431,
+  "example": {
+   "text": "Trabajo en una oficina.",
+   "translation": "I work in an office."
+  }
+ },
+ {
+  "id": "es-juego",
+  "order": 263,
+  "word": "juego",
+  "gloss": "game",
+  "pos": "noun",
+  "freqRank": 433,
+  "example": {
+   "text": "Es un juego divertido.",
+   "translation": "It's a fun game."
+  }
+ },
+ {
+  "id": "es-cuerpo",
+  "order": 264,
+  "word": "cuerpo",
+  "gloss": "body",
+  "pos": "noun",
+  "freqRank": 435,
+  "example": {
+   "text": "El cuerpo necesita agua.",
+   "translation": "The body needs water."
+  }
+ },
+ {
+  "id": "es-entrar",
+  "order": 265,
+  "word": "entrar",
+  "gloss": "to enter, to go in",
+  "pos": "verb",
+  "freqRank": 438,
+  "example": {
+   "text": "¿Puedo entrar?",
+   "translation": "May I come in?"
+  }
+ },
+ {
+  "id": "es-oportunidad",
+  "order": 266,
+  "word": "oportunidad",
+  "gloss": "opportunity",
+  "pos": "noun",
+  "freqRank": 442,
+  "example": {
+   "text": "Es una gran oportunidad.",
+   "translation": "It's a great opportunity."
+  }
+ },
+ {
+  "id": "es-teléfono",
+  "order": 267,
+  "word": "teléfono",
+  "gloss": "phone",
+  "pos": "noun",
+  "freqRank": 443,
+  "example": {
+   "text": "¿Cuál es tu número de teléfono?",
+   "translation": "What's your phone number?"
+  }
+ },
+ {
+  "id": "es-final",
+  "order": 268,
+  "word": "final",
+  "gloss": "end, final",
+  "pos": "noun",
+  "freqRank": 445,
+  "example": {
+   "text": "Me gusta el final.",
+   "translation": "I like the ending."
+  }
+ },
+ {
+  "id": "es-listo",
+  "order": 269,
+  "word": "listo",
+  "gloss": "ready; clever",
+  "pos": "adjective",
+  "freqRank": 446,
+  "example": {
+   "text": "¿Estás listo?",
+   "translation": "Are you ready?"
+  }
+ },
+ {
+  "id": "es-fiesta",
+  "order": 270,
+  "word": "fiesta",
+  "gloss": "party",
+  "pos": "noun",
+  "freqRank": 447,
+  "example": {
+   "text": "Hay una fiesta esta noche.",
+   "translation": "There's a party tonight."
+  }
+ },
+ {
+  "id": "es-vivir",
+  "order": 271,
+  "word": "vivir",
+  "gloss": "to live",
+  "pos": "verb",
+  "freqRank": 454,
+  "example": {
+   "text": "Vivo en Australia.",
+   "translation": "I live in Australia."
+  }
+ },
+ {
+  "id": "es-posible",
+  "order": 272,
+  "word": "posible",
+  "gloss": "possible",
+  "pos": "adjective",
+  "freqRank": 455,
+  "example": {
+   "text": "Todo es posible.",
+   "translation": "Everything is possible."
+  }
+ },
+ {
+  "id": "es-hermana",
+  "order": 273,
+  "word": "hermana",
+  "gloss": "sister",
+  "pos": "noun",
+  "freqRank": 457,
+  "example": {
+   "text": "Mi hermana es médica.",
+   "translation": "My sister is a doctor."
+  }
+ },
+ {
+  "id": "es-número",
+  "order": 274,
+  "word": "número",
+  "gloss": "number",
+  "pos": "noun",
+  "freqRank": 458,
+  "example": {
+   "text": "Dame tu número.",
+   "translation": "Give me your number."
+  }
+ },
+ {
+  "id": "es-mes",
+  "order": 275,
+  "word": "mes",
+  "gloss": "month",
+  "pos": "noun",
+  "freqRank": 822,
+  "example": {
+   "text": "Voy a México el próximo mes.",
+   "translation": "I'm going to Mexico next month."
+  }
+ },
+ {
+  "id": "es-exactamente",
+  "order": 276,
+  "word": "exactamente",
+  "gloss": "exactly",
+  "pos": "adverb",
+  "freqRank": 460,
+  "example": {
+   "text": "Exactamente.",
+   "translation": "Exactly."
+  }
+ },
+ {
+  "id": "es-culpa",
+  "order": 277,
+  "word": "culpa",
+  "gloss": "fault, blame",
+  "pos": "noun",
+  "freqRank": 461,
+  "example": {
+   "text": "No es tu culpa.",
+   "translation": "It's not your fault."
+  }
+ },
+ {
+  "id": "es-abajo",
+  "order": 278,
+  "word": "abajo",
+  "gloss": "down, downstairs",
+  "pos": "adverb",
+  "freqRank": 462,
+  "example": {
+   "text": "La cocina está abajo.",
+   "translation": "The kitchen is downstairs."
+  }
+ },
+ {
+  "id": "es-escuela",
+  "order": 279,
+  "word": "escuela",
+  "gloss": "school",
+  "pos": "noun",
+  "freqRank": 463,
+  "example": {
+   "text": "Los niños van a la escuela.",
+   "translation": "The kids go to school."
+  }
+ },
+ {
+  "id": "es-fuerte",
+  "order": 280,
+  "word": "fuerte",
+  "gloss": "strong",
+  "pos": "adjective",
+  "freqRank": 465,
+  "example": {
+   "text": "Eres muy fuerte.",
+   "translation": "You're very strong."
+  }
+ },
+ {
+  "id": "es-pregunta",
+  "order": 281,
+  "word": "pregunta",
+  "gloss": "question",
+  "pos": "noun",
+  "freqRank": 470,
+  "example": {
+   "text": "Tengo una pregunta.",
+   "translation": "I have a question."
+  }
+ },
+ {
+  "id": "es-atrás",
+  "order": 282,
+  "word": "atrás",
+  "gloss": "behind, back",
+  "pos": "adverb",
+  "freqRank": 475,
+  "example": {
+   "text": "Está atrás.",
+   "translation": "It's at the back."
+  }
+ },
+ {
+  "id": "es-malo",
+  "order": 283,
+  "word": "malo",
+  "gloss": "bad",
+  "pos": "adjective",
+  "freqRank": 476,
+  "example": {
+   "text": "Es una mala idea.",
+   "translation": "It's a bad idea."
+  }
+ },
+ {
+  "id": "es-bebé",
+  "order": 284,
+  "word": "bebé",
+  "gloss": "baby",
+  "pos": "noun",
+  "freqRank": 479,
+  "example": {
+   "text": "El bebé duerme.",
+   "translation": "The baby is sleeping."
+  }
+ },
+ {
+  "id": "es-segundo",
+  "order": 285,
+  "word": "segundo",
+  "gloss": "second",
+  "pos": "adjective",
+  "freqRank": 480,
+  "example": {
+   "text": "Es mi segundo año aquí.",
+   "translation": "It's my second year here."
+  }
+ },
+ {
+  "id": "es-mayor",
+  "order": 286,
+  "word": "mayor",
+  "gloss": "older, bigger",
+  "pos": "adjective",
+  "freqRank": 482,
+  "example": {
+   "text": "Es mi hermano mayor.",
+   "translation": "He's my older brother."
+  }
+ },
+ {
+  "id": "es-comida",
+  "order": 287,
+  "word": "comida",
+  "gloss": "food, meal",
+  "pos": "noun",
+  "freqRank": 483,
+  "example": {
+   "text": "La comida está lista.",
+   "translation": "The food is ready."
+  }
+ },
+ {
+  "id": "es-morir",
+  "order": 288,
+  "word": "morir",
+  "gloss": "to die",
+  "pos": "verb",
+  "freqRank": 484,
+  "example": {
+   "text": "Me muero de hambre.",
+   "translation": "I'm starving."
+  }
+ },
+ {
+  "id": "es-conocer",
+  "order": 289,
+  "word": "conocer",
+  "gloss": "to know (people, places)",
+  "pos": "verb",
+  "freqRank": 1039,
+  "example": {
+   "text": "¿Conoces a Ana?",
+   "translation": "Do you know Ana?"
+  }
+ },
+ {
+  "id": "es-fácil",
+  "order": 290,
+  "word": "fácil",
+  "gloss": "easy",
+  "pos": "adjective",
+  "freqRank": 487,
+  "example": {
+   "text": "Es muy fácil.",
+   "translation": "It's very easy."
+  }
+ },
+ {
+  "id": "es-comer",
+  "order": 291,
+  "word": "comer",
+  "gloss": "to eat",
+  "pos": "verb",
+  "freqRank": 488,
+  "example": {
+   "text": "¿Quieres comer algo?",
+   "translation": "Do you want to eat something?"
+  }
+ },
+ {
+  "id": "es-vino",
+  "order": 292,
+  "word": "vino",
+  "gloss": "wine",
+  "pos": "noun",
+  "freqRank": 489,
+  "example": {
+   "text": "Una copa de vino, por favor.",
+   "translation": "A glass of wine, please."
+  }
+ },
+ {
+  "id": "es-probablemente",
+  "order": 293,
+  "word": "probablemente",
+  "gloss": "probably",
+  "pos": "adverb",
+  "freqRank": 494,
+  "example": {
+   "text": "Probablemente llueva.",
+   "translation": "It'll probably rain."
+  }
+ },
+ {
+  "id": "es-padres",
+  "order": 294,
+  "word": "padres",
+  "gloss": "parents",
+  "pos": "noun",
+  "freqRank": 495,
+  "example": {
+   "text": "Mis padres viven en Melbourne.",
+   "translation": "My parents live in Melbourne."
+  }
+ },
+ {
+  "id": "es-habitación",
+  "order": 295,
+  "word": "habitación",
+  "gloss": "room",
+  "pos": "noun",
+  "freqRank": 496,
+  "example": {
+   "text": "Mi habitación es pequeña.",
+   "translation": "My room is small."
+  }
+ },
+ {
+  "id": "es-buscar",
+  "order": 296,
+  "word": "buscar",
+  "gloss": "to look for",
+  "pos": "verb",
+  "freqRank": 635,
+  "example": {
+   "text": "Busco un hotel.",
+   "translation": "I'm looking for a hotel."
+  }
+ },
+ {
+  "id": "es-perro",
+  "order": 297,
+  "word": "perro",
+  "gloss": "dog",
+  "pos": "noun",
+  "freqRank": 622,
+  "example": {
+   "text": "Tengo un perro.",
+   "translation": "I have a dog."
+  }
+ },
+ {
+  "id": "es-gato",
+  "order": 298,
+  "word": "gato",
+  "gloss": "cat",
+  "pos": "noun",
+  "freqRank": 1531,
+  "example": {
+   "text": "El gato duerme mucho.",
+   "translation": "The cat sleeps a lot."
+  }
+ },
+ {
+  "id": "es-libro",
+  "order": 299,
+  "word": "libro",
+  "gloss": "book",
+  "pos": "noun",
+  "freqRank": 612,
+  "example": {
+   "text": "Estoy leyendo un libro.",
+   "translation": "I'm reading a book."
+  }
+ },
+ {
+  "id": "es-leer",
+  "order": 300,
+  "word": "leer",
+  "gloss": "to read",
+  "pos": "verb",
+  "freqRank": 1171,
+  "example": {
+   "text": "Me gusta leer.",
+   "translation": "I like reading."
+  }
+ },
+ {
+  "id": "es-escribir",
+  "order": 301,
+  "word": "escribir",
+  "gloss": "to write",
+  "pos": "verb",
+  "freqRank": 1178,
+  "example": {
+   "text": "Escribe tu nombre aquí.",
+   "translation": "Write your name here."
+  }
+ },
+ {
+  "id": "es-aprender",
+  "order": 302,
+  "word": "aprender",
+  "gloss": "to learn",
+  "pos": "verb",
+  "freqRank": 1229,
+  "example": {
+   "text": "Quiero aprender español.",
+   "translation": "I want to learn Spanish."
+  }
+ },
+ {
+  "id": "es-estudiar",
+  "order": 303,
+  "word": "estudiar",
+  "gloss": "to study",
+  "pos": "verb",
+  "freqRank": 2477,
+  "example": {
+   "text": "Estudio todos los días.",
+   "translation": "I study every day."
+  }
+ },
+ {
+  "id": "es-español",
+  "order": 304,
+  "word": "español",
+  "gloss": "Spanish",
+  "pos": "noun",
+  "freqRank": 3233,
+  "example": {
+   "text": "Hablo un poco de español.",
+   "translation": "I speak a little Spanish."
+  }
+ },
+ {
+  "id": "es-inglés",
+  "order": 305,
+  "word": "inglés",
+  "gloss": "English",
+  "pos": "noun",
+  "freqRank": 1432,
+  "example": {
+   "text": "¿Hablas inglés?",
+   "translation": "Do you speak English?"
+  }
+ },
+ {
+  "id": "es-beber",
+  "order": 306,
+  "word": "beber",
+  "gloss": "to drink",
+  "pos": "verb",
+  "freqRank": 1053,
+  "example": {
+   "text": "Bebo mucha agua.",
+   "translation": "I drink a lot of water."
+  }
+ },
+ {
+  "id": "es-dormir",
+  "order": 307,
+  "word": "dormir",
+  "gloss": "to sleep",
+  "pos": "verb",
+  "freqRank": 557,
+  "example": {
+   "text": "Duermo ocho horas.",
+   "translation": "I sleep eight hours."
+  }
+ },
+ {
+  "id": "es-comprar",
+  "order": 308,
+  "word": "comprar",
+  "gloss": "to buy",
+  "pos": "verb",
+  "freqRank": 818,
+  "example": {
+   "text": "Voy a comprar pan.",
+   "translation": "I'm going to buy bread."
+  }
+ },
+ {
+  "id": "es-pagar",
+  "order": 309,
+  "word": "pagar",
+  "gloss": "to pay",
+  "pos": "verb",
+  "freqRank": 775,
+  "example": {
+   "text": "¿Puedo pagar con tarjeta?",
+   "translation": "Can I pay by card?"
+  }
+ },
+ {
+  "id": "es-cerrar",
+  "order": 310,
+  "word": "cerrar",
+  "gloss": "to close",
+  "pos": "verb",
+  "freqRank": 1798,
+  "example": {
+   "text": "La tienda cierra a las nueve.",
+   "translation": "The shop closes at nine."
+  }
+ },
+ {
+  "id": "es-abrir",
+  "order": 311,
+  "word": "abrir",
+  "gloss": "to open",
+  "pos": "verb",
+  "freqRank": 1261,
+  "example": {
+   "text": "Abre la ventana, por favor.",
+   "translation": "Open the window, please."
+  }
+ },
+ {
+  "id": "es-empezar",
+  "order": 312,
+  "word": "empezar",
+  "gloss": "to start",
+  "pos": "verb",
+  "freqRank": 619,
+  "example": {
+   "text": "La clase empieza a las diez.",
+   "translation": "Class starts at ten."
+  }
+ },
+ {
+  "id": "es-terminar",
+  "order": 313,
+  "word": "terminar",
+  "gloss": "to finish",
+  "pos": "verb",
+  "freqRank": 909,
+  "example": {
+   "text": "Ya terminé.",
+   "translation": "I've already finished."
+  }
+ },
+ {
+  "id": "es-ayer",
+  "order": 314,
+  "word": "ayer",
+  "gloss": "yesterday",
+  "pos": "adverb",
+  "freqRank": 670,
+  "example": {
+   "text": "Ayer fui al cine.",
+   "translation": "Yesterday I went to the cinema."
+  }
+ },
+ {
+  "id": "es-calor",
+  "order": 315,
+  "word": "calor",
+  "gloss": "heat (hace calor = it's hot)",
+  "pos": "noun",
+  "freqRank": 1369,
+  "example": {
+   "text": "Hace mucho calor.",
+   "translation": "It's very hot."
+  }
+ },
+ {
+  "id": "es-frío",
+  "order": 316,
+  "word": "frío",
+  "gloss": "cold",
+  "pos": "noun",
+  "freqRank": 1044,
+  "example": {
+   "text": "Tengo frío.",
+   "translation": "I'm cold."
+  }
+ },
+ {
+  "id": "es-hambre",
+  "order": 317,
+  "word": "hambre",
+  "gloss": "hunger (tener hambre = be hungry)",
+  "pos": "noun",
+  "freqRank": 826,
+  "example": {
+   "text": "Tengo hambre.",
+   "translation": "I'm hungry."
+  }
+ },
+ {
+  "id": "es-caro",
+  "order": 318,
+  "word": "caro",
+  "gloss": "expensive",
+  "pos": "adjective",
+  "freqRank": 3034,
+  "example": {
+   "text": "Este hotel es caro.",
+   "translation": "This hotel is expensive."
+  }
+ },
+ {
+  "id": "es-barato",
+  "order": 319,
+  "word": "barato",
+  "gloss": "cheap",
+  "pos": "adjective",
+  "freqRank": 3627,
+  "example": {
+   "text": "La comida es barata.",
+   "translation": "The food is cheap."
+  }
+ },
+ {
+  "id": "es-baño",
+  "order": 320,
+  "word": "baño",
+  "gloss": "bathroom",
+  "pos": "noun",
+  "freqRank": 715,
+  "example": {
+   "text": "¿Dónde está el baño?",
+   "translation": "Where's the bathroom?"
+  }
+ },
+ {
+  "id": "es-calle",
+  "order": 321,
+  "word": "calle",
+  "gloss": "street",
+  "pos": "noun",
+  "freqRank": 607,
+  "example": {
+   "text": "Vivo en esta calle.",
+   "translation": "I live on this street."
+  }
+ },
+ {
+  "id": "es-tienda",
+  "order": 322,
+  "word": "tienda",
+  "gloss": "shop",
+  "pos": "noun",
+  "freqRank": 817,
+  "example": {
+   "text": "La tienda está cerrada.",
+   "translation": "The shop is closed."
+  }
+ },
+ {
+  "id": "es-viajar",
+  "order": 323,
+  "word": "viajar",
+  "gloss": "to travel",
+  "pos": "verb",
+  "freqRank": 2530,
+  "example": {
+   "text": "Me encanta viajar.",
+   "translation": "I love travelling."
+  }
+ },
+ {
+  "id": "es-playa",
+  "order": 324,
+  "word": "playa",
+  "gloss": "beach",
+  "pos": "noun",
+  "freqRank": 1619,
+  "example": {
+   "text": "Vamos a la playa.",
+   "translation": "Let's go to the beach."
+  }
+ },
+ {
+  "id": "es-diez",
+  "order": 325,
+  "word": "diez",
+  "gloss": "ten",
+  "pos": "number",
+  "freqRank": 594,
+  "example": {
+   "text": "Son las diez.",
+   "translation": "It's ten o'clock."
+  }
+ },
+ {
+  "id": "es-cien",
+  "order": 326,
+  "word": "cien",
+  "gloss": "one hundred",
+  "pos": "number",
+  "freqRank": 1899,
+  "example": {
+   "text": "Cuesta cien pesos.",
+   "translation": "It costs a hundred pesos."
+  }
+ },
+ {
+  "id": "es-mil",
+  "order": 327,
+  "word": "mil",
+  "gloss": "thousand",
+  "pos": "number",
+  "freqRank": 716,
+  "example": {
+   "text": "Mil gracias.",
+   "translation": "Thanks a million."
+  }
+ }
+]

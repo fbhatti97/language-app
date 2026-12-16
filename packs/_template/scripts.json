@@ -1,0 +1,54 @@
+{
+  "scripts": [
+    {
+      "id": "hiragana",
+      "name": "Hiragana (ひらがな)",
+      "required": true,
+      "intro": "The basic phonetic script. Learn it before your first words.",
+      "lessons": [
+        {
+          "id": "hiragana-vowels",
+          "title": "Vowels",
+          "explanation": "Five vowels; every other kana is consonant + one of these.",
+          "items": [
+            { "symbol": "あ", "roman": "a", "hint": "'a' in father", "example": { "text": "あめ", "roman": "ame", "gloss": "rain" } },
+            { "symbol": "い", "roman": "i", "hint": "'ee' in see", "example": { "text": "いぬ", "roman": "inu", "gloss": "dog" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "katakana",
+      "name": "Katakana (カタカナ)",
+      "required": true,
+      "intro": "Same sounds as hiragana, used for loanwords.",
+      "lessons": [
+        {
+          "id": "katakana-vowels",
+          "title": "Vowels",
+          "explanation": "Angular versions of the same five vowels.",
+          "items": [
+            { "symbol": "ア", "roman": "a", "hint": "same sound as あ", "example": { "text": "アイス", "roman": "aisu", "gloss": "ice cream" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kanji-1",
+      "name": "Kanji: first 10",
+      "required": false,
+      "intro": "Kanji are just another 'script' here: symbol = the kanji, roman = its reading, hint = its meaning.",
+      "lessons": [
+        {
+          "id": "kanji-numbers",
+          "title": "Numbers",
+          "explanation": "Simple counting kanji.",
+          "items": [
+            { "symbol": "一", "roman": "ichi", "hint": "one", "example": { "text": "一つ", "roman": "hitotsu", "gloss": "one (thing)" } },
+            { "symbol": "水", "roman": "mizu / sui", "hint": "water", "example": { "text": "水", "roman": "mizu", "gloss": "water" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

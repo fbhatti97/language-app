@@ -1,0 +1,5630 @@
+[
+ {
+  "id": "ko-안녕하다",
+  "order": 1,
+  "word": "안녕하다",
+  "gloss": "to be well (안녕하세요 = hello)",
+  "pos": "adjective",
+  "roman": "annyeonghada",
+  "freqRank": 1562,
+  "example": {
+   "text": "안녕하세요! 만나서 반가워요.",
+   "translation": "Hello! Nice to meet you.",
+   "roman": "annyeonghaseyo! mannaseo bangawoyo."
+  }
+ },
+ {
+  "id": "ko-감사하다",
+  "order": 2,
+  "word": "감사하다",
+  "gloss": "to be thankful (감사합니다 = thank you)",
+  "pos": "adjective",
+  "roman": "gamsahada",
+  "freqRank": 3656,
+  "example": {
+   "text": "도와주셔서 감사합니다.",
+   "translation": "Thank you for helping me.",
+   "roman": "dowajusyeoseo gamsahamnida."
+  }
+ },
+ {
+  "id": "ko-미안하다",
+  "order": 3,
+  "word": "미안하다",
+  "gloss": "to be sorry",
+  "pos": "adjective",
+  "roman": "mianhada",
+  "freqRank": 1172,
+  "example": {
+   "text": "늦어서 미안해요.",
+   "translation": "Sorry I'm late.",
+   "roman": "neujeoseo mianhaeyo."
+  }
+ },
+ {
+  "id": "ko-죄송하다",
+  "order": 4,
+  "word": "죄송하다",
+  "gloss": "to be sorry (formal)",
+  "pos": "adjective",
+  "roman": "joesonghada",
+  "freqRank": 2186,
+  "example": {
+   "text": "죄송합니다. 다시 말해 주세요.",
+   "translation": "I'm sorry. Please say it again.",
+   "roman": "joesonghamnida. dasi malhae juseyo."
+  }
+ },
+ {
+  "id": "ko-먹다",
+  "order": 5,
+  "word": "먹다",
+  "gloss": "to eat",
+  "pos": "verb",
+  "roman": "meokda",
+  "freqRank": 5180,
+  "example": {
+   "text": "저는 밥을 먹어요.",
+   "translation": "I eat rice.",
+   "roman": "jeoneun babeul meogeoyo."
+  }
+ },
+ {
+  "id": "ko-보다",
+  "order": 6,
+  "word": "보다",
+  "gloss": "to see, to watch",
+  "pos": "verb",
+  "roman": "boda",
+  "freqRank": 672,
+  "example": {
+   "text": "저는 영화를 봐요.",
+   "translation": "I watch a movie.",
+   "roman": "jeoneun yeonghwareul bwayo."
+  }
+ },
+ {
+  "id": "ko-크다",
+  "order": 7,
+  "word": "크다",
+  "gloss": "to be big",
+  "pos": "adjective",
+  "roman": "keuda",
+  "freqRank": 2188,
+  "example": {
+   "text": "이 집은 커요.",
+   "translation": "This house is big.",
+   "roman": "i jibeun keoyo."
+  }
+ },
+ {
+  "id": "ko-쓰다",
+  "order": 8,
+  "word": "쓰다",
+  "gloss": "to write, to use",
+  "pos": "verb",
+  "roman": "sseuda",
+  "freqRank": 5260,
+  "example": {
+   "text": "이름을 써 주세요.",
+   "translation": "Please write your name.",
+   "roman": "ireumeul sseo juseyo."
+  }
+ },
+ {
+  "id": "ko-일",
+  "order": 9,
+  "word": "일",
+  "gloss": "work, thing to do",
+  "pos": "noun",
+  "roman": "il",
+  "freqRank": 4663,
+  "example": {
+   "text": "오늘 일이 많아요.",
+   "translation": "I have a lot of work today.",
+   "roman": "oneul iri manayo."
+  }
+ },
+ {
+  "id": "ko-말",
+  "order": 10,
+  "word": "말",
+  "gloss": "words, speech",
+  "pos": "noun",
+  "roman": "mal",
+  "freqRank": 2102,
+  "example": {
+   "text": "그 말이 맞아요.",
+   "translation": "What you said is right.",
+   "roman": "geu mari majayo."
+  }
+ },
+ {
+  "id": "ko-때",
+  "order": 11,
+  "word": "때",
+  "gloss": "time, when",
+  "pos": "noun",
+  "roman": "ttae",
+  "freqRank": 3945,
+  "example": {
+   "text": "어릴 때 부산에 살았어요.",
+   "translation": "When I was little, I lived in Busan.",
+   "roman": "eoril ttae busane sarasseoyo."
+  }
+ },
+ {
+  "id": "ko-안",
+  "order": 12,
+  "word": "안",
+  "gloss": "not (before a verb)",
+  "pos": "adverb",
+  "roman": "an",
+  "freqRank": 4786,
+  "example": {
+   "text": "저는 고기를 안 먹어요.",
+   "translation": "I don't eat meat.",
+   "roman": "jeoneun gogireul an meogeoyo."
+  }
+ },
+ {
+  "id": "ko-못",
+  "order": 13,
+  "word": "못",
+  "gloss": "can't (before a verb)",
+  "pos": "adverb",
+  "roman": "mot",
+  "freqRank": 2937,
+  "example": {
+   "text": "오늘은 못 가요.",
+   "translation": "I can't go today.",
+   "roman": "oneureun mot gayo."
+  }
+ },
+ {
+  "id": "ko-수",
+  "order": 14,
+  "word": "수",
+  "gloss": "ability, way (-ㄹ 수 있다)",
+  "pos": "noun",
+  "roman": "su",
+  "freqRank": 4532,
+  "example": {
+   "text": "저는 수영할 수 있어요.",
+   "translation": "I can swim.",
+   "roman": "jeoneun suyeonghal su isseoyo."
+  }
+ },
+ {
+  "id": "ko-저",
+  "order": 15,
+  "word": "저",
+  "gloss": "I, me (polite)",
+  "pos": "pronoun",
+  "roman": "jeo",
+  "freqRank": 4666,
+  "example": {
+   "text": "저는 페이살이에요.",
+   "translation": "I'm Faysal.",
+   "roman": "jeoneun peisarieyo."
+  }
+ },
+ {
+  "id": "ko-이",
+  "order": 16,
+  "word": "이",
+  "gloss": "this",
+  "pos": "determiner",
+  "roman": "i",
+  "freqRank": 5118,
+  "example": {
+   "text": "이 책 주세요.",
+   "translation": "This book, please.",
+   "roman": "i chaek juseyo."
+  }
+ },
+ {
+  "id": "ko-그",
+  "order": 17,
+  "word": "그",
+  "gloss": "that (near you)",
+  "pos": "determiner",
+  "roman": "geu",
+  "freqRank": 908,
+  "example": {
+   "text": "그 가방 예뻐요.",
+   "translation": "That bag is pretty.",
+   "roman": "geu gabang yeppeoyo."
+  }
+ },
+ {
+  "id": "ko-저기",
+  "order": 18,
+  "word": "저기",
+  "gloss": "over there",
+  "pos": "pronoun",
+  "roman": "jeogi",
+  "freqRank": 4607,
+  "example": {
+   "text": "저기 버스가 와요.",
+   "translation": "The bus is coming over there.",
+   "roman": "jeogi beoseuga wayo."
+  }
+ },
+ {
+  "id": "ko-거기",
+  "order": 19,
+  "word": "거기",
+  "gloss": "there",
+  "pos": "pronoun",
+  "roman": "geogi",
+  "freqRank": 214,
+  "example": {
+   "text": "거기 어때요?",
+   "translation": "How is it there?",
+   "roman": "geogi eottaeyo?"
+  }
+ },
+ {
+  "id": "ko-어디",
+  "order": 20,
+  "word": "어디",
+  "gloss": "where",
+  "pos": "pronoun",
+  "roman": "eodi",
+  "freqRank": 1460,
+  "example": {
+   "text": "화장실이 어디예요?",
+   "translation": "Where is the bathroom?",
+   "roman": "hwajangsiri eodiyeyo?"
+  }
+ },
+ {
+  "id": "ko-내일",
+  "order": 21,
+  "word": "내일",
+  "gloss": "tomorrow",
+  "pos": "noun",
+  "roman": "naeil",
+  "freqRank": 2791,
+  "example": {
+   "text": "내일 만나요.",
+   "translation": "See you tomorrow.",
+   "roman": "naeil mannayo."
+  }
+ },
+ {
+  "id": "ko-어제",
+  "order": 22,
+  "word": "어제",
+  "gloss": "yesterday",
+  "pos": "noun",
+  "roman": "eoje",
+  "freqRank": 1785,
+  "example": {
+   "text": "어제 뭐 했어요?",
+   "translation": "What did you do yesterday?",
+   "roman": "eoje mwo haesseoyo?"
+  }
+ },
+ {
+  "id": "ko-시",
+  "order": 23,
+  "word": "시",
+  "gloss": "o'clock",
+  "pos": "counter",
+  "roman": "si",
+  "freqRank": 2130,
+  "example": {
+   "text": "지금 세 시예요.",
+   "translation": "It's three o'clock now.",
+   "roman": "jigeum se siyeyo."
+  }
+ },
+ {
+  "id": "ko-분",
+  "order": 24,
+  "word": "분",
+  "gloss": "minute; person (honorific)",
+  "pos": "counter",
+  "roman": "bun",
+  "freqRank": 374,
+  "example": {
+   "text": "십 분만 기다려 주세요.",
+   "translation": "Please wait just ten minutes.",
+   "roman": "sip bunman gidaryeo juseyo."
+  }
+ },
+ {
+  "id": "ko-개",
+  "order": 25,
+  "word": "개",
+  "gloss": "item (counter)",
+  "pos": "counter",
+  "roman": "gae",
+  "freqRank": 1248,
+  "example": {
+   "text": "사과 세 개 주세요.",
+   "translation": "Three apples, please.",
+   "roman": "sagwa se gae juseyo."
+  }
+ },
+ {
+  "id": "ko-명",
+  "order": 26,
+  "word": "명",
+  "gloss": "person (counter)",
+  "pos": "counter",
+  "roman": "myeong",
+  "freqRank": 48,
+  "example": {
+   "text": "학생이 다섯 명 있어요.",
+   "translation": "There are five students.",
+   "roman": "haksaengi daseot myeong isseoyo."
+  }
+ },
+ {
+  "id": "ko-한국어",
+  "order": 27,
+  "word": "한국어",
+  "gloss": "Korean language",
+  "pos": "noun",
+  "roman": "hangugeo",
+  "freqRank": 2120,
+  "example": {
+   "text": "한국어를 공부해요.",
+   "translation": "I study Korean.",
+   "roman": "hangugeoreul gongbuhaeyo."
+  }
+ },
+ {
+  "id": "ko-맞다",
+  "order": 28,
+  "word": "맞다",
+  "gloss": "to be right, correct",
+  "pos": "verb",
+  "roman": "matda",
+  "freqRank": 1228,
+  "example": {
+   "text": "네, 맞아요.",
+   "translation": "Yes, that's right.",
+   "roman": "ne, majayo."
+  }
+ },
+ {
+  "id": "ko-춥다",
+  "order": 29,
+  "word": "춥다",
+  "gloss": "to be cold (weather)",
+  "pos": "adjective",
+  "roman": "chupda",
+  "freqRank": 1316,
+  "example": {
+   "text": "오늘 너무 추워요.",
+   "translation": "It's really cold today.",
+   "roman": "oneul neomu chuwoyo."
+  }
+ },
+ {
+  "id": "ko-덥다",
+  "order": 30,
+  "word": "덥다",
+  "gloss": "to be hot (weather)",
+  "pos": "adjective",
+  "roman": "deopda",
+  "freqRank": 2148,
+  "example": {
+   "text": "여름은 더워요.",
+   "translation": "Summer is hot.",
+   "roman": "yeoreumeun deowoyo."
+  }
+ },
+ {
+  "id": "ko-비싸다",
+  "order": 31,
+  "word": "비싸다",
+  "gloss": "to be expensive",
+  "pos": "adjective",
+  "roman": "bissada",
+  "freqRank": 1442,
+  "example": {
+   "text": "이 가방은 비싸요.",
+   "translation": "This bag is expensive.",
+   "roman": "i gabangeun bissayo."
+  }
+ },
+ {
+  "id": "ko-싸다",
+  "order": 32,
+  "word": "싸다",
+  "gloss": "to be cheap",
+  "pos": "adjective",
+  "roman": "ssada",
+  "freqRank": 1775,
+  "example": {
+   "text": "시장이 싸요.",
+   "translation": "The market is cheap.",
+   "roman": "sijangi ssayo."
+  }
+ },
+ {
+  "id": "ko-배고프다",
+  "order": 33,
+  "word": "배고프다",
+  "gloss": "to be hungry",
+  "pos": "adjective",
+  "roman": "baegopeuda",
+  "freqRank": 4171,
+  "example": {
+   "text": "배고파요. 밥 먹어요.",
+   "translation": "I'm hungry. Let's eat.",
+   "roman": "baegopayo. bap meogeoyo."
+  }
+ },
+ {
+  "id": "ko-타다",
+  "order": 34,
+  "word": "타다",
+  "gloss": "to ride, to get on",
+  "pos": "verb",
+  "roman": "tada",
+  "freqRank": 4402,
+  "example": {
+   "text": "지하철을 타요.",
+   "translation": "I take the subway.",
+   "roman": "jihacheoreul tayo."
+  }
+ },
+ {
+  "id": "ko-오른쪽",
+  "order": 35,
+  "word": "오른쪽",
+  "gloss": "right side",
+  "pos": "noun",
+  "roman": "oreunjjok",
+  "freqRank": 1500,
+  "example": {
+   "text": "오른쪽으로 가세요.",
+   "translation": "Go to the right.",
+   "roman": "oreunjjogeuro gaseyo."
+  }
+ },
+ {
+  "id": "ko-왼쪽",
+  "order": 36,
+  "word": "왼쪽",
+  "gloss": "left side",
+  "pos": "noun",
+  "roman": "oenjjok",
+  "freqRank": 1444,
+  "example": {
+   "text": "왼쪽에 있어요.",
+   "translation": "It's on the left.",
+   "roman": "oenjjoge isseoyo."
+  }
+ },
+ {
+  "id": "ko-위",
+  "order": 37,
+  "word": "위",
+  "gloss": "top, above",
+  "pos": "noun",
+  "roman": "wi",
+  "freqRank": 4726,
+  "example": {
+   "text": "책상 위에 있어요.",
+   "translation": "It's on the desk.",
+   "roman": "chaeksang wie isseoyo."
+  }
+ },
+ {
+  "id": "ko-속",
+  "order": 38,
+  "word": "속",
+  "gloss": "inside",
+  "pos": "noun",
+  "roman": "sok",
+  "freqRank": 34,
+  "example": {
+   "text": "가방 속에 지갑이 있어요.",
+   "translation": "My wallet is in my bag.",
+   "roman": "gabang soge jigabi isseoyo."
+  }
+ },
+ {
+  "id": "ko-차",
+  "order": 39,
+  "word": "차",
+  "gloss": "car; tea",
+  "pos": "noun",
+  "roman": "cha",
+  "freqRank": 2499,
+  "example": {
+   "text": "차가 막혀요.",
+   "translation": "The traffic is jammed.",
+   "roman": "chaga makhyeoyo."
+  }
+ },
+ {
+  "id": "ko-눈",
+  "order": 40,
+  "word": "눈",
+  "gloss": "eye; snow",
+  "pos": "noun",
+  "roman": "nun",
+  "freqRank": 1191,
+  "example": {
+   "text": "눈이 와요.",
+   "translation": "It's snowing.",
+   "roman": "nuni wayo."
+  }
+ },
+ {
+  "id": "ko-비",
+  "order": 41,
+  "word": "비",
+  "gloss": "rain",
+  "pos": "noun",
+  "roman": "bi",
+  "freqRank": 4848,
+  "example": {
+   "text": "비가 와요.",
+   "translation": "It's raining.",
+   "roman": "biga wayo."
+  }
+ },
+ {
+  "id": "ko-밤",
+  "order": 42,
+  "word": "밤",
+  "gloss": "night",
+  "pos": "noun",
+  "roman": "bam",
+  "freqRank": 4251,
+  "example": {
+   "text": "밤에 잠을 못 잤어요.",
+   "translation": "I couldn't sleep at night.",
+   "roman": "bame jameul mot jasseoyo."
+  }
+ },
+ {
+  "id": "ko-주말",
+  "order": 43,
+  "word": "주말",
+  "gloss": "weekend",
+  "pos": "noun",
+  "roman": "jumal",
+  "freqRank": 1520,
+  "example": {
+   "text": "주말에 뭐 해요?",
+   "translation": "What are you doing on the weekend?",
+   "roman": "jumare mwo haeyo?"
+  }
+ },
+ {
+  "id": "ko-닫다",
+  "order": 44,
+  "word": "닫다",
+  "gloss": "to close",
+  "pos": "verb",
+  "roman": "datda",
+  "freqRank": 1543,
+  "example": {
+   "text": "문을 닫아요.",
+   "translation": "I close the door.",
+   "roman": "muneul dadayo."
+  }
+ },
+ {
+  "id": "ko-앉다",
+  "order": 45,
+  "word": "앉다",
+  "gloss": "to sit",
+  "pos": "verb",
+  "roman": "anda",
+  "freqRank": 124,
+  "example": {
+   "text": "여기 앉아도 돼요?",
+   "translation": "May I sit here?",
+   "roman": "yeogi anjado dwaeyo?"
+  }
+ },
+ {
+  "id": "ko-서다",
+  "order": 46,
+  "word": "서다",
+  "gloss": "to stand",
+  "pos": "verb",
+  "roman": "seoda",
+  "freqRank": 141,
+  "example": {
+   "text": "버스가 섰어요.",
+   "translation": "The bus stopped.",
+   "roman": "beoseuga seosseoyo."
+  }
+ },
+ {
+  "id": "ko-걷다",
+  "order": 47,
+  "word": "걷다",
+  "gloss": "to walk",
+  "pos": "verb",
+  "roman": "geotda",
+  "freqRank": 4751,
+  "example": {
+   "text": "공원에서 걸어요.",
+   "translation": "I walk in the park.",
+   "roman": "gongwoneseo georeoyo."
+  }
+ },
+ {
+  "id": "ko-운동",
+  "order": 48,
+  "word": "운동",
+  "gloss": "exercise",
+  "pos": "noun",
+  "roman": "undong",
+  "freqRank": 77,
+  "example": {
+   "text": "매일 운동을 해요.",
+   "translation": "I exercise every day.",
+   "roman": "maeil undongeul haeyo."
+  }
+ },
+ {
+  "id": "ko-쉬다",
+  "order": 49,
+  "word": "쉬다",
+  "gloss": "to rest",
+  "pos": "verb",
+  "roman": "swida",
+  "freqRank": 1902,
+  "example": {
+   "text": "좀 쉬세요.",
+   "translation": "Take a rest.",
+   "roman": "jom swiseyo."
+  }
+ },
+ {
+  "id": "ko-일주일",
+  "order": 50,
+  "word": "일주일",
+  "gloss": "one week",
+  "pos": "noun",
+  "roman": "iljuil",
+  "freqRank": 1146,
+  "example": {
+   "text": "일주일에 세 번 운동해요.",
+   "translation": "I exercise three times a week.",
+   "roman": "iljuire se beon undonghaeyo."
+  }
+ },
+ {
+  "id": "ko-식당",
+  "order": 51,
+  "word": "식당",
+  "gloss": "restaurant",
+  "pos": "noun",
+  "roman": "sikdang",
+  "freqRank": 1091,
+  "example": {
+   "text": "이 식당은 맛있어요.",
+   "translation": "This restaurant is good.",
+   "roman": "i sikdangeun masisseoyo."
+  }
+ },
+ {
+  "id": "ko-화장실",
+  "order": 52,
+  "word": "화장실",
+  "gloss": "bathroom, toilet",
+  "pos": "noun",
+  "roman": "hwajangsil",
+  "freqRank": 1504,
+  "example": {
+   "text": "화장실이 어디예요?",
+   "translation": "Where is the toilet?",
+   "roman": "hwajangsiri eodiyeyo?"
+  }
+ },
+ {
+  "id": "ko-지하철",
+  "order": 53,
+  "word": "지하철",
+  "gloss": "subway",
+  "pos": "noun",
+  "roman": "jihacheol",
+  "freqRank": 1394,
+  "example": {
+   "text": "지하철역이 가까워요.",
+   "translation": "The subway station is close.",
+   "roman": "jihacheoryeogi gakkawoyo."
+  }
+ },
+ {
+  "id": "ko-공항",
+  "order": 54,
+  "word": "공항",
+  "gloss": "airport",
+  "pos": "noun",
+  "roman": "gonghang",
+  "freqRank": 1941,
+  "example": {
+   "text": "공항까지 얼마나 걸려요?",
+   "translation": "How long does it take to the airport?",
+   "roman": "gonghangkkaji eolmana geolryeoyo?"
+  }
+ },
+ {
+  "id": "ko-정말",
+  "order": 55,
+  "word": "정말",
+  "gloss": "really",
+  "pos": "adverb",
+  "roman": "jeongmal",
+  "freqRank": 3828,
+  "example": {
+   "text": "정말 맛있어요!",
+   "translation": "It's really delicious!",
+   "roman": "jeongmal masisseoyo!"
+  }
+ },
+ {
+  "id": "ko-진짜",
+  "order": 56,
+  "word": "진짜",
+  "gloss": "really, real",
+  "pos": "adverb",
+  "roman": "jinjja",
+  "freqRank": 1982,
+  "example": {
+   "text": "진짜요?",
+   "translation": "Really?",
+   "roman": "jinjjayo?"
+  }
+ },
+ {
+  "id": "ko-다",
+  "order": 57,
+  "word": "다",
+  "gloss": "all, everything",
+  "pos": "adverb",
+  "roman": "da",
+  "freqRank": 3272,
+  "example": {
+   "text": "다 먹었어요.",
+   "translation": "I ate it all.",
+   "roman": "da meogeosseoyo."
+  }
+ },
+ {
+  "id": "ko-꼭",
+  "order": 58,
+  "word": "꼭",
+  "gloss": "surely, definitely",
+  "pos": "adverb",
+  "roman": "kkok",
+  "freqRank": 2396,
+  "example": {
+   "text": "꼭 다시 올게요.",
+   "translation": "I'll definitely come again.",
+   "roman": "kkok dasi olgeyo."
+  }
+ },
+ {
+  "id": "ko-천천히",
+  "order": 59,
+  "word": "천천히",
+  "gloss": "slowly",
+  "pos": "adverb",
+  "roman": "cheoncheonhi",
+  "freqRank": 1337,
+  "example": {
+   "text": "천천히 말해 주세요.",
+   "translation": "Please speak slowly.",
+   "roman": "cheoncheonhi malhae juseyo."
+  }
+ },
+ {
+  "id": "ko-몇",
+  "order": 60,
+  "word": "몇",
+  "gloss": "how many, what (number)",
+  "pos": "determiner",
+  "roman": "myeot",
+  "freqRank": 2935,
+  "example": {
+   "text": "몇 시예요?",
+   "translation": "What time is it?",
+   "roman": "myeot siyeyo?"
+  }
+ },
+ {
+  "id": "ko-어떻게",
+  "order": 61,
+  "word": "어떻게",
+  "gloss": "how",
+  "pos": "adverb",
+  "roman": "eotteoke",
+  "freqRank": null,
+  "example": {
+   "text": "어떻게 가요?",
+   "translation": "How do I get there?",
+   "roman": "eotteoke gayo?"
+  }
+ },
+ {
+  "id": "ko-이렇게",
+  "order": 62,
+  "word": "이렇게",
+  "gloss": "like this",
+  "pos": "adverb",
+  "roman": "ireoke",
+  "freqRank": null,
+  "example": {
+   "text": "이렇게 하세요.",
+   "translation": "Do it like this.",
+   "roman": "ireoke haseyo."
+  }
+ },
+ {
+  "id": "ko-그래서",
+  "order": 63,
+  "word": "그래서",
+  "gloss": "so, therefore",
+  "pos": "conjunction",
+  "roman": "geuraeseo",
+  "freqRank": 4974,
+  "example": {
+   "text": "피곤해요. 그래서 일찍 자요.",
+   "translation": "I'm tired. So I'm going to bed early.",
+   "roman": "pigonhaeyo. geuraeseo iljjik jayo."
+  }
+ },
+ {
+  "id": "ko-행복하다",
+  "order": 64,
+  "word": "행복하다",
+  "gloss": "to be happy",
+  "pos": "adjective",
+  "roman": "haengbokhada",
+  "freqRank": 1494,
+  "example": {
+   "text": "지금 행복해요.",
+   "translation": "I'm happy now.",
+   "roman": "jigeum haengbokhaeyo."
+  }
+ },
+ {
+  "id": "ko-피곤하다",
+  "order": 65,
+  "word": "피곤하다",
+  "gloss": "to be tired",
+  "pos": "adjective",
+  "roman": "pigonhada",
+  "freqRank": 2119,
+  "example": {
+   "text": "오늘 피곤해요.",
+   "translation": "I'm tired today.",
+   "roman": "oneul pigonhaeyo."
+  }
+ },
+ {
+  "id": "ko-깨끗하다",
+  "order": 66,
+  "word": "깨끗하다",
+  "gloss": "to be clean",
+  "pos": "adjective",
+  "roman": "kkaekkeuthada",
+  "freqRank": 1161,
+  "example": {
+   "text": "방이 깨끗해요.",
+   "translation": "The room is clean.",
+   "roman": "bangi kkaekkeuthaeyo."
+  }
+ },
+ {
+  "id": "ko-빵",
+  "order": 67,
+  "word": "빵",
+  "gloss": "bread",
+  "pos": "noun",
+  "roman": "ppang",
+  "freqRank": 1678,
+  "example": {
+   "text": "아침에 빵을 먹어요.",
+   "translation": "I eat bread in the morning.",
+   "roman": "achime ppangeul meogeoyo."
+  }
+ },
+ {
+  "id": "ko-우유",
+  "order": 68,
+  "word": "우유",
+  "gloss": "milk",
+  "pos": "noun",
+  "roman": "uyu",
+  "freqRank": 1628,
+  "example": {
+   "text": "우유를 마셔요.",
+   "translation": "I drink milk.",
+   "roman": "uyureul masyeoyo."
+  }
+ },
+ {
+  "id": "ko-김치",
+  "order": 69,
+  "word": "김치",
+  "gloss": "kimchi",
+  "pos": "noun",
+  "roman": "gimchi",
+  "freqRank": 1746,
+  "example": {
+   "text": "김치가 매워요.",
+   "translation": "The kimchi is spicy.",
+   "roman": "gimchiga maewoyo."
+  }
+ },
+ {
+  "id": "ko-과일",
+  "order": 70,
+  "word": "과일",
+  "gloss": "fruit",
+  "pos": "noun",
+  "roman": "gwail",
+  "freqRank": 1179,
+  "example": {
+   "text": "과일을 좋아해요.",
+   "translation": "I like fruit.",
+   "roman": "gwaireul joahaeyo."
+  }
+ },
+ {
+  "id": "ko-의자",
+  "order": 71,
+  "word": "의자",
+  "gloss": "chair",
+  "pos": "noun",
+  "roman": "uija",
+  "freqRank": 1822,
+  "example": {
+   "text": "의자에 앉으세요.",
+   "translation": "Please sit on the chair.",
+   "roman": "uijae anjeuseyo."
+  }
+ },
+ {
+  "id": "ko-컴퓨터",
+  "order": 72,
+  "word": "컴퓨터",
+  "gloss": "computer",
+  "pos": "noun",
+  "roman": "keompyuteo",
+  "freqRank": 204,
+  "example": {
+   "text": "컴퓨터로 일해요.",
+   "translation": "I work on a computer.",
+   "roman": "keompyuteoro ilhaeyo."
+  }
+ },
+ {
+  "id": "ko-켜다",
+  "order": 73,
+  "word": "켜다",
+  "gloss": "to turn on",
+  "pos": "verb",
+  "roman": "kyeoda",
+  "freqRank": 1935,
+  "example": {
+   "text": "불을 켜 주세요.",
+   "translation": "Please turn on the light.",
+   "roman": "bureul kyeo juseyo."
+  }
+ },
+ {
+  "id": "ko-끄다",
+  "order": 74,
+  "word": "끄다",
+  "gloss": "to turn off",
+  "pos": "verb",
+  "roman": "kkeuda",
+  "freqRank": 1995,
+  "example": {
+   "text": "휴대폰을 꺼 주세요.",
+   "translation": "Please turn off your phone.",
+   "roman": "hyudaeponeul kkeo juseyo."
+  }
+ },
+ {
+  "id": "ko-묻다",
+  "order": 75,
+  "word": "묻다",
+  "gloss": "to ask",
+  "pos": "verb",
+  "roman": "mutda",
+  "freqRank": 2616,
+  "example": {
+   "text": "길을 물어봤어요.",
+   "translation": "I asked for directions.",
+   "roman": "gireul mureobwasseoyo."
+  }
+ },
+ {
+  "id": "ko-것",
+  "order": 76,
+  "word": "것",
+  "gloss": "thing, the fact that",
+  "pos": "noun",
+  "roman": "geot",
+  "freqRank": 1,
+  "example": {
+   "text": "이것은 좋은 것이에요.",
+   "translation": "This is a good thing.",
+   "roman": "igeoseun joeun geosieyo."
+  }
+ },
+ {
+  "id": "ko-하다",
+  "order": 77,
+  "word": "하다",
+  "gloss": "to do",
+  "pos": "verb",
+  "roman": "hada",
+  "freqRank": 2,
+  "example": {
+   "text": "저는 숙제를 해요.",
+   "translation": "I do homework.",
+   "roman": "jeoneun sukjereul haeyo."
+  }
+ },
+ {
+  "id": "ko-있다",
+  "order": 78,
+  "word": "있다",
+  "gloss": "to be (somewhere), to have",
+  "pos": "verb",
+  "roman": "itda",
+  "freqRank": 3,
+  "example": {
+   "text": "저는 시간이 있어요.",
+   "translation": "I have time.",
+   "roman": "jeoneun sigani isseoyo."
+  }
+ },
+ {
+  "id": "ko-되다",
+  "order": 79,
+  "word": "되다",
+  "gloss": "to become",
+  "pos": "verb",
+  "roman": "doeda",
+  "freqRank": 4,
+  "example": {
+   "text": "저는 선생님이 되고 싶어요.",
+   "translation": "I want to become a teacher.",
+   "roman": "jeoneun seonsaengnimi doego sipeoyo."
+  }
+ },
+ {
+  "id": "ko-나",
+  "order": 80,
+  "word": "나",
+  "gloss": "I, me (casual)",
+  "pos": "pronoun",
+  "roman": "na",
+  "freqRank": 5,
+  "example": {
+   "text": "나는 학생이야.",
+   "translation": "I'm a student.",
+   "roman": "naneun haksaengiya."
+  }
+ },
+ {
+  "id": "ko-없다",
+  "order": 81,
+  "word": "없다",
+  "gloss": "to not be, to not have",
+  "pos": "adjective",
+  "roman": "eopda",
+  "freqRank": 6,
+  "example": {
+   "text": "돈이 없어요.",
+   "translation": "I don't have money.",
+   "roman": "doni eopseoyo."
+  }
+ },
+ {
+  "id": "ko-사람",
+  "order": 82,
+  "word": "사람",
+  "gloss": "person",
+  "pos": "noun",
+  "roman": "saram",
+  "freqRank": 7,
+  "example": {
+   "text": "그 사람은 친절해요.",
+   "translation": "That person is kind.",
+   "roman": "geu sarameun chinjeolhaeyo."
+  }
+ },
+ {
+  "id": "ko-우리",
+  "order": 83,
+  "word": "우리",
+  "gloss": "we, our",
+  "pos": "pronoun",
+  "roman": "uri",
+  "freqRank": 8,
+  "example": {
+   "text": "우리 같이 가요.",
+   "translation": "Let's go together.",
+   "roman": "uri gachi gayo."
+  }
+ },
+ {
+  "id": "ko-아니다",
+  "order": 84,
+  "word": "아니다",
+  "gloss": "to not be (negative copula)",
+  "pos": "adjective",
+  "roman": "anida",
+  "freqRank": 9,
+  "example": {
+   "text": "저는 의사가 아니에요.",
+   "translation": "I'm not a doctor.",
+   "roman": "jeoneun uisaga anieyo."
+  }
+ },
+ {
+  "id": "ko-같다",
+  "order": 85,
+  "word": "같다",
+  "gloss": "to be the same, to seem like",
+  "pos": "adjective",
+  "roman": "gatda",
+  "freqRank": 10,
+  "example": {
+   "text": "비가 올 것 같아요.",
+   "translation": "It looks like it will rain.",
+   "roman": "biga ol geot gatayo."
+  }
+ },
+ {
+  "id": "ko-년",
+  "order": 86,
+  "word": "년",
+  "gloss": "year",
+  "pos": "counter",
+  "roman": "nyeon",
+  "freqRank": 12,
+  "example": {
+   "text": "저는 한국에 일 년 있었어요.",
+   "translation": "I was in Korea for one year.",
+   "roman": "jeoneun hanguge il nyeon isseosseoyo."
+  }
+ },
+ {
+  "id": "ko-때문",
+  "order": 87,
+  "word": "때문",
+  "gloss": "because of, reason",
+  "pos": "noun",
+  "roman": "ttaemun",
+  "freqRank": 13,
+  "example": {
+   "text": "비 때문에 집에 있어요.",
+   "translation": "I'm staying home because of the rain.",
+   "roman": "bi ttaemune jibe isseoyo."
+  }
+ },
+ {
+  "id": "ko-말하다",
+  "order": 88,
+  "word": "말하다",
+  "gloss": "to speak, to say",
+  "pos": "verb",
+  "roman": "malhada",
+  "freqRank": 14,
+  "example": {
+   "text": "천천히 말해 주세요.",
+   "translation": "Please speak slowly.",
+   "roman": "cheoncheonhi malhae juseyo."
+  }
+ },
+ {
+  "id": "ko-알다",
+  "order": 89,
+  "word": "알다",
+  "gloss": "to know",
+  "pos": "verb",
+  "roman": "alda",
+  "freqRank": 17,
+  "example": {
+   "text": "저는 그 사람을 알아요.",
+   "translation": "I know that person.",
+   "roman": "jeoneun geu sarameul arayo."
+  }
+ },
+ {
+  "id": "ko-그렇다",
+  "order": 90,
+  "word": "그렇다",
+  "gloss": "to be so, like that",
+  "pos": "adjective",
+  "roman": "geureota",
+  "freqRank": 18,
+  "example": {
+   "text": "네, 그래요.",
+   "translation": "Yes, that's right.",
+   "roman": "ne, geuraeyo."
+  }
+ },
+ {
+  "id": "ko-또",
+  "order": 91,
+  "word": "또",
+  "gloss": "again, also",
+  "pos": "adverb",
+  "roman": "tto",
+  "freqRank": 19,
+  "example": {
+   "text": "내일 또 만나요.",
+   "translation": "See you again tomorrow.",
+   "roman": "naeil tto mannayo."
+  }
+ },
+ {
+  "id": "ko-많다",
+  "order": 92,
+  "word": "많다",
+  "gloss": "to be many, a lot",
+  "pos": "adjective",
+  "roman": "manta",
+  "freqRank": 21,
+  "example": {
+   "text": "사람이 많아요.",
+   "translation": "There are a lot of people.",
+   "roman": "sarami manayo."
+  }
+ },
+ {
+  "id": "ko-좋다",
+  "order": 93,
+  "word": "좋다",
+  "gloss": "to be good",
+  "pos": "adjective",
+  "roman": "jota",
+  "freqRank": 22,
+  "example": {
+   "text": "날씨가 좋아요.",
+   "translation": "The weather is nice.",
+   "roman": "nalssiga joayo."
+  }
+ },
+ {
+  "id": "ko-더",
+  "order": 94,
+  "word": "더",
+  "gloss": "more",
+  "pos": "adverb",
+  "roman": "deo",
+  "freqRank": 23,
+  "example": {
+   "text": "조금 더 주세요.",
+   "translation": "Please give me a little more.",
+   "roman": "jogeum deo juseyo."
+  }
+ },
+ {
+  "id": "ko-받다",
+  "order": 95,
+  "word": "받다",
+  "gloss": "to receive",
+  "pos": "verb",
+  "roman": "batda",
+  "freqRank": 24,
+  "example": {
+   "text": "친구한테 선물을 받았어요.",
+   "translation": "I got a present from a friend.",
+   "roman": "chinguhante seonmureul badasseoyo."
+  }
+ },
+ {
+  "id": "ko-그것",
+  "order": 96,
+  "word": "그것",
+  "gloss": "that (thing)",
+  "pos": "pronoun",
+  "roman": "geugeot",
+  "freqRank": 25,
+  "example": {
+   "text": "그것은 제 가방이에요.",
+   "translation": "That is my bag.",
+   "roman": "geugeoseun je gabangieyo."
+  }
+ },
+ {
+  "id": "ko-집",
+  "order": 97,
+  "word": "집",
+  "gloss": "house, home",
+  "pos": "noun",
+  "roman": "jip",
+  "freqRank": 26,
+  "example": {
+   "text": "저는 지금 집에 있어요.",
+   "translation": "I'm at home now.",
+   "roman": "jeoneun jigeum jibe isseoyo."
+  }
+ },
+ {
+  "id": "ko-나오다",
+  "order": 98,
+  "word": "나오다",
+  "gloss": "to come out",
+  "pos": "verb",
+  "roman": "naoda",
+  "freqRank": 27,
+  "example": {
+   "text": "영화관에서 나왔어요.",
+   "translation": "I came out of the cinema.",
+   "roman": "yeonghwagwaneseo nawasseoyo."
+  }
+ },
+ {
+  "id": "ko-그리고",
+  "order": 99,
+  "word": "그리고",
+  "gloss": "and, and then",
+  "pos": "conjunction",
+  "roman": "geurigo",
+  "freqRank": 28,
+  "example": {
+   "text": "밥을 먹었어요. 그리고 잤어요.",
+   "translation": "I ate. And then I slept.",
+   "roman": "babeul meogeosseoyo. geurigo jasseoyo."
+  }
+ },
+ {
+  "id": "ko-문제",
+  "order": 100,
+  "word": "문제",
+  "gloss": "problem, question",
+  "pos": "noun",
+  "roman": "munje",
+  "freqRank": 29,
+  "example": {
+   "text": "문제가 없어요.",
+   "translation": "There's no problem.",
+   "roman": "munjega eopseoyo."
+  }
+ },
+ {
+  "id": "ko-살다",
+  "order": 101,
+  "word": "살다",
+  "gloss": "to live",
+  "pos": "verb",
+  "roman": "salda",
+  "freqRank": 31,
+  "example": {
+   "text": "저는 멜버른에 살아요.",
+   "translation": "I live in Melbourne.",
+   "roman": "jeoneun melbeoreune sarayo."
+  }
+ },
+ {
+  "id": "ko-생각하다",
+  "order": 102,
+  "word": "생각하다",
+  "gloss": "to think",
+  "pos": "verb",
+  "roman": "saenggakhada",
+  "freqRank": 32,
+  "example": {
+   "text": "저는 그렇게 생각해요.",
+   "translation": "I think so.",
+   "roman": "jeoneun geureoke saenggakhaeyo."
+  }
+ },
+ {
+  "id": "ko-모르다",
+  "order": 103,
+  "word": "모르다",
+  "gloss": "to not know",
+  "pos": "verb",
+  "roman": "moreuda",
+  "freqRank": 33,
+  "example": {
+   "text": "잘 모르겠어요.",
+   "translation": "I'm not sure.",
+   "roman": "jal moreugesseoyo."
+  }
+ },
+ {
+  "id": "ko-만들다",
+  "order": 104,
+  "word": "만들다",
+  "gloss": "to make",
+  "pos": "verb",
+  "roman": "mandeulda",
+  "freqRank": 35,
+  "example": {
+   "text": "엄마가 김치를 만들어요.",
+   "translation": "Mum makes kimchi.",
+   "roman": "eommaga gimchireul mandeureoyo."
+  }
+ },
+ {
+  "id": "ko-앞",
+  "order": 105,
+  "word": "앞",
+  "gloss": "front",
+  "pos": "noun",
+  "roman": "ap",
+  "freqRank": 38,
+  "example": {
+   "text": "학교 앞에서 만나요.",
+   "translation": "Let's meet in front of the school.",
+   "roman": "hakgyo apeseo mannayo."
+  }
+ },
+ {
+  "id": "ko-어떤",
+  "order": 106,
+  "word": "어떤",
+  "gloss": "which, what kind of",
+  "pos": "determiner",
+  "roman": "eotteon",
+  "freqRank": 41,
+  "example": {
+   "text": "어떤 음식을 좋아해요?",
+   "translation": "What kind of food do you like?",
+   "roman": "eotteon eumsigeul joahaeyo?"
+  }
+ },
+ {
+  "id": "ko-잘",
+  "order": 107,
+  "word": "잘",
+  "gloss": "well",
+  "pos": "adverb",
+  "roman": "jal",
+  "freqRank": 42,
+  "example": {
+   "text": "한국어를 잘해요.",
+   "translation": "You speak Korean well.",
+   "roman": "hangugeoreul jalhaeyo."
+  }
+ },
+ {
+  "id": "ko-오다",
+  "order": 108,
+  "word": "오다",
+  "gloss": "to come",
+  "pos": "verb",
+  "roman": "oda",
+  "freqRank": 44,
+  "example": {
+   "text": "친구가 우리 집에 와요.",
+   "translation": "My friend is coming to our house.",
+   "roman": "chinguga uri jibe wayo."
+  }
+ },
+ {
+  "id": "ko-생각",
+  "order": 109,
+  "word": "생각",
+  "gloss": "thought, idea",
+  "pos": "noun",
+  "roman": "saenggak",
+  "freqRank": 46,
+  "example": {
+   "text": "좋은 생각이에요.",
+   "translation": "That's a good idea.",
+   "roman": "joeun saenggagieyo."
+  }
+ },
+ {
+  "id": "ko-어떻다",
+  "order": 110,
+  "word": "어떻다",
+  "gloss": "to be how",
+  "pos": "adjective",
+  "roman": "eotteota",
+  "freqRank": 47,
+  "example": {
+   "text": "오늘 기분이 어때요?",
+   "translation": "How are you feeling today?",
+   "roman": "oneul gibuni eottaeyo?"
+  }
+ },
+ {
+  "id": "ko-다시",
+  "order": 111,
+  "word": "다시",
+  "gloss": "again",
+  "pos": "adverb",
+  "roman": "dasi",
+  "freqRank": 52,
+  "example": {
+   "text": "다시 말해 주세요.",
+   "translation": "Please say it again.",
+   "roman": "dasi malhae juseyo."
+  }
+ },
+ {
+  "id": "ko-다른",
+  "order": 112,
+  "word": "다른",
+  "gloss": "other, different",
+  "pos": "determiner",
+  "roman": "dareun",
+  "freqRank": 53,
+  "example": {
+   "text": "다른 색 있어요?",
+   "translation": "Do you have another colour?",
+   "roman": "dareun saek isseoyo?"
+  }
+ },
+ {
+  "id": "ko-이런",
+  "order": 113,
+  "word": "이런",
+  "gloss": "this kind of",
+  "pos": "determiner",
+  "roman": "ireon",
+  "freqRank": 54,
+  "example": {
+   "text": "이런 날씨가 좋아요.",
+   "translation": "I like this kind of weather.",
+   "roman": "ireon nalssiga joayo."
+  }
+ },
+ {
+  "id": "ko-여자",
+  "order": 114,
+  "word": "여자",
+  "gloss": "woman",
+  "pos": "noun",
+  "roman": "yeoja",
+  "freqRank": 55,
+  "example": {
+   "text": "그 여자는 가수예요.",
+   "translation": "That woman is a singer.",
+   "roman": "geu yeojaneun gasuyeyo."
+  }
+ },
+ {
+  "id": "ko-뒤",
+  "order": 115,
+  "word": "뒤",
+  "gloss": "back, behind",
+  "pos": "noun",
+  "roman": "dwi",
+  "freqRank": 57,
+  "example": {
+   "text": "집 뒤에 공원이 있어요.",
+   "translation": "There's a park behind the house.",
+   "roman": "jip dwie gongwoni isseoyo."
+  }
+ },
+ {
+  "id": "ko-듣다",
+  "order": 116,
+  "word": "듣다",
+  "gloss": "to listen, to hear",
+  "pos": "verb",
+  "roman": "deutda",
+  "freqRank": 58,
+  "example": {
+   "text": "저는 음악을 들어요.",
+   "translation": "I listen to music.",
+   "roman": "jeoneun eumageul deureoyo."
+  }
+ },
+ {
+  "id": "ko-좀",
+  "order": 117,
+  "word": "좀",
+  "gloss": "a little, please (softener)",
+  "pos": "adverb",
+  "roman": "jom",
+  "freqRank": 59,
+  "example": {
+   "text": "물 좀 주세요.",
+   "translation": "Some water, please.",
+   "roman": "mul jom juseyo."
+  }
+ },
+ {
+  "id": "ko-싶다",
+  "order": 118,
+  "word": "싶다",
+  "gloss": "to want to (-고 싶다)",
+  "pos": "auxiliary",
+  "roman": "sipda",
+  "freqRank": 60,
+  "example": {
+   "text": "한국에 가고 싶어요.",
+   "translation": "I want to go to Korea.",
+   "roman": "hanguge gago sipeoyo."
+  }
+ },
+ {
+  "id": "ko-함께",
+  "order": 119,
+  "word": "함께",
+  "gloss": "together",
+  "pos": "adverb",
+  "roman": "hamkke",
+  "freqRank": 61,
+  "example": {
+   "text": "함께 공부해요.",
+   "translation": "Let's study together.",
+   "roman": "hamkke gongbuhaeyo."
+  }
+ },
+ {
+  "id": "ko-많이",
+  "order": 120,
+  "word": "많이",
+  "gloss": "a lot, much",
+  "pos": "adverb",
+  "roman": "mani",
+  "freqRank": 63,
+  "example": {
+   "text": "많이 먹었어요.",
+   "translation": "I ate a lot.",
+   "roman": "mani meogeosseoyo."
+  }
+ },
+ {
+  "id": "ko-너",
+  "order": 121,
+  "word": "너",
+  "gloss": "you (casual)",
+  "pos": "pronoun",
+  "roman": "neo",
+  "freqRank": 64,
+  "example": {
+   "text": "너 어디 가?",
+   "translation": "Where are you going?",
+   "roman": "neo eodi ga?"
+  }
+ },
+ {
+  "id": "ko-주다",
+  "order": 122,
+  "word": "주다",
+  "gloss": "to give",
+  "pos": "verb",
+  "roman": "juda",
+  "freqRank": 65,
+  "example": {
+   "text": "친구에게 책을 줬어요.",
+   "translation": "I gave a book to my friend.",
+   "roman": "chinguege chaegeul jwosseoyo."
+  }
+ },
+ {
+  "id": "ko-어머니",
+  "order": 123,
+  "word": "어머니",
+  "gloss": "mother",
+  "pos": "noun",
+  "roman": "eomeoni",
+  "freqRank": 68,
+  "example": {
+   "text": "어머니는 요리를 잘하세요.",
+   "translation": "My mother cooks well.",
+   "roman": "eomeonineun yorireul jalhaseyo."
+  }
+ },
+ {
+  "id": "ko-다음",
+  "order": 124,
+  "word": "다음",
+  "gloss": "next",
+  "pos": "noun",
+  "roman": "daeum",
+  "freqRank": 71,
+  "example": {
+   "text": "다음 주에 만나요.",
+   "translation": "Let's meet next week.",
+   "roman": "daeum jue mannayo."
+  }
+ },
+ {
+  "id": "ko-누구",
+  "order": 125,
+  "word": "누구",
+  "gloss": "who",
+  "pos": "pronoun",
+  "roman": "nugu",
+  "freqRank": 73,
+  "example": {
+   "text": "이 사람은 누구예요?",
+   "translation": "Who is this person?",
+   "roman": "i sarameun nuguyeyo?"
+  }
+ },
+ {
+  "id": "ko-곳",
+  "order": 126,
+  "word": "곳",
+  "gloss": "place",
+  "pos": "noun",
+  "roman": "got",
+  "freqRank": 74,
+  "example": {
+   "text": "여기는 조용한 곳이에요.",
+   "translation": "This is a quiet place.",
+   "roman": "yeogineun joyonghan gosieyo."
+  }
+ },
+ {
+  "id": "ko-학교",
+  "order": 127,
+  "word": "학교",
+  "gloss": "school",
+  "pos": "noun",
+  "roman": "hakgyo",
+  "freqRank": 79,
+  "example": {
+   "text": "저는 학교에 가요.",
+   "translation": "I go to school.",
+   "roman": "jeoneun hakgyoe gayo."
+  }
+ },
+ {
+  "id": "ko-시작하다",
+  "order": 128,
+  "word": "시작하다",
+  "gloss": "to start",
+  "pos": "verb",
+  "roman": "sijakhada",
+  "freqRank": 81,
+  "example": {
+   "text": "수업을 시작해요.",
+   "translation": "Class is starting.",
+   "roman": "sueobeul sijakhaeyo."
+  }
+ },
+ {
+  "id": "ko-바로",
+  "order": 129,
+  "word": "바로",
+  "gloss": "right, directly",
+  "pos": "adverb",
+  "roman": "baro",
+  "freqRank": 82,
+  "example": {
+   "text": "바로 집에 갔어요.",
+   "translation": "I went straight home.",
+   "roman": "baro jibe gasseoyo."
+  }
+ },
+ {
+  "id": "ko-어느",
+  "order": 130,
+  "word": "어느",
+  "gloss": "which",
+  "pos": "determiner",
+  "roman": "eoneu",
+  "freqRank": 83,
+  "example": {
+   "text": "어느 나라 사람이에요?",
+   "translation": "Which country are you from?",
+   "roman": "eoneu nara saramieyo?"
+  }
+ },
+ {
+  "id": "ko-무엇",
+  "order": 131,
+  "word": "무엇",
+  "gloss": "what",
+  "pos": "pronoun",
+  "roman": "mueot",
+  "freqRank": 84,
+  "example": {
+   "text": "이것은 무엇이에요?",
+   "translation": "What is this?",
+   "roman": "igeoseun mueosieyo?"
+  }
+ },
+ {
+  "id": "ko-모든",
+  "order": 132,
+  "word": "모든",
+  "gloss": "all, every",
+  "pos": "determiner",
+  "roman": "modeun",
+  "freqRank": 86,
+  "example": {
+   "text": "모든 사람이 웃었어요.",
+   "translation": "Everyone laughed.",
+   "roman": "modeun sarami useosseoyo."
+  }
+ },
+ {
+  "id": "ko-번",
+  "order": 133,
+  "word": "번",
+  "gloss": "time (occurrence), number",
+  "pos": "counter",
+  "roman": "beon",
+  "freqRank": 87,
+  "example": {
+   "text": "한 번 더 해요.",
+   "translation": "Let's do it one more time.",
+   "roman": "han beon deo haeyo."
+  }
+ },
+ {
+  "id": "ko-돈",
+  "order": 134,
+  "word": "돈",
+  "gloss": "money",
+  "pos": "noun",
+  "roman": "don",
+  "freqRank": 89,
+  "example": {
+   "text": "돈이 조금 있어요.",
+   "translation": "I have a little money.",
+   "roman": "doni jogeum isseoyo."
+  }
+ },
+ {
+  "id": "ko-그런데",
+  "order": 135,
+  "word": "그런데",
+  "gloss": "but, by the way",
+  "pos": "conjunction",
+  "roman": "geureonde",
+  "freqRank": 91,
+  "example": {
+   "text": "그런데 이름이 뭐예요?",
+   "translation": "By the way, what's your name?",
+   "roman": "geureonde ireumi mwoyeyo?"
+  }
+ },
+ {
+  "id": "ko-날",
+  "order": 136,
+  "word": "날",
+  "gloss": "day",
+  "pos": "noun",
+  "roman": "nal",
+  "freqRank": 92,
+  "example": {
+   "text": "오늘은 좋은 날이에요.",
+   "translation": "Today is a good day.",
+   "roman": "oneureun joeun narieyo."
+  }
+ },
+ {
+  "id": "ko-여기",
+  "order": 137,
+  "word": "여기",
+  "gloss": "here",
+  "pos": "pronoun",
+  "roman": "yeogi",
+  "freqRank": 93,
+  "example": {
+   "text": "여기 앉으세요.",
+   "translation": "Please sit here.",
+   "roman": "yeogi anjeuseyo."
+  }
+ },
+ {
+  "id": "ko-친구",
+  "order": 138,
+  "word": "친구",
+  "gloss": "friend",
+  "pos": "noun",
+  "roman": "chingu",
+  "freqRank": 95,
+  "example": {
+   "text": "제 친구는 한국 사람이에요.",
+   "translation": "My friend is Korean.",
+   "roman": "je chinguneun hanguk saramieyo."
+  }
+ },
+ {
+  "id": "ko-마음",
+  "order": 139,
+  "word": "마음",
+  "gloss": "heart, mind",
+  "pos": "noun",
+  "roman": "maeum",
+  "freqRank": 96,
+  "example": {
+   "text": "마음이 따뜻해요.",
+   "translation": "You have a warm heart.",
+   "roman": "maeumi ttatteuthaeyo."
+  }
+ },
+ {
+  "id": "ko-후",
+  "order": 140,
+  "word": "후",
+  "gloss": "after",
+  "pos": "noun",
+  "roman": "hu",
+  "freqRank": 97,
+  "example": {
+   "text": "수업 후에 만나요.",
+   "translation": "Let's meet after class.",
+   "roman": "sueop hue mannayo."
+  }
+ },
+ {
+  "id": "ko-가다",
+  "order": 141,
+  "word": "가다",
+  "gloss": "to go",
+  "pos": "verb",
+  "roman": "gada",
+  "freqRank": 98,
+  "example": {
+   "text": "저는 회사에 가요.",
+   "translation": "I go to work.",
+   "roman": "jeoneun hoesae gayo."
+  }
+ },
+ {
+  "id": "ko-아버지",
+  "order": 142,
+  "word": "아버지",
+  "gloss": "father",
+  "pos": "noun",
+  "roman": "abeoji",
+  "freqRank": 100,
+  "example": {
+   "text": "아버지는 회사원이세요.",
+   "translation": "My father is an office worker.",
+   "roman": "abeojineun hoesawoniseyo."
+  }
+ },
+ {
+  "id": "ko-남자",
+  "order": 143,
+  "word": "남자",
+  "gloss": "man",
+  "pos": "noun",
+  "roman": "namja",
+  "freqRank": 101,
+  "example": {
+   "text": "그 남자는 키가 커요.",
+   "translation": "That man is tall.",
+   "roman": "geu namjaneun kiga keoyo."
+  }
+ },
+ {
+  "id": "ko-몸",
+  "order": 144,
+  "word": "몸",
+  "gloss": "body",
+  "pos": "noun",
+  "roman": "mom",
+  "freqRank": 102,
+  "example": {
+   "text": "몸이 안 좋아요.",
+   "translation": "I'm not feeling well.",
+   "roman": "momi an joayo."
+  }
+ },
+ {
+  "id": "ko-얼굴",
+  "order": 145,
+  "word": "얼굴",
+  "gloss": "face",
+  "pos": "noun",
+  "roman": "eolgul",
+  "freqRank": 103,
+  "example": {
+   "text": "얼굴이 빨개요.",
+   "translation": "Your face is red.",
+   "roman": "eolguri ppalgaeyo."
+  }
+ },
+ {
+  "id": "ko-들어가다",
+  "order": 146,
+  "word": "들어가다",
+  "gloss": "to go in, to enter",
+  "pos": "verb",
+  "roman": "deureogada",
+  "freqRank": 104,
+  "example": {
+   "text": "방에 들어가요.",
+   "translation": "I go into the room.",
+   "roman": "bange deureogayo."
+  }
+ },
+ {
+  "id": "ko-왜",
+  "order": 147,
+  "word": "왜",
+  "gloss": "why",
+  "pos": "adverb",
+  "roman": "wae",
+  "freqRank": 105,
+  "example": {
+   "text": "왜 늦었어요?",
+   "translation": "Why were you late?",
+   "roman": "wae neujeosseoyo?"
+  }
+ },
+ {
+  "id": "ko-다르다",
+  "order": 148,
+  "word": "다르다",
+  "gloss": "to be different",
+  "pos": "adjective",
+  "roman": "dareuda",
+  "freqRank": 108,
+  "example": {
+   "text": "우리는 생각이 달라요.",
+   "translation": "We think differently.",
+   "roman": "urineun saenggagi dalrayo."
+  }
+ },
+ {
+  "id": "ko-물",
+  "order": 149,
+  "word": "물",
+  "gloss": "water",
+  "pos": "noun",
+  "roman": "mul",
+  "freqRank": 110,
+  "example": {
+   "text": "물을 마셔요.",
+   "translation": "I drink water.",
+   "roman": "mureul masyeoyo."
+  }
+ },
+ {
+  "id": "ko-만나다",
+  "order": 150,
+  "word": "만나다",
+  "gloss": "to meet",
+  "pos": "verb",
+  "roman": "mannada",
+  "freqRank": 111,
+  "example": {
+   "text": "친구를 만나요.",
+   "translation": "I'm meeting a friend.",
+   "roman": "chingureul mannayo."
+  }
+ },
+ {
+  "id": "ko-보이다",
+  "order": 151,
+  "word": "보이다",
+  "gloss": "to be seen, to be visible",
+  "pos": "verb",
+  "roman": "boida",
+  "freqRank": 112,
+  "example": {
+   "text": "산이 보여요.",
+   "translation": "I can see the mountain.",
+   "roman": "sani boyeoyo."
+  }
+ },
+ {
+  "id": "ko-이것",
+  "order": 152,
+  "word": "이것",
+  "gloss": "this (thing)",
+  "pos": "pronoun",
+  "roman": "igeot",
+  "freqRank": 113,
+  "example": {
+   "text": "이것 얼마예요?",
+   "translation": "How much is this?",
+   "roman": "igeot eolmayeyo?"
+  }
+ },
+ {
+  "id": "ko-길",
+  "order": 153,
+  "word": "길",
+  "gloss": "road, way",
+  "pos": "noun",
+  "roman": "gil",
+  "freqRank": 116,
+  "example": {
+   "text": "길을 잃었어요.",
+   "translation": "I got lost.",
+   "roman": "gireul ireosseoyo."
+  }
+ },
+ {
+  "id": "ko-처음",
+  "order": 154,
+  "word": "처음",
+  "gloss": "first time, beginning",
+  "pos": "noun",
+  "roman": "cheoeum",
+  "freqRank": 125,
+  "example": {
+   "text": "한국은 처음이에요.",
+   "translation": "It's my first time in Korea.",
+   "roman": "hangugeun cheoeumieyo."
+  }
+ },
+ {
+  "id": "ko-손",
+  "order": 155,
+  "word": "손",
+  "gloss": "hand",
+  "pos": "noun",
+  "roman": "son",
+  "freqRank": 126,
+  "example": {
+   "text": "손을 씻어요.",
+   "translation": "I wash my hands.",
+   "roman": "soneul ssiseoyo."
+  }
+ },
+ {
+  "id": "ko-찾다",
+  "order": 156,
+  "word": "찾다",
+  "gloss": "to look for, to find",
+  "pos": "verb",
+  "roman": "chatda",
+  "freqRank": 129,
+  "example": {
+   "text": "열쇠를 찾고 있어요.",
+   "translation": "I'm looking for my keys.",
+   "roman": "yeolsoereul chatgo isseoyo."
+  }
+ },
+ {
+  "id": "ko-지금",
+  "order": 157,
+  "word": "지금",
+  "gloss": "now",
+  "pos": "noun",
+  "roman": "jigeum",
+  "freqRank": 131,
+  "example": {
+   "text": "지금 몇 시예요?",
+   "translation": "What time is it now?",
+   "roman": "jigeum myeot siyeyo?"
+  }
+ },
+ {
+  "id": "ko-이야기",
+  "order": 158,
+  "word": "이야기",
+  "gloss": "story, talk",
+  "pos": "noun",
+  "roman": "iyagi",
+  "freqRank": 132,
+  "example": {
+   "text": "재미있는 이야기예요.",
+   "translation": "It's a fun story.",
+   "roman": "jaemiinneun iyagiyeyo."
+  }
+ },
+ {
+  "id": "ko-사다",
+  "order": 159,
+  "word": "사다",
+  "gloss": "to buy",
+  "pos": "verb",
+  "roman": "sada",
+  "freqRank": 134,
+  "example": {
+   "text": "빵을 샀어요.",
+   "translation": "I bought bread.",
+   "roman": "ppangeul sasseoyo."
+  }
+ },
+ {
+  "id": "ko-아직",
+  "order": 160,
+  "word": "아직",
+  "gloss": "yet, still",
+  "pos": "adverb",
+  "roman": "ajik",
+  "freqRank": 136,
+  "example": {
+   "text": "아직 안 먹었어요.",
+   "translation": "I haven't eaten yet.",
+   "roman": "ajik an meogeosseoyo."
+  }
+ },
+ {
+  "id": "ko-같이",
+  "order": 161,
+  "word": "같이",
+  "gloss": "together",
+  "pos": "adverb",
+  "roman": "gachi",
+  "freqRank": 138,
+  "example": {
+   "text": "같이 영화 봐요.",
+   "translation": "Let's watch a movie together.",
+   "roman": "gachi yeonghwa bwayo."
+  }
+ },
+ {
+  "id": "ko-선생님",
+  "order": 162,
+  "word": "선생님",
+  "gloss": "teacher",
+  "pos": "noun",
+  "roman": "seonsaengnim",
+  "freqRank": 139,
+  "example": {
+   "text": "선생님, 질문 있어요.",
+   "translation": "Teacher, I have a question.",
+   "roman": "seonsaengnim, jilmun isseoyo."
+  }
+ },
+ {
+  "id": "ko-읽다",
+  "order": 163,
+  "word": "읽다",
+  "gloss": "to read",
+  "pos": "verb",
+  "roman": "ikda",
+  "freqRank": 143,
+  "example": {
+   "text": "저는 책을 읽어요.",
+   "translation": "I read books.",
+   "roman": "jeoneun chaegeul ilgeoyo."
+  }
+ },
+ {
+  "id": "ko-책",
+  "order": 164,
+  "word": "책",
+  "gloss": "book",
+  "pos": "noun",
+  "roman": "chaek",
+  "freqRank": 147,
+  "example": {
+   "text": "이 책은 재미있어요.",
+   "translation": "This book is interesting.",
+   "roman": "i chaegeun jaemiisseoyo."
+  }
+ },
+ {
+  "id": "ko-동안",
+  "order": 165,
+  "word": "동안",
+  "gloss": "during, for (a time)",
+  "pos": "noun",
+  "roman": "dongan",
+  "freqRank": 146,
+  "example": {
+   "text": "한 시간 동안 공부했어요.",
+   "translation": "I studied for an hour.",
+   "roman": "han sigan dongan gongbuhaesseoyo."
+  }
+ },
+ {
+  "id": "ko-일어나다",
+  "order": 166,
+  "word": "일어나다",
+  "gloss": "to get up, to happen",
+  "pos": "verb",
+  "roman": "ireonada",
+  "freqRank": 148,
+  "example": {
+   "text": "저는 일곱 시에 일어나요.",
+   "translation": "I get up at seven.",
+   "roman": "jeoneun ilgop sie ireonayo."
+  }
+ },
+ {
+  "id": "ko-중요하다",
+  "order": 167,
+  "word": "중요하다",
+  "gloss": "to be important",
+  "pos": "adjective",
+  "roman": "jungyohada",
+  "freqRank": 151,
+  "example": {
+   "text": "건강이 제일 중요해요.",
+   "translation": "Health is the most important.",
+   "roman": "geongangi jeil jungyohaeyo."
+  }
+ },
+ {
+  "id": "ko-무슨",
+  "order": 168,
+  "word": "무슨",
+  "gloss": "what (kind of)",
+  "pos": "determiner",
+  "roman": "museun",
+  "freqRank": 152,
+  "example": {
+   "text": "무슨 영화 봐요?",
+   "translation": "What movie are you watching?",
+   "roman": "museun yeonghwa bwayo?"
+  }
+ },
+ {
+  "id": "ko-느끼다",
+  "order": 169,
+  "word": "느끼다",
+  "gloss": "to feel",
+  "pos": "verb",
+  "roman": "neukkida",
+  "freqRank": 153,
+  "example": {
+   "text": "행복을 느껴요.",
+   "translation": "I feel happy.",
+   "roman": "haengbogeul neukkyeoyo."
+  }
+ },
+ {
+  "id": "ko-어렵다",
+  "order": 170,
+  "word": "어렵다",
+  "gloss": "to be difficult",
+  "pos": "adjective",
+  "roman": "eoryeopda",
+  "freqRank": 154,
+  "example": {
+   "text": "한국어는 어려워요.",
+   "translation": "Korean is difficult.",
+   "roman": "hangugeoneun eoryeowoyo."
+  }
+ },
+ {
+  "id": "ko-너무",
+  "order": 171,
+  "word": "너무",
+  "gloss": "too, very",
+  "pos": "adverb",
+  "roman": "neomu",
+  "freqRank": 156,
+  "example": {
+   "text": "너무 비싸요.",
+   "translation": "It's too expensive.",
+   "roman": "neomu bissayo."
+  }
+ },
+ {
+  "id": "ko-나라",
+  "order": 172,
+  "word": "나라",
+  "gloss": "country",
+  "pos": "noun",
+  "roman": "nara",
+  "freqRank": 157,
+  "example": {
+   "text": "어느 나라에서 왔어요?",
+   "translation": "Which country are you from?",
+   "roman": "eoneu naraeseo wasseoyo?"
+  }
+ },
+ {
+  "id": "ko-학생",
+  "order": 173,
+  "word": "학생",
+  "gloss": "student",
+  "pos": "noun",
+  "roman": "haksaeng",
+  "freqRank": 165,
+  "example": {
+   "text": "저는 대학생이에요.",
+   "translation": "I'm a university student.",
+   "roman": "jeoneun daehaksaengieyo."
+  }
+ },
+ {
+  "id": "ko-엄마",
+  "order": 174,
+  "word": "엄마",
+  "gloss": "mum",
+  "pos": "noun",
+  "roman": "eomma",
+  "freqRank": 167,
+  "example": {
+   "text": "엄마, 배고파요.",
+   "translation": "Mum, I'm hungry.",
+   "roman": "eomma, baegopayo."
+  }
+ },
+ {
+  "id": "ko-이름",
+  "order": 175,
+  "word": "이름",
+  "gloss": "name",
+  "pos": "noun",
+  "roman": "ireum",
+  "freqRank": 168,
+  "example": {
+   "text": "이름이 뭐예요?",
+   "translation": "What's your name?",
+   "roman": "ireumi mwoyeyo?"
+  }
+ },
+ {
+  "id": "ko-하나",
+  "order": 176,
+  "word": "하나",
+  "gloss": "one (native)",
+  "pos": "number",
+  "roman": "hana",
+  "freqRank": 169,
+  "example": {
+   "text": "사과 하나 주세요.",
+   "translation": "One apple, please.",
+   "roman": "sagwa hana juseyo."
+  }
+ },
+ {
+  "id": "ko-쉽다",
+  "order": 177,
+  "word": "쉽다",
+  "gloss": "to be easy",
+  "pos": "adjective",
+  "roman": "swipda",
+  "freqRank": 173,
+  "example": {
+   "text": "이 문제는 쉬워요.",
+   "translation": "This question is easy.",
+   "roman": "i munjeneun swiwoyo."
+  }
+ },
+ {
+  "id": "ko-이유",
+  "order": 178,
+  "word": "이유",
+  "gloss": "reason",
+  "pos": "noun",
+  "roman": "iyu",
+  "freqRank": 176,
+  "example": {
+   "text": "이유가 뭐예요?",
+   "translation": "What's the reason?",
+   "roman": "iyuga mwoyeyo?"
+  }
+ },
+ {
+  "id": "ko-필요하다",
+  "order": 179,
+  "word": "필요하다",
+  "gloss": "to be needed",
+  "pos": "adjective",
+  "roman": "piryohada",
+  "freqRank": 178,
+  "example": {
+   "text": "도움이 필요해요.",
+   "translation": "I need help.",
+   "roman": "doumi piryohaeyo."
+  }
+ },
+ {
+  "id": "ko-사용하다",
+  "order": 180,
+  "word": "사용하다",
+  "gloss": "to use",
+  "pos": "verb",
+  "roman": "sayonghada",
+  "freqRank": 181,
+  "example": {
+   "text": "컴퓨터를 사용해요.",
+   "translation": "I use a computer.",
+   "roman": "keompyuteoreul sayonghaeyo."
+  }
+ },
+ {
+  "id": "ko-밖",
+  "order": 181,
+  "word": "밖",
+  "gloss": "outside",
+  "pos": "noun",
+  "roman": "bak",
+  "freqRank": 184,
+  "example": {
+   "text": "밖에 비가 와요.",
+   "translation": "It's raining outside.",
+   "roman": "bakke biga wayo."
+  }
+ },
+ {
+  "id": "ko-작다",
+  "order": 182,
+  "word": "작다",
+  "gloss": "to be small",
+  "pos": "adjective",
+  "roman": "jakda",
+  "freqRank": 186,
+  "example": {
+   "text": "이 방은 작아요.",
+   "translation": "This room is small.",
+   "roman": "i bangeun jagayo."
+  }
+ },
+ {
+  "id": "ko-보내다",
+  "order": 183,
+  "word": "보내다",
+  "gloss": "to send, to spend (time)",
+  "pos": "verb",
+  "roman": "bonaeda",
+  "freqRank": 191,
+  "example": {
+   "text": "친구한테 문자를 보냈어요.",
+   "translation": "I sent a text to my friend.",
+   "roman": "chinguhante munjareul bonaesseoyo."
+  }
+ },
+ {
+  "id": "ko-아주",
+  "order": 184,
+  "word": "아주",
+  "gloss": "very",
+  "pos": "adverb",
+  "roman": "aju",
+  "freqRank": 199,
+  "example": {
+   "text": "아주 맛있어요.",
+   "translation": "It's very tasty.",
+   "roman": "aju masisseoyo."
+  }
+ },
+ {
+  "id": "ko-높다",
+  "order": 185,
+  "word": "높다",
+  "gloss": "to be high",
+  "pos": "adjective",
+  "roman": "nopda",
+  "freqRank": 200,
+  "example": {
+   "text": "이 산은 높아요.",
+   "translation": "This mountain is high.",
+   "roman": "i saneun nopayo."
+  }
+ },
+ {
+  "id": "ko-먼저",
+  "order": 186,
+  "word": "먼저",
+  "gloss": "first, before",
+  "pos": "adverb",
+  "roman": "meonjeo",
+  "freqRank": 205,
+  "example": {
+   "text": "먼저 가세요.",
+   "translation": "Please go first.",
+   "roman": "meonjeo gaseyo."
+  }
+ },
+ {
+  "id": "ko-다니다",
+  "order": 187,
+  "word": "다니다",
+  "gloss": "to attend, to go regularly",
+  "pos": "verb",
+  "roman": "danida",
+  "freqRank": 206,
+  "example": {
+   "text": "저는 회사에 다녀요.",
+   "translation": "I work at a company.",
+   "roman": "jeoneun hoesae danyeoyo."
+  }
+ },
+ {
+  "id": "ko-열다",
+  "order": 188,
+  "word": "열다",
+  "gloss": "to open",
+  "pos": "verb",
+  "roman": "yeolda",
+  "freqRank": 209,
+  "example": {
+   "text": "창문을 열어 주세요.",
+   "translation": "Please open the window.",
+   "roman": "changmuneul yeoreo juseyo."
+  }
+ },
+ {
+  "id": "ko-머리",
+  "order": 189,
+  "word": "머리",
+  "gloss": "head, hair",
+  "pos": "noun",
+  "roman": "meori",
+  "freqRank": 210,
+  "example": {
+   "text": "머리가 아파요.",
+   "translation": "I have a headache.",
+   "roman": "meoriga apayo."
+  }
+ },
+ {
+  "id": "ko-아들",
+  "order": 190,
+  "word": "아들",
+  "gloss": "son",
+  "pos": "noun",
+  "roman": "adeul",
+  "freqRank": 216,
+  "example": {
+   "text": "아들이 두 명 있어요.",
+   "translation": "I have two sons.",
+   "roman": "adeuri du myeong isseoyo."
+  }
+ },
+ {
+  "id": "ko-기다리다",
+  "order": 191,
+  "word": "기다리다",
+  "gloss": "to wait",
+  "pos": "verb",
+  "roman": "gidarida",
+  "freqRank": 219,
+  "example": {
+   "text": "여기서 기다릴게요.",
+   "translation": "I'll wait here.",
+   "roman": "yeogiseo gidarilgeyo."
+  }
+ },
+ {
+  "id": "ko-그냥",
+  "order": 192,
+  "word": "그냥",
+  "gloss": "just, simply",
+  "pos": "adverb",
+  "roman": "geunyang",
+  "freqRank": 223,
+  "example": {
+   "text": "그냥 집에 있을래요.",
+   "translation": "I'll just stay home.",
+   "roman": "geunyang jibe isseulraeyo."
+  }
+ },
+ {
+  "id": "ko-거의",
+  "order": 193,
+  "word": "거의",
+  "gloss": "almost",
+  "pos": "adverb",
+  "roman": "geoui",
+  "freqRank": 226,
+  "example": {
+   "text": "거의 다 했어요.",
+   "translation": "I'm almost done.",
+   "roman": "geoui da haesseoyo."
+  }
+ },
+ {
+  "id": "ko-곧",
+  "order": 194,
+  "word": "곧",
+  "gloss": "soon",
+  "pos": "adverb",
+  "roman": "got",
+  "freqRank": 227,
+  "example": {
+   "text": "곧 도착해요.",
+   "translation": "I'll arrive soon.",
+   "roman": "got dochakhaeyo."
+  }
+ },
+ {
+  "id": "ko-방",
+  "order": 195,
+  "word": "방",
+  "gloss": "room",
+  "pos": "noun",
+  "roman": "bang",
+  "freqRank": 235,
+  "example": {
+   "text": "제 방은 깨끗해요.",
+   "translation": "My room is clean.",
+   "roman": "je bangeun kkaekkeuthaeyo."
+  }
+ },
+ {
+  "id": "ko-아침",
+  "order": 196,
+  "word": "아침",
+  "gloss": "morning, breakfast",
+  "pos": "noun",
+  "roman": "achim",
+  "freqRank": 239,
+  "example": {
+   "text": "아침을 먹었어요?",
+   "translation": "Did you have breakfast?",
+   "roman": "achimeul meogeosseoyo?"
+  }
+ },
+ {
+  "id": "ko-웃다",
+  "order": 197,
+  "word": "웃다",
+  "gloss": "to laugh, to smile",
+  "pos": "verb",
+  "roman": "utda",
+  "freqRank": 240,
+  "example": {
+   "text": "아기가 웃어요.",
+   "translation": "The baby is smiling.",
+   "roman": "agiga useoyo."
+  }
+ },
+ {
+  "id": "ko-떠나다",
+  "order": 198,
+  "word": "떠나다",
+  "gloss": "to leave",
+  "pos": "verb",
+  "roman": "tteonada",
+  "freqRank": 243,
+  "example": {
+   "text": "내일 서울을 떠나요.",
+   "translation": "I leave Seoul tomorrow.",
+   "roman": "naeil seoureul tteonayo."
+  }
+ },
+ {
+  "id": "ko-얻다",
+  "order": 199,
+  "word": "얻다",
+  "gloss": "to get, to obtain",
+  "pos": "verb",
+  "roman": "eotda",
+  "freqRank": 246,
+  "example": {
+   "text": "좋은 정보를 얻었어요.",
+   "translation": "I got some good information.",
+   "roman": "joeun jeongboreul eodeosseoyo."
+  }
+ },
+ {
+  "id": "ko-아름답다",
+  "order": 200,
+  "word": "아름답다",
+  "gloss": "to be beautiful",
+  "pos": "adjective",
+  "roman": "areumdapda",
+  "freqRank": 247,
+  "example": {
+   "text": "바다가 아름다워요.",
+   "translation": "The sea is beautiful.",
+   "roman": "badaga areumdawoyo."
+  }
+ },
+ {
+  "id": "ko-끝",
+  "order": 201,
+  "word": "끝",
+  "gloss": "end",
+  "pos": "noun",
+  "roman": "kkeut",
+  "freqRank": 248,
+  "example": {
+   "text": "영화 끝이 슬퍼요.",
+   "translation": "The end of the movie is sad.",
+   "roman": "yeonghwa kkeuti seulpeoyo."
+  }
+ },
+ {
+  "id": "ko-입",
+  "order": 202,
+  "word": "입",
+  "gloss": "mouth",
+  "pos": "noun",
+  "roman": "ip",
+  "freqRank": 252,
+  "example": {
+   "text": "입을 벌리세요.",
+   "translation": "Please open your mouth.",
+   "roman": "ibeul beolriseyo."
+  }
+ },
+ {
+  "id": "ko-뭐",
+  "order": 203,
+  "word": "뭐",
+  "gloss": "what (casual)",
+  "pos": "pronoun",
+  "roman": "mwo",
+  "freqRank": 253,
+  "example": {
+   "text": "뭐 먹을래요?",
+   "translation": "What do you want to eat?",
+   "roman": "mwo meogeulraeyo?"
+  }
+ },
+ {
+  "id": "ko-영화",
+  "order": 204,
+  "word": "영화",
+  "gloss": "movie",
+  "pos": "noun",
+  "roman": "yeonghwa",
+  "freqRank": 255,
+  "example": {
+   "text": "영화 보러 가요.",
+   "translation": "Let's go see a movie.",
+   "roman": "yeonghwa boreo gayo."
+  }
+ },
+ {
+  "id": "ko-하늘",
+  "order": 205,
+  "word": "하늘",
+  "gloss": "sky",
+  "pos": "noun",
+  "roman": "haneul",
+  "freqRank": 257,
+  "example": {
+   "text": "하늘이 파래요.",
+   "translation": "The sky is blue.",
+   "roman": "haneuri paraeyo."
+  }
+ },
+ {
+  "id": "ko-밥",
+  "order": 206,
+  "word": "밥",
+  "gloss": "rice, meal",
+  "pos": "noun",
+  "roman": "bap",
+  "freqRank": 264,
+  "example": {
+   "text": "밥 먹었어요?",
+   "translation": "Have you eaten?",
+   "roman": "bap meogeosseoyo?"
+  }
+ },
+ {
+  "id": "ko-입다",
+  "order": 207,
+  "word": "입다",
+  "gloss": "to wear (clothes)",
+  "pos": "verb",
+  "roman": "ipda",
+  "freqRank": 265,
+  "example": {
+   "text": "코트를 입어요.",
+   "translation": "I put on a coat.",
+   "roman": "koteureul ibeoyo."
+  }
+ },
+ {
+  "id": "ko-하루",
+  "order": 208,
+  "word": "하루",
+  "gloss": "a day",
+  "pos": "noun",
+  "roman": "haru",
+  "freqRank": 269,
+  "example": {
+   "text": "하루에 열 단어를 배워요.",
+   "translation": "I learn ten words a day.",
+   "roman": "harue yeol daneoreul baewoyo."
+  }
+ },
+ {
+  "id": "ko-그림",
+  "order": 209,
+  "word": "그림",
+  "gloss": "picture, painting",
+  "pos": "noun",
+  "roman": "geurim",
+  "freqRank": 270,
+  "example": {
+   "text": "그림을 그려요.",
+   "translation": "I draw a picture.",
+   "roman": "geurimeul geuryeoyo."
+  }
+ },
+ {
+  "id": "ko-마시다",
+  "order": 210,
+  "word": "마시다",
+  "gloss": "to drink",
+  "pos": "verb",
+  "roman": "masida",
+  "freqRank": 271,
+  "example": {
+   "text": "커피를 마셔요.",
+   "translation": "I drink coffee.",
+   "roman": "keopireul masyeoyo."
+  }
+ },
+ {
+  "id": "ko-혼자",
+  "order": 211,
+  "word": "혼자",
+  "gloss": "alone",
+  "pos": "adverb",
+  "roman": "honja",
+  "freqRank": 272,
+  "example": {
+   "text": "혼자 살아요.",
+   "translation": "I live alone.",
+   "roman": "honja sarayo."
+  }
+ },
+ {
+  "id": "ko-나가다",
+  "order": 212,
+  "word": "나가다",
+  "gloss": "to go out",
+  "pos": "verb",
+  "roman": "nagada",
+  "freqRank": 273,
+  "example": {
+   "text": "저녁에 나가요.",
+   "translation": "I'm going out in the evening.",
+   "roman": "jeonyeoge nagayo."
+  }
+ },
+ {
+  "id": "ko-이제",
+  "order": 213,
+  "word": "이제",
+  "gloss": "now (from now on)",
+  "pos": "adverb",
+  "roman": "ije",
+  "freqRank": 274,
+  "example": {
+   "text": "이제 알겠어요.",
+   "translation": "Now I get it.",
+   "roman": "ije algesseoyo."
+  }
+ },
+ {
+  "id": "ko-사랑",
+  "order": 214,
+  "word": "사랑",
+  "gloss": "love",
+  "pos": "noun",
+  "roman": "sarang",
+  "freqRank": 276,
+  "example": {
+   "text": "사랑은 아름다워요.",
+   "translation": "Love is beautiful.",
+   "roman": "sarangeun areumdawoyo."
+  }
+ },
+ {
+  "id": "ko-전화",
+  "order": 215,
+  "word": "전화",
+  "gloss": "phone, phone call",
+  "pos": "noun",
+  "roman": "jeonhwa",
+  "freqRank": 277,
+  "example": {
+   "text": "전화 주세요.",
+   "translation": "Please call me.",
+   "roman": "jeonhwa juseyo."
+  }
+ },
+ {
+  "id": "ko-끝나다",
+  "order": 216,
+  "word": "끝나다",
+  "gloss": "to end, to finish",
+  "pos": "verb",
+  "roman": "kkeunnada",
+  "freqRank": 278,
+  "example": {
+   "text": "수업이 끝났어요.",
+   "translation": "Class is over.",
+   "roman": "sueobi kkeunnasseoyo."
+  }
+ },
+ {
+  "id": "ko-돌아오다",
+  "order": 217,
+  "word": "돌아오다",
+  "gloss": "to come back",
+  "pos": "verb",
+  "roman": "doraoda",
+  "freqRank": 279,
+  "example": {
+   "text": "언제 돌아와요?",
+   "translation": "When are you coming back?",
+   "roman": "eonje dorawayo?"
+  }
+ },
+ {
+  "id": "ko-아빠",
+  "order": 218,
+  "word": "아빠",
+  "gloss": "dad",
+  "pos": "noun",
+  "roman": "appa",
+  "freqRank": 280,
+  "example": {
+   "text": "아빠가 운전해요.",
+   "translation": "Dad is driving.",
+   "roman": "appaga unjeonhaeyo."
+  }
+ },
+ {
+  "id": "ko-한번",
+  "order": 219,
+  "word": "한번",
+  "gloss": "once, (give it) a try",
+  "pos": "adverb",
+  "roman": "hanbeon",
+  "freqRank": 283,
+  "example": {
+   "text": "한번 해 보세요.",
+   "translation": "Give it a try.",
+   "roman": "hanbeon hae boseyo."
+  }
+ },
+ {
+  "id": "ko-커피",
+  "order": 220,
+  "word": "커피",
+  "gloss": "coffee",
+  "pos": "noun",
+  "roman": "keopi",
+  "freqRank": 284,
+  "example": {
+   "text": "커피 한 잔 주세요.",
+   "translation": "One coffee, please.",
+   "roman": "keopi han jan juseyo."
+  }
+ },
+ {
+  "id": "ko-회사",
+  "order": 221,
+  "word": "회사",
+  "gloss": "company, work",
+  "pos": "noun",
+  "roman": "hoesa",
+  "freqRank": 289,
+  "example": {
+   "text": "회사가 멀어요.",
+   "translation": "My work is far away.",
+   "roman": "hoesaga meoreoyo."
+  }
+ },
+ {
+  "id": "ko-맛",
+  "order": 222,
+  "word": "맛",
+  "gloss": "taste",
+  "pos": "noun",
+  "roman": "mat",
+  "freqRank": 290,
+  "example": {
+   "text": "맛이 어때요?",
+   "translation": "How does it taste?",
+   "roman": "masi eottaeyo?"
+  }
+ },
+ {
+  "id": "ko-음식",
+  "order": 223,
+  "word": "음식",
+  "gloss": "food",
+  "pos": "noun",
+  "roman": "eumsik",
+  "freqRank": 295,
+  "example": {
+   "text": "한국 음식을 좋아해요.",
+   "translation": "I like Korean food.",
+   "roman": "hanguk eumsigeul joahaeyo."
+  }
+ },
+ {
+  "id": "ko-요즘",
+  "order": 224,
+  "word": "요즘",
+  "gloss": "these days",
+  "pos": "noun",
+  "roman": "yojeum",
+  "freqRank": 298,
+  "example": {
+   "text": "요즘 바빠요.",
+   "translation": "I'm busy these days.",
+   "roman": "yojeum bappayo."
+  }
+ },
+ {
+  "id": "ko-계획",
+  "order": 225,
+  "word": "계획",
+  "gloss": "plan",
+  "pos": "noun",
+  "roman": "gyehoek",
+  "freqRank": 299,
+  "example": {
+   "text": "주말 계획이 있어요?",
+   "translation": "Do you have plans for the weekend?",
+   "roman": "jumal gyehoegi isseoyo?"
+  }
+ },
+ {
+  "id": "ko-얼마",
+  "order": 226,
+  "word": "얼마",
+  "gloss": "how much",
+  "pos": "noun",
+  "roman": "eolma",
+  "freqRank": 301,
+  "example": {
+   "text": "이거 얼마예요?",
+   "translation": "How much is this?",
+   "roman": "igeo eolmayeyo?"
+  }
+ },
+ {
+  "id": "ko-계속",
+  "order": 227,
+  "word": "계속",
+  "gloss": "continuously, keep (doing)",
+  "pos": "adverb",
+  "roman": "gyesok",
+  "freqRank": 303,
+  "example": {
+   "text": "계속 공부하세요.",
+   "translation": "Keep studying.",
+   "roman": "gyesok gongbuhaseyo."
+  }
+ },
+ {
+  "id": "ko-가족",
+  "order": 228,
+  "word": "가족",
+  "gloss": "family",
+  "pos": "noun",
+  "roman": "gajok",
+  "freqRank": 307,
+  "example": {
+   "text": "우리 가족은 네 명이에요.",
+   "translation": "There are four people in my family.",
+   "roman": "uri gajogeun ne myeongieyo."
+  }
+ },
+ {
+  "id": "ko-놓다",
+  "order": 229,
+  "word": "놓다",
+  "gloss": "to put, to place",
+  "pos": "verb",
+  "roman": "nota",
+  "freqRank": 308,
+  "example": {
+   "text": "책상 위에 놓으세요.",
+   "translation": "Please put it on the desk.",
+   "roman": "chaeksang wie noeuseyo."
+  }
+ },
+ {
+  "id": "ko-놀다",
+  "order": 230,
+  "word": "놀다",
+  "gloss": "to play, to hang out",
+  "pos": "verb",
+  "roman": "nolda",
+  "freqRank": 309,
+  "example": {
+   "text": "친구랑 놀아요.",
+   "translation": "I hang out with friends.",
+   "roman": "chingurang norayo."
+  }
+ },
+ {
+  "id": "ko-나이",
+  "order": 231,
+  "word": "나이",
+  "gloss": "age",
+  "pos": "noun",
+  "roman": "nai",
+  "freqRank": 319,
+  "example": {
+   "text": "나이가 어떻게 되세요?",
+   "translation": "How old are you? (polite)",
+   "roman": "naiga eotteoke doeseyo?"
+  }
+ },
+ {
+  "id": "ko-믿다",
+  "order": 232,
+  "word": "믿다",
+  "gloss": "to believe",
+  "pos": "verb",
+  "roman": "mitda",
+  "freqRank": 321,
+  "example": {
+   "text": "저는 당신을 믿어요.",
+   "translation": "I believe you.",
+   "roman": "jeoneun dangsineul mideoyo."
+  }
+ },
+ {
+  "id": "ko-좋아하다",
+  "order": 233,
+  "word": "좋아하다",
+  "gloss": "to like",
+  "pos": "verb",
+  "roman": "joahada",
+  "freqRank": 325,
+  "example": {
+   "text": "저는 고양이를 좋아해요.",
+   "translation": "I like cats.",
+   "roman": "jeoneun goyangireul joahaeyo."
+  }
+ },
+ {
+  "id": "ko-배우다",
+  "order": 234,
+  "word": "배우다",
+  "gloss": "to learn",
+  "pos": "verb",
+  "roman": "baeuda",
+  "freqRank": 328,
+  "example": {
+   "text": "저는 한국어를 배워요.",
+   "translation": "I'm learning Korean.",
+   "roman": "jeoneun hangugeoreul baewoyo."
+  }
+ },
+ {
+  "id": "ko-옆",
+  "order": 235,
+  "word": "옆",
+  "gloss": "side, next to",
+  "pos": "noun",
+  "roman": "yeop",
+  "freqRank": 330,
+  "example": {
+   "text": "은행 옆에 있어요.",
+   "translation": "It's next to the bank.",
+   "roman": "eunhaeng yeope isseoyo."
+  }
+ },
+ {
+  "id": "ko-아래",
+  "order": 236,
+  "word": "아래",
+  "gloss": "below, under",
+  "pos": "noun",
+  "roman": "arae",
+  "freqRank": 338,
+  "example": {
+   "text": "책상 아래에 고양이가 있어요.",
+   "translation": "There's a cat under the desk.",
+   "roman": "chaeksang araee goyangiga isseoyo."
+  }
+ },
+ {
+  "id": "ko-산",
+  "order": 237,
+  "word": "산",
+  "gloss": "mountain",
+  "pos": "noun",
+  "roman": "san",
+  "freqRank": 345,
+  "example": {
+   "text": "주말에 산에 가요.",
+   "translation": "I go to the mountains on weekends.",
+   "roman": "jumare sane gayo."
+  }
+ },
+ {
+  "id": "ko-하지만",
+  "order": 238,
+  "word": "하지만",
+  "gloss": "but, however",
+  "pos": "conjunction",
+  "roman": "hajiman",
+  "freqRank": 346,
+  "example": {
+   "text": "비싸요. 하지만 좋아요.",
+   "translation": "It's expensive. But it's good.",
+   "roman": "bissayo. hajiman joayo."
+  }
+ },
+ {
+  "id": "ko-문",
+  "order": 239,
+  "word": "문",
+  "gloss": "door",
+  "pos": "noun",
+  "roman": "mun",
+  "freqRank": 348,
+  "example": {
+   "text": "문을 닫아 주세요.",
+   "translation": "Please close the door.",
+   "roman": "muneul dada juseyo."
+  }
+ },
+ {
+  "id": "ko-꽃",
+  "order": 240,
+  "word": "꽃",
+  "gloss": "flower",
+  "pos": "noun",
+  "roman": "kkot",
+  "freqRank": 349,
+  "example": {
+   "text": "꽃이 예뻐요.",
+   "translation": "The flowers are pretty.",
+   "roman": "kkochi yeppeoyo."
+  }
+ },
+ {
+  "id": "ko-갑자기",
+  "order": 241,
+  "word": "갑자기",
+  "gloss": "suddenly",
+  "pos": "adverb",
+  "roman": "gapjagi",
+  "freqRank": 354,
+  "example": {
+   "text": "갑자기 비가 왔어요.",
+   "translation": "It suddenly rained.",
+   "roman": "gapjagi biga wasseoyo."
+  }
+ },
+ {
+  "id": "ko-잘하다",
+  "order": 242,
+  "word": "잘하다",
+  "gloss": "to be good at",
+  "pos": "verb",
+  "roman": "jalhada",
+  "freqRank": 357,
+  "example": {
+   "text": "요리를 잘해요.",
+   "translation": "I'm good at cooking.",
+   "roman": "yorireul jalhaeyo."
+  }
+ },
+ {
+  "id": "ko-마을",
+  "order": 243,
+  "word": "마을",
+  "gloss": "village",
+  "pos": "noun",
+  "roman": "maeul",
+  "freqRank": 358,
+  "example": {
+   "text": "작은 마을에 살아요.",
+   "translation": "I live in a small village.",
+   "roman": "jageun maeure sarayo."
+  }
+ },
+ {
+  "id": "ko-목소리",
+  "order": 244,
+  "word": "목소리",
+  "gloss": "voice",
+  "pos": "noun",
+  "roman": "moksori",
+  "freqRank": 363,
+  "example": {
+   "text": "목소리가 예뻐요.",
+   "translation": "You have a lovely voice.",
+   "roman": "moksoriga yeppeoyo."
+  }
+ },
+ {
+  "id": "ko-노래",
+  "order": 245,
+  "word": "노래",
+  "gloss": "song",
+  "pos": "noun",
+  "roman": "norae",
+  "freqRank": 364,
+  "example": {
+   "text": "노래를 불러요.",
+   "translation": "I sing a song.",
+   "roman": "noraereul bulreoyo."
+  }
+ },
+ {
+  "id": "ko-바다",
+  "order": 246,
+  "word": "바다",
+  "gloss": "sea, ocean",
+  "pos": "noun",
+  "roman": "bada",
+  "freqRank": 365,
+  "example": {
+   "text": "바다에서 수영해요.",
+   "translation": "I swim in the sea.",
+   "roman": "badaeseo suyeonghaeyo."
+  }
+ },
+ {
+  "id": "ko-힘들다",
+  "order": 247,
+  "word": "힘들다",
+  "gloss": "to be hard, tiring",
+  "pos": "adjective",
+  "roman": "himdeulda",
+  "freqRank": 366,
+  "example": {
+   "text": "오늘 너무 힘들어요.",
+   "translation": "Today is really tough.",
+   "roman": "oneul neomu himdeureoyo."
+  }
+ },
+ {
+  "id": "ko-공부",
+  "order": 248,
+  "word": "공부",
+  "gloss": "study",
+  "pos": "noun",
+  "roman": "gongbu",
+  "freqRank": 367,
+  "example": {
+   "text": "공부가 재미있어요.",
+   "translation": "Studying is fun.",
+   "roman": "gongbuga jaemiisseoyo."
+  }
+ },
+ {
+  "id": "ko-언니",
+  "order": 249,
+  "word": "언니",
+  "gloss": "older sister (of a woman)",
+  "pos": "noun",
+  "roman": "eonni",
+  "freqRank": 372,
+  "example": {
+   "text": "언니가 서울에 살아요.",
+   "translation": "My older sister lives in Seoul.",
+   "roman": "eonniga seoure sarayo."
+  }
+ },
+ {
+  "id": "ko-불",
+  "order": 250,
+  "word": "불",
+  "gloss": "fire, light",
+  "pos": "noun",
+  "roman": "bul",
+  "freqRank": 381,
+  "example": {
+   "text": "불을 꺼 주세요.",
+   "translation": "Please turn off the light.",
+   "roman": "bureul kkeo juseyo."
+  }
+ },
+ {
+  "id": "ko-가지다",
+  "order": 251,
+  "word": "가지다",
+  "gloss": "to have, to take",
+  "pos": "verb",
+  "roman": "gajida",
+  "freqRank": 388,
+  "example": {
+   "text": "우산 가지고 가세요.",
+   "translation": "Take an umbrella with you.",
+   "roman": "usan gajigo gaseyo."
+  }
+ },
+ {
+  "id": "ko-이해하다",
+  "order": 252,
+  "word": "이해하다",
+  "gloss": "to understand",
+  "pos": "verb",
+  "roman": "ihaehada",
+  "freqRank": 389,
+  "example": {
+   "text": "이해했어요.",
+   "translation": "I understood.",
+   "roman": "ihaehaesseoyo."
+  }
+ },
+ {
+  "id": "ko-돌아가다",
+  "order": 253,
+  "word": "돌아가다",
+  "gloss": "to go back",
+  "pos": "verb",
+  "roman": "doragada",
+  "freqRank": 393,
+  "example": {
+   "text": "집에 돌아가요.",
+   "translation": "I'm going back home.",
+   "roman": "jibe doragayo."
+  }
+ },
+ {
+  "id": "ko-기분",
+  "order": 254,
+  "word": "기분",
+  "gloss": "mood, feeling",
+  "pos": "noun",
+  "roman": "gibun",
+  "freqRank": 399,
+  "example": {
+   "text": "기분이 좋아요.",
+   "translation": "I'm in a good mood.",
+   "roman": "gibuni joayo."
+  }
+ },
+ {
+  "id": "ko-젊다",
+  "order": 255,
+  "word": "젊다",
+  "gloss": "to be young",
+  "pos": "adjective",
+  "roman": "jeomda",
+  "freqRank": 400,
+  "example": {
+   "text": "우리 선생님은 젊어요.",
+   "translation": "Our teacher is young.",
+   "roman": "uri seonsaengnimeun jeolmeoyo."
+  }
+ },
+ {
+  "id": "ko-옷",
+  "order": 256,
+  "word": "옷",
+  "gloss": "clothes",
+  "pos": "noun",
+  "roman": "ot",
+  "freqRank": 402,
+  "example": {
+   "text": "새 옷을 샀어요.",
+   "translation": "I bought new clothes.",
+   "roman": "sae oseul sasseoyo."
+  }
+ },
+ {
+  "id": "ko-꿈",
+  "order": 257,
+  "word": "꿈",
+  "gloss": "dream",
+  "pos": "noun",
+  "roman": "kkum",
+  "freqRank": 405,
+  "example": {
+   "text": "제 꿈은 가수예요.",
+   "translation": "My dream is to be a singer.",
+   "roman": "je kkumeun gasuyeyo."
+  }
+ },
+ {
+  "id": "ko-할머니",
+  "order": 258,
+  "word": "할머니",
+  "gloss": "grandmother",
+  "pos": "noun",
+  "roman": "halmeoni",
+  "freqRank": 406,
+  "example": {
+   "text": "할머니 댁에 가요.",
+   "translation": "I'm going to Grandma's place.",
+   "roman": "halmeoni daege gayo."
+  }
+ },
+ {
+  "id": "ko-나무",
+  "order": 259,
+  "word": "나무",
+  "gloss": "tree",
+  "pos": "noun",
+  "roman": "namu",
+  "freqRank": 409,
+  "example": {
+   "text": "나무 아래에서 쉬어요.",
+   "translation": "I rest under the tree.",
+   "roman": "namu araeeseo swieoyo."
+  }
+ },
+ {
+  "id": "ko-자다",
+  "order": 260,
+  "word": "자다",
+  "gloss": "to sleep",
+  "pos": "verb",
+  "roman": "jada",
+  "freqRank": 410,
+  "example": {
+   "text": "열한 시에 자요.",
+   "translation": "I sleep at eleven.",
+   "roman": "yeolhan sie jayo."
+  }
+ },
+ {
+  "id": "ko-오늘",
+  "order": 261,
+  "word": "오늘",
+  "gloss": "today",
+  "pos": "noun",
+  "roman": "oneul",
+  "freqRank": 412,
+  "example": {
+   "text": "오늘 뭐 해요?",
+   "translation": "What are you doing today?",
+   "roman": "oneul mwo haeyo?"
+  }
+ },
+ {
+  "id": "ko-시간",
+  "order": 262,
+  "word": "시간",
+  "gloss": "time, hour",
+  "pos": "noun",
+  "roman": "sigan",
+  "freqRank": 417,
+  "example": {
+   "text": "시간이 없어요.",
+   "translation": "I don't have time.",
+   "roman": "sigani eopseoyo."
+  }
+ },
+ {
+  "id": "ko-물건",
+  "order": 263,
+  "word": "물건",
+  "gloss": "thing, item",
+  "pos": "noun",
+  "roman": "mulgeon",
+  "freqRank": 425,
+  "example": {
+   "text": "이 물건은 비싸요.",
+   "translation": "This item is expensive.",
+   "roman": "i mulgeoneun bissayo."
+  }
+ },
+ {
+  "id": "ko-발",
+  "order": 264,
+  "word": "발",
+  "gloss": "foot",
+  "pos": "noun",
+  "roman": "bal",
+  "freqRank": 428,
+  "example": {
+   "text": "발이 아파요.",
+   "translation": "My feet hurt.",
+   "roman": "bari apayo."
+  }
+ },
+ {
+  "id": "ko-빨리",
+  "order": 265,
+  "word": "빨리",
+  "gloss": "quickly",
+  "pos": "adverb",
+  "roman": "ppalri",
+  "freqRank": 434,
+  "example": {
+   "text": "빨리 오세요.",
+   "translation": "Come quickly.",
+   "roman": "ppalri oseyo."
+  }
+ },
+ {
+  "id": "ko-둘",
+  "order": 266,
+  "word": "둘",
+  "gloss": "two (native)",
+  "pos": "number",
+  "roman": "dul",
+  "freqRank": 436,
+  "example": {
+   "text": "커피 둘 주세요.",
+   "translation": "Two coffees, please.",
+   "roman": "keopi dul juseyo."
+  }
+ },
+ {
+  "id": "ko-설명하다",
+  "order": 267,
+  "word": "설명하다",
+  "gloss": "to explain",
+  "pos": "verb",
+  "roman": "seolmyeonghada",
+  "freqRank": 437,
+  "example": {
+   "text": "다시 설명해 주세요.",
+   "translation": "Please explain again.",
+   "roman": "dasi seolmyeonghae juseyo."
+  }
+ },
+ {
+  "id": "ko-바라다",
+  "order": 268,
+  "word": "바라다",
+  "gloss": "to wish, to hope",
+  "pos": "verb",
+  "roman": "barada",
+  "freqRank": 441,
+  "example": {
+   "text": "행복하기를 바라요.",
+   "translation": "I hope you're happy.",
+   "roman": "haengbokhagireul barayo."
+  }
+ },
+ {
+  "id": "ko-경험",
+  "order": 269,
+  "word": "경험",
+  "gloss": "experience",
+  "pos": "noun",
+  "roman": "gyeongheom",
+  "freqRank": 443,
+  "example": {
+   "text": "좋은 경험이었어요.",
+   "translation": "It was a good experience.",
+   "roman": "joeun gyeongheomieosseoyo."
+  }
+ },
+ {
+  "id": "ko-음악",
+  "order": 270,
+  "word": "음악",
+  "gloss": "music",
+  "pos": "noun",
+  "roman": "eumak",
+  "freqRank": 444,
+  "example": {
+   "text": "음악을 좋아해요.",
+   "translation": "I like music.",
+   "roman": "eumageul joahaeyo."
+  }
+ },
+ {
+  "id": "ko-아프다",
+  "order": 271,
+  "word": "아프다",
+  "gloss": "to hurt, to be sick",
+  "pos": "adjective",
+  "roman": "apeuda",
+  "freqRank": 447,
+  "example": {
+   "text": "배가 아파요.",
+   "translation": "My stomach hurts.",
+   "roman": "baega apayo."
+  }
+ },
+ {
+  "id": "ko-고향",
+  "order": 272,
+  "word": "고향",
+  "gloss": "hometown",
+  "pos": "noun",
+  "roman": "gohyang",
+  "freqRank": 448,
+  "example": {
+   "text": "고향이 어디예요?",
+   "translation": "Where is your hometown?",
+   "roman": "gohyangi eodiyeyo?"
+  }
+ },
+ {
+  "id": "ko-놀라다",
+  "order": 273,
+  "word": "놀라다",
+  "gloss": "to be surprised",
+  "pos": "verb",
+  "roman": "nolrada",
+  "freqRank": 449,
+  "example": {
+   "text": "깜짝 놀랐어요.",
+   "translation": "I was really surprised.",
+   "roman": "kkamjjak nolrasseoyo."
+  }
+ },
+ {
+  "id": "ko-울다",
+  "order": 274,
+  "word": "울다",
+  "gloss": "to cry",
+  "pos": "verb",
+  "roman": "ulda",
+  "freqRank": 451,
+  "example": {
+   "text": "아기가 울어요.",
+   "translation": "The baby is crying.",
+   "roman": "agiga ureoyo."
+  }
+ },
+ {
+  "id": "ko-은행",
+  "order": 275,
+  "word": "은행",
+  "gloss": "bank",
+  "pos": "noun",
+  "roman": "eunhaeng",
+  "freqRank": 454,
+  "example": {
+   "text": "은행에 가야 해요.",
+   "translation": "I have to go to the bank.",
+   "roman": "eunhaenge gaya haeyo."
+  }
+ },
+ {
+  "id": "ko-결혼",
+  "order": 276,
+  "word": "결혼",
+  "gloss": "marriage",
+  "pos": "noun",
+  "roman": "gyeolhon",
+  "freqRank": 456,
+  "example": {
+   "text": "결혼 축하해요!",
+   "translation": "Congratulations on your wedding!",
+   "roman": "gyeolhon chukhahaeyo!"
+  }
+ },
+ {
+  "id": "ko-동생",
+  "order": 277,
+  "word": "동생",
+  "gloss": "younger sibling",
+  "pos": "noun",
+  "roman": "dongsaeng",
+  "freqRank": 457,
+  "example": {
+   "text": "동생이 한 명 있어요.",
+   "translation": "I have one younger sibling.",
+   "roman": "dongsaengi han myeong isseoyo."
+  }
+ },
+ {
+  "id": "ko-오후",
+  "order": 278,
+  "word": "오후",
+  "gloss": "afternoon, p.m.",
+  "pos": "noun",
+  "roman": "ohu",
+  "freqRank": 459,
+  "example": {
+   "text": "오후 세 시에 만나요.",
+   "translation": "Let's meet at 3 p.m.",
+   "roman": "ohu se sie mannayo."
+  }
+ },
+ {
+  "id": "ko-빠르다",
+  "order": 279,
+  "word": "빠르다",
+  "gloss": "to be fast",
+  "pos": "adjective",
+  "roman": "ppareuda",
+  "freqRank": 465,
+  "example": {
+   "text": "지하철이 빨라요.",
+   "translation": "The subway is fast.",
+   "roman": "jihacheori ppalrayo."
+  }
+ },
+ {
+  "id": "ko-아기",
+  "order": 280,
+  "word": "아기",
+  "gloss": "baby",
+  "pos": "noun",
+  "roman": "agi",
+  "freqRank": 466,
+  "example": {
+   "text": "아기가 자고 있어요.",
+   "translation": "The baby is sleeping.",
+   "roman": "agiga jago isseoyo."
+  }
+ },
+ {
+  "id": "ko-아저씨",
+  "order": 281,
+  "word": "아저씨",
+  "gloss": "mister, middle-aged man",
+  "pos": "noun",
+  "roman": "ajeossi",
+  "freqRank": 467,
+  "example": {
+   "text": "아저씨, 이거 얼마예요?",
+   "translation": "Excuse me sir, how much is this?",
+   "roman": "ajeossi, igeo eolmayeyo?"
+  }
+ },
+ {
+  "id": "ko-옛날",
+  "order": 282,
+  "word": "옛날",
+  "gloss": "old days, long ago",
+  "pos": "noun",
+  "roman": "yennal",
+  "freqRank": 468,
+  "example": {
+   "text": "옛날에 여기는 바다였어요.",
+   "translation": "Long ago this was the sea.",
+   "roman": "yennare yeogineun badayeosseoyo."
+  }
+ },
+ {
+  "id": "ko-딸",
+  "order": 283,
+  "word": "딸",
+  "gloss": "daughter",
+  "pos": "noun",
+  "roman": "ttal",
+  "freqRank": 474,
+  "example": {
+   "text": "딸이 학교에 가요.",
+   "translation": "My daughter goes to school.",
+   "roman": "ttari hakgyoe gayo."
+  }
+ },
+ {
+  "id": "ko-마지막",
+  "order": 284,
+  "word": "마지막",
+  "gloss": "last, final",
+  "pos": "noun",
+  "roman": "majimak",
+  "freqRank": 475,
+  "example": {
+   "text": "이게 마지막이에요.",
+   "translation": "This is the last one.",
+   "roman": "ige majimagieyo."
+  }
+ },
+ {
+  "id": "ko-병원",
+  "order": 285,
+  "word": "병원",
+  "gloss": "hospital",
+  "pos": "noun",
+  "roman": "byeongwon",
+  "freqRank": 477,
+  "example": {
+   "text": "병원에 갔어요.",
+   "translation": "I went to the hospital.",
+   "roman": "byeongwone gasseoyo."
+  }
+ },
+ {
+  "id": "ko-저녁",
+  "order": 286,
+  "word": "저녁",
+  "gloss": "evening, dinner",
+  "pos": "noun",
+  "roman": "jeonyeok",
+  "freqRank": 481,
+  "example": {
+   "text": "저녁 먹었어요?",
+   "translation": "Did you have dinner?",
+   "roman": "jeonyeok meogeosseoyo?"
+  }
+ },
+ {
+  "id": "ko-그러면",
+  "order": 287,
+  "word": "그러면",
+  "gloss": "then, in that case",
+  "pos": "conjunction",
+  "roman": "geureomyeon",
+  "freqRank": 482,
+  "example": {
+   "text": "그러면 내일 만나요.",
+   "translation": "Then let's meet tomorrow.",
+   "roman": "geureomyeon naeil mannayo."
+  }
+ },
+ {
+  "id": "ko-넓다",
+  "order": 288,
+  "word": "넓다",
+  "gloss": "to be wide, spacious",
+  "pos": "adjective",
+  "roman": "neolda",
+  "freqRank": 484,
+  "example": {
+   "text": "집이 넓어요.",
+   "translation": "The house is spacious.",
+   "roman": "jibi neolbeoyo."
+  }
+ },
+ {
+  "id": "ko-시험",
+  "order": 289,
+  "word": "시험",
+  "gloss": "exam, test",
+  "pos": "noun",
+  "roman": "siheom",
+  "freqRank": 485,
+  "example": {
+   "text": "내일 시험이 있어요.",
+   "translation": "I have an exam tomorrow.",
+   "roman": "naeil siheomi isseoyo."
+  }
+ },
+ {
+  "id": "ko-잠",
+  "order": 290,
+  "word": "잠",
+  "gloss": "sleep",
+  "pos": "noun",
+  "roman": "jam",
+  "freqRank": 486,
+  "example": {
+   "text": "잠이 와요.",
+   "translation": "I'm getting sleepy.",
+   "roman": "jami wayo."
+  }
+ },
+ {
+  "id": "ko-건강",
+  "order": 291,
+  "word": "건강",
+  "gloss": "health",
+  "pos": "noun",
+  "roman": "geongang",
+  "freqRank": 491,
+  "example": {
+   "text": "건강이 제일이에요.",
+   "translation": "Health comes first.",
+   "roman": "geongangi jeirieyo."
+  }
+ },
+ {
+  "id": "ko-가깝다",
+  "order": 292,
+  "word": "가깝다",
+  "gloss": "to be close, near",
+  "pos": "adjective",
+  "roman": "gakkapda",
+  "freqRank": 492,
+  "example": {
+   "text": "역이 가까워요.",
+   "translation": "The station is close.",
+   "roman": "yeogi gakkawoyo."
+  }
+ },
+ {
+  "id": "ko-건물",
+  "order": 293,
+  "word": "건물",
+  "gloss": "building",
+  "pos": "noun",
+  "roman": "geonmul",
+  "freqRank": 493,
+  "example": {
+   "text": "저 건물이 회사예요.",
+   "translation": "That building is my company.",
+   "roman": "jeo geonmuri hoesayeyo."
+  }
+ },
+ {
+  "id": "ko-외국",
+  "order": 294,
+  "word": "외국",
+  "gloss": "foreign country",
+  "pos": "noun",
+  "roman": "oeguk",
+  "freqRank": 495,
+  "example": {
+   "text": "외국에 살고 싶어요.",
+   "translation": "I want to live abroad.",
+   "roman": "oeguge salgo sipeoyo."
+  }
+ },
+ {
+  "id": "ko-어른",
+  "order": 295,
+  "word": "어른",
+  "gloss": "adult",
+  "pos": "noun",
+  "roman": "eoreun",
+  "freqRank": 497,
+  "example": {
+   "text": "어른한테 존댓말을 써요.",
+   "translation": "We use polite speech with adults.",
+   "roman": "eoreunhante jondaenmareul sseoyo."
+  }
+ },
+ {
+  "id": "ko-팔다",
+  "order": 296,
+  "word": "팔다",
+  "gloss": "to sell",
+  "pos": "verb",
+  "roman": "palda",
+  "freqRank": 501,
+  "example": {
+   "text": "이 가게는 빵을 팔아요.",
+   "translation": "This shop sells bread.",
+   "roman": "i gageneun ppangeul parayo."
+  }
+ },
+ {
+  "id": "ko-열심히",
+  "order": 297,
+  "word": "열심히",
+  "gloss": "hard, diligently",
+  "pos": "adverb",
+  "roman": "yeolsimhi",
+  "freqRank": 503,
+  "example": {
+   "text": "열심히 공부해요.",
+   "translation": "I study hard.",
+   "roman": "yeolsimhi gongbuhaeyo."
+  }
+ },
+ {
+  "id": "ko-일하다",
+  "order": 298,
+  "word": "일하다",
+  "gloss": "to work",
+  "pos": "verb",
+  "roman": "ilhada",
+  "freqRank": 504,
+  "example": {
+   "text": "저는 아홉 시부터 일해요.",
+   "translation": "I work from nine.",
+   "roman": "jeoneun ahop sibuteo ilhaeyo."
+  }
+ },
+ {
+  "id": "ko-부모",
+  "order": 299,
+  "word": "부모",
+  "gloss": "parents",
+  "pos": "noun",
+  "roman": "bumo",
+  "freqRank": 507,
+  "example": {
+   "text": "부모와 함께 살아요.",
+   "translation": "I live with my parents.",
+   "roman": "bumowa hamkke sarayo."
+  }
+ },
+ {
+  "id": "ko-언어",
+  "order": 300,
+  "word": "언어",
+  "gloss": "language",
+  "pos": "noun",
+  "roman": "eoneo",
+  "freqRank": 508,
+  "example": {
+   "text": "몇 개 언어를 해요?",
+   "translation": "How many languages do you speak?",
+   "roman": "myeot gae eoneoreul haeyo?"
+  }
+ },
+ {
+  "id": "ko-올라가다",
+  "order": 301,
+  "word": "올라가다",
+  "gloss": "to go up",
+  "pos": "verb",
+  "roman": "olragada",
+  "freqRank": 510,
+  "example": {
+   "text": "계단으로 올라가요.",
+   "translation": "I go up the stairs.",
+   "roman": "gyedaneuro olragayo."
+  }
+ },
+ {
+  "id": "ko-사실",
+  "order": 302,
+  "word": "사실",
+  "gloss": "fact, actually",
+  "pos": "noun",
+  "roman": "sasil",
+  "freqRank": 514,
+  "example": {
+   "text": "사실은 몰랐어요.",
+   "translation": "Actually, I didn't know.",
+   "roman": "sasireun molrasseoyo."
+  }
+ },
+ {
+  "id": "ko-자주",
+  "order": 303,
+  "word": "자주",
+  "gloss": "often",
+  "pos": "adverb",
+  "roman": "jaju",
+  "freqRank": 515,
+  "example": {
+   "text": "자주 운동해요.",
+   "translation": "I exercise often.",
+   "roman": "jaju undonghaeyo."
+  }
+ },
+ {
+  "id": "ko-할아버지",
+  "order": 304,
+  "word": "할아버지",
+  "gloss": "grandfather",
+  "pos": "noun",
+  "roman": "harabeoji",
+  "freqRank": 522,
+  "example": {
+   "text": "할아버지는 건강하세요.",
+   "translation": "My grandfather is healthy.",
+   "roman": "harabeojineun geonganghaseyo."
+  }
+ },
+ {
+  "id": "ko-태어나다",
+  "order": 305,
+  "word": "태어나다",
+  "gloss": "to be born",
+  "pos": "verb",
+  "roman": "taeeonada",
+  "freqRank": 524,
+  "example": {
+   "text": "저는 호주에서 태어났어요.",
+   "translation": "I was born in Australia.",
+   "roman": "jeoneun hojueseo taeeonasseoyo."
+  }
+ },
+ {
+  "id": "ko-벌써",
+  "order": 306,
+  "word": "벌써",
+  "gloss": "already",
+  "pos": "adverb",
+  "roman": "beolsseo",
+  "freqRank": 526,
+  "example": {
+   "text": "벌써 열 시예요.",
+   "translation": "It's already ten o'clock.",
+   "roman": "beolsseo yeol siyeyo."
+  }
+ },
+ {
+  "id": "ko-즐기다",
+  "order": 307,
+  "word": "즐기다",
+  "gloss": "to enjoy",
+  "pos": "verb",
+  "roman": "jeulgida",
+  "freqRank": 527,
+  "example": {
+   "text": "여행을 즐겨요.",
+   "translation": "I enjoy travelling.",
+   "roman": "yeohaengeul jeulgyeoyo."
+  }
+ },
+ {
+  "id": "ko-재미있다",
+  "order": 308,
+  "word": "재미있다",
+  "gloss": "to be fun, interesting",
+  "pos": "adjective",
+  "roman": "jaemiitda",
+  "freqRank": 536,
+  "example": {
+   "text": "이 드라마는 재미있어요.",
+   "translation": "This drama is fun.",
+   "roman": "i deuramaneun jaemiisseoyo."
+  }
+ },
+ {
+  "id": "ko-가르치다",
+  "order": 309,
+  "word": "가르치다",
+  "gloss": "to teach",
+  "pos": "verb",
+  "roman": "gareuchida",
+  "freqRank": 537,
+  "example": {
+   "text": "영어를 가르쳐요.",
+   "translation": "I teach English.",
+   "roman": "yeongeoreul gareuchyeoyo."
+  }
+ },
+ {
+  "id": "ko-대화",
+  "order": 310,
+  "word": "대화",
+  "gloss": "conversation",
+  "pos": "noun",
+  "roman": "daehwa",
+  "freqRank": 538,
+  "example": {
+   "text": "대화가 즐거웠어요.",
+   "translation": "It was a fun conversation.",
+   "roman": "daehwaga jeulgeowosseoyo."
+  }
+ },
+ {
+  "id": "ko-올해",
+  "order": 311,
+  "word": "올해",
+  "gloss": "this year",
+  "pos": "noun",
+  "roman": "olhae",
+  "freqRank": 540,
+  "example": {
+   "text": "올해 한국에 갈 거예요.",
+   "translation": "I'm going to Korea this year.",
+   "roman": "olhae hanguge gal geoyeyo."
+  }
+ },
+ {
+  "id": "ko-버리다",
+  "order": 312,
+  "word": "버리다",
+  "gloss": "to throw away",
+  "pos": "verb",
+  "roman": "beorida",
+  "freqRank": 542,
+  "example": {
+   "text": "쓰레기를 버려요.",
+   "translation": "I throw out the rubbish.",
+   "roman": "sseuregireul beoryeoyo."
+  }
+ },
+ {
+  "id": "ko-늘",
+  "order": 313,
+  "word": "늘",
+  "gloss": "always",
+  "pos": "adverb",
+  "roman": "neul",
+  "freqRank": 545,
+  "example": {
+   "text": "늘 고마워요.",
+   "translation": "I'm always grateful.",
+   "roman": "neul gomawoyo."
+  }
+ },
+ {
+  "id": "ko-모두",
+  "order": 314,
+  "word": "모두",
+  "gloss": "all, everyone",
+  "pos": "adverb",
+  "roman": "modu",
+  "freqRank": 546,
+  "example": {
+   "text": "모두 안녕하세요!",
+   "translation": "Hello, everyone!",
+   "roman": "modu annyeonghaseyo!"
+  }
+ },
+ {
+  "id": "ko-도움",
+  "order": 315,
+  "word": "도움",
+  "gloss": "help",
+  "pos": "noun",
+  "roman": "doum",
+  "freqRank": 551,
+  "example": {
+   "text": "도움이 됐어요.",
+   "translation": "That was helpful.",
+   "roman": "doumi dwaesseoyo."
+  }
+ },
+ {
+  "id": "ko-멀다",
+  "order": 316,
+  "word": "멀다",
+  "gloss": "to be far",
+  "pos": "adjective",
+  "roman": "meolda",
+  "freqRank": 553,
+  "example": {
+   "text": "집이 멀어요.",
+   "translation": "My house is far.",
+   "roman": "jibi meoreoyo."
+  }
+ },
+ {
+  "id": "ko-버스",
+  "order": 317,
+  "word": "버스",
+  "gloss": "bus",
+  "pos": "noun",
+  "roman": "beoseu",
+  "freqRank": 554,
+  "example": {
+   "text": "버스를 타요.",
+   "translation": "I take the bus.",
+   "roman": "beoseureul tayo."
+  }
+ },
+ {
+  "id": "ko-사진",
+  "order": 318,
+  "word": "사진",
+  "gloss": "photo",
+  "pos": "noun",
+  "roman": "sajin",
+  "freqRank": 561,
+  "example": {
+   "text": "사진 찍어 주세요.",
+   "translation": "Please take a photo.",
+   "roman": "sajin jjigeo juseyo."
+  }
+ },
+ {
+  "id": "ko-이상하다",
+  "order": 319,
+  "word": "이상하다",
+  "gloss": "to be strange",
+  "pos": "adjective",
+  "roman": "isanghada",
+  "freqRank": 565,
+  "example": {
+   "text": "좀 이상해요.",
+   "translation": "It's a bit strange.",
+   "roman": "jom isanghaeyo."
+  }
+ },
+ {
+  "id": "ko-제일",
+  "order": 320,
+  "word": "제일",
+  "gloss": "the most, first",
+  "pos": "adverb",
+  "roman": "jeil",
+  "freqRank": 566,
+  "example": {
+   "text": "제일 좋아하는 음식이 뭐예요?",
+   "translation": "What's your favourite food?",
+   "roman": "jeil joahaneun eumsigi mwoyeyo?"
+  }
+ },
+ {
+  "id": "ko-아마",
+  "order": 321,
+  "word": "아마",
+  "gloss": "maybe, probably",
+  "pos": "adverb",
+  "roman": "ama",
+  "freqRank": 568,
+  "example": {
+   "text": "아마 늦을 거예요.",
+   "translation": "I'll probably be late.",
+   "roman": "ama neujeul geoyeyo."
+  }
+ },
+ {
+  "id": "ko-조금",
+  "order": 322,
+  "word": "조금",
+  "gloss": "a little",
+  "pos": "adverb",
+  "roman": "jogeum",
+  "freqRank": 571,
+  "example": {
+   "text": "한국어를 조금 해요.",
+   "translation": "I speak a little Korean.",
+   "roman": "hangugeoreul jogeum haeyo."
+  }
+ },
+ {
+  "id": "ko-항상",
+  "order": 323,
+  "word": "항상",
+  "gloss": "always",
+  "pos": "adverb",
+  "roman": "hangsang",
+  "freqRank": 582,
+  "example": {
+   "text": "항상 웃어요.",
+   "translation": "She's always smiling.",
+   "roman": "hangsang useoyo."
+  }
+ },
+ {
+  "id": "ko-잃다",
+  "order": 324,
+  "word": "잃다",
+  "gloss": "to lose",
+  "pos": "verb",
+  "roman": "ilta",
+  "freqRank": 583,
+  "example": {
+   "text": "지갑을 잃었어요.",
+   "translation": "I lost my wallet.",
+   "roman": "jigabeul ireosseoyo."
+  }
+ },
+ {
+  "id": "ko-비슷하다",
+  "order": 325,
+  "word": "비슷하다",
+  "gloss": "to be similar",
+  "pos": "adjective",
+  "roman": "biseuthada",
+  "freqRank": 587,
+  "example": {
+   "text": "우리 취미가 비슷해요.",
+   "translation": "Our hobbies are similar.",
+   "roman": "uri chwimiga biseuthaeyo."
+  }
+ },
+ {
+  "id": "ko-사랑하다",
+  "order": 326,
+  "word": "사랑하다",
+  "gloss": "to love",
+  "pos": "verb",
+  "roman": "saranghada",
+  "freqRank": 590,
+  "example": {
+   "text": "사랑해요.",
+   "translation": "I love you.",
+   "roman": "saranghaeyo."
+  }
+ },
+ {
+  "id": "ko-여름",
+  "order": 327,
+  "word": "여름",
+  "gloss": "summer",
+  "pos": "noun",
+  "roman": "yeoreum",
+  "freqRank": 591,
+  "example": {
+   "text": "여름에는 더워요.",
+   "translation": "It's hot in summer.",
+   "roman": "yeoreumeneun deowoyo."
+  }
+ },
+ {
+  "id": "ko-싫다",
+  "order": 328,
+  "word": "싫다",
+  "gloss": "to be disliked, to not want",
+  "pos": "adjective",
+  "roman": "silta",
+  "freqRank": 599,
+  "example": {
+   "text": "비가 싫어요.",
+   "translation": "I don't like rain.",
+   "roman": "biga sireoyo."
+  }
+ },
+ {
+  "id": "ko-값",
+  "order": 329,
+  "word": "값",
+  "gloss": "price",
+  "pos": "noun",
+  "roman": "gap",
+  "freqRank": 607,
+  "example": {
+   "text": "값이 싸요.",
+   "translation": "The price is cheap.",
+   "roman": "gapsi ssayo."
+  }
+ },
+ {
+  "id": "ko-동네",
+  "order": 330,
+  "word": "동네",
+  "gloss": "neighbourhood",
+  "pos": "noun",
+  "roman": "dongne",
+  "freqRank": 612,
+  "example": {
+   "text": "우리 동네는 조용해요.",
+   "translation": "My neighbourhood is quiet.",
+   "roman": "uri dongneneun joyonghaeyo."
+  }
+ },
+ {
+  "id": "ko-언제나",
+  "order": 331,
+  "word": "언제나",
+  "gloss": "always",
+  "pos": "adverb",
+  "roman": "eonjena",
+  "freqRank": 613,
+  "example": {
+   "text": "언제나 환영해요.",
+   "translation": "You're always welcome.",
+   "roman": "eonjena hwanyeonghaeyo."
+  }
+ },
+ {
+  "id": "ko-자동차",
+  "order": 332,
+  "word": "자동차",
+  "gloss": "car",
+  "pos": "noun",
+  "roman": "jadongcha",
+  "freqRank": 615,
+  "example": {
+   "text": "새 자동차를 샀어요.",
+   "translation": "I bought a new car.",
+   "roman": "sae jadongchareul sasseoyo."
+  }
+ },
+ {
+  "id": "ko-별로",
+  "order": 333,
+  "word": "별로",
+  "gloss": "not really, not particularly",
+  "pos": "adverb",
+  "roman": "byeolro",
+  "freqRank": 619,
+  "example": {
+   "text": "별로 안 추워요.",
+   "translation": "It's not that cold.",
+   "roman": "byeolro an chuwoyo."
+  }
+ },
+ {
+  "id": "ko-어린이",
+  "order": 334,
+  "word": "어린이",
+  "gloss": "child",
+  "pos": "noun",
+  "roman": "eorini",
+  "freqRank": 620,
+  "example": {
+   "text": "어린이는 무료예요.",
+   "translation": "Children are free.",
+   "roman": "eorinineun muryoyeyo."
+  }
+ },
+ {
+  "id": "ko-말씀",
+  "order": 335,
+  "word": "말씀",
+  "gloss": "words (honorific)",
+  "pos": "noun",
+  "roman": "malsseum",
+  "freqRank": 629,
+  "example": {
+   "text": "말씀 좀 묻겠습니다.",
+   "translation": "Excuse me, may I ask something?",
+   "roman": "malsseum jom mutgetseumnida."
+  }
+ },
+ {
+  "id": "ko-괜찮다",
+  "order": 336,
+  "word": "괜찮다",
+  "gloss": "to be okay",
+  "pos": "adjective",
+  "roman": "gwaenchanta",
+  "freqRank": 630,
+  "example": {
+   "text": "괜찮아요?",
+   "translation": "Are you okay?",
+   "roman": "gwaenchanayo?"
+  }
+ },
+ {
+  "id": "ko-눈물",
+  "order": 337,
+  "word": "눈물",
+  "gloss": "tears",
+  "pos": "noun",
+  "roman": "nunmul",
+  "freqRank": 631,
+  "example": {
+   "text": "눈물이 나요.",
+   "translation": "I'm tearing up.",
+   "roman": "nunmuri nayo."
+  }
+ },
+ {
+  "id": "ko-아니",
+  "order": 338,
+  "word": "아니",
+  "gloss": "no (casual)",
+  "pos": "interjection",
+  "roman": "ani",
+  "freqRank": 634,
+  "example": {
+   "text": "아니, 괜찮아.",
+   "translation": "No, it's fine.",
+   "roman": "ani, gwaenchana."
+  }
+ },
+ {
+  "id": "ko-주인",
+  "order": 339,
+  "word": "주인",
+  "gloss": "owner",
+  "pos": "noun",
+  "roman": "juin",
+  "freqRank": 642,
+  "example": {
+   "text": "가게 주인이 친절해요.",
+   "translation": "The shop owner is kind.",
+   "roman": "gage juini chinjeolhaeyo."
+  }
+ },
+ {
+  "id": "ko-귀",
+  "order": 340,
+  "word": "귀",
+  "gloss": "ear",
+  "pos": "noun",
+  "roman": "gwi",
+  "freqRank": 655,
+  "example": {
+   "text": "귀가 아파요.",
+   "translation": "My ear hurts.",
+   "roman": "gwiga apayo."
+  }
+ },
+ {
+  "id": "ko-기억",
+  "order": 341,
+  "word": "기억",
+  "gloss": "memory",
+  "pos": "noun",
+  "roman": "gieok",
+  "freqRank": 661,
+  "example": {
+   "text": "기억이 안 나요.",
+   "translation": "I can't remember.",
+   "roman": "gieogi an nayo."
+  }
+ },
+ {
+  "id": "ko-아파트",
+  "order": 342,
+  "word": "아파트",
+  "gloss": "apartment",
+  "pos": "noun",
+  "roman": "apateu",
+  "freqRank": 664,
+  "example": {
+   "text": "아파트에 살아요.",
+   "translation": "I live in an apartment.",
+   "roman": "apateue sarayo."
+  }
+ },
+ {
+  "id": "ko-가끔",
+  "order": 343,
+  "word": "가끔",
+  "gloss": "sometimes",
+  "pos": "adverb",
+  "roman": "gakkeum",
+  "freqRank": 665,
+  "example": {
+   "text": "가끔 요리해요.",
+   "translation": "I sometimes cook.",
+   "roman": "gakkeum yorihaeyo."
+  }
+ },
+ {
+  "id": "ko-술",
+  "order": 344,
+  "word": "술",
+  "gloss": "alcohol",
+  "pos": "noun",
+  "roman": "sul",
+  "freqRank": 667,
+  "example": {
+   "text": "술을 안 마셔요.",
+   "translation": "I don't drink alcohol.",
+   "roman": "sureul an masyeoyo."
+  }
+ },
+ {
+  "id": "ko-짧다",
+  "order": 345,
+  "word": "짧다",
+  "gloss": "to be short",
+  "pos": "adjective",
+  "roman": "jjalda",
+  "freqRank": 669,
+  "example": {
+   "text": "머리가 짧아요.",
+   "translation": "My hair is short.",
+   "roman": "meoriga jjalbayo."
+  }
+ },
+ {
+  "id": "ko-고맙다",
+  "order": 346,
+  "word": "고맙다",
+  "gloss": "to be thankful",
+  "pos": "adjective",
+  "roman": "gomapda",
+  "freqRank": 670,
+  "example": {
+   "text": "정말 고마워요.",
+   "translation": "Thank you so much.",
+   "roman": "jeongmal gomawoyo."
+  }
+ },
+ {
+  "id": "ko-바쁘다",
+  "order": 347,
+  "word": "바쁘다",
+  "gloss": "to be busy",
+  "pos": "adjective",
+  "roman": "bappeuda",
+  "freqRank": 676,
+  "example": {
+   "text": "오늘 바빠요?",
+   "translation": "Are you busy today?",
+   "roman": "oneul bappayo?"
+  }
+ },
+ {
+  "id": "ko-나쁘다",
+  "order": 348,
+  "word": "나쁘다",
+  "gloss": "to be bad",
+  "pos": "adjective",
+  "roman": "nappeuda",
+  "freqRank": 680,
+  "example": {
+   "text": "날씨가 나빠요.",
+   "translation": "The weather is bad.",
+   "roman": "nalssiga nappayo."
+  }
+ },
+ {
+  "id": "ko-게임",
+  "order": 349,
+  "word": "게임",
+  "gloss": "game",
+  "pos": "noun",
+  "roman": "geim",
+  "freqRank": 683,
+  "example": {
+   "text": "게임을 해요.",
+   "translation": "I play games.",
+   "roman": "geimeul haeyo."
+  }
+ },
+ {
+  "id": "ko-인생",
+  "order": 350,
+  "word": "인생",
+  "gloss": "life",
+  "pos": "noun",
+  "roman": "insaeng",
+  "freqRank": 686,
+  "example": {
+   "text": "인생은 짧아요.",
+   "translation": "Life is short.",
+   "roman": "insaengeun jjalbayo."
+  }
+ },
+ {
+  "id": "ko-손님",
+  "order": 351,
+  "word": "손님",
+  "gloss": "guest, customer",
+  "pos": "noun",
+  "roman": "sonnim",
+  "freqRank": 702,
+  "example": {
+   "text": "손님이 왔어요.",
+   "translation": "A guest has arrived.",
+   "roman": "sonnimi wasseoyo."
+  }
+ },
+ {
+  "id": "ko-원하다",
+  "order": 352,
+  "word": "원하다",
+  "gloss": "to want",
+  "pos": "verb",
+  "roman": "wonhada",
+  "freqRank": 703,
+  "example": {
+   "text": "뭘 원해요?",
+   "translation": "What do you want?",
+   "roman": "mwol wonhaeyo?"
+  }
+ },
+ {
+  "id": "ko-웃음",
+  "order": 353,
+  "word": "웃음",
+  "gloss": "laughter, smile",
+  "pos": "noun",
+  "roman": "useum",
+  "freqRank": 708,
+  "example": {
+   "text": "웃음이 나와요.",
+   "translation": "I can't help laughing.",
+   "roman": "useumi nawayo."
+  }
+ },
+ {
+  "id": "ko-뉴스",
+  "order": 354,
+  "word": "뉴스",
+  "gloss": "news",
+  "pos": "noun",
+  "roman": "nyuseu",
+  "freqRank": 713,
+  "example": {
+   "text": "뉴스를 봐요.",
+   "translation": "I watch the news.",
+   "roman": "nyuseureul bwayo."
+  }
+ },
+ {
+  "id": "ko-겨울",
+  "order": 355,
+  "word": "겨울",
+  "gloss": "winter",
+  "pos": "noun",
+  "roman": "gyeoul",
+  "freqRank": 716,
+  "example": {
+   "text": "겨울에는 눈이 와요.",
+   "translation": "It snows in winter.",
+   "roman": "gyeoureneun nuni wayo."
+  }
+ },
+ {
+  "id": "ko-식사",
+  "order": 356,
+  "word": "식사",
+  "gloss": "meal",
+  "pos": "noun",
+  "roman": "siksa",
+  "freqRank": 721,
+  "example": {
+   "text": "식사하셨어요?",
+   "translation": "Have you eaten? (polite)",
+   "roman": "siksahasyeosseoyo?"
+  }
+ },
+ {
+  "id": "ko-잊다",
+  "order": 357,
+  "word": "잊다",
+  "gloss": "to forget",
+  "pos": "verb",
+  "roman": "itda",
+  "freqRank": 723,
+  "example": {
+   "text": "이름을 잊었어요.",
+   "translation": "I forgot the name.",
+   "roman": "ireumeul ijeosseoyo."
+  }
+ },
+ {
+  "id": "ko-텔레비전",
+  "order": 358,
+  "word": "텔레비전",
+  "gloss": "television",
+  "pos": "noun",
+  "roman": "telrebijeon",
+  "freqRank": 729,
+  "example": {
+   "text": "텔레비전을 봐요.",
+   "translation": "I watch TV.",
+   "roman": "telrebijeoneul bwayo."
+  }
+ },
+ {
+  "id": "ko-씻다",
+  "order": 359,
+  "word": "씻다",
+  "gloss": "to wash",
+  "pos": "verb",
+  "roman": "ssitda",
+  "freqRank": 734,
+  "example": {
+   "text": "손을 씻으세요.",
+   "translation": "Please wash your hands.",
+   "roman": "soneul ssiseuseyo."
+  }
+ },
+ {
+  "id": "ko-편지",
+  "order": 360,
+  "word": "편지",
+  "gloss": "letter",
+  "pos": "noun",
+  "roman": "pyeonji",
+  "freqRank": 737,
+  "example": {
+   "text": "편지를 썼어요.",
+   "translation": "I wrote a letter.",
+   "roman": "pyeonjireul sseosseoyo."
+  }
+ },
+ {
+  "id": "ko-봄",
+  "order": 361,
+  "word": "봄",
+  "gloss": "spring",
+  "pos": "noun",
+  "roman": "bom",
+  "freqRank": 753,
+  "example": {
+   "text": "봄에 꽃이 펴요.",
+   "translation": "Flowers bloom in spring.",
+   "roman": "bome kkochi pyeoyo."
+  }
+ },
+ {
+  "id": "ko-낮다",
+  "order": 362,
+  "word": "낮다",
+  "gloss": "to be low",
+  "pos": "adjective",
+  "roman": "natda",
+  "freqRank": 755,
+  "example": {
+   "text": "의자가 낮아요.",
+   "translation": "The chair is low.",
+   "roman": "uijaga najayo."
+  }
+ },
+ {
+  "id": "ko-여행",
+  "order": 363,
+  "word": "여행",
+  "gloss": "travel, trip",
+  "pos": "noun",
+  "roman": "yeohaeng",
+  "freqRank": 765,
+  "example": {
+   "text": "여행을 좋아해요.",
+   "translation": "I like travelling.",
+   "roman": "yeohaengeul joahaeyo."
+  }
+ },
+ {
+  "id": "ko-오래",
+  "order": 364,
+  "word": "오래",
+  "gloss": "for a long time",
+  "pos": "adverb",
+  "roman": "orae",
+  "freqRank": 759,
+  "example": {
+   "text": "오래 기다렸어요?",
+   "translation": "Did you wait long?",
+   "roman": "orae gidaryeosseoyo?"
+  }
+ },
+ {
+  "id": "ko-오빠",
+  "order": 365,
+  "word": "오빠",
+  "gloss": "older brother (of a woman)",
+  "pos": "noun",
+  "roman": "oppa",
+  "freqRank": 777,
+  "example": {
+   "text": "오빠가 운전해요.",
+   "translation": "My older brother is driving.",
+   "roman": "oppaga unjeonhaeyo."
+  }
+ },
+ {
+  "id": "ko-즐겁다",
+  "order": 366,
+  "word": "즐겁다",
+  "gloss": "to be joyful, fun",
+  "pos": "adjective",
+  "roman": "jeulgeopda",
+  "freqRank": 778,
+  "example": {
+   "text": "주말 즐겁게 보내세요.",
+   "translation": "Have a fun weekend.",
+   "roman": "jumal jeulgeopge bonaeseyo."
+  }
+ },
+ {
+  "id": "ko-언제",
+  "order": 367,
+  "word": "언제",
+  "gloss": "when",
+  "pos": "adverb",
+  "roman": "eonje",
+  "freqRank": 784,
+  "example": {
+   "text": "언제 와요?",
+   "translation": "When are you coming?",
+   "roman": "eonje wayo?"
+  }
+ },
+ {
+  "id": "ko-예쁘다",
+  "order": 368,
+  "word": "예쁘다",
+  "gloss": "to be pretty",
+  "pos": "adjective",
+  "roman": "yeppeuda",
+  "freqRank": 785,
+  "example": {
+   "text": "옷이 예뻐요.",
+   "translation": "The clothes are pretty.",
+   "roman": "osi yeppeoyo."
+  }
+ },
+ {
+  "id": "ko-나중",
+  "order": 369,
+  "word": "나중",
+  "gloss": "later",
+  "pos": "noun",
+  "roman": "najung",
+  "freqRank": 792,
+  "example": {
+   "text": "나중에 전화할게요.",
+   "translation": "I'll call you later.",
+   "roman": "najunge jeonhwahalgeyo."
+  }
+ },
+ {
+  "id": "ko-맛있다",
+  "order": 370,
+  "word": "맛있다",
+  "gloss": "to be delicious",
+  "pos": "adjective",
+  "roman": "masitda",
+  "freqRank": 793,
+  "example": {
+   "text": "이 김치는 맛있어요.",
+   "translation": "This kimchi is delicious.",
+   "roman": "i gimchineun masisseoyo."
+  }
+ },
+ {
+  "id": "ko-며칠",
+  "order": 371,
+  "word": "며칠",
+  "gloss": "a few days, what date",
+  "pos": "noun",
+  "roman": "myeochil",
+  "freqRank": 794,
+  "example": {
+   "text": "며칠 동안 쉬었어요.",
+   "translation": "I rested for a few days.",
+   "roman": "myeochil dongan swieosseoyo."
+  }
+ },
+ {
+  "id": "ko-작년",
+  "order": 372,
+  "word": "작년",
+  "gloss": "last year",
+  "pos": "noun",
+  "roman": "jangnyeon",
+  "freqRank": 810,
+  "example": {
+   "text": "작년에 한국에 갔어요.",
+   "translation": "I went to Korea last year.",
+   "roman": "jangnyeone hanguge gasseoyo."
+  }
+ },
+ {
+  "id": "ko-무섭다",
+  "order": 373,
+  "word": "무섭다",
+  "gloss": "to be scary",
+  "pos": "adjective",
+  "roman": "museopda",
+  "freqRank": 817,
+  "example": {
+   "text": "이 영화는 무서워요.",
+   "translation": "This movie is scary.",
+   "roman": "i yeonghwaneun museowoyo."
+  }
+ },
+ {
+  "id": "ko-고기",
+  "order": 374,
+  "word": "고기",
+  "gloss": "meat",
+  "pos": "noun",
+  "roman": "gogi",
+  "freqRank": 821,
+  "example": {
+   "text": "고기를 구워요.",
+   "translation": "I grill meat.",
+   "roman": "gogireul guwoyo."
+  }
+ },
+ {
+  "id": "ko-준비",
+  "order": 375,
+  "word": "준비",
+  "gloss": "preparation",
+  "pos": "noun",
+  "roman": "junbi",
+  "freqRank": 836,
+  "example": {
+   "text": "준비 됐어요?",
+   "translation": "Are you ready?",
+   "roman": "junbi dwaesseoyo?"
+  }
+ },
+ {
+  "id": "ko-노인",
+  "order": 376,
+  "word": "노인",
+  "gloss": "elderly person",
+  "pos": "noun",
+  "roman": "noin",
+  "freqRank": 848,
+  "example": {
+   "text": "노인에게 자리를 양보해요.",
+   "translation": "I give my seat to elderly people.",
+   "roman": "noinege jarireul yangbohaeyo."
+  }
+ },
+ {
+  "id": "ko-영어",
+  "order": 377,
+  "word": "영어",
+  "gloss": "English",
+  "pos": "noun",
+  "roman": "yeongeo",
+  "freqRank": 851,
+  "example": {
+   "text": "영어를 할 수 있어요?",
+   "translation": "Can you speak English?",
+   "roman": "yeongeoreul hal su isseoyo?"
+  }
+ },
+ {
+  "id": "ko-대답하다",
+  "order": 378,
+  "word": "대답하다",
+  "gloss": "to answer",
+  "pos": "verb",
+  "roman": "daedaphada",
+  "freqRank": 857,
+  "example": {
+   "text": "질문에 대답해 주세요.",
+   "translation": "Please answer the question.",
+   "roman": "jilmune daedaphae juseyo."
+  }
+ },
+ {
+  "id": "ko-돕다",
+  "order": 379,
+  "word": "돕다",
+  "gloss": "to help",
+  "pos": "verb",
+  "roman": "dopda",
+  "freqRank": 870,
+  "example": {
+   "text": "제가 도와 드릴게요.",
+   "translation": "I'll help you.",
+   "roman": "jega dowa deurilgeyo."
+  }
+ },
+ {
+  "id": "ko-응",
+  "order": 380,
+  "word": "응",
+  "gloss": "yeah (casual)",
+  "pos": "interjection",
+  "roman": "eung",
+  "freqRank": 871,
+  "example": {
+   "text": "응, 알았어.",
+   "translation": "Yeah, got it.",
+   "roman": "eung, arasseo."
+  }
+ },
+ {
+  "id": "ko-달",
+  "order": 381,
+  "word": "달",
+  "gloss": "month, moon",
+  "pos": "noun",
+  "roman": "dal",
+  "freqRank": 875,
+  "example": {
+   "text": "한 달에 한 번 만나요.",
+   "translation": "We meet once a month.",
+   "roman": "han dare han beon mannayo."
+  }
+ },
+ {
+  "id": "ko-걱정",
+  "order": 382,
+  "word": "걱정",
+  "gloss": "worry",
+  "pos": "noun",
+  "roman": "geokjeong",
+  "freqRank": 885,
+  "example": {
+   "text": "걱정하지 마세요.",
+   "translation": "Don't worry.",
+   "roman": "geokjeonghaji maseyo."
+  }
+ },
+ {
+  "id": "ko-질문",
+  "order": 383,
+  "word": "질문",
+  "gloss": "question",
+  "pos": "noun",
+  "roman": "jilmun",
+  "freqRank": 894,
+  "example": {
+   "text": "질문이 있어요.",
+   "translation": "I have a question.",
+   "roman": "jilmuni isseoyo."
+  }
+ },
+ {
+  "id": "ko-누나",
+  "order": 384,
+  "word": "누나",
+  "gloss": "older sister (of a man)",
+  "pos": "noun",
+  "roman": "nuna",
+  "freqRank": 891,
+  "example": {
+   "text": "누나가 의사예요.",
+   "translation": "My older sister is a doctor.",
+   "roman": "nunaga uisayeyo."
+  }
+ },
+ {
+  "id": "ko-근처",
+  "order": 385,
+  "word": "근처",
+  "gloss": "nearby, vicinity",
+  "pos": "noun",
+  "roman": "geuncheo",
+  "freqRank": 900,
+  "example": {
+   "text": "근처에 카페가 있어요?",
+   "translation": "Is there a café nearby?",
+   "roman": "geuncheoe kapega isseoyo?"
+  }
+ },
+ {
+  "id": "ko-부모님",
+  "order": 386,
+  "word": "부모님",
+  "gloss": "parents (honorific)",
+  "pos": "noun",
+  "roman": "bumonim",
+  "freqRank": 906,
+  "example": {
+   "text": "부모님은 잘 지내세요?",
+   "translation": "How are your parents?",
+   "roman": "bumonimeun jal jinaeseyo?"
+  }
+ },
+ {
+  "id": "ko-비행기",
+  "order": 387,
+  "word": "비행기",
+  "gloss": "aeroplane",
+  "pos": "noun",
+  "roman": "bihaenggi",
+  "freqRank": 914,
+  "example": {
+   "text": "비행기를 타요.",
+   "translation": "I take a plane.",
+   "roman": "bihaenggireul tayo."
+  }
+ },
+ {
+  "id": "ko-일찍",
+  "order": 388,
+  "word": "일찍",
+  "gloss": "early",
+  "pos": "adverb",
+  "roman": "iljjik",
+  "freqRank": 925,
+  "example": {
+   "text": "일찍 일어났어요.",
+   "translation": "I got up early.",
+   "roman": "iljjik ireonasseoyo."
+  }
+ },
+ {
+  "id": "ko-찍다",
+  "order": 389,
+  "word": "찍다",
+  "gloss": "to take (a photo)",
+  "pos": "verb",
+  "roman": "jjikda",
+  "freqRank": 927,
+  "example": {
+   "text": "사진을 찍어요.",
+   "translation": "I take photos.",
+   "roman": "sajineul jjigeoyo."
+  }
+ },
+ {
+  "id": "ko-가볍다",
+  "order": 390,
+  "word": "가볍다",
+  "gloss": "to be light (weight)",
+  "pos": "adjective",
+  "roman": "gabyeopda",
+  "freqRank": 928,
+  "example": {
+   "text": "가방이 가벼워요.",
+   "translation": "The bag is light.",
+   "roman": "gabangi gabyeowoyo."
+  }
+ },
+ {
+  "id": "ko-가게",
+  "order": 391,
+  "word": "가게",
+  "gloss": "shop, store",
+  "pos": "noun",
+  "roman": "gage",
+  "freqRank": 934,
+  "example": {
+   "text": "가게가 문을 닫았어요.",
+   "translation": "The shop is closed.",
+   "roman": "gagega muneul dadasseoyo."
+  }
+ },
+ {
+  "id": "ko-약속",
+  "order": 392,
+  "word": "약속",
+  "gloss": "promise, appointment",
+  "pos": "noun",
+  "roman": "yaksok",
+  "freqRank": 941,
+  "example": {
+   "text": "오늘 약속이 있어요.",
+   "translation": "I have plans today.",
+   "roman": "oneul yaksogi isseoyo."
+  }
+ },
+ {
+  "id": "ko-드라마",
+  "order": 393,
+  "word": "드라마",
+  "gloss": "drama (TV)",
+  "pos": "noun",
+  "roman": "deurama",
+  "freqRank": 969,
+  "example": {
+   "text": "한국 드라마를 봐요.",
+   "translation": "I watch Korean dramas.",
+   "roman": "hanguk deuramareul bwayo."
+  }
+ },
+ {
+  "id": "ko-가을",
+  "order": 394,
+  "word": "가을",
+  "gloss": "autumn",
+  "pos": "noun",
+  "roman": "gaeul",
+  "freqRank": 990,
+  "example": {
+   "text": "가을 날씨가 좋아요.",
+   "translation": "Autumn weather is nice.",
+   "roman": "gaeul nalssiga joayo."
+  }
+ },
+ {
+  "id": "ko-날씨",
+  "order": 395,
+  "word": "날씨",
+  "gloss": "weather",
+  "pos": "noun",
+  "roman": "nalssi",
+  "freqRank": 1007,
+  "example": {
+   "text": "오늘 날씨가 어때요?",
+   "translation": "How's the weather today?",
+   "roman": "oneul nalssiga eottaeyo?"
+  }
+ },
+ {
+  "id": "ko-동물",
+  "order": 396,
+  "word": "동물",
+  "gloss": "animal",
+  "pos": "noun",
+  "roman": "dongmul",
+  "freqRank": 1009,
+  "example": {
+   "text": "동물을 좋아해요.",
+   "translation": "I like animals.",
+   "roman": "dongmureul joahaeyo."
+  }
+ },
+ {
+  "id": "ko-여러분",
+  "order": 397,
+  "word": "여러분",
+  "gloss": "everyone (you all)",
+  "pos": "pronoun",
+  "roman": "yeoreobun",
+  "freqRank": 1014,
+  "example": {
+   "text": "여러분, 안녕하세요.",
+   "translation": "Hello, everyone.",
+   "roman": "yeoreobun, annyeonghaseyo."
+  }
+ },
+ {
+  "id": "ko-네",
+  "order": 398,
+  "word": "네",
+  "gloss": "yes",
+  "pos": "interjection",
+  "roman": "ne",
+  "freqRank": 1018,
+  "example": {
+   "text": "네, 맞아요.",
+   "translation": "Yes, that's right.",
+   "roman": "ne, majayo."
+  }
+ },
+ {
+  "id": "ko-도착하다",
+  "order": 399,
+  "word": "도착하다",
+  "gloss": "to arrive",
+  "pos": "verb",
+  "roman": "dochakhada",
+  "freqRank": 1019,
+  "example": {
+   "text": "공항에 도착했어요.",
+   "translation": "I arrived at the airport.",
+   "roman": "gonghange dochakhaesseoyo."
+  }
+ },
+ {
+  "id": "ko-따뜻하다",
+  "order": 400,
+  "word": "따뜻하다",
+  "gloss": "to be warm",
+  "pos": "adjective",
+  "roman": "ttatteuthada",
+  "freqRank": 1025,
+  "example": {
+   "text": "방이 따뜻해요.",
+   "translation": "The room is warm.",
+   "roman": "bangi ttatteuthaeyo."
+  }
+ },
+ {
+  "id": "ko-빌리다",
+  "order": 401,
+  "word": "빌리다",
+  "gloss": "to borrow",
+  "pos": "verb",
+  "roman": "bilrida",
+  "freqRank": 1028,
+  "example": {
+   "text": "펜 좀 빌려 주세요.",
+   "translation": "Can I borrow a pen?",
+   "roman": "pen jom bilryeo juseyo."
+  }
+ },
+ {
+  "id": "ko-축구",
+  "order": 402,
+  "word": "축구",
+  "gloss": "soccer",
+  "pos": "noun",
+  "roman": "chukgu",
+  "freqRank": 1030,
+  "example": {
+   "text": "축구를 좋아해요.",
+   "translation": "I like soccer.",
+   "roman": "chukgureul joahaeyo."
+  }
+ }
+]
